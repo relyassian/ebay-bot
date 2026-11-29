@@ -1,8 +1,8 @@
 {
- "checked": "2026-11-29T22:31:09Z",
+ "checked": "2026-11-29T22:39:44Z",
  "items": {
   "gucci_lace_black_865172": {
-   "n": 35,
+   "n": 34,
    "median": 650.0,
    "cheapest": 299.99,
    "p25": 514.99,
@@ -12,8 +12,8 @@
    ]
   },
   "gucci_loafer_black_851396": {
-   "n": 42,
-   "median": 499.5,
+   "n": 43,
+   "median": 500.0,
    "cheapest": 243.0,
    "p25": 419.0,
    "top": [
@@ -97,8 +97,8 @@
    "top": []
   },
   "givenchy_leather_sneaker_bh00b4h1x1": {
-   "n": 32,
-   "median": 404.0,
+   "n": 33,
+   "median": 409.0,
    "cheapest": 200.0,
    "p25": 300.0,
    "top": [
