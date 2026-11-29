@@ -1,0 +1,55 @@
+id: jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-silver-cryst
+brand: Jimmy Choo
+model: Diamond X Strap Crystal Embellishment Trainers
+colorway: Silver/Crystal
+style_code: 222DIAMOND X STRAP/M WQX X SILVER/CRYSTA
+category: sneaker
+department: Men
+color: Silver/Crystal
+size_system: US
+retail_price: 2650.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-222diamond-x-strapm-wqx-x-silvercrysta.jpg
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-222diamond-x-strapm-wqx-x-silvercrysta_2.jpg
+included:
+- Shoes
+- Original box
+sizes:
+- us: '6'
+  native: US 6
+  cost: 478.95
+  price: 1059.99
+  source: Jomashop (45% coupon BF45 -> $478.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-222diamond-x-strap-m-wqx-x-silver-crysta.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+- us: '6.5'
+  native: US 6.5
+  cost: 478.95
+  price: 1059.99
+  source: Jomashop (45% coupon BF45 -> $478.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-222diamond-x-strap-m-wqx-x-silver-crysta.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+- us: '8'
+  native: US 8
+  cost: 478.95
+  price: 1059.99
+  source: Jomashop (45% coupon BF45 -> $478.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-222diamond-x-strap-m-wqx-x-silver-crysta.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+- us: '8.5'
+  native: US 8.5
+  cost: 478.95
+  price: 1059.99
+  source: Jomashop (45% coupon BF45 -> $478.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-222diamond-x-strap-m-wqx-x-silver-crysta.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'

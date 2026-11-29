@@ -1,0 +1,37 @@
+id: burberry-bubble-sneakers-knight-knight-8081600
+brand: Burberry
+model: Bubble Sneakers Knight
+colorway: Knight
+style_code: '8081600'
+category: sneaker
+department: Men
+color: Knight
+size_system: US
+retail_price: 750.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-bubble-sneakers-knight-8081600.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-bubble-sneakers-knight-8081600_2.jpg
+included:
+- Shoes
+- Original box
+sizes:
+- us: '8'
+  native: US 8
+  cost: 228.95
+  price: 361.99
+  source: Jomashop (45% coupon BF45 -> $228.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/burberry-bubble-sneakers-knight-8081600.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+- us: '9'
+  native: US 9
+  cost: 223.95
+  price: 361.99
+  source: Jomashop (45% coupon BF45 -> $223.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/burberry-bubble-sneakers-knight-8081600.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'

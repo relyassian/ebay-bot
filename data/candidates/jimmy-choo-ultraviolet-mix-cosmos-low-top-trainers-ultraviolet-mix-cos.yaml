@@ -1,0 +1,46 @@
+id: jimmy-choo-ultraviolet-mix-cosmos-low-top-trainers-ultraviolet-mix-cos
+brand: Jimmy Choo
+model: Ultraviolet Mix Cosmos Low-Top Trainers
+colorway: Ultraviolet Mix
+style_code: COSMOS/M MZB
+category: sneaker
+department: Men
+color: Ultraviolet Mix
+size_system: US
+retail_price: 995.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-mens-ultraviolet-mix-cosmosm-lowtop-trainers-cosmosm-mzb.jpg
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-mens-ultraviolet-mix-cosmosm-lowtop-trainers-cosmosm-mzb_2.jpg
+included:
+- Shoes
+- Original box
+sizes:
+- us: '6'
+  native: US 6
+  cost: 221.95
+  price: 397.99
+  source: Jomashop (45% coupon BF45 -> $221.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-mens-ultraviolet-mix-cosmos-m-low-top-trainers-cosmos-m-mzb.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+- us: '6.5'
+  native: US 6.5
+  cost: 179.95
+  price: 397.99
+  source: Jomashop (45% coupon BF45 -> $179.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-mens-ultraviolet-mix-cosmos-m-low-top-trainers-cosmos-m-mzb.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+- us: '7.5'
+  native: US 7.5
+  cost: 231.95
+  price: 397.99
+  source: Jomashop (45% coupon BF45 -> $231.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-mens-ultraviolet-mix-cosmos-m-low-top-trainers-cosmos-m-mzb.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'

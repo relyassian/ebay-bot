@@ -1,0 +1,29 @@
+id: jimmy-choo-marti-reverse-velvet-suede-loafers-black-222marti-reverse-z
+brand: Jimmy Choo
+model: Marti Reverse Velvet Suede Loafers
+colorway: Black
+style_code: 222MARTI REVERSE ZAC BLACK
+category: loafer
+department: Men
+color: Black
+size_system: US
+retail_price: 750.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-marti-reverse-velvet-suede-loafers-222marti-reverse-zac-black.jpg
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-marti-reverse-velvet-suede-loafers-222marti-reverse-zac-black_2.jpg
+included:
+- Shoes
+- Original box
+upper_material: Suede
+sizes:
+- us: '6'
+  native: US 6
+  cost: 149.95
+  price: 299.99
+  source: Jomashop (45% coupon BF45 -> $149.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/jimmy-choo-marti-reverse-velvet-suede-loafers-222marti-reverse-zac-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'

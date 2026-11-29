@@ -1,0 +1,37 @@
+id: burberry-bubble-lightweight-eva-sneakers-clay-8103959
+brand: Burberry
+model: Bubble Lightweight EVA Sneakers
+colorway: Clay
+style_code: '8103959'
+category: sneaker
+department: Men
+color: Clay
+size_system: US
+retail_price: 780.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-bubble-lightweight-eva-sneakers-8103959.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-bubble-lightweight-eva-sneakers-8103959_3.jpg
+included:
+- Shoes
+- Original box
+sizes:
+- us: '7'
+  native: US 7
+  cost: 184.95
+  price: 361.99
+  source: Jomashop (45% coupon BF45 -> $184.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/burberry-bubble-lightweight-eva-sneakers-8103959.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+- us: '9'
+  native: US 9
+  cost: 187.95
+  price: 361.99
+  source: Jomashop (45% coupon BF45 -> $187.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  url: https://www.jomashop.com/burberry-bubble-lightweight-eva-sneakers-8103959.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-29T22:30:00Z'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'
