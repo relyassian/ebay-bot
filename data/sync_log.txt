@@ -2,9 +2,6 @@ scan: 14
 demand: 4
 explore: 0
 order fees: 2
-market 355422678861: ours None vs cheapest - (0 others) · Dolce & Gabbana Portofino Vintage Sneakers Black C
-market 355422689102: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers Black Calfsk
-market 355422702908: ours None vs cheapest - (0 others) · Dolce & Gabbana New Roma Sneakers Black Calfskin N
 market 355422763143: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers White Calfsk
 market 355423513413: ours 594.99 vs cheapest 524.99 (3 others) · Gucci Tennis 1977 Sneaker Beige/Ebony GG Canvas Me
 market 355428047951: ours 909.99 vs cheapest 286.0 (1 others) · Gucci Ace Embroidered Bee Sneaker White Men's Leat
@@ -13,24 +10,24 @@ market 355426430327: ours None vs cheapest - (0 others) · Dolce & Gabbana New R
 market 355426469262: ours 839.99 vs cheapest 584.95 (1 others) · Gucci Ace GG Supreme Sneaker Black/Grey Men's Leat
 market 355429309757: ours 864.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Sneaker Blue Men's Lea
 market 355429340181: ours 904.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Sneaker Green Men's Le
-market 355429355271: ours 949.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Sneaker Black Men's Le
+market 355429355271: ours 949.99 vs cheapest 485.0 (1 others) · Gucci Ace GG Crystal Canvas Sneaker Black Men's Le
 market 355429385763: ours 1014.99 vs cheapest - (0 others) · Gucci Ace Sneaker with Web Beige/Ebony GG Supreme 
 market 820312366345: ours None vs cheapest - (0 others) · Rhude Split Petrol Logo Long Sleeve T-Shirt Vintag
 market 820312366372: ours None vs cheapest - (0 others) · Rick Owens x Moncler Jumbo Short Sleeve T-Shirt Da
 market 820204075354: ours 664.99 vs cheapest - (0 others) · Gucci Ace Sneaker with Web Black/Navy/Red Men's Lo
 market 820204075398: ours 1039.99 vs cheapest 565.0 (2 others) · Gucci Ace Sneaker with Web White/Green/Red Men's L
 market 820204075433: ours 664.99 vs cheapest - (0 others) · Gucci x adidas Gazelle GG Monogram Sneaker Black M
-market 820204075474: ours 594.99 vs cheapest - (0 others) · Gucci x adidas Gazelle Suede Sneaker Light Blue Me
+market 820204075474: ours 509.99 vs cheapest - (0 others) · Gucci x adidas Gazelle Suede Sneaker Light Blue Me
 market 820204075517: ours 714.99 vs cheapest - (0 others) · Gucci Horsebit Driver Loafer with Web Black/Green/
 market 820204075592: ours 639.99 vs cheapest 499.99 (3 others) · Gucci Horsebit Driver Loafer Black Men's Leather D
 market 820204075633: ours 1184.99 vs cheapest 950.0 (1 others) · Gucci Re-Web GG Canvas Sneaker White/Beige Men's L
 market 820204075737: ours None vs cheapest 449.0 (3 others) · Gucci Rhyton Leather Sneaker Ivory Men's Low Top S
-market 820204075830: ours 824.99 vs cheapest - (0 others) · Gucci Screener GG Canvas Sneaker Black/Green/Red M
+market 820204075830: ours 709.99 vs cheapest - (0 others) · Gucci Screener GG Canvas Sneaker Black/Green/Red M
 market 820205221528: ours 739.99 vs cheapest - (0 others) · Gucci Interlocking G Driver Moccasin Brown Men's L
 market 820205221563: ours None vs cheapest - (0 others) · Gucci Interlocking G Driver Moccasin Washed Indigo
 market 820205221628: ours 864.99 vs cheapest - (0 others) · Gucci Interlocking G Loafer with Web Black/Green/R
 market 820205221669: ours 639.99 vs cheapest 490.0 (4 others) · Gucci MAC80 Sneaker Black/Off-White Men's Leather 
-market 820205221755: ours 629.99 vs cheapest - (0 others) · Gucci Noel Driver Loafer Black Men's Leather Drivi
+market 820205221755: ours 534.99 vs cheapest - (0 others) · Gucci Noel Driver Loafer Black Men's Leather Drivi
 market 820205221855: ours 1399.99 vs cheapest - (0 others) · Gucci Re-Web GG Canvas Sneaker Black Men's Low Top
 market 820205329339: ours None vs cheapest 477.95 (2 others) · Gucci Ace GG Supreme Bees Sneaker Beige/Ebony Men'
 market 820205329431: ours 649.99 vs cheapest - (0 others) · Gucci Ace Sneaker with Perforated Interlocking G W
@@ -53,7 +50,7 @@ market 820207186525: ours 494.99 vs cheapest 375.0 (8 others) · Gucci Basket Re
 market 820207186550: ours 614.99 vs cheapest 468.99 (2 others) · Gucci Driver Interlocking G - Green Men's Leather 
 market 820207186594: ours None vs cheapest - (0 others) · Gucci GG Screener Grey Navy Men's Suede Low Top Sn
 market 820207186615: ours 624.99 vs cheapest 450.0 (8 others) · Gucci MAC80 Sneaker White Blue Men's Leather Low T
-market 820207186641: ours 614.99 vs cheapest 675.0 (1 others) · Gucci Rhyton Interlocking G Star Men's Leather Low
+market 820207186641: ours 524.99 vs cheapest 675.0 (1 others) · Gucci Rhyton Interlocking G Star Men's Leather Low
 market 820207186667: ours 814.99 vs cheapest - (0 others) · Gucci Rhyton Maxi GG Supreme - Black Khaki Beige M
 market 820207186704: ours 709.99 vs cheapest 500.0 (2 others) · Gucci Rhyton White Red Green Reflective Men's Mesh
 market 820207186744: ours 909.99 vs cheapest 595.0 (1 others) · Gucci Run Sneaker Beige Ebony Monogram Men's Leath
@@ -71,8 +68,8 @@ market 820228649230: ours 840.99 vs cheapest - (0 others) · Ferragamo Cassini L
 market 820228649253: ours 489.99 vs cheapest - (0 others) · Ferragamo Cosma High-Top Sneaker Black Men's Sneak
 market 820228649857: ours None vs cheapest - (0 others) · Prada Monolith Brushed Leather Loafer Black Men's 
 market 820229263569: ours 573.74 vs cheapest - (0 others) · Ferragamo Lunar Paneled Slip-On Sneaker Medium Bro
-market 820229263683: ours 299.99 vs cheapest - (0 others) · Ferragamo Lunar Paneled Slip-On Sneaker Red Men's 
-market 820229263765: ours 444.99 vs cheapest - (0 others) · Ferragamo Nima Knit Low-Top Sneaker Blue Men's Low
+market 820229263683: ours 254.99 vs cheapest - (0 others) · Ferragamo Lunar Paneled Slip-On Sneaker Red Men's 
+market 820229263765: ours 379.99 vs cheapest - (0 others) · Ferragamo Nima Knit Low-Top Sneaker Blue Men's Low
 market 820229263903: ours 789.99 vs cheapest 565.0 (1 others) · Gucci Horsebit Driver Loafer with Web Brown Men's 
 market 820229265137: ours 939.99 vs cheapest - (0 others) · Alexander McQueen Contrast Sole Leather Penny Loaf
 market 820253018067: ours None vs cheapest 194.9 (3 others) · Bally Leather Loafer Blue Men's Loafers Authentic 
@@ -99,7 +96,7 @@ market 820277098563: ours 814.99 vs cheapest 605.95 (2 others) · Gucci Screener
 market 820281910101: ours 1269.99 vs cheapest - (0 others) · Gucci Cordovan Lux Lace-Up Shoe Black Men's New
 market 820281910201: ours 654.99 vs cheapest 380.0 (10 others) · Gucci Driver Horsebit - Black Men's Leather Drivin
 market 820281910306: ours 444.99 vs cheapest 325.0 (21 others) · Gucci Driver Horsebit - Green Men's Suede Driving 
-market 820281910460: ours 564.99 vs cheapest 400.0 (27 others) · Gucci Horsebit Loafer Black Men's Leather Loafers 
+market 820281910460: ours 564.99 vs cheapest 440.0 (26 others) · Gucci Horsebit Loafer Black Men's Leather Loafers 
 market 820281910571: ours 489.99 vs cheapest 447.0 (3 others) · Gucci Tennis 1977 White Green Red Men's Leather Lo
 market 355066429434: ours None vs cheapest - (0 others) · Salvatore Ferragamo Grandioso Moccasin with Gancin
 market 355066509978: ours None vs cheapest - (0 others) · Salvatore Ferragamo Rolo Moccasin with Reversible 
@@ -107,7 +104,10 @@ market 355066574768: ours None vs cheapest - (0 others) · Salvatore Ferragamo M
 market 355420832785: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Reversible Ganci
 market 355420948879: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Painted Gancini 
 market 355420967506: ours None vs cheapest 599.0 (1 others) · Gucci Horsebit Loafer with Web Black Leather Men's
-Price check: 105 listings compared, 36 priced more than 5% above another seller.
+market 355422678861: ours None vs cheapest - (0 others) · Dolce & Gabbana Portofino Vintage Sneakers Black C
+market 355422689102: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers Black Calfsk
+market 355422702908: ours None vs cheapest - (0 others) · Dolce & Gabbana New Roma Sneakers Black Calfskin N
+Price check: 105 listings compared, 37 priced more than 5% above another seller.
 📋 Daily eBay check · Sun Nov 29
 
 What I did: raised the price a little on 6 listings because the store got pricier.

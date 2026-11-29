@@ -39,6 +39,49 @@
     "item_id": "820253018496",
     "status": "live"
   },
+  "ferragamo-benford-gancini-bit-loafers-black-02b151-755992": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-benford-gancini-bit-loafers-brown-02b151-755993": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-black-fergal-logo-debossed-loafers-black-021723-766575": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-black-gorin-lace-up-gancini-derby-shoe-black-020988-757637": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]",
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-black-loafers-black-021965-766244": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-blue-leather-gancini-ornament-moccasins-blue-020983-768040": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-blue-lunar-hybrid-sneakers-blue-021271-766300": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-cassina-slip-on-sneakers-light-yellow-030358-758456": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "ferragamo-cassini-low-blue": {
     "item_id": "820228649230",
     "status": "live"
@@ -46,6 +89,70 @@
   "ferragamo-cosma-high-black": {
     "item_id": "820228649253",
     "status": "live"
+  },
+  "ferragamo-debros-gancini-ornament-loafers-black-023612-773582": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]",
+      "Warning 21920406: Authenticity Guarantee [Authenticity Guarantee, Authenticity Guarantee]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-demi-leather-summer-loafers-black-027947-773082": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-derby-with-squared-toe-black-021376-762539": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-detroit-low-top-sneakers-black-026533-773266": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-devis-chunky-leather-derby-shoes-white-022216-768459": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-dimitri-metal-tip-leather-loafers-black-022441-768487": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-festo-wing-tip-leather-oxfords-black-021999-766251": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-fidele-wide-toe-leather-loafers-black-022086-766199": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-fiorino-leather-oxford-shoes-black-021967-766220": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-gancini-driver-moccasin-rust-035153-756286": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-gancini-plaque-round-toe-loafers-green-023610-773004": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-lunar-hybrid-sneakers-black-021271-766295": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ferragamo-lunar-paneled-slip-on-sneaker-medium-b": {
     "item_id": "820229263569",
@@ -58,6 +165,41 @@
   "ferragamo-nima-knit-low-top-sneaker-blue": {
     "item_id": "820229263765",
     "status": "live"
+  },
+  "ferragamo-nima-knit-running-sneakers-red-021285-760861": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-open-toe-loafers-black-027946-772978": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-patent-leather-monk-strap-loafers-black-027188-772463": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-patent-leather-monk-strap-loafers-black-027188-772465": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-red-grenoble-penny-driver-red-021293-760842": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "ferragamo-rubber-deatiled-leather-loafers-black-022429-768723": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-white-florida-gancini-ornament-moccasin-white-021619-762602": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]",
+      "Warning 21920406: Authenticity Guarantee [Authenticity Guarantee, Authenticity Guarantee]"
+    ],
+    "status": "invalid"
   },
   "givenchy-gent-derby-black": {
     "item_id": "820256466735",
