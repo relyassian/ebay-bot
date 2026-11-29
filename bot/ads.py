@@ -20,6 +20,9 @@ from bot.config import ROOT, load_config
 STATE = ROOT / "data" / "ads_state.json"
 API = "https://api.ebay.com/sell/marketing/v1"
 CAMPAIGN_NAME = "Shoes (bot)"
+# Rafael, Nov 29: "promote everything". Shoes plus the apparel the bot lists and the cufflinks.
+PROMOTED_CATEGORIES = ("sneaker", "loafer", "dress_shoe", "tshirt", "jeans", "pants", "jacket", "knitwear", "shirt")
+EXTRA_PROMOTED = ["356084785661"]   # Ferragamo cufflinks (legacy listing; its price is not raised for the ad)
 
 
 def _load() -> dict:
@@ -40,8 +43,9 @@ def shoe_item_ids() -> list[str]:
         from bot.listing import load_candidates
         cands = load_candidates()
         for cid, v in json.loads(st.read_text()).items():
-            if v.get("status") == "live" and cands.get(cid, {}).get("category") in ("sneaker", "loafer", "dress_shoe"):
+            if v.get("status") == "live" and cands.get(cid, {}).get("category") in PROMOTED_CATEGORIES:
                 ids.append(str(v["item_id"]))
+    ids += [i for i in EXTRA_PROMOTED if i not in ids]
     return ids
 
 
@@ -109,6 +113,9 @@ def setup(live: bool) -> list[str]:
     # priced with the ad fee already included (promoted_rate in config), so they are never raised.
     token, raised = access_token(), []
     for item_id in bot_created_ids():
+        if item_id not in d["raised"]:
+            d["raised"].append(item_id)
+    for item_id in EXTRA_PROMOTED:       # listed before ads; never auto-raise these
         if item_id not in d["raised"]:
             d["raised"].append(item_id)
     _save(d)
