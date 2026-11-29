@@ -805,3 +805,11 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Scheduled rerun fired 04:45Z; Firecrawl still out of credits until 2026-11-20 04:35Z (hosted allowance reset is per UTC day and the Nov 19 allowance was already spent), so Yoox sizes unreadable; store rescan not run.
 - eBay sold (pane, Rafael re-signed in): Tod's Gommino men's driving loafers, 67 sold cards, bimodal: junk/misc $100-200, real new pairs $695-875 (several at $765/$825/$875 in Sep-Nov). If Yoox 17795880VC ($108, was $695, FINAL SALE) is a Gommino: net at $695 = 695*0.774 - 139 = ~$399; at $450 = ~$209. Model/sizes unconfirmed (Yoox page blank in pane, fetch shows no sizes).
 - Needs Rafael: open https://www.yoox.com/us/17795880VC/item and read the sizes shown + any shipping cost + material/name. Then list with daily re-check.
+
+
+## 2026-11-29 (human session, Rafael: "find more items, promote everything, ship everywhere, check every site")
+- **Done**: ads coverage extended to apparel tees + Ferragamo cufflinks (`bot/ads.py`, commit 6383730); all 107 listings already ship Worldwide (`data/shipto_done.json`).
+- **Jomashop Cyber Monday = the only deep-discount source found.** Coupon BF45 (45% off at cart, free shipping). Wrote 27 Ferragamo candidates (ad3383b) + 16 Bally/Burberry/Jimmy Choo/Cavalli candidates (6fde53a), standard widths only, per-size US labels from Jomashop. Prices for the second batch are estimates (brand-level comps); `bot/market.py` re-prices/drops.
+- **Checked, no margin**: Italist (Shopify, 750 non-BGW men's shoes, up to 68% off): cost > eBay sold median on all 45 shortlisted (e.g. Tod's loafer $495 vs median $300; Fendi loafer $737 vs $558). Forzieri: own-brand only, 25% off at checkout. Yoox: blocks the browser. GOAT/StockX/Nugnes1920/Instinct list: nothing earlier.
+- **Open**: add Jomashop refresh to the daily research run (recipe in docs/research_routine.md; rows expire after 36h). eBay search bot-check hit after ~25 comp requests. Untried: Cettire, SSENSE, Mytheresa, Farfetch, Nordstrom Rack, Neiman Last Call, Luisaviaroma, Century 21 (most block browsers).
+- **Scheduled tasks**: none owned by this chat; the daily research routine is in docs/research_routine.md.

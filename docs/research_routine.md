@@ -129,3 +129,12 @@ On any goat.com tab run JS: fetch the product page, regex `"id":(\d+),"internalS
 
 ## StockX reader (updated Oct 12)
 Old mobile-selector method no longer works. Navigate to the product page, then run JS: wait 2.5s; click the button whose text matches /^Size:/; wait 1.5s; collect unique `button,li,[role=option]` texts matching /^US M \d/ (strip `US M `). Text looks like `5.5  $739`; `BID` = no seller. Use 2 pages per browser_batch (50s deadline). Cost = ask x 1.06.
+
+## Jomashop reader + refresh (added Nov 29; REQUIRED daily while the BF45 coupon runs, else sizes go off sale after 36h)
+Open any jomashop.com page in the Mac browser, then run JS from that origin (window variables die on navigation; the
+browser tool times out at 45s, so run long loops as background async jobs and poll):
+- Category (men's shoes, 339 items): GET `/graphql?operationName=category&variables={"currentPage":N,"id":"5677","onServer":true,"pageSize":60,"filter":{"category_id":{"eq":"5677"},"gender":{"in":["Mens"]}},"sort":{}}&extensions={"persistedQuery":{"version":1,"sha256Hash":"867c9c015468f3f6923976995b4b785057fc9eb07701e812a82763211d7a3f72"}}` pages 1-6 → `data.products.items[]` (`url_key`, `msrp`, `price_range.minimum_price.plp_price.{was_price,now_price,has_coupon}`).
+- Detail: same URL with `operationName=productDetail`, variables `{"urlKey":K,"onServer":true}`, hash `82a50475448820bd2aac16ff073dad734e53d3def836ef28cf5625fb79e07100`, 1.6-2s apart → `data.productDetail.items[0]`: `model_id` (style code), `description.html` ("Color: X."), `media_gallery[].url_nocache` (full-size photos), `variants[]` with `attributes[0].label` ("Shoe Size: 7" = US size), `product.stock_status` (IN_STOCK only), `product.price_range.minimum_price.final_price.value`.
+- Cost per size = final_price x 0.55 when `has_coupon` (coupon BF45, 45% off at cart, free shipping), else final_price. Skip half sizes only if the label is not numeric; skip sizes >= 16 (odd labels).
+- Refresh: for every `data/candidates/*.yaml` and legacy listing whose source is Jomashop (also Burberry Terrace 820395041791/820395124454/820395124651), rewrite `data/source_prices.csv` rows with today's cost per size, and leave OUT-of-stock sizes without a row so the sync hides them.
+- eBay's search pages return a bot-check error after ~25 requests in a few minutes: keep >= 10s between comp searches and stop on the error (do not try to get around it); `bot/market.py` re-vets every new listing anyway.
