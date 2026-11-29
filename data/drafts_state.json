@@ -7,6 +7,32 @@
     "item_id": "820207186196",
     "status": "live"
   },
+  "bally-bredy-black-low-top-sneakers-black-6222737": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-heimberg-heckie-low-top-sneakers-black-6223844": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-karl-low-top-leather-sneakers-white-6234661": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-kuba-t-leather-trainers-black-6226045": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-plume-pebbled-leather-derby-shoes-black-6237909": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+    ],
+    "status": "invalid"
+  },
+  "bally-smake-white-leather-low-top-sneakers-white-6223219": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-webby-leather-loafer-blue": {
     "item_id": "820253018067",
     "status": "live"
@@ -22,6 +48,18 @@
   "brunello-cucinelli-suede-sneaker-beige": {
     "item_id": "820253018386",
     "status": "live"
+  },
+  "burberry-bubble-lightweight-eva-sneakers-clay-8103959": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "burberry-bubble-sneakers-knight-knight-8081600": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "burberry-slip-on-eva-bubble-sneakers-kelp-8100948": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "burberry-terrace-leather-sneaker-black": {
     "item_id": "820395124454",
@@ -453,6 +491,28 @@
     "item_id": "820281910571",
     "status": "live"
   },
+  "jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-silver-cryst": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "jimmy-choo-eric-haze-foxley-artwork-printed-loafers-white-black-218eh-": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "jimmy-choo-marti-reverse-velvet-suede-loafers-black-222marti-reverse-z": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "jimmy-choo-marti-reverse-velvet-suede-loafers-prussian-222marti-revers": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "jimmy-choo-ultraviolet-mix-cosmos-low-top-trainers-ultraviolet-mix-cos": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "lanvin-curb-cutout-pink": {
     "item_id": "820253018968",
     "status": "live"
@@ -500,5 +560,17 @@
   "rick-owens-x-moncler-jumbo-tee-dark-dust": {
     "item_id": "820312366372",
     "status": "live"
+  },
+  "roberto-cavalli-leopard-print-loafers-black-gold-ons003-pc327-d4483": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "roberto-cavalli-studded-rc-crest-driving-loafers-blue-inlza9izbhqz0204": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
   }
 }

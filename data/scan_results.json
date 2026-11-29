@@ -1,9 +1,9 @@
 {
- "checked": "2026-11-29T22:01:57Z",
+ "checked": "2026-11-29T22:31:09Z",
  "items": {
   "gucci_lace_black_865172": {
-   "n": 34,
-   "median": 630.0,
+   "n": 35,
+   "median": 650.0,
    "cheapest": 299.99,
    "p25": 514.99,
    "top": [
@@ -12,8 +12,8 @@
    ]
   },
   "gucci_loafer_black_851396": {
-   "n": 43,
-   "median": 510.0,
+   "n": 42,
+   "median": 499.5,
    "cheapest": 243.0,
    "p25": 419.0,
    "top": [
