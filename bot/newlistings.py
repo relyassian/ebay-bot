@@ -135,7 +135,7 @@ def drafts() -> list[str]:
     # with auto-publish on, drafts still waiting for Rafael are re-checked under his standing rule too
     # Rafael (Oct 11): build the account with near-market sales first; above-market products are kept (status
     # "uncompetitive") and listed later once pricing.match_market is turned off.
-    retry = ("sent", "waiting_limit") + (() if load_config().get("pricing", {}).get("match_market", False) and not load_config().get("pricing", {}).get("list_uncompetitive", False) else ("uncompetitive",))
+    retry = ("sent", "waiting_limit", "invalid") + (() if load_config().get("pricing", {}).get("match_market", False) and not load_config().get("pricing", {}).get("list_uncompetitive", False) else ("uncompetitive",))
     todo = {k: c for k, c in load_candidates().items()
             if k not in state or k.startswith("test-") or (auto and state[k].get("status") in retry)}
     todo = dict(sorted(todo.items(), key=lambda kv: _market_ratio(kv[0], kv[1])))   # closest to market first (limited listing room)
