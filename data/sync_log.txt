@@ -2,7 +2,6 @@ scan: 14
 demand: 4
 explore: 0
 order fees: 2
-market 355422763143: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers White Calfsk
 market 355423513413: ours 594.99 vs cheapest 524.99 (3 others) · Gucci Tennis 1977 Sneaker Beige/Ebony GG Canvas Me
 market 355428047951: ours 909.99 vs cheapest 286.0 (1 others) · Gucci Ace Embroidered Bee Sneaker White Men's Leat
 market 355428079713: ours 934.99 vs cheapest 673.9 (1 others) · Gucci Ace Embroidered Bee Sneaker Black Men's Leat
@@ -19,7 +18,7 @@ market 820204075398: ours 1039.99 vs cheapest 565.0 (2 others) · Gucci Ace Snea
 market 820204075433: ours 664.99 vs cheapest - (0 others) · Gucci x adidas Gazelle GG Monogram Sneaker Black M
 market 820204075474: ours 509.99 vs cheapest - (0 others) · Gucci x adidas Gazelle Suede Sneaker Light Blue Me
 market 820204075517: ours 714.99 vs cheapest - (0 others) · Gucci Horsebit Driver Loafer with Web Black/Green/
-market 820204075592: ours 639.99 vs cheapest 499.99 (2 others) · Gucci Horsebit Driver Loafer Black Men's Leather D
+market 820204075592: ours 639.99 vs cheapest 499.99 (3 others) · Gucci Horsebit Driver Loafer Black Men's Leather D
 market 820204075633: ours 1184.99 vs cheapest 950.0 (1 others) · Gucci Re-Web GG Canvas Sneaker White/Beige Men's L
 market 820204075737: ours None vs cheapest 449.0 (3 others) · Gucci Rhyton Leather Sneaker Ivory Men's Low Top S
 market 820204075830: ours 709.99 vs cheapest - (0 others) · Gucci Screener GG Canvas Sneaker Black/Green/Red M
@@ -96,7 +95,7 @@ market 820277098563: ours 814.99 vs cheapest 605.95 (2 others) · Gucci Screener
 market 820281910101: ours 1269.99 vs cheapest - (0 others) · Gucci Cordovan Lux Lace-Up Shoe Black Men's New
 market 820281910201: ours 654.99 vs cheapest 380.0 (10 others) · Gucci Driver Horsebit - Black Men's Leather Drivin
 market 820281910306: ours 444.99 vs cheapest 325.0 (21 others) · Gucci Driver Horsebit - Green Men's Suede Driving 
-market 820281910460: ours 564.99 vs cheapest 440.0 (26 others) · Gucci Horsebit Loafer Black Men's Leather Loafers 
+market 820281910460: ours 564.99 vs cheapest 440.0 (25 others) · Gucci Horsebit Loafer Black Men's Leather Loafers 
 market 820281910571: ours 489.99 vs cheapest 447.0 (3 others) · Gucci Tennis 1977 White Green Red Men's Leather Lo
 market 355066429434: ours None vs cheapest - (0 others) · Salvatore Ferragamo Grandioso Moccasin with Gancin
 market 355066509978: ours None vs cheapest - (0 others) · Salvatore Ferragamo Rolo Moccasin with Reversible 
@@ -119,61 +118,52 @@ market 820414643548: ours 309.99 vs cheapest 217.6 (4 others) · Ferragamo Nima 
 market 820414643790: ours 499.99 vs cheapest - (0 others) · Ferragamo Patent Leather Monk Strap Loafers Black 
 market 820414644077: ours 499.99 vs cheapest - (0 others) · Ferragamo Patent Leather Monk Strap Loafers Black 
 market 820414644351: ours 499.99 vs cheapest - (0 others) · Ferragamo Rubber Deatiled Leather Loafers Black Me
-Price check: 117 listings compared, 40 priced more than 5% above another seller.
-title 820414642197: "Ferragamo Blue Leather Gancini Ornament Moccasins Blue Men's Loafers New" -> "Ferragamo Blue Leather Gancini Ornament Moccasins Blue Men's Loafers Men's New"
-title 820414642405: "Ferragamo Blue Lunar Hybrid Sneakers Blue Men's Authentic New" -> "Ferragamo Blue Lunar Hybrid Sneakers Blue Men's Authentic Men's Authentic New"
-title 820414642620: "Ferragamo Cassina Slip On Sneakers Light Yellow Men's Authentic New" -> "Ferragamo Cassina Slip On Sneakers Light Yellow Men's Authentic Men's New"
-title 820414642767: "Ferragamo Demi Leather Summer Loafers Black Men's Authentic New" -> "Ferragamo Demi Leather Summer Loafers Black Men's Authentic Men's Authentic New"
-title 820414642913: "Ferragamo Detroit Low Top Sneakers Black Men's Authentic New" -> "Ferragamo Detroit Low Top Sneakers Black Men's Authentic Men's Authentic New"
-title 820414643023: "Ferragamo Dimitri Metal Tip Leather Loafers Black Men's Authentic New" -> "Ferragamo Dimitri Metal Tip Leather Loafers Black Men's Authentic Men's New"
-title 820414643164: "Ferragamo Fidele Wide Toe Leather Loafers Black Men's Authentic New" -> "Ferragamo Fidele Wide Toe Leather Loafers Black Men's Authentic Men's New"
-title 820414643320: "Ferragamo Lunar Hybrid Sneakers Black Men's Authentic New" -> "Ferragamo Lunar Hybrid Sneakers Black Men's Authentic Men's Authentic New"
-title 820414643548: "Ferragamo Nima Knit Running Sneakers Red Men's Authentic New" -> "Ferragamo Nima Knit Running Sneakers Red Men's Authentic Men's Authentic New"
-title 820414643790: "Ferragamo Patent Leather Monk Strap Loafers Black Men's Authentic New" -> "Ferragamo Patent Leather Monk Strap Loafers Black Men's Authentic Men's New"
-title 820414644077: "Ferragamo Patent Leather Monk Strap Loafers Black Men's Authentic New" -> "Ferragamo Patent Leather Monk Strap Loafers Black Men's Authentic Men's New"
-title 820414644351: "Ferragamo Rubber Deatiled Leather Loafers Black Men's Authentic New" -> "Ferragamo Rubber Deatiled Leather Loafers Black Men's Authentic Men's New"
-shipto 820414704829: opened to Worldwide
-title 820414704829: "Bally Bredy Black Low-Top Sneakers Black Men's New" -> "Bally Bredy Black Low-Top Sneakers Black Men's Authentic New"
-shipto 820414704898: opened to Worldwide
-title 820414704898: "Bally Heimberg Heckie Low-Top Sneakers Black Men's New" -> "Bally Heimberg Heckie Low-Top Sneakers Black Men's Authentic New"
-shipto 820414704966: opened to Worldwide
-title 820414704966: "Bally Karl Low-Top Leather Sneakers White Men's New" -> "Bally Karl Low-Top Leather Sneakers White Men's Authentic New"
-shipto 820414705077: opened to Worldwide
-title 820414705077: "Bally Kuba-T Leather Trainers Black Men's New" -> "Bally Kuba-T Leather Trainers Black Men's Low Top Sneakers Authentic New"
-shipto 820414705154: opened to Worldwide
-title 820414705154: "Bally Smake White Leather Low-Top Sneakers White Men's New" -> "Bally Smake White Leather Low-Top Sneakers White Men's Authentic New"
-shipto 820414705234: opened to Worldwide
-title 820414705234: "Burberry Bubble Lightweight EVA Sneakers Clay Men's New" -> "Burberry Bubble Lightweight EVA Sneakers Clay Men's Authentic New"
-shipto 820414705282: opened to Worldwide
-title 820414705282: "Burberry Bubble Sneakers Knight Knight Men's New" -> "Burberry Bubble Sneakers Knight Knight Men's Authentic New"
-shipto 820414705363: opened to Worldwide
-title 820414705363: "Burberry Slip-on EVA Bubble Sneakers Kelp Men's New" -> "Burberry Slip-on EVA Bubble Sneakers Kelp Men's Authentic New"
-shipto 820414705446: opened to Worldwide
-shipto 820414705549: opened to Worldwide
-title 820414705549: "Jimmy Choo Marti Reverse Velvet Suede Loafers Black Men's New" -> "Jimmy Choo Marti Reverse Velvet Suede Loafers Black Men's Authentic New"
-shipto 820414705623: opened to Worldwide
-title 820414705623: "Jimmy Choo Marti Reverse Velvet Suede Loafers Prussian Men's New" -> "Jimmy Choo Marti Reverse Velvet Suede Loafers Prussian Men's Authentic New"
-shipto 820414705696: opened to Worldwide
+market 820414704829: ours None vs cheapest 204.9 (2 others) · Bally Bredy Black Low-Top Sneakers Black Men's Aut
+market 820414704898: ours None vs cheapest - (0 others) · Bally Heimberg Heckie Low-Top Sneakers Black Men's
+market 820414704966: ours None vs cheapest - (0 others) · Bally Karl Low-Top Leather Sneakers White Men's Au
+market 820414705077: ours None vs cheapest - (0 others) · Bally Kuba-T Leather Trainers Black Men's Low Top 
+market 820414705154: ours None vs cheapest 141.9 (2 others) · Bally Smake White Leather Low-Top Sneakers White M
+market 820414705234: ours None vs cheapest - (0 others) · Burberry Bubble Lightweight EVA Sneakers Clay Men'
+market 820414705282: ours None vs cheapest 503.9 (1 others) · Burberry Bubble Sneakers Knight Knight Men's Authe
+market 820414705363: ours None vs cheapest - (0 others) · Burberry Slip-on EVA Bubble Sneakers Kelp Men's Au
+market 820414705446: ours None vs cheapest - (0 others) · Jimmy Choo Diamond X Strap Crystal Embellishment T
+market 820414705549: ours None vs cheapest - (0 others) · Jimmy Choo Marti Reverse Velvet Suede Loafers Blac
+market 820414705623: ours None vs cheapest - (0 others) · Jimmy Choo Marti Reverse Velvet Suede Loafers Prus
+market 820414705696: ours None vs cheapest 403.9 (1 others) · Jimmy Choo Ultraviolet Mix Cosmos Low-Top Trainers
+market 355422763143: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers White Calfsk
+Price check: 129 listings compared, 40 priced more than 5% above another seller.
+title 820414643320: "Ferragamo Lunar Hybrid Sneakers Black Men's Authentic Men's Authentic New" -> "Ferragamo Lunar Hybrid Sneakers Black Men's Authentic Men's Authentic Men's New"
+title 820414704829: "Bally Bredy Black Low-Top Sneakers Black Men's Authentic New" -> "Bally Bredy Black Low-Top Sneakers Black Men's Authentic Men's Authentic New"
+title 820414704898: "Bally Heimberg Heckie Low-Top Sneakers Black Men's Authentic New" -> "Bally Heimberg Heckie Low-Top Sneakers Black Men's Authentic Men's Authentic New"
+title 820414704966: "Bally Karl Low-Top Leather Sneakers White Men's Authentic New" -> "Bally Karl Low-Top Leather Sneakers White Men's Authentic Men's Authentic New"
+title 820414705077: "Bally Kuba-T Leather Trainers Black Men's Low Top Sneakers Authentic New" -> "Bally Kuba-T Leather Trainers Black Men's Low Top Sneakers Authentic Men's New"
+title 820414705154: "Bally Smake White Leather Low-Top Sneakers White Men's Authentic New" -> "Bally Smake White Leather Low-Top Sneakers White Men's Authentic Men's New"
+title 820414705234: "Burberry Bubble Lightweight EVA Sneakers Clay Men's Authentic New" -> "Burberry Bubble Lightweight EVA Sneakers Clay Men's Authentic Men's New"
+title 820414705282: "Burberry Bubble Sneakers Knight Knight Men's Authentic New" -> "Burberry Bubble Sneakers Knight Knight Men's Authentic Men's Authentic New"
+title 820414705363: "Burberry Slip-on EVA Bubble Sneakers Kelp Men's Authentic New" -> "Burberry Slip-on EVA Bubble Sneakers Kelp Men's Authentic Men's Authentic New"
+title 820414705549: "Jimmy Choo Marti Reverse Velvet Suede Loafers Black Men's Authentic New" -> "Jimmy Choo Marti Reverse Velvet Suede Loafers Black Men's Authentic Men's New"
+title 820414705623: "Jimmy Choo Marti Reverse Velvet Suede Loafers Prussian Men's Authentic New" -> "Jimmy Choo Marti Reverse Velvet Suede Loafers Prussian Men's Authentic Men's New"
 📋 Daily eBay check · Sun Nov 29
 
-What I did: took 12 listings (or some sizes) off sale because stores ran out; raised the price a little on 6 listings because the store got pricier.
+What I did: put 12 listings back on sale; raised the price a little on 6 listings because the store got pricier.
 Nothing for you to do.
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/YzYAAeSwTxJq1pUA/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci x adidas Gazelle Suede Sneaker Light Blue…\nSizes: US 7.5 · now from $509.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820204075474"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/M4sAAeSwO~Zq1qXO/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Screener GG Canvas Sneaker…\nSizes: US 7.5, 8.5 · now from $709.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820204075830"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/aqMAAeSwdrhq1qXb/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Noel Driver Loafer Black Leather Driving…\nSizes: US 12.5 · now from $534.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820205221755"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/dsIAAeSwP1Rq1qWY/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Rhyton Interlocking G Star Leather Low…\nSizes: US 7 · now from $524.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820207186641"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/vcIAAeSwoupq1qXx/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nFerragamo Lunar Paneled Slip-On Sneaker Red Low…\nSizes: all 6 sizes · now from $254.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820229263683"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/LboAAeSwNvFrDKnZ/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Bredy Black Low-Top Sneakers Black New\nSizes: US 5.5 · you'd make $31\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820414704829"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/FrUAAeSwoVlrDKnc/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Heimberg Heckie Low-Top Sneakers Black New\nSizes: US 6 · you'd make $32\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820414704898"}
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/I5IAAeSwNPZrDKne/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Karl Low-Top Leather Sneakers White New\nSizes: US 7 · you'd make $30\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820414704966"}
+{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/ATAAAeSwc1VrDKnf/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Kuba-T Leather Trainers Black Low Top…\nSizes: US 6 · you'd make $66\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820414705077"}
+{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/OnAAAeSwdd1rDKng/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Smake White Leather Low-Top Sneakers…\nSizes: US 7 · you'd make $56\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820414705154"}
 Also changed:
+• Back On Sale: Burberry Bubble Lightweight EVA Sneakers Clay… (all 2 sizes) https://www.ebay.com/itm/820414705234
+• Back On Sale: Burberry Bubble Sneakers Knight Knight New (all 2 sizes) https://www.ebay.com/itm/820414705282
+• Back On Sale: Burberry Slip-on EVA Bubble Sneakers Kelp New (US 7) https://www.ebay.com/itm/820414705363
+• Back On Sale: Jimmy Choo Diamond X Strap Crystal… (all 4 sizes) https://www.ebay.com/itm/820414705446
+• Back On Sale: Jimmy Choo Marti Reverse Velvet Suede Loafers… (US 6) https://www.ebay.com/itm/820414705549
+• Back On Sale: Jimmy Choo Marti Reverse Velvet Suede Loafers… (US 6) https://www.ebay.com/itm/820414705623
+• Back On Sale: Jimmy Choo Ultraviolet Mix Cosmos Low-Top… (all 3 sizes) https://www.ebay.com/itm/820414705696
+• Price Raised: Gucci x adidas Gazelle Suede Sneaker Light Blue… (US 7.5) https://www.ebay.com/itm/820204075474
+• Price Raised: Gucci Screener GG Canvas Sneaker… (US 7.5, 8.5) https://www.ebay.com/itm/820204075830
+• Price Raised: Gucci Noel Driver Loafer Black Leather Driving… (US 12.5) https://www.ebay.com/itm/820205221755
+• Price Raised: Gucci Rhyton Interlocking G Star Leather Low… (US 7) https://www.ebay.com/itm/820207186641
+• Price Raised: Ferragamo Lunar Paneled Slip-On Sneaker Red Low… (all 6 sizes) https://www.ebay.com/itm/820229263683
 • Price Raised: Ferragamo Nima Knit Low-Top Sneaker Blue Low… (US 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11.5) https://www.ebay.com/itm/820229263765
-• Taken Off Sale: Bally Bredy Black Low-Top Sneakers Black New (US 5.5) https://www.ebay.com/itm/820414704829
-• Taken Off Sale: Bally Heimberg Heckie Low-Top Sneakers Black New (US 6) https://www.ebay.com/itm/820414704898
-• Taken Off Sale: Bally Karl Low-Top Leather Sneakers White New (US 7) https://www.ebay.com/itm/820414704966
-• Taken Off Sale: Bally Kuba-T Leather Trainers Black New (US 6) https://www.ebay.com/itm/820414705077
-• Taken Off Sale: Bally Smake White Leather Low-Top Sneakers… (US 7) https://www.ebay.com/itm/820414705154
-• Taken Off Sale: Burberry Bubble Lightweight EVA Sneakers Clay… (all 2 sizes) https://www.ebay.com/itm/820414705234
-• Taken Off Sale: Burberry Bubble Sneakers Knight Knight New (all 2 sizes) https://www.ebay.com/itm/820414705282
-• Taken Off Sale: Burberry Slip-on EVA Bubble Sneakers Kelp New (US 7) https://www.ebay.com/itm/820414705363
-• Taken Off Sale: Jimmy Choo Diamond X Strap Crystal… (all 4 sizes) https://www.ebay.com/itm/820414705446
-• Taken Off Sale: Jimmy Choo Marti Reverse Velvet Suede Loafers… (US 6) https://www.ebay.com/itm/820414705549
-• Taken Off Sale: Jimmy Choo Marti Reverse Velvet Suede Loafers… (US 6) https://www.ebay.com/itm/820414705623
-• Taken Off Sale: Jimmy Choo Ultraviolet Mix Cosmos Low-Top… (all 3 sizes) https://www.ebay.com/itm/820414705696
+Ad rates: 8 listings up, 0 back down (1 at 10%, 1 at 12%, 3 at 18%, 3 at 20%); eBay accepted 8 of 8
