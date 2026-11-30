@@ -889,3 +889,7 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - YOOX men's sneakers scanned via Firecrawl (page lists brand, NOW price, reference price, US sizes; pages have NO model name or brand style code, only YOOX's own product code; many items are FINAL SALE). Fear of God $255-431 vs eBay sold med $130-150 / p75 ~$285-300: fails. YOOX "reference prices" are inflated vs eBay.
 - The Outnet URL 404; Giglio JS-heavy (needs browser read).
 - Lesson: store "% off" is measured against retail, eBay clears far below retail for most brands. Better screen is eBay-first: pick products with high eBay sold medians (Gucci/Ferragamo/Golden Goose/Margiela), then look for cheaper stock.
+
+## Nov 30 2pm: Rafael: floor stays $30 (do NOT propose lowering again; he moved 100 -> 50 -> 30 already)
+- eBay-first research started. Highest new-condition sold prices: Ferragamo drivers/loafers (Parigi, Brad, Galles, Benford, Balty) $600-750; Balenciaga Speed 2.0 / Runner / Triple S / Cargo $740-1,450; Golden Goose Sky Star / Lightstar / V-Star / Super-Star $600-760; Gucci Ace/Re-Web/Basket/Gazelle $670-940.
+- Cettire brand pages are not reachable by URL or site search (collection URLs ignore the brand; only the on-page Designer filter works). Next: drive the Designer filter in the browser for Ferragamo, Balenciaga, Gucci, Golden Goose and read each result.
