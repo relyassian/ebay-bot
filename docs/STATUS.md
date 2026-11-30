@@ -843,3 +843,7 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Direct store-to-buyer shipping (policies read Nov 30): banned on Poshmark (must possess item), Mercari (dropshipping), Vinted, Walmart; not mentioned on Grailed, Depop (but own photos required), Facebook. Rafael accepts ban risk.
 - eBay: women's categories added (photos_product_only required), no LGBTQ / immodest items; "ace " title bug fixed; Gorin derby fix queued (plans/approved/2026-11-30_gorin_fix.json).
 - Resume task 3:10am ET (trig_01NGXHUMRLdD1CeTjCk6Sxbj): confirm sync, refresh snapshot backup, audit titles/photos, list nonstop until eBay space is used.
+
+## Nov 30 3am run
+- Quota reset; daily-sync ran green. Gorin fix applied. 136 live, 8 approved (loafers, listing via sale-alerts chain), 2 Rick Owens retried with Style specific. Snapshot workflow dispatched (full live-listing backup).
+- Women's sourcing: Jomashop women's shoes filter returns ~1 item (Cavalli over-the-knee boots); not usable. Next: Italist / Cettire / Mytheresa women's sneakers, flats, bags via browser (product-only photos), write candidates with category w_* and photos_product_only: true.
