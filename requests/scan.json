@@ -1,100 +1,156 @@
 [
  {
-  "key": "gucci_lace_black_865172",
-  "brand": "Gucci",
-  "model": "Leather lace-up",
+  "key": "bal_anatomic_white_829106",
+  "brand": "Balenciaga",
+  "model": "Anatomic Runner",
+  "colorway": "White",
+  "style_code": "829106 WANRN 9000"
+ },
+ {
+  "key": "bal_3xl_beige_758483",
+  "brand": "Balenciaga",
+  "model": "3XL Sock Sneaker",
+  "colorway": "Beige",
+  "style_code": "758483 W2DG1 2910"
+ },
+ {
+  "key": "bal_circuit_silver_793945",
+  "brand": "Balenciaga",
+  "model": "Circuit Ultra Lightweight Sneaker",
+  "colorway": "Silver",
+  "style_code": "793945 WFLGY 9100"
+ },
+ {
+  "key": "sf_cosma_sock_black_021219",
+  "brand": "Ferragamo",
+  "model": "Cosma Gancini Sock Sneaker",
   "colorway": "Black",
-  "style_code": "865172 AAGBV 1000"
+  "style_code": "021219 759720"
  },
  {
-  "key": "gucci_loafer_black_851396",
-  "brand": "Gucci",
-  "model": "Leather loafers",
+  "key": "sf_cosma_low_black_021175",
+  "brand": "Ferragamo",
+  "model": "Cosma Gancini Low-Top Sneaker",
   "colorway": "Black",
-  "style_code": "851396 AADEO 1000"
+  "style_code": "021175 758288"
  },
  {
-  "key": "fendi_missina_black",
-  "brand": "Fendi",
-  "model": "Missina leather loafers",
+  "key": "sf_gancini_loafer_white_023612",
+  "brand": "Ferragamo",
+  "model": "Gancini Ornament Loafer",
+  "colorway": "White",
+  "style_code": "023612 774050"
+ },
+ {
+  "key": "sf_gedeone_brown_021344",
+  "brand": "Ferragamo",
+  "model": "Gedeone Saddle Loafer",
+  "colorway": "Brown",
+  "style_code": "021344 761078"
+ },
+ {
+  "key": "sf_nima_gancini_purple_021221",
+  "brand": "Ferragamo",
+  "model": "Nima Knit Gancini Sneaker",
+  "colorway": "Purple",
+  "style_code": "021221 760934"
+ },
+ {
+  "key": "sf_storm_black_02c115",
+  "brand": "Ferragamo",
+  "model": "Storm Leather Sneaker",
   "colorway": "Black",
-  "style_code": "7D1838 AOSHF0QA1"
+  "style_code": "02C115 728437"
  },
  {
-  "key": "fendi_ff_loafer_black",
-  "brand": "Fendi",
-  "model": "Leather loafers with metal FF logo",
+  "key": "sf_mark_derby_black_020636",
+  "brand": "Ferragamo",
+  "model": "Mark Leather Derby",
   "colorway": "Black",
-  "style_code": "7D1894 ASAIF0ABB"
+  "style_code": "020636 750550"
  },
  {
-  "key": "givenchy_leather_sneaker_black",
-  "brand": "Givenchy",
-  "model": "Leather sneakers",
+  "key": "sf_funes_black_021668",
+  "brand": "Ferragamo",
+  "model": "Funes Penny Loafer",
   "colorway": "Black",
-  "style_code": "BH00B4H1X1-001"
+  "style_code": "021668 762627"
  },
  {
-  "key": "dg_ariosto_suede_black",
-  "brand": "Dolce & Gabbana",
-  "model": "Ariosto suede loafers",
+  "key": "sf_derby_perf_black_021954",
+  "brand": "Ferragamo",
+  "model": "Derby With Perforated Detailing",
   "colorway": "Black",
-  "style_code": "A50734 AT441 80999"
+  "style_code": "021954 766245"
  },
  {
-  "key": "margiela_replica_red",
-  "brand": "Maison Margiela",
-  "model": "Replica Leather Sneakers",
-  "colorway": "Red",
-  "style_code": "S57WS0517 P7644 T4417"
+  "key": "sf_nima_running_blue_021285",
+  "brand": "Ferragamo",
+  "model": "Nima Knit Running Sneaker",
+  "colorway": "Blue",
+  "style_code": "021285 762764"
  },
  {
-  "key": "rickowens_minimal_grey",
-  "brand": "Rick Owens",
-  "model": "Minimal nylon and suede sneakers",
+  "key": "sf_calipso_black_028999",
+  "brand": "Ferragamo",
+  "model": "Calipso Gancini Driver",
+  "colorway": "Black",
+  "style_code": "028999 774657"
+ },
+ {
+  "key": "sf_cosma_slipon_black_021174",
+  "brand": "Ferragamo",
+  "model": "Cosma Gancini Slip-On Sneaker",
+  "colorway": "Black",
+  "style_code": "021174 757644"
+ },
+ {
+  "key": "bally_darsyl_black_msk09s",
+  "brand": "Bally",
+  "model": "Darsyl Leather Low-Top Sneaker",
+  "colorway": "Black",
+  "style_code": "MSK09S-U901"
+ },
+ {
+  "key": "lanvin_curb_grey",
+  "brand": "Lanvin",
+  "model": "Curb Sneaker",
   "colorway": "Grey",
-  "style_code": "RU01F2889 NDOLVX 787878"
+  "style_code": "FM-SKRK11-DRAG-A20-GREY 2"
  },
  {
-  "key": "mcq_loafer_black_778158",
-  "brand": "Alexander McQueen",
-  "model": "Leather loafer",
+  "key": "fendi_match_denim",
+  "brand": "Fendi",
+  "model": "Match Denim Low-Top Sneaker",
+  "colorway": "Denim",
+  "style_code": "7E1495-AMF1-F1JID"
+ },
+ {
+  "key": "fendi_flow_black",
+  "brand": "Fendi",
+  "model": "Flow FF Jacquard Slip-On Sneaker",
   "colorway": "Black",
-  "style_code": "778158 WIES4 1081"
+  "style_code": "7E1392-AY9W-F1EX4"
  },
  {
-  "key": "dg_ariosto_suede_black_a50734",
-  "brand": "Dolce & Gabbana",
-  "model": "Ariosto suede loafers",
-  "colorway": "Black",
-  "style_code": "A50734 AT441 80999"
+  "key": "bv_orbit_cruise_816635",
+  "brand": "Bottega Veneta",
+  "model": "Orbit Technical Runner",
+  "colorway": "Cruise Mist",
+  "style_code": "816635 V55B0 4058"
  },
  {
-  "key": "dg_suede_slipper_brown_a50739",
-  "brand": "Dolce & Gabbana",
-  "model": "Suede slipper loafers",
-  "colorway": "Brown",
-  "style_code": "A50739 AS707 80024"
+  "key": "gucci_g75_brown_791742",
+  "brand": "Gucci",
+  "model": "G75 Sneaker Suede",
+  "colorway": "Dark Brown",
+  "style_code": "791742 AAEGA 2242"
  },
  {
-  "key": "margiela_replica_red_s57ws0517",
-  "brand": "Maison Margiela",
-  "model": "Replica leather sneakers",
-  "colorway": "Red",
-  "style_code": "S57WS0517 P7644"
- },
- {
-  "key": "givenchy_leather_sneaker_bh00b4h1x1",
-  "brand": "Givenchy",
-  "model": "Leather sneakers",
-  "colorway": "Black",
-  "style_code": "BH00B4H1X1 001"
- },
- {
-  "key": "dg_cushion_canvas_sneaker",
-  "brand": "Dolce & Gabbana",
-  "model": "DG Cushion canvas side logo sneakers",
-  "colorway": "Brown",
-  "style_code": ""
+  "key": "gucci_screener_865046",
+  "brand": "Gucci",
+  "model": "Screener Sneaker",
+  "colorway": "White",
+  "style_code": "865046 FAFYV 9649"
  }
 ]
