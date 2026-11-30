@@ -847,3 +847,8 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 ## Nov 30 3am run
 - Quota reset; daily-sync ran green. Gorin fix applied. 136 live, 8 approved (loafers, listing via sale-alerts chain), 2 Rick Owens retried with Style specific. Snapshot workflow dispatched (full live-listing backup).
 - Women's sourcing: Jomashop women's shoes filter returns ~1 item (Cavalli over-the-knee boots); not usable. Next: Italist / Cettire / Mytheresa women's sneakers, flats, bags via browser (product-only photos), write candidates with category w_* and photos_product_only: true.
+
+## Nov 30 4am: Italist lead (big)
+- italist.com/products.json works in the Mac browser (9,250 products, Shopify; skip tag Vendor::BGW). Black Friday up to 80% off, ENDS Nov 30 (today), so prices may rise after; sync's +15% raise rule applies.
+- ~5,800 non-BGW items have a compare_at (RRP); ~1,395 clear $100 net at 90% of RRP, ~310 shoes clear $60. BUT compare_at looks inflated (e.g. boots RRP $3,700), so listing prices must come from eBay sold comps, not RRP. Most shoe hits are women's, many single size.
+- Next: shortlist by brand/real demand, pull eBay sold comps (bot/market.py via browser), build candidates (w_* categories, photos_product_only after checking Italist photos for models), men's shoes/bags first.
