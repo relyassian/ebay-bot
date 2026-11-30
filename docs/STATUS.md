@@ -909,3 +909,7 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Checked Ferragamo Parigi (Nordstrom $850, Lord & Taylor $825, Saks), Golden Goose Ball Star/Super-Star (Farfetch $440-$552, Tons $540, GG.com $595+), Balenciaga Speed (Farfetch/NM $941+). All above watchlist max_cost. Nothing to list.
 - New store seen: tons-shop.com (Shopify, Pittsburgh); GG Super-Star $540 regular, no. Its $290 item was a polo shirt.
 - Still not scanned: Gilt, Rue La La, Mr Porter, SSENSE, Level Shoes, Tessabit, Mytheresa, END.
+
+## Nov 30 18:40: floor now $26 (Rafael)
+- config.yaml: profit.floor and sync.market_floor_net = 26. Other floors (boost 45, markdown 45, decay 1.5x) unchanged. Watchlist max_cost values were computed at $30, so they are about $4 conservative.
+- Mr Porter sale sneakers (40% off, 477 results, read via Firecrawl): Common Projects Deck $354, Margiela $690, Tom Ford $594-$735, Loewe $534-$770, Tod's $823. All priced above resale, nothing clears. Gilt search returned only the homepage.
