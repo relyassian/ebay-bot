@@ -111,3 +111,15 @@ def test_apparel_draft_uses_size_variation_and_blocks_without_photos():
     assert "MU01" not in d.title and "Size guide" in d.description
     c["photos"] = []
     assert "needs photos" in make_draft(c, cfg).blocked_reason
+
+
+def test_titles_clean_and_not_repeated():
+    from bot.titles import enhance
+    assert enhance("Gucci Basket Green Demetra Men's Low Top Sneakers Authentic Men's Authentic New") == \
+        "Gucci Basket Green Demetra Low Top Sneakers Men's Authentic New"
+    assert enhance("Bottega Veneta Eliot Mid-Top Sneaker Multi-Color Men's Low Top Sneakers New") == \
+        "Bottega Veneta Eliot Mid Top Sneakers Multi-Color Men's Authentic New"
+    assert enhance("Dolce & Gabbana New Roma Sneakers White Calfskin Nappa Men's Leather Men's New") == \
+        "Dolce & Gabbana New Roma Sneakers White Calfskin Nappa Leather Men's New"
+    assert enhance("Gucci Ace GG Embossed - White Men's Leather Low Top Sneakers Authentic Men's New") == \
+        "Gucci Ace GG Embossed White Leather Low Top Sneakers Men's Authentic New"

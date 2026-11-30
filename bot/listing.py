@@ -191,6 +191,12 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
            f"<h1 style='{_CSS['h1']}'>{e(c['model'])}</h1>",
            f"<p style='{_CSS['sub']}'>{e(c.get('colorway', ''))}</p>",
            "<div>" + "".join(f"<span style='{_CSS['badge']}'>{e(b)}</span>" for b in badges) + "</div>"]
+    _kind = {"sneaker": "sneakers", "loafer": "loafers", "dress_shoe": "dress shoes"}.get(cat, "")
+    _mat = (c.get("upper_material") or "").lower()
+    intro = (f"Brand new {c['brand']} {c['model']}" + (f" in {c.get('colorway') or c.get('color')}" if (c.get('colorway') or c.get('color')) else "")
+             + (f", men's {_kind}" if shoe and _kind else "") + (f" with a {_mat} upper" if shoe and _mat else "")
+             + f". Never worn, with the {box}." + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if shoe else ""))
+    out.insert(len(out), f"<p style='{_CSS['p']}margin-top:14px;'>{e(intro)}</p>")
     if c.get("highlights"):       # verified product features only (from the brand/store page)
         out += [f"<h2 style='{_CSS['h2']}'>Highlights</h2><ul style='font-size:14px;padding-left:18px;margin:0;'>"]
         out += [f"<li style='margin-bottom:4px;'>{e(h)}</li>" for h in c["highlights"]] + ["</ul>"]
@@ -268,8 +274,12 @@ def make_draft(c: dict, cfg: dict | None = None) -> Draft:
             skipped.append(f"US {s['us']}: net ${net:.0f}"); continue
         lines.append(SizeLine(str(s["us"]), str(s.get("native", "")), round(price, 2), float(s["cost"]),
                               s.get("source", ""), s.get("url", ""), round(net, 2), tier(net, cfg)))
+    from bot.titles import enhance
+    _specs = build_specifics(c)
+    _title = build_title(c)
+    _title = enhance(_title, _specs) or _title      # fuller, tidy title from the start (Rafael, Nov 29)
     d = Draft(
-        id=c["id"], title=build_title(c), category_id=CATEGORY_IDS.get(c["category"], "15709"),
+        id=c["id"], title=_title, category_id=CATEGORY_IDS.get(c["category"], "15709"),
         specifics=build_specifics(c), description=build_description(c, lines),
         photos=list(c.get("photos") or []), sizes=lines, skipped=skipped,
     )
