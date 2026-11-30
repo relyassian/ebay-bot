@@ -857,3 +857,9 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Men's shoe shortlist (8): eBay sold comps put p75 below landed cost (price×1.25+20) for Loewe Chelsea (508→636 landed vs p75 649, med 500), Santoni boot (420→546 vs p75 600, med 459), Philippe Model (225→301 vs p75 295), Junya NB (240→320 vs p75 275), Reebok (237→316 vs p75 205). None clear $30 net. Not listed.
 - Bags (893 non-BGW): at 60% of RRP none reach even $0 net (best −35). Italist is dead as a source at current prices; re-screen only after a deeper sale.
 - Next: Cettire, Mytheresa, END, Neiman Last Call.
+
+## Nov 30 Cettire pass
+- Cettire collection mens-shoes-sneakers (86 cards read) screened vs eBay sold comps. Cost basis = displayed price (duties included) + $20 default shipping; sizes read from the size sheet in the browser; BLACK10 (Cyber Monday, ends today) NOT counted.
+- Candidates written: D&G DG logo lace-up runner CS2288A5355 (list 419.99, ~$34 net, EU40-45), Golden Goose Soul Star GMF00464F008216 (list 499.99, ~$37 net, IT39-46).
+- Rejected on comps: Margiela Replica, Moncler Trailgrip, McQueen Oversized, D&G embossed/Erice, Amiri perforated, GG Marathon, Off-White OOO/BRB, Hogan. Skipped MM6 x Salomon (size mapping unclear, model-specific comp missing).
+- Cettire only shows ~86 cards per scroll run; other category/brand collections not yet scanned.
