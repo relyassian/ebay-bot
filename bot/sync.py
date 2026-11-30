@@ -188,6 +188,28 @@ def market_drops(listing: Listing, sources: dict, cfg: dict, auto: list, discoun
     return out
 
 
+def grid_raises(listing: Listing, auto: list) -> list:
+    """Rafael (Nov 29): every price ends in 9.99, rounded UP to the next ten ($482.99 -> $489.99). Raises live sizes that
+    are off that grid; skips sizes already changed this run and anything that would land above the eBay median."""
+    from bot.market import market_for
+    from bot.profit import charm_up
+    m = market_for(listing.item_id, min_n=3)
+    touched = {c.size for c in auto}
+    rows = ([(v.size, v.price, v.available) for v in listing.variations] if listing.variations
+            else [(None, listing.price, (listing.quantity or 0) - (listing.sold or 0))])
+    out = []
+    for size, price, available in rows:
+        if available <= 0 or size in touched or not price:
+            continue
+        new = charm_up(price)
+        if new <= price + 0.005 or abs(new - price) < 0.005:
+            continue
+        if m and m.get("median") and new > m["median"]:
+            continue
+        out.append(Change(listing.item_id, size, new_price=round(new, 2)))
+    return out
+
+
 def load_approved_plans(ext: str = "csv") -> list[Path]:
     d = ROOT / "plans" / "approved"
     return sorted(d.glob(f"*.{ext}")) if d.exists() else []
@@ -305,6 +327,8 @@ def run(live: bool) -> list:
             drops = [c for c in drops if c.size not in {m.size for m in mk}] + mk
         auto += drops
         notes += [("lowered", c.size, c.new_price) for c in drops]
+        if not disc:         # listings in an eBay sale keep their price until the sale ends
+            auto += grid_raises(listing, auto)
         if auto and live:
             try:
                 revise(listing, auto, token, cfg["listing"]["quantity_per_size"])

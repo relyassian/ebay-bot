@@ -99,16 +99,17 @@ def item_min_net(cfg: dict, item_id: str | None = None, brand: str | None = None
 
 
 def charm_up(raw: float) -> float:
-    """Smallest price ending in 4.99 or 9.99 that is >= raw (Rafael, Oct 19: prices end in 4.99 / 9.99)."""
-    return math.ceil((raw + 0.01) / 5 - 1e-9) * 5 - 0.01
+    """Smallest price ending in 9.99 (a multiple of 10 minus a cent) that is >= raw.
+    Rafael, Nov 29: "round everything up to the nearest 10" so $482.99 becomes $489.99 (was 4.99 / 9.99)."""
+    return math.ceil((raw + 0.01) / 10 - 1e-9) * 10 - 0.01
 
 
 def charm_near(price: float, floor: float = 0.0, below: float | None = None) -> float:
-    """Nearest price ending in 4.99 / 9.99, never below `floor` (the $100-net floor price; rounds up if needed).
-    below = a ceiling to stay at or under when possible (e.g. the eBay median we are matching)."""
-    n = round((price + 0.01) / 5) * 5 - 0.01
+    """Price ending in 9.99, rounded UP to the next ten (Rafael, Nov 29), never below `floor`.
+    below = a ceiling to stay at or under when possible (e.g. the eBay median we are matching): then rounds down."""
+    n = math.ceil((price + 0.01) / 10 - 1e-9) * 10 - 0.01
     if below is not None:
-        n = min(n, math.floor((below + 0.01) / 5) * 5 - 0.01)
+        n = min(n, math.floor((below + 0.01) / 10) * 10 - 0.01)
     return n if n >= floor else charm_up(floor)
 
 
