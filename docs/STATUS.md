@@ -883,3 +883,9 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Luxuryzion (Shopify, women's outlet, 24 items): tags say "new in" but it is an unknown reseller (authenticity unverified). Comps: Balenciaga 3XL/Gradient Runner, Miu Miu NB 530, Prada après-ski all fail; LV Speedy Soft 30 ($1590 vs med 2200, ~+$90 net, single unit, LV authenticity risk), Prada Re-Edition 2005 ($960 vs med 780) and Fendi Baguette small ($1105 vs med 784) marginal/unreliable. No candidates written.
 - Other leads from search not yet scanned: worldclassfashion.com (Shopify sale collection), shop.simon.com outlet, Nordstrom/Saks sale. Sample-sale and used stores (askmewear sample sale, Fashionphile) are excluded (new only).
 - Open question to Rafael: lower shoe floor from $30 to ~$15 net.
+
+## Nov 30 2pm: store discovery (stores first, then items)
+- Store list built from search + listicles (new goods only; used/consignment excluded): YOOX, The Outnet, Giglio (outlet), Nordstrom / Nordstrom Rack, Gilt, Rue La La, Mr Porter, SSENSE, Level Shoes, Luisaviaroma, Tessabit, FWRD, Shopbop, Neiman Last Call, Mytheresa, END, World Class Fashion (Shopify), ShopSimon outlet, Luxuryzion (Shopify, scanned).
+- YOOX men's sneakers scanned via Firecrawl (page lists brand, NOW price, reference price, US sizes; pages have NO model name or brand style code, only YOOX's own product code; many items are FINAL SALE). Fear of God $255-431 vs eBay sold med $130-150 / p75 ~$285-300: fails. YOOX "reference prices" are inflated vs eBay.
+- The Outnet URL 404; Giglio JS-heavy (needs browser read).
+- Lesson: store "% off" is measured against retail, eBay clears far below retail for most brands. Better screen is eBay-first: pick products with high eBay sold medians (Gucci/Ferragamo/Golden Goose/Margiela), then look for cheaper stock.
