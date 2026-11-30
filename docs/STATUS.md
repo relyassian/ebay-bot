@@ -813,3 +813,11 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - **Checked, no margin**: Italist (Shopify, 750 non-BGW men's shoes, up to 68% off): cost > eBay sold median on all 45 shortlisted (e.g. Tod's loafer $495 vs median $300; Fendi loafer $737 vs $558). Forzieri: own-brand only, 25% off at checkout. Yoox: blocks the browser. GOAT/StockX/Nugnes1920/Instinct list: nothing earlier.
 - **Open**: add Jomashop refresh to the daily research run (recipe in docs/research_routine.md; rows expire after 36h). eBay search bot-check hit after ~25 comp requests. Untried: Cettire, SSENSE, Mytheresa, Farfetch, Nordstrom Rack, Neiman Last Call, Luisaviaroma, Century 21 (most block browsers).
 - **Scheduled tasks**: none owned by this chat; the daily research routine is in docs/research_routine.md.
+
+### 2026-11-29 evening (human session, continued)
+- Fixed: `bot/newlistings.py` now retries drafts with status `invalid` every sync (fixed candidates were never re-verified). 16 Ferragamo/Bally drafts then passed eBay verification and went to approved/live (127 live at 19:06).
+- Added candidates from Jomashop (BF45 coupon, cost = final_price x 0.55): Ferragamo Logo-Patch sneaker + Forest Side loafer; Bally oxford, Parrel-Mid, Gylon loafers x2, Lyder leopard-skipped, Demmy-T Outline, Perthy loafers, Santa Ana x2; Jimmy Choo Finnion monkstrap. Prices are estimates from brand-level eBay sold comps (Bally dress ~$220-285, Jimmy Choo $400-525, Bally sneakers ~$225-250); bot/market.py re-vets.
+- Skipped on purpose: Kenzo (median ~$85), Cavalli (~$150), Autry (~$142) = too thin; Common Projects Track / Bally Zebra / Demmy-T low / Lyder leopard = upper material not verifiable from Jomashop text; Atlante hybrid and Grazioso (no color).
+- Still invalid (need verified data): Ferragamo Gancini driver moccasin 035153 (upper), Jimmy Choo Eric Haze loafers, 2 Cavalli loafers (upper), 2 Rick Owens (Inseam).
+- Jomashop clothing = 1 item (no apparel there). Cettire search/collection pages need UI interaction (URL filters ignored); not yet mined.
+- Next: refresh Jomashop rows daily until BF45 ends (~Nov 30); then stop using coupon prices.
