@@ -897,3 +897,8 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 ## Nov 30 3pm: Cettire prices are Cyber Monday sale prices
 - Cettire's displayed price is lower than the regular price in the page cache while the Cyber Monday sale runs (ends tonight 21:03 clock on site). D&G CS2288A5355: shown 267.86-271.63, regular 309.11. GG Soul Star GMF00464F008216: shown 330.25, regular 418.18. At regular prices both fall under the $30 floor (D&G ~$20, GG Soul Star about -$23), so source_prices.csv rows for items 820416495580 and 820416529511 were raised to the regular price so the sync hides the sizes. Do not treat Cettire sale prices as listable cost; use the regular price (cart cache: variant `"price":..,"currencyCode":"USD","compareAtPrice"` in the product page HTML; per-size stock = `"inventoryAvailableToSell":N` followed by `"size":"IT40"`).
 - Rafael: floor stays $30. Sneakers >= $150 pay 8% FVF (bot already does this via fee_rate_by_category).
+
+## Nov 30 3:30pm: Nordstrom Rack / Giglio
+- Nordstrom Rack Balenciaga men's page (69 items, price + "comparable value" readable via Firecrawl markdown): no men's sneakers/loafers in stock, only apparel/sunglasses/women's bootie. Brand URL for Ferragamo 404s. Rack stock for our models is thin.
+- Giglio (regular prices visible): Hogan men's $430, Autry Medalist $180, McQueen women's $475: all above eBay-clearing cost. Needs per-model check against watchlist.
+- Pending from Rafael: nothing; floor stays $30.
