@@ -1,0 +1,25 @@
+# Rafael, Nov 30: floor stays $30 net. Watchlist of models that sell high on eBay (new, sold comps, Nov 30).
+# max_cost = the most we can pay at ANY store (regular price, not a one-day sale) and still net >= $30:
+#   sneakers >= $150: list*0.83 - 20 - 30   (8% FVF + 8% ad + 1% buffer)
+#   loafers/dress:    list*0.774 - 20 - 30   (13.6% FVF)
+# list = eBay sold p75 (rounded). Daily research: check every store for these models; when store price <= max_cost
+# and >= 2 sizes in stock, write data/candidates/<id>.yaml (the sync lists it).
+watch:
+  - {brand: Ferragamo, model: "Parigi / Brad / Galles driver loafers", kind: loafer, list: 650, max_cost: 453}
+  - {brand: Ferragamo, model: "Benford / Balty / Grandioso loafers", kind: loafer, list: 600, max_cost: 414}
+  - {brand: Balenciaga, model: "Speed 2.0 / Speed 2", kind: sneaker, list: 900, max_cost: 697}
+  - {brand: Balenciaga, model: "Runner", kind: sneaker, list: 950, max_cost: 738}
+  - {brand: Balenciaga, model: "Triple S", kind: sneaker, list: 950, max_cost: 738}
+  - {brand: Balenciaga, model: "3XL", kind: sneaker, list: 441, max_cost: 316}
+  - {brand: Golden Goose, model: "Sky Star", kind: sneaker, list: 700, max_cost: 531}
+  - {brand: Golden Goose, model: "Ball Star", kind: sneaker, list: 545, max_cost: 402}
+  - {brand: Golden Goose, model: "Super-Star", kind: sneaker, list: 515, max_cost: 377}
+  - {brand: Golden Goose, model: "V-Star 2 / Lightstar", kind: sneaker, list: 650, max_cost: 489}
+  - {brand: Golden Goose, model: "Running Marathon", kind: sneaker, list: 525, max_cost: 386}
+  - {brand: Gucci, model: "Ace sneakers", kind: sneaker, list: 700, max_cost: 531}
+  - {brand: Gucci, model: "Re-Web / Basket / G75", kind: sneaker, list: 700, max_cost: 531}
+  - {brand: Gucci, model: "Horsebit / Jordaan loafers", kind: loafer, list: 900, max_cost: 646}
+  - {brand: Maison Margiela, model: "Replica", kind: sneaker, list: 650, max_cost: 489}
+  - {brand: Amiri, model: "Perforated / Skel Top", kind: sneaker, list: 449, max_cost: 323}
+  - {brand: Dolce & Gabbana, model: "Portofino / DG logo sneakers", kind: sneaker, list: 450, max_cost: 323}
+  - {brand: Moncler, model: "Trailgrip", kind: sneaker, list: 497, max_cost: 362}
