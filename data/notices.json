@@ -103,5 +103,10 @@
   "kind": "problem",
   "text": "rick-owens-x-moncler-drawstring-jogger-dark-dust: eBay rejected the draft: Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [Th",
   "at": "2026-11-29T23:07:19+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "rick-owens-x-moncler-drawstring-jogger-dark-dust: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The ",
+  "at": "2026-11-30T00:23:46+00:00"
  }
 ]

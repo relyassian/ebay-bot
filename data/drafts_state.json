@@ -7,9 +7,33 @@
     "item_id": "820207186196",
     "status": "live"
   },
+  "bally-black-leather-oxford-shoes-black-msf0cw-vt006-u901": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-black-parrel-mid-suede-high-top-sneakers-black-ambra-msk06e-su02": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-bredy-black-low-top-sneakers-black-6222737": {
     "item_id": "820414704829",
     "status": "live"
+  },
+  "bally-demmy-t-outline-low-top-sneakers-heritagered-white-mand-msk145ny": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-grained-leather-perthy-loafers-black-black-bone-msd02p-vt002-i9s": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-gylon-san-fernando-suede-loafers-deserto-msf07n-cp032-u852": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-gylon-san-fernando-suede-loafers-marine-msf07n-cp032-u505": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-heimberg-heckie-low-top-sneakers-black-6223844": {
     "item_id": "820414704898",
@@ -475,6 +499,10 @@
     ],
     "status": "invalid"
   },
+  "jimmy-choo-finnion-monkstrap-in-sage-sage-j000161056": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "jimmy-choo-marti-reverse-velvet-suede-loafers-black-222marti-reverse-z": {
     "item_id": "820414705549",
     "status": "live"
@@ -524,8 +552,8 @@
   },
   "rick-owens-x-moncler-drawstring-jogger-dark-dust": {
     "errors": [
-      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]",
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
+      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]"
     ],
     "status": "invalid"
   },
