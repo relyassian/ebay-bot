@@ -188,10 +188,8 @@
     "status": "live"
   },
   "ferragamo-gancini-driver-moccasin-rust-035153-756286": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ferragamo-gancini-plaque-round-toe-loafers-green-023610-773004": {
     "item_id": "820414808497",
@@ -345,9 +343,17 @@
     "item_id": "820229263903",
     "status": "live"
   },
+  "gucci-driver-with-horsebit-765859-aadq4-1000": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "gucci-gg-screener-grey-navy": {
     "item_id": "820207186594",
     "status": "live"
+  },
+  "gucci-havel-leather-driver-loafers-820658-aaefr-1000": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "gucci-horsebit-driver-black": {
     "item_id": "820204075592",
@@ -412,6 +418,14 @@
   "gucci-noel-driver-black": {
     "item_id": "820205221755",
     "status": "live"
+  },
+  "gucci-ragazzo-loafer-in-black-leather-867507-aageh-1000": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "gucci-ragazzo-loafers-in-embossed-gg-leather-867510-aagft-1000": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "gucci-re-web-black-gg": {
     "item_id": "820205221855",
@@ -502,10 +516,8 @@
     "status": "live"
   },
   "jimmy-choo-eric-haze-foxley-artwork-printed-loafers-white-black-218eh-": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "jimmy-choo-finnion-monkstrap-in-sage-sage-j000161056": {
     "item_id": "820415025115",
@@ -553,14 +565,12 @@
   },
   "rick-owens-drkshdw-double-cargo-jeans-washed-indigo": {
     "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]"
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
     ],
     "status": "invalid"
   },
   "rick-owens-x-moncler-drawstring-jogger-dark-dust": {
     "errors": [
-      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]",
       "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
     ],
     "status": "invalid"
@@ -570,15 +580,11 @@
     "status": "live"
   },
   "roberto-cavalli-leopard-print-loafers-black-gold-ons003-pc327-d4483": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-studded-rc-crest-driving-loafers-blue-inlza9izbhqz0204": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   }
 }
