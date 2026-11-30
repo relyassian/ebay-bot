@@ -852,3 +852,8 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - italist.com/products.json works in the Mac browser (9,250 products, Shopify; skip tag Vendor::BGW). Black Friday up to 80% off, ENDS Nov 30 (today), so prices may rise after; sync's +15% raise rule applies.
 - ~5,800 non-BGW items have a compare_at (RRP); ~1,395 clear $100 net at 90% of RRP, ~310 shoes clear $60. BUT compare_at looks inflated (e.g. boots RRP $3,700), so listing prices must come from eBay sold comps, not RRP. Most shoe hits are women's, many single size.
 - Next: shortlist by brand/real demand, pull eBay sold comps (bot/market.py via browser), build candidates (w_* categories, photos_product_only after checking Italist photos for models), men's shoes/bags first.
+
+## Nov 30 Italist verdict (comps checked)
+- Men's shoe shortlist (8): eBay sold comps put p75 below landed cost (price×1.25+20) for Loewe Chelsea (508→636 landed vs p75 649, med 500), Santoni boot (420→546 vs p75 600, med 459), Philippe Model (225→301 vs p75 295), Junya NB (240→320 vs p75 275), Reebok (237→316 vs p75 205). None clear $30 net. Not listed.
+- Bags (893 non-BGW): at 60% of RRP none reach even $0 net (best −35). Italist is dead as a source at current prices; re-screen only after a deeper sale.
+- Next: Cettire, Mytheresa, END, Neiman Last Call.
