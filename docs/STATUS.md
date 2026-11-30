@@ -872,3 +872,9 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Candidates written: D&G DG logo lace-up runner CS2288A5355 (list 419.99, ~$34 net, EU40-45), Golden Goose Soul Star GMF00464F008216 (list 499.99, ~$37 net, IT39-46).
 - Rejected on comps: Margiela Replica, Moncler Trailgrip, McQueen Oversized, D&G embossed/Erice, Amiri perforated, GG Marathon, Off-White OOO/BRB, Hogan. Skipped MM6 x Salomon (size mapping unclear, model-specific comp missing).
 - Cettire only shows ~86 cards per scroll run; other category/brand collections not yet scanned.
+
+## Nov 30 midday: cover photos, limits, Cettire women's/bags
+- Cover-photo bug: Jomashop candidates had a back/heel angle (_4) first. 51 candidate files reordered (hero shot with no suffix first); plans/approved/2026-11-30_cover_photo_fix.json revises 61 live listings. TODO: audit first photo of every live listing (Farfetch/Cettire/END sources too) and add a guard in bot/listing.py against heel/sole-first covers.
+- eBay limit (data/selling_limits.json): 13,563 quantity and $169k amount remaining. Space is NOT the constraint; profitable sourcing is.
+- Cettire women's shoes (50 cards): GG Ball Star/Super-Star, Hogan, Tod's, Sebago fail on sold comps. Cettire men's bags (78 cards): Diesel, Fendi, MCM, Emporio Armani, Marni, Moncler fail or have unreliable comps.
+- eBay comp helper (tab-1) must be re-created after a tab reset: fetch ebay.com/sch with LH_Sold, LH_Complete, LH_ItemCondition=1000, parse .s-item__price.
