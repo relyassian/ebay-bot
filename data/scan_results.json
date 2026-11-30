@@ -1,117 +1,170 @@
 {
- "checked": "2026-11-30T09:09:17Z",
+ "checked": "2026-11-30T11:52:41Z",
  "items": {
-  "gucci_lace_black_865172": {
-   "n": 35,
-   "median": 600.0,
-   "cheapest": 299.99,
-   "p25": 514.99,
-   "top": [
-    "RARE Gucci Men\u2019s Leather High Top Snake Print Lace-Up Sneakers Red/Black 8",
-    "Gucci Nero Black Leather Cap Toe Lace-Up Oxford Dress Shoes Men's US 7.5"
-   ]
-  },
-  "gucci_loafer_black_851396": {
-   "n": 37,
-   "median": 510.0,
-   "cheapest": 243.0,
-   "p25": 425.0,
-   "top": [
-    "GUCCI - Black Leather Horsebit Loafers, Size-UK 9",
-    "Gucci Men's Black Leather GG Web Logo Slip-On Dress Loafers US 6"
-   ]
-  },
-  "fendi_missina_black": {
+  "bal_anatomic_white_829106": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "fendi_ff_loafer_black": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "givenchy_leather_sneaker_black": {
-   "n": 32,
-   "median": 424.5,
-   "cheapest": 200.0,
-   "p25": 314.94,
-   "top": [
-    "Givenchy Men\u2019s High-Top Sneakers Black/White Graphic Print Leather Logo Sz 9",
-    "Givenchy Logo Band Sneakers White Black Leather Men's US 11 EU 44 MK137"
-   ]
-  },
-  "dg_ariosto_suede_black": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "margiela_replica_red": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "rickowens_minimal_grey": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "mcq_loafer_black_778158": {
+  "bal_3xl_beige_758483": {
    "n": 1,
-   "median": 249.99,
-   "cheapest": 249.99,
-   "p25": 249.99,
+   "median": 877.9,
+   "cheapest": 877.9,
+   "p25": 877.9,
    "top": [
-    "$485 Alexander McQueen Men's Black Leather Loafer with Silver Skull 389537 1000"
+    "Size 15 - Balenciaga 3XL Sock Sneaker Beige"
    ]
   },
-  "dg_ariosto_suede_black_a50734": {
+  "bal_circuit_silver_793945": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "dg_suede_slipper_brown_a50739": {
+  "sf_cosma_sock_black_021219": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "margiela_replica_red_s57ws0517": {
+  "sf_cosma_low_black_021175": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "givenchy_leather_sneaker_bh00b4h1x1": {
-   "n": 32,
-   "median": 424.5,
-   "cheapest": 200.0,
-   "p25": 314.94,
+  "sf_gancini_loafer_white_023612": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_gedeone_brown_021344": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_nima_gancini_purple_021221": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_storm_black_02c115": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_mark_derby_black_020636": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_funes_black_021668": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_derby_perf_black_021954": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_nima_running_blue_021285": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_calipso_black_028999": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "sf_cosma_slipon_black_021174": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "bally_darsyl_black_msk09s": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "lanvin_curb_grey": {
+   "n": 1,
+   "median": 255.99,
+   "cheapest": 255.99,
+   "p25": 255.99,
    "top": [
-    "Givenchy Men\u2019s High-Top Sneakers Black/White Graphic Print Leather Logo Sz 9",
-    "Givenchy Logo Band Sneakers White Black Leather Men's US 11 EU 44 MK137"
+    "Lanvin Curb Sneaker Men's Grey 39"
    ]
   },
-  "dg_cushion_canvas_sneaker": {
+  "fendi_match_denim": {
+   "n": 1,
+   "median": 800.0,
+   "cheapest": 800.0,
+   "p25": 800.0,
+   "top": [
+    "Fendi Match Low Top Sneaker - UK 10 / US 11 - Denim, NWB"
+   ]
+  },
+  "fendi_flow_black": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
+  },
+  "bv_orbit_cruise_816635": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "gucci_g75_brown_791742": {
+   "n": 1,
+   "median": 650.0,
+   "cheapest": 650.0,
+   "p25": 650.0,
+   "top": [
+    "Gucci G75 Dark brown Suede Sneaker Men's"
+   ]
+  },
+  "gucci_screener_865046": {
+   "n": 6,
+   "median": 965.0,
+   "cheapest": 509.98,
+   "p25": 720.0,
+   "top": [
+    "NEW AUTHENTIC GUCCI SCREENER T. ORIGINAL GG SNEAKER BLK WHITE GUCCI 14 (US 14.5)",
+    "Gucci Screener Trainer Leather Sneaker Men's White 6.5"
+   ]
   }
  }
 }
