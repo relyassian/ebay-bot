@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -109,6 +110,11 @@ def build_title(c: dict) -> str:
     No style code (kept internal only so buyers can't easily price-compare)."""
     brand, model = c["brand"], c["model"].split()
     tail = [c.get("colorway", "")]          # style code never shown on eBay (Rafael, Oct 1: harder to price-compare)
+    # Rafael (Nov 29): "Black Leather Oxford Shoes Black Men's New" repeats the colour. Drop colour words the model already says.
+    have = {w.lower().strip(",.") for w in model}
+    toks = [t for t in re.split(r"[\s/]+", tail[0]) if t]
+    if toks and all(t.lower() in have for t in toks):
+        tail = [""]
     extra = [f"{c.get('department', 'Men')}'s", "New"]
     if c.get("discontinued_verified"):
         extra.insert(0, "Discontinued")

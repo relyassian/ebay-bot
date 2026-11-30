@@ -1,0 +1,34 @@
+id: gucci-driver-with-horsebit-765859-aadq4-1000
+brand: Gucci
+model: Driver With Horsebit
+colorway: Black
+style_code: 765859 AADQ4 1000
+category: loafer
+department: Men
+color: Black
+size_system: UK
+retail_price: 1000.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/g/u/gucci-driver-with-horsebit-765859-aadq4-1000.jpg
+- https://cdn2.jomashop.com/media/catalog/product/g/u/gucci-driver-with-horsebit-765859-aadq4-1000_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/g/u/gucci-driver-with-horsebit-765859-aadq4-1000_4.jpg
+included:
+- Shoes
+- Original box
+upper_material: Leather
+style: Driving Shoe
+sizes:
+- us: '8.5'
+  native: UK 8
+  cost: 323.4
+  price: 599.99
+  source: Jomashop (45% coupon BF45 -> $323.4, Cyber Monday, browser API read 2026-11-29;
+    US 8.5 = Gucci UK 8 per Jomashop variant name, free shipping)
+  url: https://www.jomashop.com/gucci-driver-with-horsebit-765859-aadq4-1000.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-11-30T00:34:33Z'
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
+  Not another eBay seller's. Price from eBay sold comps (Gucci loafers med ~$595-600,
+  p75 ~$700); bot/market.py re-vets before listing.

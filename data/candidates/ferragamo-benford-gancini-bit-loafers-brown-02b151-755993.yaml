@@ -10,8 +10,8 @@ size_system: US
 retail_price: 995.0
 discontinued_verified: false
 photos:
-- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-benford-gancini-bit-loafers-02b151-755993_5.jpg
 - https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-benford-gancini-bit-loafers-02b151-755993_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-benford-gancini-bit-loafers-02b151-755993_5.jpg
 included:
 - Shoes
 - Original box
@@ -20,7 +20,8 @@ sizes:
   native: US 5.5
   cost: 329.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $329.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $329.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-benford-gancini-bit-loafers-02b151-755993.html
   overseas: false
   in_stock_sources: 1
@@ -29,10 +30,12 @@ sizes:
   native: US 6.5
   cost: 329.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $329.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $329.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-benford-gancini-bit-loafers-02b151-755993.html
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-11-29T22:01:00Z'
-photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's.
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
+  Not another eBay seller's.
 upper_material: Leather
