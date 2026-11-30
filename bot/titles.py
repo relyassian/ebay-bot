@@ -22,8 +22,7 @@ def kind_of(title: str) -> str | None:
         return "driver"
     if "moccasin" in t or "loafer" in t:
         return "loafer"
-    if any(w in t for w in ("sneaker", "trainer", "basket", "rhyton", "screener", "ace ", "tennis", "mac80",
-                            "re-web", "gazelle", "runner", "skate", "run ")):
+    if re.search(r"\b(sneakers?|trainers?|baskets?|rhyton|screener|ace|tennis|mac80|re-web|gazelle|runner|skate|run)\b", t):
         return "sneaker"
     return None
 
