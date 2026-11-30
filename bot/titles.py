@@ -76,6 +76,8 @@ def core_of(title: str) -> str:
 def enhance(title: str, specifics: dict | None = None) -> str | None:
     """Return the cleaned / fuller title, or None when nothing changes."""
     specifics = specifics or {}
+    if re.search(r"\bwomen'?s\b", title, re.I) or str(specifics.get("Department", "")).lower() == "women":
+        return None                 # men's-only rewrite; women's titles are left as built
     kind = kind_of(title)
     base = core_of(title)
     if kind is None:

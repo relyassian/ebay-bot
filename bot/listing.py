@@ -60,14 +60,35 @@ CATEGORY_IDS = {           # eBay US leaf categories (eBay's Verify step rejects
     "jacket": "57988",      # Men's Coats, Jackets & Vests
     "sweater": "11484",     # Men's Sweaters
     "hoodie": "155183",     # Men's Hoodies & Sweatshirts
+    # Women's (Rafael, Nov 30). IDs from memory: eBay's Verify step rejects a wrong one before anything lists.
+    "w_sneaker": "95672",   # Women's Athletic Shoes
+    "w_flat": "45333",      # Women's Flats & Oxfords
+    "w_heel": "55793",      # Women's Heels
+    "w_boot": "53557",      # Women's Boots
+    "w_sandal": "62107",    # Women's Sandals & Flip Flops
+    "w_top": "53159",       # Women's Tops
+    "w_dress": "63861",     # Women's Dresses
+    "w_pants": "63863",     # Women's Pants
+    "w_jeans": "11554",     # Women's Jeans
+    "w_sweater": "11498",   # Women's Sweaters
+    "w_jacket": "63862",    # Women's Coats, Jackets & Vests
+    "w_skirt": "63864",     # Women's Skirts
+    "w_bag": "169291",      # Women's Handbags & Bags
+    "w_scarf": "45238",     # Women's Scarves & Wraps
 }
-APPAREL = ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie")
+WOMENS = tuple(k for k in CATEGORY_IDS if k.startswith("w_"))
+APPAREL = ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie", "w_top", "w_dress", "w_pants", "w_jeans",
+           "w_sweater", "w_jacket", "w_skirt")
 TYPE = {"sneaker": "Sneaker", "loafer": "Loafer", "dress_shoe": "Dress", "belt": "Belt", "tie": "Tie",
         "tshirt": "T-Shirt", "pants": "Pants", "jeans": "Jeans", "jacket": "Jacket", "sweater": "Sweater",
-        "hoodie": "Hoodie"}
+        "hoodie": "Hoodie", "w_sneaker": "Sneaker", "w_flat": "Flats", "w_heel": "Heels", "w_boot": "Boots",
+        "w_sandal": "Sandals", "w_top": "Top", "w_dress": "Dress", "w_pants": "Pants", "w_jeans": "Jeans",
+        "w_sweater": "Sweater", "w_jacket": "Jacket", "w_skirt": "Skirt", "w_bag": "Handbag", "w_scarf": "Scarf"}
 # variation name per category; None = one-size item (single SKU, quantity 1)
 SIZE_NAME = {"sneaker": "US Shoe Size", "loafer": "US Shoe Size", "dress_shoe": "US Shoe Size",
-             "belt": "Size", "tie": None, **{k: "Size" for k in ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie")}}
+             "belt": "Size", "tie": None, **{k: "Size" for k in ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie")},
+             **{k: "US Shoe Size" for k in ("w_sneaker", "w_flat", "w_heel", "w_boot", "w_sandal")},
+             **{k: "Size" for k in APPAREL if k.startswith("w_")}, "w_bag": None, "w_scarf": None}
 
 
 @dataclass
@@ -105,6 +126,10 @@ STYLE = {"sneaker": "Sneaker", "loafer": "Loafer"}   # eBay requires Style in th
 TITLE_BRAND = {"Salvatore Ferragamo": "Ferragamo"}
 
 
+def dept(c: dict) -> str:
+    return "Women" if c.get("category") in WOMENS else c.get("department", "Men")
+
+
 def build_title(c: dict) -> str:
     """Brand Model Colour Men's New (80 max). Trim order: New → Men's → short brand → model words.
     No style code (kept internal only so buyers can't easily price-compare)."""
@@ -115,7 +140,7 @@ def build_title(c: dict) -> str:
     toks = [t for t in re.split(r"[\s/]+", tail[0]) if t]
     if toks and all(t.lower() in have for t in toks):
         tail = [""]
-    extra = [f"{c.get('department', 'Men')}'s", "New"]
+    extra = [f"{dept(c)}'s", "New"]
     if c.get("discontinued_verified"):
         extra.insert(0, "Discontinued")
     join = lambda: " ".join(p for p in [brand, *model, *tail, *extra] if p)
@@ -137,7 +162,7 @@ def build_specifics(c: dict) -> dict:
     s = {
         "Brand": c["brand"],
         "Model": c["model"],
-        "Department": c.get("department", "Men"),
+        "Department": dept(c),
         "Type": c.get("type") or TYPE.get(c["category"], "Casual"),
         "Color": c.get("color") or c.get("colorway"),
         "Upper Material": c.get("upper_material"),
@@ -169,7 +194,7 @@ _CSS = {  # inline styles only: eBay strips <style>/<script>; this reads well on
     "p": "font-size:14px;margin:0 0 10px;",
     "foot": "font-size:12px;color:#777;margin-top:26px;",
 }
-SHOES = ("sneaker", "loafer", "dress_shoe")
+SHOES = ("sneaker", "loafer", "dress_shoe", "w_sneaker", "w_flat", "w_heel", "w_boot", "w_sandal")
 
 
 def _rows(pairs: list[tuple[str, str]]) -> str:
@@ -191,10 +216,11 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
            f"<h1 style='{_CSS['h1']}'>{e(c['model'])}</h1>",
            f"<p style='{_CSS['sub']}'>{e(c.get('colorway', ''))}</p>",
            "<div>" + "".join(f"<span style='{_CSS['badge']}'>{e(b)}</span>" for b in badges) + "</div>"]
-    _kind = {"sneaker": "sneakers", "loafer": "loafers", "dress_shoe": "dress shoes"}.get(cat, "")
+    _kind = {"sneaker": "sneakers", "loafer": "loafers", "dress_shoe": "dress shoes", "w_sneaker": "sneakers",
+             "w_flat": "flats", "w_heel": "heels", "w_boot": "boots", "w_sandal": "sandals"}.get(cat, "")
     _mat = (c.get("upper_material") or "").lower()
     intro = (f"Brand new {c['brand']} {c['model']}" + (f" in {c.get('colorway') or c.get('color')}" if (c.get('colorway') or c.get('color')) else "")
-             + (f", men's {_kind}" if shoe and _kind else "") + (f" with a {_mat} upper" if shoe and _mat else "")
+             + (f", {dept(c).lower()}'s {_kind}" if shoe and _kind else "") + (f" with a {_mat} upper" if shoe and _mat else "")
              + f". Never worn, with the {box}." + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if shoe else ""))
     out.insert(len(out), f"<p style='{_CSS['p']}margin-top:14px;'>{e(intro)}</p>")
     if c.get("highlights"):       # verified product features only (from the brand/store page)
@@ -285,6 +311,8 @@ def make_draft(c: dict, cfg: dict | None = None) -> Draft:
     )
     if (bad := excluded_reason(c, cfg)):
         d.blocked_reason = bad
+    elif c["category"] in WOMENS and c.get("photos_product_only") is not True:
+        d.blocked_reason = "women's item: photos not confirmed product-only (no women/models)"   # Rafael, Nov 30
     elif c["category"] not in CATEGORY_IDS:
         d.blocked_reason = f"category '{c['category']}' not supported yet"
     elif not d.photos:

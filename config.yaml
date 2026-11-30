@@ -46,7 +46,9 @@ ads:
 exclude:                      # Rafael, Oct 4: nothing connected to idol worship. Only brands HE confirmed; ask him before adding any.
   brands: [Dior, Christian Dior, Hermes, Hermès, Christian Louboutin, Louboutin, Versace, Nike,
            Saint Laurent, Yves Saint Laurent, YSL, Valentino, Valentino Garavani]
-  words: [Medusa, Buddha, cross, crucifix, saint, angel, angels]   # religious/mythological imagery (confirmed Oct 4)
+  words: [Medusa, Buddha, cross, crucifix, saint, angel, angels,
+          pride, lgbt, lgbtq, rainbow, gay, queer, trans, drag,                    # Rafael, Nov 30: nothing LGBTQ-related
+          lingerie, bra, bralette, bikini, swimsuit, swimwear, thong, underwear, corset, bodysuit, sheer]  # Nov 30: modest only   # religious/mythological imagery (confirmed Oct 4)
 
 markdown:                     # Rafael, Oct 5: eBay sale badges ("X% off", crossed-out price) — bot/markdown.py
   enabled: true

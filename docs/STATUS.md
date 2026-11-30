@@ -829,3 +829,10 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 
 - Prices (Rafael, Nov 29): every price ends in 9.99, rounded UP to the next ten ($482.99 -> $489.99). `profit.charm_up/charm_near` use a 10-grid; `sync.grid_raises` lifts live sizes that are off the grid (skips sizes in an eBay sale and any raise above the eBay median). Takes effect on the next daily-sync.
 - eBay API limit: the Nov 29 evening syncs hit "exceeded usage limit" on GetItem (many pushes = many syncs). Quota resets at midnight Pacific. Do not push during the evening; pushes trigger daily-sync. Pending plans (photo_order 1-4, titles, price grid) apply on the first sync after the reset.
+
+## Women's expansion (Rafael, Nov 30)
+- `bot/listing.py`: women's categories `w_*` (shoes, tops, dresses, pants, jeans, sweaters, jackets, skirts, bags, scarves), Department "Women", eBay category IDs unverified (eBay Verify catches wrong ones).
+- Photo rule: women's drafts are blocked unless the candidate has `photos_product_only: true` (no women/models; flat, ghost or product-only shots).
+- Filter (`config.yaml` exclude.words): nothing LGBTQ-related (pride, rainbow, lgbt, queer...), nothing immodest (lingerie, swimwear, bralette, sheer...). Rafael's earlier brand/religious exclusions apply too.
+- Titles: `enhance()` leaves women's titles alone (men's-only rewrite).
+- Next: source women's sneakers/flats/bags from Jomashop (product-only photos), list after the eBay quota resets ~3am ET.

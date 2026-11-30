@@ -123,3 +123,15 @@ def test_titles_clean_and_not_repeated():
         "Dolce & Gabbana New Roma Sneakers White Calfskin Nappa Leather Men's New"
     assert enhance("Gucci Ace GG Embossed - White Men's Leather Low Top Sneakers Authentic Men's New") == \
         "Gucci Ace GG Embossed White Leather Low Top Sneakers Men's Authentic New"
+
+
+def test_womens_blocked_without_product_only_photos_and_lgbtq_filter():
+    from bot.listing import make_draft, excluded_reason
+    from bot.config import load_config
+    cfg = load_config()
+    c = {"id": "w1", "brand": "Gucci", "model": "Ballet Flat", "colorway": "Black", "category": "w_flat",
+         "photos": ["https://x/y.jpg"], "sizes": []}
+    d = make_draft(c, cfg)
+    assert "Women's" in d.title and "product-only" in (d.blocked_reason or "")
+    assert excluded_reason({"brand": "Gucci", "model": "Pride Rainbow Sneaker"}, cfg)
+    assert excluded_reason({"brand": "Gucci", "model": "Lace Bralette"}, cfg)
