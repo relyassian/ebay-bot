@@ -836,3 +836,10 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Filter (`config.yaml` exclude.words): nothing LGBTQ-related (pride, rainbow, lgbt, queer...), nothing immodest (lingerie, swimwear, bralette, sheer...). Rafael's earlier brand/religious exclusions apply too.
 - Titles: `enhance()` leaves women's titles alone (men's-only rewrite).
 - Next: source women's sneakers/flats/bags from Jomashop (product-only photos), list after the eBay quota resets ~3am ET.
+
+## Nov 30 decisions (Rafael)
+- Store name: leaning **Raf's Select** (rafsselect free on eBay, Instagram, TikTok, Poshmark, Depop, Grailed; rafsselect.com free; Facebook unclear). Suits stay "House of Raf" (custom label). Personal eBay account stays; business account only if eBay asks.
+- Other platforms (shipping only, no live selling, no consignment, no cross-lister; Claude lists in Rafael's Mac browser): Grailed, Facebook Marketplace, Mercari, Depop, Poshmark, Vinted. TikTok Shop and Instagram Shop on hold (Instagram needs own website). Walmart skipped.
+- Direct store-to-buyer shipping (policies read Nov 30): banned on Poshmark (must possess item), Mercari (dropshipping), Vinted, Walmart; not mentioned on Grailed, Depop (but own photos required), Facebook. Rafael accepts ban risk.
+- eBay: women's categories added (photos_product_only required), no LGBTQ / immodest items; "ace " title bug fixed; Gorin derby fix queued (plans/approved/2026-11-30_gorin_fix.json).
+- Resume task 3:10am ET (trig_01NGXHUMRLdD1CeTjCk6Sxbj): confirm sync, refresh snapshot backup, audit titles/photos, list nonstop until eBay space is used.
