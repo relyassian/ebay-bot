@@ -51,6 +51,14 @@
     "item_id": "820414805537",
     "status": "live"
   },
+  "bally-santa-ana-suede-low-top-sneakers-deserto-msk05x-su005-u852": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-santa-ana-suede-low-top-sneakers-vanana-msk05x-su005-u153": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-smake-white-leather-low-top-sneakers-white-6223219": {
     "item_id": "820414705154",
     "status": "live"
@@ -545,15 +553,15 @@
   },
   "rick-owens-drkshdw-double-cargo-jeans-washed-indigo": {
     "errors": [
-      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]",
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
+      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]"
     ],
     "status": "invalid"
   },
   "rick-owens-x-moncler-drawstring-jogger-dark-dust": {
     "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]"
+      "Error 21919303: The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again. [The item specific Inseam\u00a0is missing., The item specific Inseam\u00a0is missing.\u00a0Add Inseam to this listing, enter a valid value, and then try again., 3, Inseam]",
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
     ],
     "status": "invalid"
   },
