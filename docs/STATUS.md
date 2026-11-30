@@ -902,3 +902,10 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Nordstrom Rack Balenciaga men's page (69 items, price + "comparable value" readable via Firecrawl markdown): no men's sneakers/loafers in stock, only apparel/sunglasses/women's bootie. Brand URL for Ferragamo 404s. Rack stock for our models is thin.
 - Giglio (regular prices visible): Hogan men's $430, Autry Medalist $180, McQueen women's $475: all above eBay-clearing cost. Needs per-model check against watchlist.
 - Pending from Rafael: nothing; floor stays $30.
+
+## Nov 30 evening: watchlist scan (Firecrawl search) + quota
+- eBay Trading API quota is exhausted until midnight Pacific (3am ET). The last daily-sync crashed on GetMyeBaySelling, so the Cettire hides for 820416495580 and 820416529511 have NOT applied yet. They apply on the first sync after the reset. Exposure until then: D&G about +$19 net per sale (below floor), GG about -$23 per sale.
+- Cover-photo plan (2026-11-30_cover_photo_fix.json) is in plans/done, so it was applied before the quota ran out.
+- Checked Ferragamo Parigi (Nordstrom $850, Lord & Taylor $825, Saks), Golden Goose Ball Star/Super-Star (Farfetch $440-$552, Tons $540, GG.com $595+), Balenciaga Speed (Farfetch/NM $941+). All above watchlist max_cost. Nothing to list.
+- New store seen: tons-shop.com (Shopify, Pittsburgh); GG Super-Star $540 regular, no. Its $290 item was a polo shirt.
+- Still not scanned: Gilt, Rue La La, Mr Porter, SSENSE, Level Shoes, Tessabit, Mytheresa, END.
