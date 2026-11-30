@@ -878,3 +878,8 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - eBay limit (data/selling_limits.json): 13,563 quantity and $169k amount remaining. Space is NOT the constraint; profitable sourcing is.
 - Cettire women's shoes (50 cards): GG Ball Star/Super-Star, Hogan, Tod's, Sebago fail on sold comps. Cettire men's bags (78 cards): Diesel, Fendi, MCM, Emporio Armani, Marni, Moncler fail or have unreliable comps.
 - eBay comp helper (tab-1) must be re-created after a tab reset: fetch ebay.com/sch with LH_Sold, LH_Complete, LH_ItemCondition=1000, parse .s-item__price.
+
+## Nov 30 1pm: Luxuryzion + wider source search
+- Luxuryzion (Shopify, women's outlet, 24 items): tags say "new in" but it is an unknown reseller (authenticity unverified). Comps: Balenciaga 3XL/Gradient Runner, Miu Miu NB 530, Prada après-ski all fail; LV Speedy Soft 30 ($1590 vs med 2200, ~+$90 net, single unit, LV authenticity risk), Prada Re-Edition 2005 ($960 vs med 780) and Fendi Baguette small ($1105 vs med 784) marginal/unreliable. No candidates written.
+- Other leads from search not yet scanned: worldclassfashion.com (Shopify sale collection), shop.simon.com outlet, Nordstrom/Saks sale. Sample-sale and used stores (askmewear sample sale, Fashionphile) are excluded (new only).
+- Open question to Rafael: lower shoe floor from $30 to ~$15 net.
