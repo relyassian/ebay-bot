@@ -10,8 +10,10 @@ size_system: US
 retail_price: 1250.0
 discontinued_verified: false
 photos:
-- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-festo-wingtip-leather-oxfords-021999-766251.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-festo-wingtip-leather-oxfords-021999-766251_4.jpg
 - https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-festo-wingtip-leather-oxfords-021999-766251_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-festo-wingtip-leather-oxfords-021999-766251.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-festo-wingtip-leather-oxfords-021999-766251_3.jpg
 included:
 - Shoes
 - Original box
@@ -21,7 +23,8 @@ sizes:
   native: US 6
   cost: 195.95
   price: 349.99
-  source: Jomashop (45% coupon BF45 -> $195.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $195.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-mens-festo-wing-tip-leather-oxfords-021999-766251.html
   overseas: false
   in_stock_sources: 1
@@ -30,10 +33,12 @@ sizes:
   native: US 6.5
   cost: 163.95
   price: 349.99
-  source: Jomashop (45% coupon BF45 -> $163.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $163.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-mens-festo-wing-tip-leather-oxfords-021999-766251.html
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-11-29T22:01:00Z'
-photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's.
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
+  Not another eBay seller's.
 style: Oxford

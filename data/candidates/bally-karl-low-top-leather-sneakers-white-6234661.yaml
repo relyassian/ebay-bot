@@ -10,6 +10,8 @@ size_system: US
 retail_price: 495.0
 discontinued_verified: false
 photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-karl-lowtop-leather-sneakers-6234661_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-karl-lowtop-leather-sneakers-6234661_2.jpg
 - https://cdn2.jomashop.com/media/catalog/product/b/a/bally-karl-lowtop-leather-sneakers-6234661.jpg
 - https://cdn2.jomashop.com/media/catalog/product/b/a/bally-karl-lowtop-leather-sneakers-6234661_4.jpg
 included:
@@ -21,9 +23,12 @@ sizes:
   native: US 7
   cost: 123.95
   price: 222.99
-  source: Jomashop (45% coupon BF45 -> $123.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $123.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/bally-karl-low-top-leather-sneakers-6234661.html
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-11-29T22:30:00Z'
-photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere'').
+  Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against
+  other eBay sellers before listing.'

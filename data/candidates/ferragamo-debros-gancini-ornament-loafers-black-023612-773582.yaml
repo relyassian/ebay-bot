@@ -10,8 +10,10 @@ size_system: US
 retail_price: 990.0
 discontinued_verified: false
 photos:
-- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-debros-gancini-ornament-loafers-023612-773582.jpg
 - https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-debros-gancini-ornament-loafers-023612-773582_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-debros-gancini-ornament-loafers-023612-773582.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-debros-gancini-ornament-loafers-023612-773582_3_1.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-debros-gancini-ornament-loafers-023612-773582_4.jpg
 included:
 - Shoes
 - Original box
@@ -20,10 +22,12 @@ sizes:
   native: US 8
   cost: 347.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $347.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $347.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-debros-gancini-ornament-loafers-023612-773582.html
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-11-29T22:01:00Z'
-photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's.
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
+  Not another eBay seller's.
 upper_material: Leather

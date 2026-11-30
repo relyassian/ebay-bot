@@ -11,8 +11,10 @@ size_system: US
 retail_price: 995.0
 discontinued_verified: false
 photos:
-- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-logopatch-panelled-sneakers-021271-766299.jpg
 - https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-logopatch-panelled-sneakers-021271-766299_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-logopatch-panelled-sneakers-021271-766299.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-logopatch-panelled-sneakers-021271-766299_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-logopatch-panelled-sneakers-021271-766299_3.jpg
 included:
 - Shoes
 - Original box
@@ -21,7 +23,8 @@ sizes:
   native: US 5
   cost: 100.95
   price: 309.99
-  source: Jomashop (45% coupon BF45 -> $100.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $100.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-logo-patch-panelled-sneakers-021271-766299.html
   overseas: false
   in_stock_sources: 1
@@ -30,7 +33,8 @@ sizes:
   native: US 6
   cost: 98.95
   price: 309.99
-  source: Jomashop (45% coupon BF45 -> $98.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $98.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-logo-patch-panelled-sneakers-021271-766299.html
   overseas: false
   in_stock_sources: 1
@@ -39,7 +43,8 @@ sizes:
   native: US 8
   cost: 100.95
   price: 309.99
-  source: Jomashop (45% coupon BF45 -> $100.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $100.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-logo-patch-panelled-sneakers-021271-766299.html
   overseas: false
   in_stock_sources: 1
@@ -48,7 +53,8 @@ sizes:
   native: US 9
   cost: 152.95
   price: 309.99
-  source: Jomashop (45% coupon BF45 -> $152.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $152.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-logo-patch-panelled-sneakers-021271-766299.html
   overseas: false
   in_stock_sources: 1
@@ -57,7 +63,8 @@ sizes:
   native: US 10
   cost: 175.95
   price: 309.99
-  source: Jomashop (45% coupon BF45 -> $175.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $175.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-logo-patch-panelled-sneakers-021271-766299.html
   overseas: false
   in_stock_sources: 1
@@ -66,9 +73,12 @@ sizes:
   native: US 11
   cost: 179.95
   price: 309.99
-  source: Jomashop (45% coupon BF45 -> $179.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $179.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-logo-patch-panelled-sneakers-021271-766299.html
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-11-29T22:47:00Z'
-photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere'').
+  Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against
+  other eBay sellers before listing.'

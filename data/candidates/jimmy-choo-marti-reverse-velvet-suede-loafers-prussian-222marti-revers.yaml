@@ -10,6 +10,7 @@ size_system: US
 retail_price: 750.0
 discontinued_verified: false
 photos:
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-marti-reverse-velvet-suede-loafers-222marti-reverse-zac-prussian_2.jpg
 - https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-marti-reverse-velvet-suede-loafers-222marti-reverse-zac-prussian.jpg
 - https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-marti-reverse-velvet-suede-loafers-222marti-reverse-zac-prussian_4.jpg
 included:
@@ -21,9 +22,12 @@ sizes:
   native: US 6
   cost: 149.95
   price: 299.99
-  source: Jomashop (45% coupon BF45 -> $149.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $149.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/jimmy-choo-marti-reverse-velvet-suede-loafers-222marti-reverse-zac-prussian.html
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-11-29T22:30:00Z'
-photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere'').
+  Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against
+  other eBay sellers before listing.'

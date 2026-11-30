@@ -821,3 +821,8 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Still invalid (need verified data): Ferragamo Gancini driver moccasin 035153 (upper), Jimmy Choo Eric Haze loafers, 2 Cavalli loafers (upper), 2 Rick Owens (Inseam).
 - Jomashop clothing = 1 item (no apparel there). Cettire search/collection pages need UI interaction (URL filters ignored); not yet mined.
 - Next: refresh Jomashop rows daily until BF45 ends (~Nov 30); then stop using coupon prices.
+
+## 2026-11-29 night: titles + covers
+- Titles (bot/titles.py `core_of`/`enhance`): one Men's / Authentic / New, no repeated words or " - ", type phrase folded into the name ("Gucci Ace Low Top Sneakers with Web Black Men's Authentic New"), mid-top/slip-on never labeled Low Top. New drafts get the tidy title at build time (listing.make_draft); descriptions open with a keyword intro line. The daily sync revises live titles.
+- Covers: reviewed every Jomashop gallery by contact sheet; cover = a view showing both shoes (top-down pair or angled pair), back/sole/detail/model shots last, blank/cropped images dropped. Candidate yamls updated; plans/approved/2026-11-29_photo_order2/3/4.json reorder the live listings (applied by next daily-sync, after photo_order.json).
+- Not yet reviewed: the Bally Oxford (820415024835) cover, older eBay-catalog-photo listings, Jomashop key with no gallery (Ferragamo Gorin derby 757637).

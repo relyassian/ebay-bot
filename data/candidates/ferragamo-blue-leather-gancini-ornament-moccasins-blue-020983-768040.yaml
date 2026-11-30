@@ -10,8 +10,10 @@ size_system: US
 retail_price: 895.0
 discontinued_verified: false
 photos:
-- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-blue-grazioso-leather-gancini-ornament-moccasins-020983-768040.jpg
 - https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-blue-grazioso-leather-gancini-ornament-moccasins-020983-768040_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-blue-grazioso-leather-gancini-ornament-moccasins-020983-768040.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-blue-grazioso-leather-gancini-ornament-moccasins-020983-768040_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-blue-grazioso-leather-gancini-ornament-moccasins-020983-768040_3.jpg
 included:
 - Shoes
 - Original box
@@ -21,9 +23,11 @@ sizes:
   native: US 6.5
   cost: 140.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $140.95, Cyber Monday, browser API read 2026-11-29, free shipping)
+  source: Jomashop (45% coupon BF45 -> $140.95, Cyber Monday, browser API read 2026-11-29,
+    free shipping)
   url: https://www.jomashop.com/ferragamo-mens-blue-leather-gancini-ornament-moccasins-020983-768040.html
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-11-29T22:01:00Z'
-photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's.
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
+  Not another eBay seller's.
