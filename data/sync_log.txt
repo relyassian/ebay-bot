@@ -1,23 +1,235 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/cli.py", line 275, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/cli.py", line 222, in main
-    for m in run(args.live):
-             ^^^^^^^^^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/sync.py", line 289, in run
-    for item_id in get_active_item_ids(token):
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/ebay/trading.py", line 158, in get_active_item_ids
-    root = _call("GetMyeBaySelling",
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/ebay/trading.py", line 80, in _call
-    raise RuntimeError(f"{call_name} failed: {errors}")
-RuntimeError: GetMyeBaySelling failed: ['Your application has exceeded usage limit on this call, please make call to GetAPIAccessRules to check your call usage.']
 scan: 22
 demand: 4
 explore: 0
-order fees failed: GetOrders failed: ['Your application has exceeded usage limit on this call, please make call to GetAPIAccessRules to check your call usage.']
-price check error: GetMyeBaySelling failed: ['Your application has exceeded usage limit on this call, please make call to GetAPIAccessRules to check your call usage.']
+order fees: 2
+market 820312366345: ours None vs cheapest - (0 others) · Rhude Split Petrol Logo Long Sleeve T-Shirt Vintag
+market 820312366372: ours None vs cheapest - (0 others) · Rick Owens x Moncler Jumbo Short Sleeve T-Shirt Da
+market 820204075354: ours 669.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Web Black/Navy/Red
+market 820204075398: ours 1039.99 vs cheapest 565.0 (2 others) · Gucci Ace Low Top Sneakers with Web White/Green/Re
+market 820204075433: ours 669.99 vs cheapest - (0 others) · Gucci x adidas Gazelle GG Monogram Low Top Sneaker
+market 820204075474: ours 509.99 vs cheapest - (0 others) · Gucci x adidas Gazelle Suede Low Top Sneakers Ligh
+market 820204075517: ours 719.99 vs cheapest - (0 others) · Gucci Horsebit Driver Loafer with Web Black/Green/
+market 820204075592: ours 639.99 vs cheapest 499.99 (3 others) · Gucci Horsebit Driver Loafer Black Leather Driving
+market 820204075633: ours 1189.99 vs cheapest 950.0 (1 others) · Gucci Re-Web GG Canvas Low Top Sneakers White/Beig
+market 820204075737: ours None vs cheapest 449.0 (4 others) · Gucci Rhyton Leather Low Top Sneakers Ivory Men's 
+market 820204075830: ours 709.99 vs cheapest - (0 others) · Gucci Screener GG Canvas Low Top Sneakers Black/Gr
+market 820205221528: ours 739.99 vs cheapest - (0 others) · Gucci Interlocking G Driver Moccasin Brown Leather
+market 820205221563: ours None vs cheapest - (0 others) · Gucci Interlocking G Driver Moccasin Washed Indigo
+market 820205221628: ours 864.99 vs cheapest - (0 others) · Gucci Interlocking G Loafers with Web Black/Green/
+market 820205221669: ours None vs cheapest 490.0 (4 others) · Gucci MAC80 Low Top Sneakers Black/Off-White Leath
+market 820205221755: ours 539.99 vs cheapest - (0 others) · Gucci Noel Driver Loafer Black Leather Driving Sho
+market 820205221855: ours 1399.99 vs cheapest - (0 others) · Gucci Re-Web GG Canvas Low Top Sneakers Black Men'
+market 820205329339: ours None vs cheapest 477.95 (2 others) · Gucci Ace GG Supreme Bees Low Top Sneakers Beige/E
+market 820205329431: ours 649.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Perforated Interlo
+market 820205329595: ours None vs cheapest 450.0 (16 others) · Gucci MAC80 Low Top Sneakers Off-White Leather Men
+market 820205329783: ours 729.99 vs cheapest - (0 others) · Gucci Tennis 1977 High Top Sneakers Beige/Ebony GG
+market 820205389034: ours 1989.99 vs cheapest 1443.9 (1 others) · Louis Vuitton LV Skate Low Top Sneakers Beige/Whit
+market 820205698211: ours 679.99 vs cheapest 584.95 (2 others) · Gucci Ace GG Embossed Low Top Sneakers Black Leath
+market 820207186160: ours None vs cheapest 749.0 (1 others) · Balenciaga Runner Low Top Sneakers Black Matte Mes
+market 820207186196: ours None vs cheapest 893.9 (7 others) · Balenciaga Runner Low Top Sneakers White Mesh Men'
+market 820207186222: ours 639.99 vs cheapest - (0 others) · Gucci Ace GG Embossed White Leather Low Top Sneake
+market 820207186253: ours 659.99 vs cheapest 375.0 (10 others) · Gucci Basket Black Red Demetra Low Top Sneakers Me
+market 820207186287: ours 499.99 vs cheapest 295.0 (35 others) · Gucci Basket Green Demetra Low Top Sneakers Men's 
+market 820207186315: ours 809.99 vs cheapest - (0 others) · Gucci Basket Grey Yellow Blue Demetra Low Top Snea
+market 820207186346: ours 639.99 vs cheapest 350.0 (5 others) · Gucci Basket High Black Demetra High Top Sneakers 
+market 820207186379: ours 604.99 vs cheapest 349.0 (7 others) · Gucci Basket High Green Demetra High Top Sneakers 
+market 820207186442: ours None vs cheapest 410.0 (3 others) · Gucci Basket High White Demetra Red High Top Sneak
+market 820207186465: ours 439.99 vs cheapest 295.0 (12 others) · Gucci Basket Low White Demetra Green Low Top Sneak
+market 820207186489: ours 399.99 vs cheapest 299.99 (6 others) · Gucci Basket Low White Demetra Red Low Top Sneaker
+market 820207186525: ours 494.99 vs cheapest 375.0 (8 others) · Gucci Basket Red Black Demetra Low Top Sneakers Me
+market 820207186550: ours 619.99 vs cheapest 468.99 (2 others) · Gucci Driver Interlocking G Green Leather Driving 
+market 820207186594: ours None vs cheapest - (0 others) · Gucci GG Screener Grey Navy Suede Low Top Sneakers
+market 820207186615: ours 629.99 vs cheapest 450.0 (8 others) · Gucci MAC80 Low Top Sneakers White Blue Leather Me
+market 820207186641: ours 529.99 vs cheapest 675.0 (1 others) · Gucci Rhyton Interlocking G Star Leather Low Top S
+market 820207186667: ours 819.99 vs cheapest - (0 others) · Gucci Rhyton Maxi GG Supreme Black Khaki Beige Low
+market 820207186704: ours 709.99 vs cheapest 500.0 (2 others) · Gucci Rhyton White Red Green Reflective Mesh Low T
+market 820207186744: ours 909.99 vs cheapest 595.0 (1 others) · Gucci Run Low Top Sneakers Beige Ebony Monogram Le
+market 820207186774: ours 544.99 vs cheapest 307.0 (10 others) · Gucci Run Low Top Sneakers Black Knit Men's Authen
+market 820207186802: ours 439.99 vs cheapest 349.0 (2 others) · Gucci Run Low Top Sneakers White Black Knit Men's 
+market 820207186833: ours 839.99 vs cheapest - (0 others) · Gucci Run Low Top Sneakers White Suede Men's Authe
+market 820207186853: ours 969.99 vs cheapest 725.0 (1 others) · Gucci Screener GG Supreme Black Grey Leather Low T
+market 820207186878: ours 769.99 vs cheapest 280.0 (2 others) · Gucci Tennis 1977 Black Ivory Canvas Low Top Sneak
+market 820207186919: ours 639.99 vs cheapest 390.0 (5 others) · Gucci Tennis 1977 Blue Ivory Canvas Low Top Sneake
+market 820207186962: ours 729.99 vs cheapest - (0 others) · Gucci Tennis 1977 Low GG Monogram Ebony Beige Low 
+market 820223864929: ours 529.99 vs cheapest 399.5 (8 others) · Gucci Loafers with Interlocking G Brown Leather Me
+market 820223865172: ours 649.99 vs cheapest 450.0 (8 others) · Gucci MAC80 Low Top Sneakers Blue Leather Men's Au
+market 820228649208: ours 884.99 vs cheapest - (0 others) · Bottega Veneta Eliot Mid Top Sneakers Multi-Color 
+market 820228649230: ours 849.99 vs cheapest - (0 others) · Ferragamo Cassini Low Top Sneakers Blue Men's Auth
+market 820228649253: ours 489.99 vs cheapest - (0 others) · Ferragamo Cosma High Top Sneakers Black Men's Auth
+market 820228649857: ours None vs cheapest - (0 others) · Prada Monolith Brushed Leather Loafers Black Men's
+market 820229263569: ours 573.74 vs cheapest - (0 others) · Ferragamo Lunar Paneled Slip-On Sneakers Medium Br
+market 820229263683: ours 259.99 vs cheapest - (0 others) · Ferragamo Lunar Paneled Slip-On Sneakers Red Men's
+market 820229263765: ours 379.99 vs cheapest - (0 others) · Ferragamo Nima Knit Low Top Sneakers Blue Men's Au
+market 820229263903: ours 789.99 vs cheapest 565.0 (1 others) · Gucci Horsebit Driver Loafer with Web Brown Leathe
+market 820229265137: ours 939.99 vs cheapest - (0 others) · Alexander McQueen Contrast Sole Leather Penny Loaf
+market 820253018067: ours None vs cheapest 194.9 (3 others) · Bally Leather Loafers Blue Men's Authentic New
+market 820253018257: ours None vs cheapest - (0 others) · Bally Logo-Plaque Leather Loafers Grey Men's Authe
+market 820253018386: ours None vs cheapest - (0 others) · Brunello Cucinelli Panelled Suede Low Top Sneakers
+market 820253018496: ours None vs cheapest - (0 others) · Dolce & Gabbana Portofino Lambskin Low Top Sneaker
+market 820253018812: ours None vs cheapest - (0 others) · Givenchy Padded Nylon and Leather Trainer Low Top 
+market 820253018968: ours None vs cheapest - (0 others) · Lanvin Curb Cut-Out Lace-Up Low Top Sneakers Pink 
+market 820253019164: ours None vs cheapest - (0 others) · Maison Margiela Sprinters Low Top Sneakers Black L
+market 820256466735: ours None vs cheapest - (0 others) · Givenchy Gent Leather Derby Black Men's New
+market 820259478300: ours None vs cheapest - (0 others) · Maison Margiela Sprinters Low Top Sneakers White/G
+market 820395041791: ours 359.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Loch Men
+market 820395124454: ours 369.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Black Me
+market 820395124651: ours 369.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers White Me
+market 820277097048: ours 999.99 vs cheapest - (0 others) · Gucci Horsebit Loafers Ivory Merino Wool Men's Aut
+market 820277097224: ours 1009.99 vs cheapest - (0 others) · Gucci MAC80 Low Top Sneakers Dune Leather Men's Au
+market 820277097445: ours 939.99 vs cheapest - (0 others) · Gucci MAC80 High Top Sneakers Black/Off-White Leat
+market 820277097634: ours 699.99 vs cheapest 490.0 (4 others) · Gucci MAC80 Low Top Sneakers Off-White/Black Leath
+market 820277097802: ours 919.99 vs cheapest - (0 others) · Gucci MAC80 Low Top Sneakers Off-White/Green Leath
+market 820277097979: ours 959.99 vs cheapest 400.0 (1 others) · Gucci Re-Web Low Top Sneakers Black Leather Men's 
+market 820277098190: ours 829.99 vs cheapest 299.0 (22 others) · Gucci Re-Web Low Top Sneakers White Leather Men's 
+market 820277098381: ours 1059.99 vs cheapest 750.0 (1 others) · Gucci Run Low Top Sneakers Light Grey/Brown Suede 
+market 820277098563: ours 759.99 vs cheapest 605.95 (2 others) · Gucci Screener GG Supreme Low Top Sneakers Dark Bl
+market 820281910101: ours 1269.99 vs cheapest - (0 others) · Gucci Cordovan Lux Lace-Up Shoe Black Men's New
+market 820281910201: ours 654.99 vs cheapest 380.0 (10 others) · Gucci Driver Horsebit Black Leather Driving Shoes 
+market 820281910306: ours 444.99 vs cheapest 325.0 (21 others) · Gucci Driver Horsebit Green Suede Driving Shoes Me
+market 820281910460: ours 569.99 vs cheapest 440.0 (25 others) · Gucci Horsebit Loafers Black Leather Men's Authent
+market 820281910571: ours 489.99 vs cheapest 447.0 (3 others) · Gucci Tennis 1977 White Green Red Leather Low Top 
+market 355066429434: ours None vs cheapest - (0 others) · Salvatore Ferragamo Grandioso Moccasin with Gancin
+market 355066509978: ours None vs cheapest - (0 others) · Salvatore Ferragamo Rolo Moccasin with Reversible 
+market 355066574768: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Gancini Ornament
+market 355420832785: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Reversible Ganci
+market 355420948879: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Painted Gancini 
+market 355420967506: ours None vs cheapest 599.0 (1 others) · Gucci Horsebit Loafers with Web Black Leather Made
+market 355422678861: ours None vs cheapest - (0 others) · Dolce & Gabbana Portofino Vintage Sneakers Black C
+market 355422689102: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers Black Calfsk
+market 355422702908: ours None vs cheapest - (0 others) · Dolce & Gabbana New Roma Sneakers Black Calfskin N
+market 820414642197: ours 499.99 vs cheapest 559.9 (1 others) · Ferragamo Blue Leather Gancini Ornament Moccasins 
+market 820414642405: ours 249.99 vs cheapest 194.6 (2 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
+market 820414642620: ours 309.99 vs cheapest - (0 others) · Ferragamo Cassina Slip On Sneakers Light Yellow Me
+market 820414642767: ours 499.99 vs cheapest - (0 others) · Ferragamo Demi Leather Summer Loafers Black Men's 
+market 820414642913: ours 309.99 vs cheapest 315.0 (4 others) · Ferragamo Detroit Low Top Sneakers Black Men's Aut
+market 820414643023: ours 529.99 vs cheapest - (0 others) · Ferragamo Dimitri Metal Tip Leather Loafers Black 
+market 820414643164: ours 499.99 vs cheapest 399.99 (1 others) · Ferragamo Fidele Wide Toe Leather Loafers Black Me
+market 820414643320: ours 309.99 vs cheapest - (0 others) · Ferragamo Lunar Hybrid Sneakers Black Men's Authen
+market 820414643548: ours 309.99 vs cheapest 217.6 (4 others) · Ferragamo Nima Knit Running Sneakers Red Men's Aut
+market 820414643790: ours 499.99 vs cheapest - (0 others) · Ferragamo Patent Leather Monk Strap Loafers Black 
+market 820414644077: ours 499.99 vs cheapest - (0 others) · Ferragamo Patent Leather Monk Strap Loafers Black 
+market 820414644351: ours 499.99 vs cheapest - (0 others) · Ferragamo Rubber Deatiled Leather Loafers Black Me
+market 820414704829: ours 219.99 vs cheapest 204.9 (2 others) · Bally Bredy Black Low Top Sneakers Men's Authentic
+market 820414704898: ours 179.99 vs cheapest - (0 others) · Bally Heimberg Heckie Low Top Sneakers Black Men's
+market 820414704966: ours 229.99 vs cheapest - (0 others) · Bally Karl Low Top Leather Sneakers White Men's Au
+market 820414705077: ours 219.99 vs cheapest 18.15 (1 others) · Bally Kuba-T Leather Trainers Black Low Top Sneake
+market 820414705154: ours 189.99 vs cheapest 232.99 (1 others) · Bally Smake White Leather Low Top Sneakers Men's A
+market 820414705234: ours 359.99 vs cheapest - (0 others) · Burberry Bubble Lightweight EVA Sneakers Clay Men'
+market 820414705282: ours 359.99 vs cheapest 503.9 (1 others) · Burberry Bubble Sneakers Knight Men's Authentic Ne
+market 820414705363: ours 319.99 vs cheapest - (0 others) · Burberry Slip-on EVA Bubble Sneakers Kelp Men's Au
+market 820414705446: ours 1059.99 vs cheapest - (0 others) · Jimmy Choo Diamond X Strap Crystal Embellishment T
+market 820414705549: ours 299.99 vs cheapest - (0 others) · Jimmy Choo Marti Reverse Velvet Suede Loafers Blac
+market 820414705623: ours 299.99 vs cheapest - (0 others) · Jimmy Choo Marti Reverse Velvet Suede Loafers Prus
+market 820414705696: ours 399.99 vs cheapest 403.9 (1 others) · Jimmy Choo Ultraviolet Mix Cosmos Low Top Trainers
+market 355422763143: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers White Calfsk
+market 820414781179: ours 309.99 vs cheapest - (0 others) · Ferragamo Logo-Patch Panelled Sneakers Red Men's A
+market 820414805537: ours 239.99 vs cheapest - (0 others) · Bally Plume Pebbled Leather Derby Shoes Black Men'
+market 820414805787: ours 499.99 vs cheapest 702.5 (1 others) · Ferragamo Benford Gancini Bit Loafers Black Leathe
+market 820414805985: ours 494.99 vs cheapest 425.0 (6 others) · Ferragamo Benford Gancini Bit Loafers Brown Leathe
+market 820414806270: ours 499.99 vs cheapest 577.9 (1 others) · Ferragamo Black Fergal Logo Debossed Loafers Leath
+market 820414806568: ours 349.99 vs cheapest - (0 others) · Ferragamo Black Gorin Lace Up Gancini Derby Shoe L
+market 820414806772: ours 439.99 vs cheapest 216.6 (67 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
+market 820414807021: ours 519.99 vs cheapest - (0 others) · Ferragamo Debros Gancini Ornament Loafers Black Le
+market 820414807223: ours 359.99 vs cheapest - (0 others) · Ferragamo Derby With Squared Toe Black Men's New
+market 820414807492: ours 349.99 vs cheapest 499.99 (1 others) · Ferragamo Devis Chunky Leather Derby Shoes White M
+market 820414807694: ours 349.99 vs cheapest - (0 others) · Ferragamo Festo Wing Tip Leather Oxfords Black Men
+market 820414807988: ours 349.99 vs cheapest 283.2 (1 others) · Ferragamo Fiorino Leather Oxford Shoes Black Men's
+market 820414808262: ours 499.99 vs cheapest 499.99 (2 others) · Ferragamo Forest Side Buckle Leather Loafers Black
+market 820414808497: ours 499.99 vs cheapest - (0 others) · Ferragamo Gancini Plaque Round Toe Loafers Green S
+market 820414808742: ours 499.99 vs cheapest 490.0 (4 others) · Ferragamo Open Toe Loafers Black Leather Men's Aut
+market 820414808966: ours 499.99 vs cheapest 315.88 (1 others) · Ferragamo Red Grenoble Penny Driver Suede Driving 
+market 820414809204: ours 499.99 vs cheapest - (0 others) · Ferragamo White Florida Gancini Ornament Moccasin 
+market 820415024835: ours None vs cheapest 274.9 (13 others) · Bally Black Leather Oxford Shoes Men's New
+market 820415024931: ours 239.99 vs cheapest - (0 others) · Bally Black Parrel-Mid Suede High Top Sneakers Bla
+market 820415025006: ours 269.99 vs cheapest - (0 others) · Bally Demmy-T Outline Low Top Sneakers Heritagered
+market 820415025031: ours 309.99 vs cheapest - (0 others) · Bally Grained Leather Perthy Loafers Black/Black-B
+market 820415025056: ours 309.99 vs cheapest - (0 others) · Bally Gylon San Fernando Suede Loafers Deserto Men
+market 820415025082: ours 279.99 vs cheapest - (0 others) · Bally Gylon San Fernando Suede Loafers Marine Men'
+market 820415025115: ours 549.99 vs cheapest 363.9 (1 others) · Jimmy Choo Finnion Monkstrap In Sage Men's New
+market 820415043820: ours 239.99 vs cheapest - (0 others) · Bally Santa Ana Suede Low Top Sneakers Deserto Men
+market 820415043890: ours 239.99 vs cheapest - (0 others) · Bally Santa Ana Suede Low Top Sneakers Vanana Men'
+market 355423513413: ours 834.99 vs cheapest 524.99 (3 others) · Gucci Tennis 1977 Low Top Sneakers Beige/Ebony GG 
+market 820416364159: ours 499.99 vs cheapest 335.3 (1 others) · Ferragamo Gancini Driver Moccasin Rust Driving Sho
+market 820416364224: ours None vs cheapest 380.0 (3 others) · Gucci Driver With Horsebit Black Leather Driving S
+market 820416364247: ours 599.99 vs cheapest - (0 others) · Gucci Havel Leather Driver Loafers Black/Black Dri
+market 820416364275: ours None vs cheapest 763.0 (1 others) · Gucci Ragazzo Loafers Black Leather Men's Authenti
+market 820416364405: ours None vs cheapest - (0 others) · Gucci Ragazzo Loafers In Embossed GG Leather Black
+market 820416364446: ours 299.99 vs cheapest - (0 others) · Jimmy Choo Eric Haze Foxley Artwork Printed Loafer
+market 820416364478: ours 169.99 vs cheapest - (0 others) · Roberto Cavalli Leopard Print Loafers Black/Gold M
+market 820416364508: ours 169.99 vs cheapest - (0 others) · Roberto Cavalli Studded RC Crest Driving Loafers B
+market 820416407540: ours None vs cheapest - (0 others) · Rick Owens DRKSHDW Double Cargo Jeans Washed Indig
+market 820416407649: ours None vs cheapest - (0 others) · Rick Owens x Moncler Drawstring Jogger Dark Dust M
+market 820416495580: ours 469.99 vs cheapest - (0 others) · Dolce & Gabbana DG Logo Lace-Up Low Top Sneakers B
+market 820416529511: ours None vs cheapest - (0 others) · Golden Goose Soul Star Low Top Sneakers Anthracite
+market 355426430327: ours None vs cheapest - (0 others) · Dolce & Gabbana New Roma Sneakers White Calfskin N
+market 355426469262: ours 839.99 vs cheapest 584.95 (2 others) · Gucci Ace GG Supreme Low Top Sneakers Black/Grey L
+market 355428047951: ours 909.99 vs cheapest 286.0 (2 others) · Gucci Ace Embroidered Bee Low Top Sneakers White L
+market 355428079713: ours 939.99 vs cheapest 673.9 (1 others) · Gucci Ace Embroidered Bee Low Top Sneakers Black L
+market 355429309757: ours 869.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Blue 
+market 355429340181: ours 909.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Green
+market 355429355271: ours 949.99 vs cheapest 485.0 (1 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Black
+market 355429385763: ours 1019.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Web Beige/Ebony GG
+Price check: 167 listings compared, 49 priced more than 5% above another seller.
+📋 Daily eBay check · Tue Dec 1
+
+What I did: took 11 listings (or some sizes) off sale because stores ran out; raised the price a little on 22 listings because the store got pricier; lowered the price 3% on 24 listings that hadn't sold in a week.
+Nothing for you to do.
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/XnEAAeSwvOVq1pUC/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci x adidas Gazelle GG Monogram Low Top…\nSizes: all 2 sizes · now from $739.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820204075433"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/YzYAAeSwTxJq1pUA/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci x adidas Gazelle Suede Low Top Sneakers…\nSizes: US 7.5 · now from $509.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820204075474"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/Y1oAAeSwoOBq1qVj/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Re-Web GG Canvas Low Top Sneakers…\nSizes: US 9 · now from $1,309.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820204075633"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/tbUAAeSw3kBq1qW2/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Interlocking G Loafers with Web…\nSizes: US 12 · now from $959.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820205221628"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/aqMAAeSwdrhq1qXb/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Noel Driver Loafer Black Leather Driving…\nSizes: US 12.5 · now from $529.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820205221755"}
+Also changed:
+• Price Raised: Louis Vuitton LV Skate Low Top Sneakers… (US 11) https://www.ebay.com/itm/820205389034
+• Price Raised: Gucci Ace GG Embossed Low Top Sneakers Black… (US 13, 14) https://www.ebay.com/itm/820205698211
+• Price Raised: Gucci Ace GG Embossed White Leather Low Top… (US 12) https://www.ebay.com/itm/820207186222
+• Price Raised: Gucci Rhyton Interlocking G Star Leather Low… (US 7) https://www.ebay.com/itm/820207186641
+• Price Raised: Gucci Run Low Top Sneakers White Black Knit New (all 6 sizes) https://www.ebay.com/itm/820207186802
+• Price Raised: Gucci Tennis 1977 Low GG Monogram Ebony Beige… (all 3 sizes) https://www.ebay.com/itm/820207186962
+• Price Raised: Ferragamo Cassini Low Top Sneakers Blue New (all 2 sizes) https://www.ebay.com/itm/820228649230
+• Price Raised: Ferragamo Lunar Paneled Slip-On Sneakers Red New (all 6 sizes) https://www.ebay.com/itm/820229263683
+• Price Raised: Ferragamo Nima Knit Low Top Sneakers Blue New (US 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11.5) https://www.ebay.com/itm/820229263765
+• Price Raised: Burberry Terrace Leather Low Top Sneakers White… (US 7) https://www.ebay.com/itm/820395124651
+• Price Raised: Gucci Cordovan Lux Lace-Up Shoe Black New (all 2 sizes) https://www.ebay.com/itm/820281910101
+• Price Raised: Gucci Tennis 1977 White Green Red Leather Low… (all 5 sizes) https://www.ebay.com/itm/820281910571
+• Price Raised: Ferragamo Dimitri Metal Tip Leather Loafers… (US 10) https://www.ebay.com/itm/820414643023
+• Price Raised: D&G Saint Tropez Sneakers White Calfskin… (US 7) https://www.ebay.com/itm/355422763143
+• Price Raised: Bally Santa Ana Suede Low Top Sneakers Vanana… (US 8) https://www.ebay.com/itm/820415043890
+• Price Raised: Gucci Tennis 1977 Low Top Sneakers Beige/Ebony… (US 10.5) https://www.ebay.com/itm/355423513413
+• Price Raised: Gucci Ace GG Crystal Canvas Low Top Sneakers… (US 6.5, 7.5, 8, 9) https://www.ebay.com/itm/355429309757
+• Price Lowered 3%: Gucci Ace Low Top Sneakers with Web… (US 7.5) https://www.ebay.com/itm/820204075354
+• Price Lowered 3%: Gucci Horsebit Driver Loafer with Web… (US 8.5, 12.5) https://www.ebay.com/itm/820204075517
+• Price Lowered 3%: Gucci Horsebit Driver Loafer Black Leather… (US 7.5) https://www.ebay.com/itm/820204075592
+• Price Lowered 3%: Gucci Basket Green Demetra Low Top Sneakers New (US 6.5, 7.5, 8, 8.5, 9, 10.5, 12.5) https://www.ebay.com/itm/820207186287
+• Price Lowered 3%: Gucci Basket High Green Demetra High Top… (all 3 sizes) https://www.ebay.com/itm/820207186379
+• Price Lowered 3%: Gucci Basket Low White Demetra Green Low Top… (US 7, 10) https://www.ebay.com/itm/820207186465
+• Price Lowered 3%: Gucci Basket Red Black Demetra Low Top Sneakers… (US 6.5, 8.5, 9.5, 10.5, 12.5) https://www.ebay.com/itm/820207186525
+• Price Lowered 3%: Gucci Driver Interlocking G Green Leather… (US 7, 8) https://www.ebay.com/itm/820207186550
+• Price Lowered 3%: Gucci MAC80 Low Top Sneakers White Blue Leather… (US 11.5) https://www.ebay.com/itm/820207186615
+• Price Lowered 3%: Gucci Tennis 1977 Black Ivory Canvas Low Top… (US 13) https://www.ebay.com/itm/820207186878
+• Price Lowered 3%: Gucci Loafers with Interlocking G Brown Leather… (US 7.5, 8, 8.5, 9, 9.5, 10, 12) https://www.ebay.com/itm/820223864929
+• Price Lowered 3%: Gucci MAC80 Low Top Sneakers Blue Leather New (US 7, 7.5, 9.5) https://www.ebay.com/itm/820223865172
+• Price Lowered 3%: Ferragamo Cosma High Top Sneakers Black New (all 2 sizes) https://www.ebay.com/itm/820228649253
+• Price Lowered 3%: Gucci Re-Web Low Top Sneakers White Leather New (US 7.5, 8.5) https://www.ebay.com/itm/820277098190
+• Price Lowered 3%: Gucci Driver Horsebit Green Suede Driving Shoes… (US 7.5, 8, 9.5) https://www.ebay.com/itm/820281910306
+• Price Lowered 3%: Gucci Horsebit Loafers Black Leather New (US 10.5, 12) https://www.ebay.com/itm/820281910460
+• Price Lowered 3%: Ferragamo Detroit Low Top Sneakers Black New (US 5.5) https://www.ebay.com/itm/820414642913
+• Price Lowered 3%: Ferragamo Benford Gancini Bit Loafers Brown… (all 2 sizes) https://www.ebay.com/itm/820414805985
+• Price Lowered 3%: Ferragamo Black Loafers Leather New (US 6) https://www.ebay.com/itm/820414806772
+• Price Lowered 3%: Ferragamo Fiorino Leather Oxford Shoes Black New (US 5.5, 6, 6.5, 7) https://www.ebay.com/itm/820414807988
+• Price Lowered 3%: Ferragamo Forest Side Buckle Leather Loafers… (US 6.5) https://www.ebay.com/itm/820414808262
+• Price Lowered 3%: Gucci Tennis 1977 Low Top Sneakers Beige/Ebony… (US 7, 8.5, 11.5) https://www.ebay.com/itm/355423513413
+• Price Lowered 3%: Gucci Ace GG Supreme Low Top Sneakers… (US 6.5, 8, 11.5, 13) https://www.ebay.com/itm/355426469262
+• Price Lowered 3%: Gucci Ace Embroidered Bee Low Top Sneakers… (US 8, 9.5, 10) https://www.ebay.com/itm/355428047951
+• Taken Off Sale: Gucci Ace Low Top Sneakers with Web… (US 6.5) https://www.ebay.com/itm/820204075354
+• Taken Off Sale: Gucci Ace Low Top Sneakers with Web… (US 7) https://www.ebay.com/itm/820204075398
+• Taken Off Sale: Gucci Horsebit Driver Loafer with Web… (US 6, 7) https://www.ebay.com/itm/820204075517
+• Taken Off Sale: Gucci Horsebit Driver Loafer Black Leather… (US 9) https://www.ebay.com/itm/820204075592
+• Taken Off Sale: Gucci Screener GG Canvas Low Top Sneakers… (US 7.5, 8.5) https://www.ebay.com/itm/820204075830
+• Taken Off Sale: Gucci Ace Low Top Sneakers with Perforated… (US 6.5, 7, 10.5) https://www.ebay.com/itm/820205329431
+• Taken Off Sale: Gucci Horsebit Driver Loafer with Web Brown… (US 6.5, 11) https://www.ebay.com/itm/820229263903
+• Taken Off Sale: Gucci MAC80 Low Top Sneakers Off-White/Black… (US 8.5, 11) https://www.ebay.com/itm/820277097634
+• Taken Off Sale: Gucci MAC80 Low Top Sneakers Off-White/Green… (US 7, 10.5) https://www.ebay.com/itm/820277097802
+• Taken Off Sale: Gucci Ace GG Supreme Low Top Sneakers… (US 8.5, 9) https://www.ebay.com/itm/355426469262
+• Taken Off Sale: Gucci Ace Low Top Sneakers with Web Beige/Ebony… (US 9) https://www.ebay.com/itm/355429385763
+Ad rates: 32 listings up, 3 back down (3 at 8%, 5 at 10%, 15 at 15%, 3 at 18%, 9 at 20%); eBay accepted 35 of 35
