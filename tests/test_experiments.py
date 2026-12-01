@@ -29,3 +29,12 @@ def test_active_only_for_test_items(tmp_path, monkeypatch):
     monkeypatch.setattr(exp, "STATE", tmp_path / "e.json")
     cfg = {"experiments": {"price_test": {"pct": 10, "days": 14, "test": ["1"], "control": ["2"]}}}
     assert exp.active(cfg, "1") and not exp.active(cfg, "2")
+
+
+def test_drops_step_twice_and_stop_at_floor():
+    cfg = {"experiments": {"price_test": {"down": ["1"]}}}
+    st = {}
+    out = exp.drops(cfg, _listing({"9": 500.0}), [], st, lambda size, p: round(p * 0.97, 2))
+    assert out[0].new_price == 470.45                      # two 3% steps = about -6%
+    # floor reached immediately -> no change
+    assert exp.drops(cfg, _listing({"9": 500.0}), [], {}, lambda size, p: None) == []

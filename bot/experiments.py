@@ -16,8 +16,16 @@ def _cfg(cfg: dict) -> dict:
     return (cfg.get("experiments") or {}).get("price_test") or {}
 
 
-def test_items(cfg: dict) -> set[str]:
+def up_items(cfg: dict) -> set[str]:
     return set(map(str, _cfg(cfg).get("test", [])))
+
+
+def down_items(cfg: dict) -> set[str]:
+    return set(map(str, _cfg(cfg).get("down", [])))
+
+
+def test_items(cfg: dict) -> set[str]:
+    return up_items(cfg) | down_items(cfg)
 
 
 def active(cfg: dict, item_id: str, now: datetime | None = None) -> bool:
@@ -38,6 +46,35 @@ def load() -> dict:
 
 def target(base: float, pct: float) -> float:
     return round(charm_up(base * (1 + pct / 100)), 2)
+
+
+def drops(cfg: dict, listing, auto: list, state: dict, step_fn) -> list:
+    """About -5% arm: apply the normal 3% drop step (step_fn(size, price) -> new price or None when the floor stops it)
+    up to twice, once, from the base price recorded when the test started."""
+    from bot.ebay.trading import Change
+    base = state.setdefault("base", {}).setdefault(str(listing.item_id), {})
+    touched = {c.size for c in auto}
+    rows = ([(v.size, v.price, v.available) for v in listing.variations] if listing.variations
+            else [(None, listing.price, (listing.quantity or 0) - (listing.sold or 0))])
+    out = []
+    for size, price, available in rows:
+        key = size or "-"
+        if key not in base and price:
+            base[key] = round(float(price), 2)
+        if available <= 0 or size in touched or key not in base or price > base[key] + 0.005:
+            continue
+        p = price
+        if p > base[key] * 0.95:                   # not yet down about 5%: step at most twice
+            for _ in range(2):
+                n = step_fn(size, p)
+                if n is None:
+                    break
+                p = n
+                if p <= base[key] * 0.95:
+                    break
+        if p < price - 0.005:
+            out.append(Change(listing.item_id, size, new_price=round(p, 2)))
+    return out
 
 
 def raises(cfg: dict, listing, auto: list, state: dict) -> list:

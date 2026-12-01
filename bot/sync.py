@@ -333,9 +333,19 @@ def run(live: bool) -> list:
         auto += drops
         notes += [("lowered", c.size, c.new_price) for c in drops]
         if held:
-            xr = exp.raises(cfg, listing, auto, exp_state)
+            if str(item_id) in exp.down_items(cfg):
+                def _step(size, price, _l=listing, _i=icfg):
+                    from bot.pricing import decay_price
+                    src = sources.get((_l.item_id, size))
+                    if not (src and src.cost is not None):
+                        return None
+                    return decay_price(price, src.cost, src.overseas, _i, taxable=is_taxable(cfg, _l.item_id),
+                                       shipping=store_shipping(cfg, src.source), base=item_min_net(cfg, _l.item_id))
+                xr = exp.drops(cfg, listing, auto, exp_state, _step)
+            else:
+                xr = exp.raises(cfg, listing, auto, exp_state)
             auto += xr
-            notes += [("raised", c.size, c.new_price) for c in xr]
+            notes += [("raised" if str(item_id) in exp.up_items(cfg) else "lowered", c.size, c.new_price) for c in xr]
         if not disc and not held:         # listings in an eBay sale keep their price until the sale ends
             auto += grid_raises(listing, auto)
         if auto and live:
