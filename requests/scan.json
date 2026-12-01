@@ -1,156 +1,93 @@
 [
  {
-  "key": "bal_anatomic_white_829106",
-  "brand": "Balenciaga",
-  "model": "Anatomic Runner",
-  "colorway": "White",
-  "style_code": "829106 WANRN 9000"
- },
- {
-  "key": "bal_3xl_beige_758483",
-  "brand": "Balenciaga",
-  "model": "3XL Sock Sneaker",
-  "colorway": "Beige",
-  "style_code": "758483 W2DG1 2910"
- },
- {
-  "key": "bal_circuit_silver_793945",
-  "brand": "Balenciaga",
-  "model": "Circuit Ultra Lightweight Sneaker",
-  "colorway": "Silver",
-  "style_code": "793945 WFLGY 9100"
- },
- {
-  "key": "sf_cosma_sock_black_021219",
+  "key": "sf_gancini_ornament_ankle_022090",
   "brand": "Ferragamo",
-  "model": "Cosma Gancini Sock Sneaker",
+  "model": "Gancini Ornament Ankle Boots",
   "colorway": "Black",
-  "style_code": "021219 759720"
+  "style_code": "022090 766303"
  },
  {
-  "key": "sf_cosma_low_black_021175",
+  "key": "sf_ankle_insert_022070",
   "brand": "Ferragamo",
-  "model": "Cosma Gancini Low-Top Sneaker",
+  "model": "Leather Ankle Boots Contrasting Insert",
   "colorway": "Black",
-  "style_code": "021175 758288"
+  "style_code": "022070 766207"
  },
  {
-  "key": "sf_gancini_loafer_white_023612",
+  "key": "sf_fede_combat_021984",
   "brand": "Ferragamo",
-  "model": "Gancini Ornament Loafer",
-  "colorway": "White",
-  "style_code": "023612 774050"
- },
- {
-  "key": "sf_gedeone_brown_021344",
-  "brand": "Ferragamo",
-  "model": "Gedeone Saddle Loafer",
-  "colorway": "Brown",
-  "style_code": "021344 761078"
- },
- {
-  "key": "sf_nima_gancini_purple_021221",
-  "brand": "Ferragamo",
-  "model": "Nima Knit Gancini Sneaker",
-  "colorway": "Purple",
-  "style_code": "021221 760934"
- },
- {
-  "key": "sf_storm_black_02c115",
-  "brand": "Ferragamo",
-  "model": "Storm Leather Sneaker",
+  "model": "Fede Leather Combat Boots",
   "colorway": "Black",
-  "style_code": "02C115 728437"
+  "style_code": "021984 766278"
  },
  {
-  "key": "sf_mark_derby_black_020636",
+  "key": "sf_atlante2_combat_021381",
   "brand": "Ferragamo",
-  "model": "Mark Leather Derby",
+  "model": "Atlante 2 Hybrid Combat Boots",
   "colorway": "Black",
-  "style_code": "020636 750550"
+  "style_code": "021381 760644"
  },
  {
-  "key": "sf_funes_black_021668",
+  "key": "sf_atlante_lace_021340",
   "brand": "Ferragamo",
-  "model": "Funes Penny Loafer",
+  "model": "Atlante Lace-Up Hybrid Shoes",
+  "colorway": "Red",
+  "style_code": "021340 760601"
+ },
+ {
+  "key": "sf_ski_boot_022276",
+  "brand": "Ferragamo",
+  "model": "Gancini Padded Ski Boots",
   "colorway": "Black",
-  "style_code": "021668 762627"
+  "style_code": "022276 771372"
  },
  {
-  "key": "sf_derby_perf_black_021954",
+  "key": "sf_gasco_mule_021336",
   "brand": "Ferragamo",
-  "model": "Derby With Perforated Detailing",
+  "model": "Gasco Leather Mules",
   "colorway": "Black",
-  "style_code": "021954 766245"
+  "style_code": "021336 760485"
  },
  {
-  "key": "sf_nima_running_blue_021285",
+  "key": "sf_giunone_slide_021258",
   "brand": "Ferragamo",
-  "model": "Nima Knit Running Sneaker",
-  "colorway": "Blue",
-  "style_code": "021285 762764"
- },
- {
-  "key": "sf_calipso_black_028999",
-  "brand": "Ferragamo",
-  "model": "Calipso Gancini Driver",
+  "model": "Giunone Leather Slide Sandals",
   "colorway": "Black",
-  "style_code": "028999 774657"
+  "style_code": "021258 760634"
  },
  {
-  "key": "sf_cosma_slipon_black_021174",
-  "brand": "Ferragamo",
-  "model": "Cosma Gancini Slip-On Sneaker",
-  "colorway": "Black",
-  "style_code": "021174 757644"
- },
- {
-  "key": "bally_darsyl_black_msk09s",
+  "key": "bally_lyder_msk07h",
   "brand": "Bally",
-  "model": "Darsyl Leather Low-Top Sneaker",
+  "model": "Lyder Zebra Print Sneakers",
+  "colorway": "White/Black",
+  "style_code": "MSK07H FU005 I013"
+ },
+ {
+  "key": "cavalli_zebra_hightop_ons224",
+  "brand": "Roberto Cavalli",
+  "model": "Zebra Detail High Top Sneakers",
   "colorway": "Black",
-  "style_code": "MSK09S-U901"
+  "style_code": "ONS224-PZA30-D4444"
  },
  {
-  "key": "lanvin_curb_grey",
-  "brand": "Lanvin",
-  "model": "Curb Sneaker",
-  "colorway": "Grey",
-  "style_code": "FM-SKRK11-DRAG-A20-GREY 2"
+  "key": "cavalli_zebra_loafer_ons010",
+  "brand": "Roberto Cavalli",
+  "model": "Zebra Print Leather Loafers",
+  "colorway": "Multicolor",
+  "style_code": "ONS010-PR007-MT003"
  },
  {
-  "key": "fendi_match_denim",
-  "brand": "Fendi",
-  "model": "Match Denim Low-Top Sneaker",
-  "colorway": "Denim",
-  "style_code": "7E1495-AMF1-F1JID"
+  "key": "kenzo_dome_ff65sn0619",
+  "brand": "Kenzo",
+  "model": "Dome Mixed Wool Low Top Sneakers",
+  "colorway": "Rose",
+  "style_code": "FF65SN0619PE-30"
  },
  {
-  "key": "fendi_flow_black",
-  "brand": "Fendi",
-  "model": "Flow FF Jacquard Slip-On Sneaker",
-  "colorway": "Black",
-  "style_code": "7E1392-AY9W-F1EX4"
- },
- {
-  "key": "bv_orbit_cruise_816635",
-  "brand": "Bottega Veneta",
-  "model": "Orbit Technical Runner",
-  "colorway": "Cruise Mist",
-  "style_code": "816635 V55B0 4058"
- },
- {
-  "key": "gucci_g75_brown_791742",
-  "brand": "Gucci",
-  "model": "G75 Sneaker Suede",
-  "colorway": "Dark Brown",
-  "style_code": "791742 AAEGA 2242"
- },
- {
-  "key": "gucci_screener_865046",
-  "brand": "Gucci",
-  "model": "Screener Sneaker",
-  "colorway": "White",
-  "style_code": "865046 FAFYV 9649"
+  "key": "moncler_trailgrip_nugnes",
+  "brand": "Moncler",
+  "model": "Trailgrip Sneakers",
+  "colorway": "Technical Fabric",
+  "style_code": "M4M00280-M8443700"
  }
 ]
