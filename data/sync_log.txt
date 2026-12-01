@@ -7,7 +7,7 @@ Traceback (most recent call last):
   File "/home/runner/work/ebay-bot/ebay-bot/bot/cli.py", line 222, in main
     for m in run(args.live):
              ^^^^^^^^^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/sync.py", line 287, in run
+  File "/home/runner/work/ebay-bot/ebay-bot/bot/sync.py", line 289, in run
     for item_id in get_active_item_ids(token):
                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/ebay-bot/ebay-bot/bot/ebay/trading.py", line 158, in get_active_item_ids
