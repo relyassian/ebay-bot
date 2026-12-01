@@ -219,7 +219,14 @@ def main(argv=None) -> int:
                 print(m)
         except Exception as e:
             print("price check error:", e)
-        for m in run(args.live):
+        try:
+            msgs = list(run(args.live))
+        except RuntimeError as e:
+            if "exceeded usage limit" in str(e):    # eBay's daily call quota is spent: skip quietly, no failed-run email (Dec 1)
+                print("eBay daily call quota used up; sync skipped, it retries on the next run:", e)
+                return 0
+            raise
+        for m in msgs:
             print(m)                      # full detail stays in the log (data/sync_log.txt)
         # eBay sale badges (Rafael, Oct 5): keep a markdown sale running on listings with enough margin
         try:
