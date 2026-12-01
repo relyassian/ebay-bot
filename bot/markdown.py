@@ -90,9 +90,11 @@ def run(live: bool) -> list[str]:
     token, sources = access_token(), load_sources()
     ignore = set(map(str, cfg.get("sync", {}).get("ignore_items", [])))
     words = [w.lower() for w in cfg.get("sync", {}).get("ignore_title_words", [])]
+    from bot.experiments import test_items
+    exp_held = test_items(cfg)                      # price-test listings never go in a sale (Dec 1)
     picks, photo = {}, None
     for iid in get_active_item_ids(token):
-        if iid in ignore:
+        if iid in ignore or iid in exp_held:
             continue
         try:
             lst = get_item(iid, token)

@@ -104,3 +104,10 @@ shipping:
     enabled: true
     items: all               # Nov 25: eBay accepted the 3-listing test, so every listing the bot manages (AirPods etc. stay ignored); AG still applies to US/PR/CA/AU buyers by itself
     exclude: []              # country codes to block, e.g. [RU, BY]; eBay already blocks embargoed countries
+
+experiments:                  # Rafael, Dec 1: "test different things"; results in data/experiments.json, read out after 14 days
+  price_test:                 # +10% on the test listings, same-interest control listings untouched; test items skip drops/market matching/sale badges
+    pct: 10
+    days: 14
+    test: ["355423513413", "355428047951", "820205698211", "355429309757", "820207186774", "820204075474", "820281910460", "820228649253", "820207186802", "820205221628", "820207186346", "820395041791", "820223865172", "820204075517", "820204075433"]
+    control: ["820395124651", "355426469262", "820223864929", "820205329783", "820205221755", "820207186962", "820204075830", "820281910201", "820277097979", "820207186744", "820277098563", "820204075633", "820207186222", "820207186489", "820277097634"]

@@ -267,6 +267,8 @@ def run(live: bool) -> list:
     from bot.pricing import load_log, save_log
     applied, groups, props, checked, errors = [], {}, [], 0, []
     price_log = load_log()
+    from bot import experiments as exp
+    exp_state = exp.load()
 
     # 1) approved plans first (e.g. price raises Rafael said yes to)
     for plan in load_approved_plans():
@@ -325,9 +327,16 @@ def run(live: bool) -> list:
         if cfg.get("pricing", {}).get("match_market", False):
             mk = market_drops(listing, sources, icfg, auto, discount=disc)
             drops = [c for c in drops if c.size not in {m.size for m in mk}] + mk
+        held = exp.active(cfg, item_id)             # price-test listing: held at its test price (Dec 1)
+        if held:
+            drops = []
         auto += drops
         notes += [("lowered", c.size, c.new_price) for c in drops]
-        if not disc:         # listings in an eBay sale keep their price until the sale ends
+        if held:
+            xr = exp.raises(cfg, listing, auto, exp_state)
+            auto += xr
+            notes += [("raised", c.size, c.new_price) for c in xr]
+        if not disc and not held:         # listings in an eBay sale keep their price until the sale ends
             auto += grid_raises(listing, auto)
         if auto and live:
             try:
@@ -359,6 +368,7 @@ def run(live: bool) -> list:
 
     if live:
         save_log(price_log)
+        exp.save(exp_state, cfg)
     raises = save_proposals(props)
     msgs = sync_report(live, applied, groups, raises, checked)
     if live:
