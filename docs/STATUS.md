@@ -969,3 +969,7 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - daily-sync runs 46995582252 and 46995781970 ended "GetMyeBaySelling/GetOrders exceeded usage limit". Nothing can be verified or published until the quota resets (midnight Pacific = 3am ET). Pending, built on the next run: 12 women's sneakers (Ferragamo Lunar x2, Cosma, Bally Asaka/Bahati/Kuba/Marlys, Jimmy Choo x5), 7 men's (Burberry Sub x3, Burberry Chelsea, Bally Nilder, Ferragamo Fede + ankle boots), plus 5 approved drafts and the 2 dress shoes with Style fixed.
 - Women's category (w_sneaker 95672) has never gone through Verify: watch the first run for errors (Style, size name).
 - Fix to consider: apply for eBay's Application Growth Check (higher Trading API limit) and cut calls (the 10-min order polling in the always-on chain, per-listing GetItem rereads).
+
+## Scheduled tasks owned by this chat (created Dec 2, 6:47pm ET)
+- eBay daily listing run (min 10 new items): trig_01FaG9Go4GVv7PfEnuwSfT6b, 4:13am ET Sun-Fri. Checks quota, fixes invalid drafts, researches stores, pushes 10+ new candidates, refreshes prices, updates this file.
+- eBay price and stock monitor (afternoon): trig_01SXejrWEyin9cMCgYYQys6q, 3:41pm ET Sun-Fri. Re-reads stale source prices/stock, flags sizes under the $26 floor, fixes invalid drafts.
