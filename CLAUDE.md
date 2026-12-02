@@ -91,3 +91,6 @@ Python, single repo · GitHub Actions cron (no server) · Supabase Postgres (`db
 - The repo variable `LIVE=true` is the on/off switch for writing to eBay.
 - Until source adapters exist, `data/source_prices.csv` is maintained by a daily research task.
 - **M5**: Cettire, GOAT, other stores; promo inbox; tracking ingest.
+
+## Rafael's Dec 2 loosening (chat, 17:46 ET)
+Single size netting >= $26 is enough to list; list even at/above market; check as many reliable stores as possible (find stores first); Nike allowed (removed from `exclude`), idol worship/Christian imagery still not; new without box OK when a store sells it so (label honestly; ask if unsure; Authenticity Guarantee needs a box); exact-match info may come from the store page; photos from any website OK. Details in docs/research_routine.md.

@@ -141,3 +141,13 @@ browser tool times out at 45s, so run long loops as background async jobs and po
 
 ## Watchlist (added Nov 30)
 Read data/watchlist.yaml every run. For each model, look up the REGULAR (non-sale) store price at every store in sources.yaml plus Cettire, YOOX, Giglio, Nordstrom Rack, Gilt, Rue La La, Mr Porter, SSENSE, Level Shoes, Tessabit, Mytheresa, END. If price <= max_cost and >= 2 sizes in stock, write the candidate. Cettire: regular price is the `"price":N,"currencyCode":"USD","compareAtPrice"` entry in the product page HTML (the on-screen price can be a promo); per-size stock is `"inventoryAvailableToSell":N` followed by `"size":"IT40"`. Floor stays $30 (Rafael, Nov 30).
+
+## Rafael's loosened rules (Dec 2, 17:46 ET, chat) — these override anything stricter above
+- A single size that nets >= $26 is enough: list it. Do NOT require 3 sizes or $100 per size when writing candidates.
+- Near-market or above-market: still list. Don't park for price (pricing.list_uncompetitive stays true).
+- Check as many reliable stores as possible; research and name new stores first, then look for items in each.
+- Nike is allowed (removed from config exclude). Still no idol worship or Christian/religious imagery (Dior, Hermes, Louboutin, Versace, Saint Laurent, Valentino stay excluded until he says otherwise).
+- New WITHOUT box is OK when a store sells it that way (say so in the title/condition); ask Rafael when unsure. Note: eBay Authenticity Guarantee items must stay new with box, so check before listing without a box.
+- Exact match: use whatever info the store page gives (style code, colorway, size); it need not match the brand's own site.
+- Photos: any website's product photo is fine (never another eBay seller's). Don't block on catalog photos.
+- Goal: more listings = more chances to sell. Don't be strict; flag only real risks (wrong size, out of stock, excluded brand).

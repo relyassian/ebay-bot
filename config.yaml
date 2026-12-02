@@ -48,8 +48,8 @@ ads:
   boost_floor_net: 45         # Rafael, Nov 15 (was 75): more sales. Rafael, Oct 21: "just raise ad rates" - every listing takes the highest ad step that keeps net >= $75 at its current price
   boost_steps: [0.10, 0.12, 0.15, 0.18, 0.20]   # Rafael, Oct 7: higher rate per listing only while every live size keeps 1.5x the required profit (bot/ads.py tune)
 
-exclude:                      # Rafael, Oct 4: nothing connected to idol worship. Only brands HE confirmed; ask him before adding any.
-  brands: [Dior, Christian Dior, Hermes, Hermès, Christian Louboutin, Louboutin, Versace, Nike,
+exclude:                      # Rafael, Oct 4: nothing connected to idol worship. Only brands HE confirmed; ask him before adding any. Dec 2: Nike REMOVED from this list (Rafael: Nike is fine as long as nothing idol-worship/Christian).
+  brands: [Dior, Christian Dior, Hermes, Hermès, Christian Louboutin, Louboutin, Versace,
            Saint Laurent, Yves Saint Laurent, YSL, Valentino, Valentino Garavani]
   words: [Medusa, Buddha, cross, crucifix, saint, angel, angels,
           pride, lgbt, lgbtq, rainbow, gay, queer, trans, drag,                    # Rafael, Nov 30: nothing LGBTQ-related
