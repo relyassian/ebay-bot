@@ -21,7 +21,7 @@ STATE = ROOT / "data" / "ads_state.json"
 API = "https://api.ebay.com/sell/marketing/v1"
 CAMPAIGN_NAME = "Shoes (bot)"
 # Rafael, Nov 29: "promote everything". Shoes plus the apparel the bot lists and the cufflinks.
-PROMOTED_CATEGORIES = ("sneaker", "loafer", "dress_shoe", "tshirt", "jeans", "pants", "jacket", "knitwear", "shirt")
+PROMOTED_CATEGORIES = ("sneaker", "loafer", "dress_shoe", "boot", "tshirt", "jeans", "pants", "jacket", "knitwear", "shirt")
 EXTRA_PROMOTED = ["356084785661"]   # Ferragamo cufflinks (legacy listing; its price is not raised for the ad)
 
 

@@ -50,6 +50,7 @@ CATEGORY_IDS = {           # eBay US leaf categories (eBay's Verify step rejects
     "sneaker": "15709",     # Men's Sneakers
     "loafer": "53120",      # Men's Dress Shoes (Rafael's loafer listings live here)
     "dress_shoe": "53120",
+    "boot": "11498",        # Men's Boots (confirmed on ebay.com/b/Mens-Boots/11498, Dec 2)
     "belt": "2993",         # Men's Accessories > Belts
     "tie": "15662",         # Men's Accessories > Ties
     # Apparel (Rafael, Oct 28 / Nov 3: clothing in scope). eBay's Verify step rejects a wrong category or a missing
@@ -79,13 +80,13 @@ CATEGORY_IDS = {           # eBay US leaf categories (eBay's Verify step rejects
 WOMENS = tuple(k for k in CATEGORY_IDS if k.startswith("w_"))
 APPAREL = ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie", "w_top", "w_dress", "w_pants", "w_jeans",
            "w_sweater", "w_jacket", "w_skirt")
-TYPE = {"sneaker": "Sneaker", "loafer": "Loafer", "dress_shoe": "Dress", "belt": "Belt", "tie": "Tie",
+TYPE = {"sneaker": "Sneaker", "loafer": "Loafer", "dress_shoe": "Dress", "boot": "Boots", "belt": "Belt", "tie": "Tie",
         "tshirt": "T-Shirt", "pants": "Pants", "jeans": "Jeans", "jacket": "Jacket", "sweater": "Sweater",
         "hoodie": "Hoodie", "w_sneaker": "Sneaker", "w_flat": "Flats", "w_heel": "Heels", "w_boot": "Boots",
         "w_sandal": "Sandals", "w_top": "Top", "w_dress": "Dress", "w_pants": "Pants", "w_jeans": "Jeans",
         "w_sweater": "Sweater", "w_jacket": "Jacket", "w_skirt": "Skirt", "w_bag": "Handbag", "w_scarf": "Scarf"}
 # variation name per category; None = one-size item (single SKU, quantity 1)
-SIZE_NAME = {"sneaker": "US Shoe Size", "loafer": "US Shoe Size", "dress_shoe": "US Shoe Size",
+SIZE_NAME = {"sneaker": "US Shoe Size", "loafer": "US Shoe Size", "dress_shoe": "US Shoe Size", "boot": "US Shoe Size",
              "belt": "Size", "tie": None, **{k: "Size" for k in ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie")},
              **{k: "US Shoe Size" for k in ("w_sneaker", "w_flat", "w_heel", "w_boot", "w_sandal")},
              **{k: "Size" for k in APPAREL if k.startswith("w_")}, "w_bag": None, "w_scarf": None}
@@ -120,7 +121,7 @@ class Draft:
         return max((s.net for s in self.sizes), default=0)
 
 
-STYLE = {"sneaker": "Sneaker", "loafer": "Loafer"}   # eBay requires Style in the shoe categories
+STYLE = {"sneaker": "Sneaker", "loafer": "Loafer", "boot": "Ankle"}   # eBay requires Style in the shoe categories
 
 
 TITLE_BRAND = {"Salvatore Ferragamo": "Ferragamo"}
@@ -194,7 +195,7 @@ _CSS = {  # inline styles only: eBay strips <style>/<script>; this reads well on
     "p": "font-size:14px;margin:0 0 10px;",
     "foot": "font-size:12px;color:#777;margin-top:26px;",
 }
-SHOES = ("sneaker", "loafer", "dress_shoe", "w_sneaker", "w_flat", "w_heel", "w_boot", "w_sandal")
+SHOES = ("sneaker", "loafer", "dress_shoe", "boot", "w_sneaker", "w_flat", "w_heel", "w_boot", "w_sandal")
 
 
 def _rows(pairs: list[tuple[str, str]]) -> str:
@@ -216,7 +217,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
            f"<h1 style='{_CSS['h1']}'>{e(c['model'])}</h1>",
            f"<p style='{_CSS['sub']}'>{e(c.get('colorway', ''))}</p>",
            "<div>" + "".join(f"<span style='{_CSS['badge']}'>{e(b)}</span>" for b in badges) + "</div>"]
-    _kind = {"sneaker": "sneakers", "loafer": "loafers", "dress_shoe": "dress shoes", "w_sneaker": "sneakers",
+    _kind = {"sneaker": "sneakers", "loafer": "loafers", "dress_shoe": "dress shoes", "boot": "boots", "w_sneaker": "sneakers",
              "w_flat": "flats", "w_heel": "heels", "w_boot": "boots", "w_sandal": "sandals"}.get(cat, "")
     _mat = (c.get("upper_material") or "").lower()
     intro = (f"Brand new {c['brand']} {c['model']}" + (f" in {c.get('colorway') or c.get('color')}" if (c.get('colorway') or c.get('color')) else "")
