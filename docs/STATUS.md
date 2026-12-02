@@ -964,3 +964,8 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - 13 new candidates pushed (Ferragamo x9, Balenciaga Circuit, Burberry Checkered Box, Jimmy Choo x2, Bally Odeon). 154 products live before this batch; 6 approved + 5 approved awaiting sale-alerts publish; 2 dress shoes (Bally Odeon, Ferragamo Dinamic) failed eBay Verify on missing Style: fixed with `style: Oxford` / `Derby` in the yaml, rebuilt by next daily-sync.
 - Men's boots category added (bot/listing.py, bot/ads.py; eBay cat 11498, Style "Ankle"); Verify passed for the Ferragamo Gancini ankle boots.
 - Still open: reach 200 live; refresh stale rows (>36h); daily monitoring; homerun research (do not list); END(<$200)/Farfetch(<$400) shipping unmeasured; Cettire reply; D&G colorway fix needs Rafael's yes; check `w_sweater: 11498` in listing.py.
+
+## Dec 2 ~6:45pm ET: eBay daily call quota used up
+- daily-sync runs 46995582252 and 46995781970 ended "GetMyeBaySelling/GetOrders exceeded usage limit". Nothing can be verified or published until the quota resets (midnight Pacific = 3am ET). Pending, built on the next run: 12 women's sneakers (Ferragamo Lunar x2, Cosma, Bally Asaka/Bahati/Kuba/Marlys, Jimmy Choo x5), 7 men's (Burberry Sub x3, Burberry Chelsea, Bally Nilder, Ferragamo Fede + ankle boots), plus 5 approved drafts and the 2 dress shoes with Style fixed.
+- Women's category (w_sneaker 95672) has never gone through Verify: watch the first run for errors (Style, size name).
+- Fix to consider: apply for eBay's Application Growth Check (higher Trading API limit) and cut calls (the 10-min order polling in the always-on chain, per-listing GetItem rereads).
