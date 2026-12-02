@@ -25,6 +25,9 @@ profit:
     GOAT: 14.95
     Jomashop: 0               # Dec 2: Nov 5 real order M40FV9XM had free Standard shipping and no tax (STATUS Nov 5); one order measured, re-verify if a Jomashop order ever shows a shipping charge
     Cettire: 25            # Dec 2: measured at real checkout (International Priority Express, flat "nominal fee" on every order); Cettire prices each size separately
+    Antonioli: 30             # Dec 2: from Antonioli's US shipping page (DHL Express $30, free only above $880 on full-price items); prices include VAT+duty. Policy page, NOT a checkout measurement
+    SSENSE: 14                # Dec 2: from SSENSE shipping page ($14 under $100 full-price/$200 sale, free above; DDP). Policy page, NOT checkout-measured. Over threshold the real cost is 0, so this over-counts on big orders
+    # END US footwear/apparel: cart showed 'Spend $60 more to get free shipping' on a $140 item = free over $200; below that the fee only shows after entering an address (not measured). Farfetch: free standard over $400 per its page, fee below unknown. Both fall back to default_shipping 20 until measured.
     END US apparel: 40        # Nov 3: $20 inbound + $20 reship to the buyer (apparel doesn't go through the authenticator)
   overseas_duty_rate: 0.10
   reship_cost: 20             # when a source can't keep the eVTN on line 2
