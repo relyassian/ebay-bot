@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T11:54:32.989566+00:00",
+ "checked": "2026-12-02T21:07:32.123379+00:00",
  "orders": [
   {
    "order": "11-15213-78941",
@@ -174,6 +174,95 @@
        }
       ],
       "legacyItemId": "820229263683"
+     }
+    ]
+   }
+  },
+  {
+   "order": "06-15519-14573",
+   "total": "484.94",
+   "status": "Completed",
+   "fees": {
+    "FeeOrCreditAmount": [
+     "0.0"
+    ]
+   },
+   "items": [
+    {
+     "item": "820416495580",
+     "title": "Dolce & Gabbana DG Logo Lace-Up Low Top Sneakers Black/Silver Men's New[9.5]",
+     "category": null,
+     "price": "469.99",
+     "fvf": null
+    }
+   ],
+   "fulfillment": {
+    "totalMarketplaceFee": {
+     "value": "37.6",
+     "currency": "USD"
+    },
+    "pricingSummary": {
+     "priceSubtotal": {
+      "value": "469.99",
+      "currency": "USD"
+     },
+     "deliveryCost": {
+      "value": "0.0",
+      "currency": "USD"
+     },
+     "deliveryDiscount": {
+      "value": "0.0",
+      "currency": "USD"
+     },
+     "total": {
+      "value": "469.99",
+      "currency": "USD"
+     }
+    },
+    "paymentSummary": {
+     "totalDueSeller": {
+      "value": "432.39",
+      "currency": "USD"
+     },
+     "refunds": [],
+     "payments": [
+      {
+       "paymentMethod": "EBAY",
+       "paymentReferenceId": "420004_S",
+       "paymentDate": "2026-12-02T20:35:40.303Z",
+       "amount": {
+        "value": "432.39",
+        "currency": "USD"
+       },
+       "paymentStatus": "PAID",
+       "paymentHolds": [
+        {
+         "holdReason": "PSA_HOLD",
+         "holdAmount": {
+          "value": "432.39",
+          "currency": "USD"
+         },
+         "holdState": "HELD",
+         "expectedReleaseDate": "2027-01-02T20:10:15.000Z",
+         "releaseDate": "2026-12-02T20:35:39.167Z"
+        }
+       ]
+      }
+     ]
+    },
+    "lineItems": [
+     {
+      "title": "Dolce & Gabbana DG Logo Lace-Up Low Top Sneakers Black/Silver Men's New",
+      "total": {
+       "value": "469.99",
+       "currency": "USD"
+      },
+      "lineItemCost": {
+       "value": "469.99",
+       "currency": "USD"
+      },
+      "taxes": [],
+      "legacyItemId": "820416495580"
      }
     ]
    }
