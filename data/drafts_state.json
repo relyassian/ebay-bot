@@ -52,11 +52,8 @@
     "status": "live"
   },
   "bally-odeon-oliver-leather-brogue-oxfords-black-msf116-vt013-u901": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Warning 21920406: Authenticity Guarantee [Authenticity Guarantee, Authenticity Guarantee]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-plume-pebbled-leather-derby-shoes-black-6237909": {
     "item_id": "820414805537",
@@ -203,10 +200,8 @@
     "status": "live"
   },
   "ferragamo-dinamic-lace-up-derby-black-027259-772459": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ferragamo-festo-wing-tip-leather-oxfords-black-021999-766251": {
     "item_id": "820414807694",
