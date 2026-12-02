@@ -971,5 +971,5 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Fix to consider: apply for eBay's Application Growth Check (higher Trading API limit) and cut calls (the 10-min order polling in the always-on chain, per-listing GetItem rereads).
 
 ## Scheduled tasks owned by this chat (created Dec 2, 6:47pm ET)
-- eBay daily listing run (min 10 new items): trig_01FaG9Go4GVv7PfEnuwSfT6b, 4:13am ET Sun-Fri. Checks quota, fixes invalid drafts, researches stores, pushes 10+ new candidates, refreshes prices, updates this file.
+- eBay daily listing run (min 18 new items): trig_01FaG9Go4GVv7PfEnuwSfT6b, 4:13am ET Sun-Fri. Checks quota, fixes invalid drafts, researches stores, pushes 25+ new candidates (minimum 18 live per day), refreshes prices, updates this file.
 - eBay price and stock monitor (afternoon): trig_01SXejrWEyin9cMCgYYQys6q, 3:41pm ET Sun-Fri. Re-reads stale source prices/stock, flags sizes under the $26 floor, fixes invalid drafts.
