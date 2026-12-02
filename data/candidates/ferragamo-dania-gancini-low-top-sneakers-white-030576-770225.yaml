@@ -1,0 +1,33 @@
+id: ferragamo-dania-gancini-low-top-sneakers-white-030576-770225
+brand: Ferragamo
+model: Dania Gancini Low-Top Sneakers
+colorway: White
+style_code: 030576 770225
+category: w_sneaker
+department: Women
+color: White
+size_system: US
+retail_price: 895.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-dania-gancini-lowtop-sneakers-030576-770225.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-dania-gancini-lowtop-sneakers-030576-770225_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-dania-gancini-lowtop-sneakers-030576-770225_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-dania-gancini-lowtop-sneakers-030576-770225_4.jpg
+included:
+- Shoes
+- Original box
+price: 649.99
+photos_product_only: true
+upper_material: Leather
+sizes:
+- us: '6'
+  native: US 6
+  cost: 389.95
+  price: 649.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $389.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/ferragamo-dania-gancini-low-top-sneakers-030576-770225.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

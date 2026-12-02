@@ -1,0 +1,52 @@
+id: roberto-cavalli-chunky-lace-up-sneakers-white-silver-green-iws656-ac079-t0790
+brand: Roberto Cavalli
+model: Chunky Lace-Up Sneakers
+colorway: White/Silver/Green
+style_code: IWS656-AC079-T0790
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 360.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-chunky-laceup-sneakers-iws656ac079t0790.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-chunky-laceup-sneakers-iws656ac079t0790_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-chunky-laceup-sneakers-iws656ac079t0790_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-chunky-laceup-sneakers-iws656ac079t0790_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-chunky-laceup-sneakers-iws656ac079t0790_5.jpg
+included:
+- Shoes
+- Original box
+price: 179.99
+photos_product_only: true
+upper_material: Polyester, Leather
+sizes:
+- us: '7'
+  native: EU 37
+  cost: 82.95
+  price: 179.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $82.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/roberto-cavalli-chunky-lace-up-sneakers-iws656ac079t0790.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+- us: '8'
+  native: EU 38
+  cost: 82.95
+  price: 179.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $82.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/roberto-cavalli-chunky-lace-up-sneakers-iws656ac079t0790.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+- us: '9'
+  native: EU 39
+  cost: 82.95
+  price: 179.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $82.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/roberto-cavalli-chunky-lace-up-sneakers-iws656ac079t0790.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

@@ -1,0 +1,34 @@
+id: roberto-cavalli-embellished-platform-sneakers-white-iqs571-pz066-00052
+brand: Roberto Cavalli
+model: Embellished Platform Sneakers
+colorway: White
+style_code: IQS571-PZ066-00052
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 750.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-embellished-platform-sneakers-iqs571pz06600052.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-embellished-platform-sneakers-iqs571pz06600052_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-embellished-platform-sneakers-iqs571pz06600052_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-embellished-platform-sneakers-iqs571pz06600052_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-embellished-platform-sneakers-iqs571pz06600052_5.jpg
+included:
+- Shoes
+- Original box
+price: 299.99
+photos_product_only: true
+upper_material: Leather
+sizes:
+- us: '6'
+  native: EU 36
+  cost: 141.95
+  price: 299.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $141.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/roberto-cavalli-embellished-platform-sneakers-iqs571-pz066-00052.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

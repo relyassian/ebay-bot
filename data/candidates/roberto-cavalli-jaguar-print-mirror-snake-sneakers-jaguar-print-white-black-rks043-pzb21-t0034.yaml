@@ -1,0 +1,35 @@
+id: roberto-cavalli-jaguar-print-mirror-snake-sneakers-jaguar-print-white-black-rks043-pzb21-t0034
+brand: Roberto Cavalli
+model: Jaguar Print Mirror Snake Sneakers
+colorway: Jaguar Print/White/Black
+style_code: RKS043-PZB21-T0034
+category: w_sneaker
+department: Women
+color: Multicolor
+size_system: EU
+retail_price: 545.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-jaguar-print-mirror-snake-sneakers-rks043pzb21t0034.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-jaguar-print-mirror-snake-sneakers-rks043pzb21t0034_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-jaguar-print-mirror-snake-sneakers-rks043pzb21t0034_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-jaguar-print-mirror-snake-sneakers-rks043pzb21t0034_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-jaguar-print-mirror-snake-sneakers-rks043pzb21t0034_5.jpg
+included:
+- Shoes
+- Original box
+price: 209.99
+photos_product_only: true
+sizes:
+- us: '7'
+  native: EU 37
+  cost: 97.95
+  price: 209.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $97.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/roberto-cavalli-jaguar-print-mirror-snake-sneakers-rks043-pzb21-t0034.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+upper_material: Leather
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

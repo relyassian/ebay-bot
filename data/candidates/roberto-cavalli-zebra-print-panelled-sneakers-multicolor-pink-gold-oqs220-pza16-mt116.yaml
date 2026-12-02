@@ -1,0 +1,35 @@
+id: roberto-cavalli-zebra-print-panelled-sneakers-multicolor-pink-gold-oqs220-pza16-mt116
+brand: Roberto Cavalli
+model: Zebra Print Panelled Sneakers
+colorway: Multicolor/Pink/Gold
+style_code: OQS220-PZA16-MT116
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 595.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-zebra-print-panelled-sneakers-oqs220pza16mt116_1.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-zebra-print-panelled-sneakers-oqs220pza16mt116_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-zebra-print-panelled-sneakers-oqs220pza16mt116_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-zebra-print-panelled-sneakers-oqs220pza16mt116_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-zebra-print-panelled-sneakers-oqs220pza16mt116_5.jpg
+included:
+- Shoes
+- Original box
+price: 239.99
+photos_product_only: true
+upper_material: Leather
+sizes:
+- us: '7'
+  native: EU 37
+  cost: 114.95
+  price: 239.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $114.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/roberto-cavalli-zebra-print-panelled-sneakers-oqs220-pza16-mt116.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

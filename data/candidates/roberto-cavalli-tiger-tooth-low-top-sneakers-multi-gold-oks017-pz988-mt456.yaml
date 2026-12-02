@@ -1,0 +1,35 @@
+id: roberto-cavalli-tiger-tooth-low-top-sneakers-multi-gold-oks017-pz988-mt456
+brand: Roberto Cavalli
+model: Tiger Tooth Low-Top Sneakers
+colorway: Multi Gold
+style_code: OKS017-PZ988-MT456
+category: w_sneaker
+department: Women
+color: Multicolor
+size_system: EU
+retail_price: 498.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-tiger-tooth-lowtop-sneakers-oks017pz988mt456.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-tiger-tooth-lowtop-sneakers-oks017pz988mt456_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-tiger-tooth-lowtop-sneakers-oks017pz988mt456_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-tiger-tooth-lowtop-sneakers-oks017pz988mt456_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-tiger-tooth-lowtop-sneakers-oks017pz988mt456_5.jpg
+included:
+- Shoes
+- Original box
+price: 279.99
+photos_product_only: true
+sizes:
+- us: '8'
+  native: EU 38
+  cost: 132.95
+  price: 279.99
+  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $132.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  url: https://www.jomashop.com/roberto-cavalli-tiger-tooth-low-top-sneakers-oks017-pz988-mt456.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:55:00Z'
+upper_material: Leather
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'
