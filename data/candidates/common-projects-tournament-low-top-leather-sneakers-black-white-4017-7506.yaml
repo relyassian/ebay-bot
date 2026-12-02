@@ -1,0 +1,34 @@
+id: common-projects-tournament-low-top-leather-sneakers-black-white-4017-7506
+brand: Common Projects
+model: Tournament Low-Top Leather Sneakers
+colorway: Black/White
+style_code: 4017 7506
+category: w_sneaker
+department: Women
+color: Black
+size_system: EU
+retail_price: 442.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-lowtop-leather-sneakers-4017-7506.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-lowtop-leather-sneakers-4017-7506_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-lowtop-leather-sneakers-4017-7506_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-lowtop-leather-sneakers-4017-7506_4.jpg
+included:
+- Shoes
+- Original box
+price: 269.99
+photos_product_only: true
+upper_material: Leather
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '8'
+  native: EU 38
+  cost: 122.95
+  price: 269.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $122.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-tournament-low-top-leather-sneakers-4017-7506.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'

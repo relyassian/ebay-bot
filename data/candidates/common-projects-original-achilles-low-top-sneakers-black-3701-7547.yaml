@@ -1,0 +1,68 @@
+id: common-projects-original-achilles-low-top-sneakers-black-3701-7547
+brand: Common Projects
+model: Original Achilles Low-Top Sneakers
+colorway: Black
+style_code: 3701 7547
+category: w_sneaker
+department: Women
+color: Black
+size_system: EU
+retail_price: 415.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-original-achilles-lowtop-sneakers-3701-7547.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-original-achilles-lowtop-sneakers-3701-7547_2.jpg
+included:
+- Shoes
+- Original box
+price: 319.99
+photos_product_only: true
+upper_material: Leather
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '5'
+  native: EU 35
+  cost: 178.95
+  price: 319.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-original-achilles-low-top-sneakers-3701-7547.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '6'
+  native: EU 36
+  cost: 178.95
+  price: 319.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-original-achilles-low-top-sneakers-3701-7547.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '7'
+  native: EU 37
+  cost: 178.95
+  price: 319.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-original-achilles-low-top-sneakers-3701-7547.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '8'
+  native: EU 38
+  cost: 178.95
+  price: 319.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-original-achilles-low-top-sneakers-3701-7547.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '9'
+  native: EU 39
+  cost: 178.95
+  price: 319.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-original-achilles-low-top-sneakers-3701-7547.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'

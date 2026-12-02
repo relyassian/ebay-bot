@@ -1,0 +1,32 @@
+id: common-projects-bball-low-top-sneakers-burgundy-6194-burgundy
+brand: Common Projects
+model: Bball Low Top Sneakers
+colorway: Burgundy
+style_code: 6194-BURGUNDY
+category: w_sneaker
+department: Women
+color: Red
+size_system: EU
+retail_price: 540.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-bball-low-top-sneakers-6194burgundy.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-bball-low-top-sneakers-6194burgundy_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-bball-low-top-sneakers-6194burgundy_3.jpg
+included:
+- Shoes
+- Original box
+price: 249.99
+photos_product_only: true
+upper_material: Leather
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '4'
+  native: EU 34
+  cost: 106.95
+  price: 249.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $106.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-bball-low-top-sneakers-6194-burgundy.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'

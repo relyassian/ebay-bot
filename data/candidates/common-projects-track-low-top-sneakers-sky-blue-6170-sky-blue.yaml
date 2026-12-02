@@ -1,0 +1,33 @@
+id: common-projects-track-low-top-sneakers-sky-blue-6170-sky-blue
+brand: Common Projects
+model: Track Low-Top Sneakers
+colorway: Sky Blue
+style_code: 6170-SKY BLUE
+category: w_sneaker
+department: Women
+color: Blue
+size_system: EU
+retail_price: 635.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-lowtop-sneakers-6170sky-blue.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-lowtop-sneakers-6170sky-blue_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-lowtop-sneakers-6170sky-blue_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-lowtop-sneakers-6170sky-blue_4.jpg
+included:
+- Shoes
+- Original box
+price: 229.99
+photos_product_only: true
+upper_material: Fabric
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '6'
+  native: EU 36
+  cost: 95.95
+  price: 229.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $95.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-track-low-top-sneakers-6170-sky-blue.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'

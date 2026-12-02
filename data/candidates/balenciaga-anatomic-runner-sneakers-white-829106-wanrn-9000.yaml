@@ -1,0 +1,32 @@
+id: balenciaga-anatomic-runner-sneakers-white-829106-wanrn-9000
+brand: Balenciaga
+model: Anatomic Runner Sneakers
+colorway: White
+style_code: 829106 WANRN 9000
+category: sneaker
+department: Men
+color: White
+size_system: EU
+retail_price: 1040.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/balenciaga-anatomic-runner-sneakers-829106-wanrn-9000.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/balenciaga-anatomic-runner-sneakers-829106-wanrn-9000_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/balenciaga-anatomic-runner-sneakers-829106-wanrn-9000_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/balenciaga-anatomic-runner-sneakers-829106-wanrn-9000_4.jpg
+included:
+- Shoes
+- Original box
+price: 799.99
+upper_material: Polyester
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '9'
+  native: EU 42
+  cost: 527.95
+  price: 799.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $527.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/balenciaga-anatomic-runner-sneakers-829106-wanrn-9000.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'

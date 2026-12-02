@@ -1,0 +1,69 @@
+id: common-projects-track-ss24-low-top-sneakers-green-2410-green
+brand: Common Projects
+model: Track SS24 Low-Top Sneakers
+colorway: Green
+style_code: 2410-GREEN
+category: sneaker
+department: Men
+color: Green
+size_system: EU
+retail_price: 725.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-ss24-lowtop-sneakers-2410green.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-ss24-lowtop-sneakers-2410green_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-ss24-lowtop-sneakers-2410green_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-track-ss24-lowtop-sneakers-2410green_4.jpg
+included:
+- Shoes
+- Original box
+price: 299.99
+upper_material: Suede
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '6'
+  native: EU 39
+  cost: 126.95
+  price: 299.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '7'
+  native: EU 40
+  cost: 126.95
+  price: 299.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '8'
+  native: EU 41
+  cost: 126.95
+  price: 299.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '9'
+  native: EU 42
+  cost: 126.95
+  price: 299.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '10'
+  native: EU 43
+  cost: 126.95
+  price: 299.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'

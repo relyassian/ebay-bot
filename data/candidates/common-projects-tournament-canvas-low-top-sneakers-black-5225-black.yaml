@@ -1,0 +1,60 @@
+id: common-projects-tournament-canvas-low-top-sneakers-black-5225-black
+brand: Common Projects
+model: Tournament Canvas Low-Top Sneakers
+colorway: Black
+style_code: 5225-BLACK
+category: sneaker
+department: Men
+color: Black
+size_system: EU
+retail_price: 540.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-lowtop-sneakers-5225black.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-lowtop-sneakers-5225black_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-lowtop-sneakers-5225black_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-lowtop-sneakers-5225black_4.jpg
+included:
+- Shoes
+- Original box
+price: 329.99
+upper_material: Canvas
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '6'
+  native: EU 39
+  cost: 176.95
+  price: 329.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $176.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-tournament-canvas-low-top-sneakers-5225-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '7'
+  native: EU 40
+  cost: 176.95
+  price: 329.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $176.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-tournament-canvas-low-top-sneakers-5225-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '8'
+  native: EU 41
+  cost: 176.95
+  price: 329.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $176.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-tournament-canvas-low-top-sneakers-5225-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
+- us: '9'
+  native: EU 42
+  cost: 176.95
+  price: 329.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $176.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-tournament-canvas-low-top-sneakers-5225-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'

@@ -1,0 +1,34 @@
+id: common-projects-tournament-canvas-sneakers-white-4167-4102
+brand: Common Projects
+model: Tournament Canvas Sneakers
+colorway: White
+style_code: 4167-4102
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 480.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-sneakers-41674102_1.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-sneakers-41674102_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-sneakers-41674102_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/c/o/common-projects-tournament-canvas-sneakers-41674102_4.jpg
+included:
+- Shoes
+- Original box
+price: 259.99
+photos_product_only: true
+upper_material: Canvas
+made_in: Italy
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
+sizes:
+- us: '5'
+  native: EU 35
+  cost: 113.95
+  price: 259.99
+  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $113.95, free shipping; size list on page, per-size stock unverified)
+  url: https://www.jomashop.com/common-projects-tournament-canvas-sneakers-4167-off-white.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-02T23:58:00Z'
