@@ -953,5 +953,10 @@
   "kind": "problem",
   "text": "roberto-cavalli-zebra-print-panelled-sneakers-multicolor-pink-gold-oqs220-pza16-mt116: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, roberto-cavalli-zebra-print-",
   "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-firenze-python-flame-sneakers-white-red-black-nns108-pza02-d0071: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, roberto-cavalli-firenze-python-fl",
+  "at": "2026-12-03T09:43:27+00:00"
  }
 ]
