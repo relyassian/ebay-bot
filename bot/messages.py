@@ -72,12 +72,16 @@ def _log(entry: dict) -> None:
 def apply_requests(live: bool) -> int:
     from bot.alerts import send as tg_send
     from bot.ebay.auth import access_token
-    files = sorted(REQ.glob("*.json"))
-    if not files:
-        print("no message requests")
-        return 0
+    files = sorted(f for f in REQ.glob("*.json") if not f.name.startswith("_"))
+    for f in REQ.glob("_*.json"):          # _check.json: just refresh data/messages_open.json
+        f.rename(DONE / f.name) if DONE.exists() else f.unlink()
     tok = access_token()
     open_msgs = unanswered(tok)
+    (ROOT / "data" / "messages_open.json").write_text(json.dumps(
+        {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "unanswered": open_msgs}, indent=1))
+    if not files:
+        print(f"no message requests; {len(open_msgs)} unanswered")
+        return 0
     DONE.mkdir(parents=True, exist_ok=True)
     for f in files:
         try:
