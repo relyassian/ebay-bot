@@ -1048,3 +1048,4 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Pricing: undercut the cheapest comparable active listing by ~$20, aim $100+ net per sale; $26 stays the absolute floor; apply to existing listings too (automatic, no approval). Same price across marketplaces unless gap > $300 (> $500 over $1,000).
 - Automate everything possible; Rafael only buys (and pays) after a sale.
 - Platforms beyond Mercari/Grailed: own Shopify site, Facebook Marketplace/Instagram, Poshmark, Depop, Amazon, Walmart, TikTok Shop. Oversell risk across platforms (qty 1, buy-after-sale): API platforms can delist automatically; manual ones can't.
+- Dec 3 18:54 ET Rafael: hide the source from buyers (see CLAUDE.md 'Hide the source'). TODO: audit live listings/descriptions/photos for style codes, store names, watermarks; strip photo metadata in the photo pipeline.

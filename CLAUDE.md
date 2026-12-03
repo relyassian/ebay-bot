@@ -97,3 +97,6 @@ Single size netting >= $26 is enough to list; list even at/above market; check a
 
 ## Rafael's Dec 2 standing target (18:47 ET)
 As many NEW products as possible every day, hard minimum 18 (Rafael raised it from 10 at 18:49 ET), maximizing profit, with items, source prices, stock and profit monitored constantly. Two recurring scheduled tasks own this: "eBay daily listing run (min 18 new items)" (4:13am ET, Sun-Fri, after eBay's quota resets at 3am ET) and "eBay price and stock monitor (afternoon)" (3:41pm ET, Sun-Fri). eBay's daily Trading API call quota is the bottleneck: apply for the Application Growth Check and cut polling.
+
+## Hide the source (Rafael, Dec 3)
+Nothing a buyer can see (title, subtitle, description, item specifics, photo file names/metadata, messages) may help find the item cheaper elsewhere: no style code/SKU/MPN, no store or marketplace names, no source URLs or store watermarks, no supplier shipping or packing-slip text. Real retail price is allowed only as the brand's own retail price, never naming a store. Strip EXIF/metadata and file names from store photos; reverse-image search can't be fully prevented, so prefer catalog or own-edited photos where possible.
