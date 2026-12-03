@@ -128,6 +128,7 @@ def main(argv=None) -> int:
     pt = sub.add_parser("add-tracking"); pt.add_argument("--order", default=""); pt.add_argument("--tracking", default="")
     pt.add_argument("--carrier", default="FedEx"); pt.add_argument("--days", type=int, default=30); pt.add_argument("--live", action="store_true")
     pat = sub.add_parser("apply-tracking"); pat.add_argument("--live", action="store_true")
+    pm = sub.add_parser("apply-messages"); pm.add_argument("--live", action="store_true")
     pl = sub.add_parser("listen"); pl.add_argument("--minutes", type=int, default=25); pl.add_argument("--live", action="store_true")
     sub.add_parser("legacy-plan")
     sub.add_parser("snapshot")
@@ -149,6 +150,9 @@ def main(argv=None) -> int:
         return cmd_show(args)
     if args.cmd == "apply":
         return cmd_apply(args)
+    if args.cmd == "apply-messages":
+        from bot.messages import apply_requests as _am
+        return _am(args.live)
     if args.cmd == "apply-tracking":
         from bot.tracking import apply_requests
         return apply_requests(args.live)
