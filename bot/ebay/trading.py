@@ -176,6 +176,8 @@ class Sale:
     buyer_city: str
     ship_to: list[str]          # address lines exactly as eBay gives them (authenticator + eVTN)
     created: str
+    tracking: str = ""          # tracking number already on the order (empty = none)
+    carrier: str = ""
 
 
 def parse_orders(root: ET.Element) -> list[Sale]:
@@ -196,6 +198,8 @@ def parse_orders(root: ET.Element) -> list[Sale]:
                 size=size, price=float(t(tr, "e:TransactionPrice") or 0),
                 buyer_city=t(addr, "e:CityName") if addr is not None else "",
                 ship_to=[l for l in lines if l], created=t(o, "e:CreatedTime"),
+                tracking=t(tr, "e:ShippingDetails/e:ShipmentTrackingDetails/e:ShipmentTrackingNumber"),
+                carrier=t(tr, "e:ShippingDetails/e:ShipmentTrackingDetails/e:ShippingCarrierUsed"),
             ))
     return out
 
