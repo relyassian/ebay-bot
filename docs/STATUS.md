@@ -1049,3 +1049,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Automate everything possible; Rafael only buys (and pays) after a sale.
 - Platforms beyond Mercari/Grailed: own Shopify site, Facebook Marketplace/Instagram, Poshmark, Depop, Amazon, Walmart, TikTok Shop. Oversell risk across platforms (qty 1, buy-after-sale): API platforms can delist automatically; manual ones can't.
 - Dec 3 18:54 ET Rafael: hide the source from buyers (see CLAUDE.md 'Hide the source'). TODO: audit live listings/descriptions/photos for style codes, store names, watermarks; strip photo metadata in the photo pipeline.
+
+## Dec 3 18:57 ET decisions (Rafael): ideas
+- Coupons/promo codes/cashback: find as many as possible for every store, before every buy (promo inbox + web). Discounted gift cards: look for them for the stores we buy from and give Rafael a short shopping list to buy ahead of time (he pays); apply the true effective cost in profit math only once a card is really in hand.
+- Watcher offers: send a private discount offer to watchers who have watched 7+ days, only when net profit stays well above the floor (suggest >= $100 net after the offer). Test on shoe variation listings first.
+- Higher-ticket items (bags, wallets, sunglasses, apparel, jewelry) are go: research candidates that net $150-500.
+- Returns: default NO returns. Offer returns (buyer pays return shipping) only on items from stores whose return window outlasts our eBay window plus delivery and authenticity time (e.g. eBay 14 days vs a store 30-day window), using a per-store returns table (to build, data/store_returns.yaml). Never on final-sale stores.
