@@ -991,3 +991,13 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 - Activated Developer Technical Support on the eBay developer account, then submitted an "Increase My Call Limit" request (Trading API, App ID RafaelEl-PriceAI-PRD-f183ec2e3-ca1037e7, forecast 25,000 calls/day). Ticket 261202-000087, platform "App Check", status Open (developer.ebay.com/my/support/tickets).
 - Open risk: the app's Marketplace Account Deletion setting is "Exempted: I do not persist eBay data", set before today and left untouched. The bot does save order data (seen_orders.txt, sales_log.csv), so eBay may reject the check on this. Rafael decides how to answer (build the deletion endpoint, or change the declaration).
 - Fired "eBay daily listing run (min 18 new items)" early at ~6:51pm ET; candidates publish after the 3am ET quota reset.
+
+## Dec 2 ~8pm ET: order/shipping email monitor + tracking pipeline
+- Task "eBay order and shipping email monitor" (trig_01NouDo9b4P8W7NJ1ipGcytM): hourly 7:07-22:07 ET, Sun-Fri (skips Shabbat/Yom Tov). Reads relyassian@gmail.com for eBay sale emails, store order confirmations (-> data/purchases.csv) and store shipping emails (-> requests/tracking/<order>.json). Procedure: docs/order_monitor.md.
+- `tracking-apply` workflow + bot/tracking.py: validates carrier-format tracking, exactly one matching order line, refuses to overwrite different tracking, writes via CompleteSale only when repo var LIVE=true, reads back, logs to data/tracking_log.json, Telegram alert.
+- OPEN: confirm LIVE=true; verify first real Authenticity Guarantee tracking add on eBay (CompleteSale on AG orders unverified).
+
+## Dec 2: Mercari / Grailed (NOT building crosslisting yet)
+- Mercari Prohibited Conduct (read in full): bans "Listing items not in your possession, shipping from a third party or stating the item will be shipped at a future date", "Using any stock or advertisement photos", "Shipping directly from a manufacturer", bots/scrapers/automated means not provided by Mercari, multiple listings of the same item. Buy-after-sale model = prohibited there.
+- Grailed terms (first ~60% read, rest truncated): bans bots/AI/automation and third-party tools without written consent; sellers must ship + add tracking within 7 days or order auto-cancels (conflicts with slow store shipping + AG). Menswear only. Dropship wording not yet found in the terms read.
+- Decision pending Rafael: do not crosslist buy-after-sale items to Mercari. Grailed only for items physically owned.
