@@ -65,7 +65,28 @@ def load_sources(path: Path = DATA) -> dict[tuple[str, str | None], Source]:
     return out
 
 
-def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = None, discount: float = 0.0):
+def _sold_at() -> dict:
+    """(item_id, size) -> time of the latest sale, from data/sales_log.csv."""
+    import csv
+    out = {}
+    f = Path(__file__).resolve().parent.parent / "data" / "sales_log.csv"
+    if not f.exists():
+        return out
+    for r in csv.DictReader(f.open()):
+        try:
+            t = datetime.fromisoformat(r["date"].replace("Z", "+00:00"))
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=timezone.utc)
+            k = (r["item_id"], r["size"])
+            if k not in out or t > out[k]:
+                out[k] = t
+        except Exception:
+            continue
+    return out
+
+
+def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = None, discount: float = 0.0,
+           sold_at: dict | None = None):
     """Return (auto_changes, proposals, notes). Pure function: easy to test.
     notes: (kind, size, detail) with kind in hidden | relisted | waiting."""
     now = now or datetime.now(timezone.utc)
@@ -113,6 +134,13 @@ def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = No
                 auto.append(Change(listing.item_id, size, new_available=0))
                 notes.append(("hidden", size, f"loses money at ${price:.0f} (cheapest: {src.source} ${src.cost:.0f})"))
         elif available == 0 and enough_sources:
+            # Dec 3 (Rafael): a sold size comes back as soon as a store has it again. But right after a sale the stored
+            # row still shows the pair Rafael is about to buy (single unit): relisting on that stale read could sell
+            # the same pair twice. Only relist on a source read taken AFTER the sale.
+            sale_t = (sold_at or {}).get((listing.item_id, size))
+            if sale_t and src.checked_at and src.checked_at <= sale_t:
+                notes.append(("waiting", size, "sold: waiting for a fresh store check taken after the sale"))
+                continue
             auto.append(Change(listing.item_id, size, new_available=1))
             notes.append(("relisted", size, net_now))
         elif available == 0 and not enough_sources:
@@ -321,7 +349,7 @@ def run(live: bool) -> list:
         disc = discount_for(item_id)
         from bot.ads import cfg_for
         icfg = cfg_for(cfg, listing.item_id)          # this listing's own ad rate (Oct 7)
-        auto, proposals, notes = decide(listing, sources, icfg, discount=disc)
+        auto, proposals, notes = decide(listing, sources, icfg, discount=disc, sold_at=_sold_at())
         drops = (decays(listing, sources, icfg, price_log, auto, discount=disc)
                  if cfg.get("pricing", {}).get("decay", True) else [])
         if cfg.get("pricing", {}).get("match_market", False):

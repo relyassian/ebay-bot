@@ -72,3 +72,11 @@ def test_single_source_relists_when_allowed():
     cfg = copy.deepcopy(CFG); cfg["sync"]["allow_single_source"] = True
     auto, _, _ = decide(lst(("9", 899.99, 1, 1)), {("1", "9"): src(450, n=1)}, cfg, NOW)
     assert avail(auto) == {"9": 1}
+
+
+def test_sold_size_waits_for_store_check_after_sale():
+    sold = {("1", "9"): NOW - timedelta(minutes=30)}
+    auto, _, notes = decide(lst(("9", 899.99, 1, 1)), {("1", "9"): src(450, age_h=2)}, CFG, NOW, sold_at=sold)
+    assert not auto and notes[0][0] == "waiting"
+    auto, _, _ = decide(lst(("9", 899.99, 1, 1)), {("1", "9"): src(450, age_h=0.1)}, CFG, NOW, sold_at=sold)
+    assert avail(auto) == {"9": 1}

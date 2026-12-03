@@ -151,3 +151,6 @@ Read data/watchlist.yaml every run. For each model, look up the REGULAR (non-sal
 - Exact match: use whatever info the store page gives (style code, colorway, size); it need not match the brand's own site.
 - Photos: any website's product photo is fine (never another eBay seller's). Don't block on catalog photos.
 - Goal: more listings = more chances to sell. Don't be strict; flag only real risks (wrong size, out of stock, excluded brand).
+
+## Ship-to tax check (Rafael, Dec 3: "try every angle everywhere")
+Sales tax is charged by the ship-to state at every US store that collects it, not only GOAT. Every price row's landed cost assumes a NEW JERSEY ship-to (no tax on footwear/apparel; jewelry taxed). When you read a store's price, also note at checkout (stop before payment) the tax line for a NJ address vs NY: StockX, GOAT, END US, Farfetch, SSENSE, Jomashop, Mytheresa, Italist, Cettire. Record any store that taxes NJ or charges a different shipping fee for NJ in config.yaml (store_shipping / a store tax note). Cettire/Farfetch/SSENSE/Mytheresa/Italist are often DDP with duty included: check whether the destination changes the duty line. Also compare cheaper shipping options per ship-to state (Delaware, New Hampshire, Oregon, Montana have no sales tax; only useful with an address that can receive and reship fast).

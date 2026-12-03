@@ -38,7 +38,7 @@
 ## Fulfillment
 - **Never say it's a resale order (Rafael, Oct 21)**: never tell GOAT, or any store or third party, that an order is for resale (no order notes, support messages, emails or drafts that mention resale/reselling/eBay). Buy-alerts and drafts written for stores say nothing about why he is buying.
 - All luxury shoes on Rafael's account go through **eBay Authenticity Guarantee** (sneakers and loafers). Ship to the authenticator address with the **eVTN on address line 2**. Accessories (e.g. cufflinks) don't.
-- GOAT's checkout truncates line 2 (`evtn:l227ktv` → `# L227`). Rafael's decision: ship direct from GOAT anyway (no forwarding, no reship cost).
+- **Dec 3 (Rafael + eBay policy check): never ship a store order straight to the authenticator.** eBay's drop shipping help page says buying from another retailer/marketplace that ships directly to your customer is not allowed (https://www.ebay.com/help/selling/posting-items/setting-postage-options/drop-shipping?id=4176). Buy-alerts now say: ship to Rafael's NEW JERSEY address (NJ doesn't tax footwear/clothing; a Las Vegas ship-to cost $46.88 tax on a $607 GOAT order, NY is taxed too), then repack plainly and send with eBay's free Authenticity Guarantee label, which already carries the eVTN. Don't put GOAT paperwork in the box. Ship-by date is on the eBay sale email (e.g. Dec 7): if the pair isn't in hand 1 day before, alert Rafael. This replaces the old 'ship direct from GOAT' decision (GOAT also truncated the eVTN line).
 - Sale alert: order #, US + native size to buy, cheapest in-stock store + link, best promo code, exact address to paste, eVTN warning if needed.
 - Add tracking to eBay only when a real tracking number exists. Parse store shipping emails for tracking automatically.
 
