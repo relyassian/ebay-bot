@@ -1,0 +1,48 @@
+id: bally-comiss-calf-embossed-high-top-sneakers-black-6225908
+brand: Bally
+model: Comiss Calf Embossed High-Top Sneakers
+colorway: Black
+style_code: '6225908'
+category: w_sneaker
+department: Women
+color: Black
+size_system: EU
+retail_price: 580.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-comiss-calf-embossed-sneakers-6225908.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-comiss-calf-embossed-sneakers-6225908_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-comiss-calf-embossed-sneakers-6225908_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-comiss-calf-embossed-sneakers-6225908_4.jpg
+included:
+- Shoes
+- Original box
+price: 249.99
+photos_product_only: true
+upper_material: Leather
+sizes:
+- us: '6'
+  native: EU 5
+  cost: 89.95
+  price: 249.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $89.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-comiss-calf-embossed-sneakers-6225908.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+- us: '9.5'
+  native: EU 8.5
+  cost: 89.95
+  price: 249.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $89.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-comiss-calf-embossed-sneakers-6225908.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another
+  eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices
+  before listing.'

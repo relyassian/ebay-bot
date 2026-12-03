@@ -1,0 +1,68 @@
+id: bally-rebby-leather-low-top-sneakers-white-bally-red-msk08y-vt179-i0i0
+brand: Bally
+model: Rebby Leather Low-Top Sneakers
+colorway: White/Bally Red
+style_code: MSK08Y VT179 I0I0
+category: sneaker
+department: Men
+color: White
+size_system: EU
+retail_price: 510.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-rebby-leather-lowtop-sneakers-msk08y-vt179-i0i0.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-rebby-leather-lowtop-sneakers-msk08y-vt179-i0i0_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-rebby-leather-lowtop-sneakers-msk08y-vt179-i0i0_3.jpg
+included:
+- Shoes
+- Original box
+price: 419.99
+upper_material: Leather
+sizes:
+- us: '10'
+  native: EU 43
+  cost: 272.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $272.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i0i0.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+- us: '7'
+  native: EU 40
+  cost: 272.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $272.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i0i0.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+- us: '8'
+  native: EU 41
+  cost: 272.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $272.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i0i0.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+- us: '9'
+  native: EU 42
+  cost: 272.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $272.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i0i0.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another
+  eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices
+  before listing.'

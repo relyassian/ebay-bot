@@ -1,0 +1,47 @@
+id: bally-maily-calf-hair-low-top-sneakers-bianco-cuero-cuero-6301691
+brand: Bally
+model: Maily Calf Hair Low-Top Sneakers
+colorway: Bianco/Cuero/Cuero
+style_code: '6301691'
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 720.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-maily-calf-hair-lowtop-sneakers-6301691.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-maily-calf-hair-lowtop-sneakers-6301691_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-maily-calf-hair-lowtop-sneakers-6301691_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-maily-calf-hair-lowtop-sneakers-6301691_4.jpg
+included:
+- Shoes
+- Original box
+price: 289.99
+photos_product_only: true
+sizes:
+- us: '5.5'
+  native: EU 36
+  cost: 109.95
+  price: 289.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $109.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-maily-calf-hair-low-top-sneakers-6301691.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+- us: '8.5'
+  native: EU 39
+  cost: 109.95
+  price: 289.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $109.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-maily-calf-hair-low-top-sneakers-6301691.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another
+  eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices
+  before listing.'

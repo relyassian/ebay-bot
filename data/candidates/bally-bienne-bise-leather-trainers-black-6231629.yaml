@@ -1,0 +1,48 @@
+id: bally-bienne-bise-leather-trainers-black-6231629
+brand: Bally
+model: Bienne Bise Leather Trainers
+colorway: Black
+style_code: '6231629'
+category: w_sneaker
+department: Women
+color: Black
+size_system: EU
+retail_price: 450.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-bienne-bise-leather-trainers-6231629.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-bienne-bise-leather-trainers-6231629_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-bienne-bise-leather-trainers-6231629_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-bienne-bise-leather-trainers-6231629_4.jpg
+included:
+- Shoes
+- Original box
+price: 199.99
+photos_product_only: true
+upper_material: Leather
+sizes:
+- us: '4.5'
+  native: EU 35
+  cost: 76.95
+  price: 199.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $76.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-bienne-bise-leather-trainers-6231629.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+- us: '5.5'
+  native: EU 36
+  cost: 76.95
+  price: 199.99
+  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
+    coupon BF45 -> $76.95, free shipping; size list on page, per-size stock and per-size
+    price unverified)
+  url: https://www.jomashop.com/bally-bienne-bise-leather-trainers-6231629.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-03T09:25:00Z'
+photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another
+  eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices
+  before listing.'
