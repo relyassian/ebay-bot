@@ -1055,3 +1055,10 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Watcher offers: send a private discount offer to watchers who have watched 7+ days, only when net profit stays well above the floor (suggest >= $100 net after the offer). Test on shoe variation listings first.
 - Higher-ticket items (bags, wallets, sunglasses, apparel, jewelry) are go: research candidates that net $150-500.
 - Returns: default NO returns. Offer returns (buyer pays return shipping) only on items from stores whose return window outlasts our eBay window plus delivery and authenticity time (e.g. eBay 14 days vs a store 30-day window), using a per-store returns table (to build, data/store_returns.yaml). Never on final-sale stores.
+
+## Dec 3 18:59 ET decisions (Rafael)
+- Multi-item discount: only when net profit stays well above the floor (suggest >= $100 net per order after the discount).
+- Price-drop watchlist: check every day, everywhere, non-stop; list when a store price makes profit.
+- Always keep asking eBay to raise selling/listing limits (and API call limits).
+- Rafael does the social posts. Rafael creates the Rafs Select email.
+- Priority now: bot never fails (quota-safe, self-healing), everything automated, hourly monitoring.
