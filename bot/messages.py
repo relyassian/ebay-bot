@@ -55,6 +55,30 @@ def unanswered(token: str, days: int = 30) -> list[dict]:
     return out
 
 
+def history(token: str, days: int = 60) -> list[dict]:
+    """Every buyer message of the last `days` days with our answer (if any), so replies have context."""
+    from bot.ebay.trading import _call, NS
+    now = datetime.now(timezone.utc)
+    frm = (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    to = now.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    root = _call("GetMemberMessages",
+                 f"<MailMessageType>All</MailMessageType><StartCreationTime>{frm}</StartCreationTime>"
+                 f"<EndCreationTime>{to}</EndCreationTime>"
+                 "<Pagination><EntriesPerPage>100</EntriesPerPage><PageNumber>1</PageNumber></Pagination>", token)
+    out = []
+    for ex in root.findall(".//e:MemberMessageExchange", NS):
+        q = ex.find("e:Question", NS)
+        if q is None:
+            continue
+        out.append({"message_id": q.findtext("e:MessageID", namespaces=NS), "sender": q.findtext("e:SenderID", namespaces=NS),
+                    "item_id": ex.findtext("e:Item/e:ItemID", namespaces=NS), "title": ex.findtext("e:Item/e:Title", namespaces=NS),
+                    "status": ex.findtext("e:MessageStatus", namespaces=NS),
+                    "date": q.findtext("e:CreationDate", namespaces=NS) or ex.findtext("e:CreationDate", namespaces=NS),
+                    "question": (q.findtext("e:Body", namespaces=NS) or "")[:600],
+                    "response": (ex.findtext("e:Response", namespaces=NS) or "")[:600]})
+    return out
+
+
 def reply(token: str, item_id: str, buyer: str, message_id: str, body: str) -> None:
     from bot.ebay.trading import _call
     _call("AddMemberMessageRTQ",
@@ -78,7 +102,8 @@ def apply_requests(live: bool) -> int:
     tok = access_token()
     open_msgs = unanswered(tok)
     (ROOT / "data" / "messages_open.json").write_text(json.dumps(
-        {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "unanswered": open_msgs}, indent=1))
+        {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "unanswered": open_msgs,
+         "history": history(tok)}, indent=1))
     if not files:
         print(f"no message requests; {len(open_msgs)} unanswered")
         return 0
