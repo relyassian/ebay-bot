@@ -986,3 +986,8 @@ eBay seller `rafaelelyassian` (Trading API, refresh token in GitHub secrets) · 
 ## Scheduled tasks owned by this chat (created Dec 2, 6:47pm ET)
 - eBay daily listing run (min 18 new items): trig_01FaG9Go4GVv7PfEnuwSfT6b, 4:13am ET Sun-Fri. Checks quota, fixes invalid drafts, researches stores, pushes 25+ new candidates (minimum 18 live per day), refreshes prices, updates this file.
 - eBay price and stock monitor (afternoon): trig_01SXejrWEyin9cMCgYYQys6q, 3:41pm ET Sun-Fri. Re-reads stale source prices/stock, flags sizes under the $26 floor, fixes invalid drafts.
+
+## Dec 2 ~7:05pm ET: eBay Application Growth Check submitted
+- Activated Developer Technical Support on the eBay developer account, then submitted an "Increase My Call Limit" request (Trading API, App ID RafaelEl-PriceAI-PRD-f183ec2e3-ca1037e7, forecast 25,000 calls/day). Ticket 261202-000087, platform "App Check", status Open (developer.ebay.com/my/support/tickets).
+- Open risk: the app's Marketplace Account Deletion setting is "Exempted: I do not persist eBay data", set before today and left untouched. The bot does save order data (seen_orders.txt, sales_log.csv), so eBay may reject the check on this. Rafael decides how to answer (build the deletion endpoint, or change the declaration).
+- Fired "eBay daily listing run (min 18 new items)" early at ~6:51pm ET; candidates publish after the 3am ET quota reset.
