@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T23:34:09.608378+00:00",
+ "checked": "2026-12-03T09:15:14.063244+00:00",
  "orders": [
   {
    "order": "11-15213-78941",
@@ -263,6 +263,95 @@
       },
       "taxes": [],
       "legacyItemId": "820416495580"
+     }
+    ]
+   }
+  },
+  {
+   "order": "09-15515-21642",
+   "total": "1084.36",
+   "status": "Completed",
+   "fees": {
+    "FeeOrCreditAmount": [
+     "0.0"
+    ]
+   },
+   "items": [
+    {
+     "item": "820207186853",
+     "title": "Gucci Screener GG Supreme Black Grey Leather Low Top Sneakers Men's New[9]",
+     "category": null,
+     "price": "969.99",
+     "fvf": null
+    }
+   ],
+   "fulfillment": {
+    "totalMarketplaceFee": {
+     "value": "103.2",
+     "currency": "USD"
+    },
+    "pricingSummary": {
+     "priceSubtotal": {
+      "value": "969.99",
+      "currency": "USD"
+     },
+     "deliveryCost": {
+      "value": "0.0",
+      "currency": "USD"
+     },
+     "deliveryDiscount": {
+      "value": "0.0",
+      "currency": "USD"
+     },
+     "total": {
+      "value": "969.99",
+      "currency": "USD"
+     }
+    },
+    "paymentSummary": {
+     "totalDueSeller": {
+      "value": "866.79",
+      "currency": "USD"
+     },
+     "refunds": [],
+     "payments": [
+      {
+       "paymentMethod": "EBAY",
+       "paymentReferenceId": "420013_S",
+       "paymentDate": "2026-12-03T07:42:38.180Z",
+       "amount": {
+        "value": "866.79",
+        "currency": "USD"
+       },
+       "paymentStatus": "PAID",
+       "paymentHolds": [
+        {
+         "holdReason": "PSA_HOLD",
+         "holdAmount": {
+          "value": "866.79",
+          "currency": "USD"
+         },
+         "holdState": "HELD",
+         "expectedReleaseDate": "2027-01-03T07:42:20.000Z",
+         "releaseDate": "2026-12-03T07:42:37.865Z"
+        }
+       ]
+      }
+     ]
+    },
+    "lineItems": [
+     {
+      "title": "Gucci Screener GG Supreme Black Grey Leather Low Top Sneakers Men's New",
+      "total": {
+       "value": "969.99",
+       "currency": "USD"
+      },
+      "lineItemCost": {
+       "value": "969.99",
+       "currency": "USD"
+      },
+      "taxes": [],
+      "legacyItemId": "820207186853"
      }
     ]
    }

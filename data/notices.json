@@ -908,5 +908,50 @@
   "kind": "problem",
   "text": "820428255228: couldn't read it from eBay (GetItem failed: ['Your application has exceeded usage limit on this call, please make call to GetAPIAccessRules to check your call usage.'])",
   "at": "2026-12-02T23:39:45+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "jimmy-choo-diamond-x-strap-f-leather-trainers-white-crystal-211diamond-x-strap-f-adh-x-white-crystal: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, jimmy-choo-di",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "jimmy-choo-eh-p-florent-low-top-trainers-white-blue-218eh-p-florent-f-zuk-x-white-blue: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, jimmy-choo-eh-p-florent-low",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "jimmy-choo-rome-f-leather-low-top-sneakers-white-fuchsia-rome-f-qye-v-white-fuchsia: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, jimmy-choo-rome-f-leather-low-",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "jimmy-choo-rome-f-leather-low-top-trainers-white-smoky-blue-rome-f-qye-v-white-smoky-blue: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, jimmy-choo-rome-f-leathe",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-animal-print-low-top-sneakers-ivory-black-gold-oks013-pz970-d4380: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, roberto-cavalli-animal-print-low",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-jaguar-print-mirror-snake-sneakers-jaguar-print-white-black-rks043-pzb21-t0034: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, roberto-cavalli-jag",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-logo-print-high-top-sneakers-white-aqua-gold-oqs222-pza25-t1188: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, roberto-cavalli-logo-print-high-to",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-low-top-sneakers-with-contrast-detail-white-black-ons226-pz590-d3299: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, roberto-cavalli-low-top-sneak",
+  "at": "2026-12-03T09:28:07+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-zebra-print-panelled-sneakers-multicolor-pink-gold-oqs220-pza16-mt116: eBay rejected the draft: Error 21916607: SKU exceeds maximum length 80. [80, SKU, 0, roberto-cavalli-zebra-print-",
+  "at": "2026-12-03T09:28:07+00:00"
  }
 ]
