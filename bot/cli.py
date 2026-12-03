@@ -274,12 +274,25 @@ def main(argv=None) -> int:
     if args.cmd == "drafts":
         from bot.alerts import send
         from bot.newlistings import drafts
-        for t in drafts():
-            print(t); send(t)
+        try:
+            for t in drafts():
+                print(t); send(t)
+        except RuntimeError as e:
+            if "exceeded usage limit" in str(e):    # daily call quota spent: not a failure, retry next run (Dec 3)
+                print("eBay daily call quota used up; drafts skipped, they retry on the next run:", e)
+                return 0
+            raise
         return 0
     if args.cmd == "inbox":
         from bot.newlistings import run_all
-        run_all(args.live); return 0
+        try:
+            run_all(args.live)
+        except RuntimeError as e:
+            if "exceeded usage limit" in str(e):
+                print("eBay daily call quota used up; inbox skipped, retry next run:", e)
+                return 0
+            raise
+        return 0
     if args.cmd == "alert-test":
         from bot.alerts import send
         send("✅ eBay bot is connected. Alerts will arrive here."); print("sent"); return 0
