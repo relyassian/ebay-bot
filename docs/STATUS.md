@@ -1082,3 +1082,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 ## Dec 3 23:40: Rafs Select email
 - Rafael's new business email: rafsselect@gmail.com (replaces his personal email on new accounts). No Gmail connector for it yet: needs connecting before monitors can read it. I never enter its password; Rafael creates/logs in to accounts.
 - Rafael asked to reply to all customers: message desk checks eBay inbox hourly; the last read (21:24Z) showed 0 unanswered, and eBay call quota blocks later reads until 3am ET reset.
+
+## Dec 3 23:50: call-quota fixes
+- Daily digest stats now come from GetMyeBaySelling (WatchCount, 1 call per 200 listings) + data/snapshot.json instead of one GetItem per listing; falls back to the old path if eBay omits WatchCount. UNVERIFIED against live eBay (quota was spent): check the 10am digest shows non-zero watchers.
+- Sync visits listings oldest-checked first (`data/sync_cursor.json`) and stops at the first quota error instead of failing 200+ times.
+- All 230 candidate drafts are already live/blocked (227 live, 3 blocked): the new-listing queue is empty. New listings come only from the 4:13am "daily listing run (min 18)" task (trig_01FaG9Go4GVv7PfEnuwSfT6b) after the 3am quota reset.
