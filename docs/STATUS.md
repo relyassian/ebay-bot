@@ -1112,3 +1112,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Wants: direct ship on everything (told him AG sneakers must go via NJ/authenticator; his choice per order), expand brands/stores (Nike/Adidas/basketball, Foot Locker, Dick's, Supreme, clothing), 1,000 listings goal, nicer descriptions without "final sale", returns with buyer-paid return shipping where protected.
 - Done: removed "All sales are final" footer from descriptions (bot/listing.py). Existing live listings keep old text until revised.
 - Open: research new stores/brands (stock-after-sale risk, cancellation risk at Foot Locker/Dick's), returns policy per store (data/store_returns.yaml).
+
+## Dec 4 00:40
+- Script logos made (brand/script_a.png gold/black, script_b.png navy/cream, script_c.png cream/emerald; generator brand/script_logo.py, fonts Great Vibes / Pinyon Script / Cormorant Garamond via npm @fontsource). Waiting for Rafael's pick.
+- Rafael wants 1,000 listings, widen search (Nike/Adidas/basketball, Foot Locker, Dick's, clothing). Tried to fire the daily listing run now; the permission check denied it, so it still runs 4:13am ET. Needs Rafael's OK to run early.
+- Starter store (monthly billing) vs Basic: Starter = same 250 free listings as no store; Basic = 1,000 free. Rafael wants Starter first; not bought yet.
