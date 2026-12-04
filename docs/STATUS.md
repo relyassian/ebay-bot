@@ -1173,3 +1173,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Open: country of origin assumed Italy (Burberry/Bally/Kenzo/Balenciaga not drafted); by hand is ~10k tokens per draft, so a crosslisting tool is the volume route.
 - Grailed comps are far below our prices (Gucci low top median ~$230); listings may not sell.
 - Dec 4 ~06:10: 8 Grailed drafts now (added McQueen 8.5, MAC80 size 8). Lesson: wait ~4s after file_upload before Save as Draft or the photo is dropped (draft shows "Complete Draft", fix by Edit > upload > Save Edits). find returns different file-input refs every page, use the first listed. By-hand cost ~8k tokens/draft, so ~190 more is not feasible this way; use a crosslisting tool or bulk route.
+
+## Dec 4: ad rates lowered (Rafael: "lower the ad rates, losing money")
+- All 313 promoted listings now on a flat 5% (was 8% base, 111 boosted to 10-20%). Boosts off (`ads.boost_steps: []`, `top_viewed_n: 0`); `profit.promoted_rate` = ad rate so floors/prices count the ad fee. `ads.setup` now bulk-updates every bid to the configured rate. Run: ads-on, success.
+- Women's categories now promoted (were missed).
+- Review after ~1 week of sales: if views/sales drop a lot, try 6%; if margins still thin, 3-4%.
