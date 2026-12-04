@@ -350,14 +350,27 @@ def run(live: bool) -> list:
             archive_plan(plan)
 
     # 2) sync every active listing
-    for item_id in get_active_item_ids(token):
+    # Dec 3: eBay's daily call quota can't cover every listing on every run, so go through them oldest-checked first
+    # and stop cleanly the moment eBay says the quota is spent; the next run picks up where this one stopped.
+    import json as _json
+    cur_f = ROOT / "data" / "sync_cursor.json"
+    try:
+        cursor = _json.loads(cur_f.read_text())
+    except Exception:
+        cursor = {}
+    ids = sorted(get_active_item_ids(token), key=lambda i: cursor.get(i, ""))
+    for item_id in ids:
         if item_id in ignore:
             continue
         try:
             listing = get_item(item_id, token)
         except Exception as e:
+            if "exceeded usage limit" in str(e):
+                errors.append(f"eBay call quota spent after {checked} listings; the rest go first next run")
+                break
             errors.append(f"{item_id}: couldn't read it from eBay ({str(e)[:200]})")
             continue
+        cursor[item_id] = datetime.now(timezone.utc).isoformat()
         words = [w.lower() for w in cfg.get("sync", {}).get("ignore_title_words", [])]
         if any(w in listing.title.lower() for w in words):
             continue
@@ -441,6 +454,7 @@ def run(live: bool) -> list:
                           "store": p[5], "cost": p[6], "photo": listing.photo, "url": listing.url})
 
     if live:
+        cur_f.write_text(_json.dumps(cursor))
         save_log(price_log)
         save_misses(misses)
         exp.save(exp_state, cfg)

@@ -92,3 +92,15 @@ def test_grace_period_before_hiding():
     s2 = src(None); s2.checked_at = NOW - timedelta(hours=1)
     auto, _, notes = decide(lst(("9", 899.99, 1, 0)), {("1", "9"): s2}, cfg, NOW, misses=misses)
     assert auto and auto[0].new_available == 0               # second read: out of stock
+
+
+def test_cheap_stats_parse(monkeypatch):
+    import xml.etree.ElementTree as ET
+    import bot.ebay.trading as tr
+    from bot.digest import _stats_cheap
+    xml = ('<r xmlns="urn:ebay:apis:eBLBaseComponents"><ActiveList><ItemArray><Item><ItemID>1</ItemID><Title>Gucci Test Shoe</Title>'
+           '<WatchCount>3</WatchCount><Quantity>2</Quantity><SellingStatus><QuantitySold>0</QuantitySold></SellingStatus></Item></ItemArray>'
+           '<PaginationResult><TotalNumberOfPages>1</TotalNumberOfPages></PaginationResult></ActiveList></r>')
+    monkeypatch.setattr(tr, "_call", lambda *a, **k: ET.fromstring(xml))
+    out = _stats_cheap("t", set(), {})
+    assert out["1"]["watchers"] == 3 and out["1"]["live"] == 1

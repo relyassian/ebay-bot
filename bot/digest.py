@@ -44,12 +44,48 @@ def due() -> bool:
     return _sent_on_remote() != today
 
 
+def _stats_cheap(token: str, ignore: set, cfg: dict) -> dict:
+    """Watchers + sizes on sale from GetMyeBaySelling pages (200 listings per call) and data/snapshot.json (sizes).
+    Returns {} when eBay's answer lacks WatchCount, so the caller falls back to the slow per-listing path."""
+    from bot.ebay.trading import NS, _call
+    from bot.report import short_name
+    snap = {}
+    try:
+        for r in json.loads((ROOT / "data" / "snapshot.json").read_text()):
+            snap[str(r["item_id"])] = r
+    except Exception:
+        pass
+    out, page, seen_watch = {}, 1, False
+    while True:
+        root = _call("GetMyeBaySelling", "<ActiveList><Include>true</Include><Pagination>"
+                     f"<EntriesPerPage>200</EntriesPerPage><PageNumber>{page}</PageNumber></Pagination></ActiveList>", token)
+        for it in root.findall("e:ActiveList/e:ItemArray/e:Item", NS):
+            t = lambda p: it.findtext(p, namespaces=NS)
+            iid, title = t("e:ItemID"), t("e:Title") or ""
+            if t("e:WatchCount") is not None:
+                seen_watch = True
+            if iid in ignore or any(w.lower() in title.lower() for w in cfg.get("ignore_title_words", [])):
+                continue
+            sizes = (snap.get(iid) or {}).get("sizes")
+            live = (sum(1 for z in sizes if int(z.get("available") or 0) > 0) if sizes else
+                    int((int(t("e:Quantity") or 0) - int(t("e:SellingStatus/e:QuantitySold") or 0)) > 0))
+            out[iid] = {"name": short_name(title, 34), "views": 0, "watchers": int(t("e:WatchCount") or 0), "live": live}
+        pages = int(root.findtext("e:ActiveList/e:PaginationResult/e:TotalNumberOfPages", "1", NS) or 1)
+        if page >= pages:
+            break
+        page += 1
+    return out if seen_watch else {}
+
+
 def _stats(token: str) -> dict:
     """Views (HitCount), watchers and sizes on sale for every active listing."""
     from bot.ebay.trading import NS, _call, get_active_item_ids
     from bot.report import short_name
     cfg = load_config().get("sync", {})
     ignore = set(map(str, cfg.get("ignore_items", [])))
+    cheap = _stats_cheap(token, ignore, cfg)       # Dec 3: 1-2 calls instead of one GetItem per listing (eBay daily quota)
+    if cheap:
+        return cheap
     out = {}
     for iid in get_active_item_ids(token):
         if iid in ignore:
