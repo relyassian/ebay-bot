@@ -24,20 +24,18 @@ sizes:
   native: EU 35
   cost: 109.95
   price: 359.99
-  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $109.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bally-raise-royalty-leather-sneakers-wk007f-vt592-u001.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:39:20Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '9.5'
   native: EU 40
   cost: 109.95
   price: 359.99
-  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $109.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bally-raise-royalty-leather-sneakers-wk007f-vt592-u001.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:39:20Z'
+  checked_at: '2026-12-04T11:55:58Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

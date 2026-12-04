@@ -26,35 +26,8 @@ sizes:
   native: EU 35
   cost: 151.95
   price: 399.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $151.95, free shipping; size list on page, per-size stock unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/lanvin-curb-metallic-leather-sneakers-fw-skdk02-meta-p24-silver.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '5'
-  native: EU 36
-  cost: 151.95
-  price: 399.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $151.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/lanvin-curb-metallic-leather-sneakers-fw-skdk02-meta-p24-silver.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '6'
-  native: EU 37
-  cost: 151.95
-  price: 399.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $151.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/lanvin-curb-metallic-leather-sneakers-fw-skdk02-meta-p24-silver.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '8'
-  native: EU 39
-  cost: 151.95
-  price: 399.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $151.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/lanvin-curb-metallic-leather-sneakers-fw-skdk02-meta-p24-silver.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
+  checked_at: '2026-12-04T11:55:58Z'

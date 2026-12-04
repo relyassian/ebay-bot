@@ -1,0 +1,87 @@
+id: ferragamo-atlante-lace-up-hybrid-shoes-red-021340-760601
+brand: Ferragamo
+model: Atlante Lace-Up Hybrid Shoes
+colorway: Red
+style_code: 021340 760601
+category: dress_shoe
+department: Men
+color: Red
+size_system: US
+retail_price: 1150.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-atlante-laceup-hybrid-shoes-021340-760601.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-atlante-laceup-hybrid-shoes-021340-760601_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-atlante-laceup-hybrid-shoes-021340-760601_3.jpg
+included:
+- Shoes
+- Original box
+price: 749.99
+photos_product_only: true
+upper_material: Calfskin, Rubberized Fabric
+made_in: Italy
+sizes:
+- us: '7'
+  native: US 7
+  cost: 247.95
+  price: 749.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-atlante-lace-up-hybrid-shoes-021340-760601.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '7.5'
+  native: US 7.5
+  cost: 286.95
+  price: 749.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-atlante-lace-up-hybrid-shoes-021340-760601.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '8'
+  native: US 8
+  cost: 317.95
+  price: 749.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-atlante-lace-up-hybrid-shoes-021340-760601.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '9'
+  native: US 9
+  cost: 262.95
+  price: 749.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-atlante-lace-up-hybrid-shoes-021340-760601.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '10'
+  native: US 10
+  cost: 218.95
+  price: 749.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-atlante-lace-up-hybrid-shoes-021340-760601.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '11'
+  native: US 11
+  cost: 448
+  price: 749.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-atlante-lace-up-hybrid-shoes-021340-760601.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '12'
+  native: US 12
+  cost: 447.95
+  price: 749.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-atlante-lace-up-hybrid-shoes-021340-760601.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices.'

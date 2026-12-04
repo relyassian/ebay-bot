@@ -1,0 +1,51 @@
+id: ferragamo-gancini-padded-ski-boots-black-022276-771372
+brand: Ferragamo
+model: Gancini Padded Ski Boots
+colorway: Black
+style_code: 022276 771372
+category: boot
+department: Men
+color: Black
+size_system: US
+retail_price: 1090.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-gancini-padded-ski-boots-022276-771372.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-gancini-padded-ski-boots-022276-771372_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-gancini-padded-ski-boots-022276-771372_2.jpg
+included:
+- Shoes
+- Original box
+price: 699.99
+photos_product_only: true
+upper_material: Fabric
+made_in: Italy
+sizes:
+- us: '8'
+  native: US 8
+  cost: 387.95
+  price: 699.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-gancini-padded-ski-boots-022276-771372.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '9'
+  native: US 9
+  cost: 253.95
+  price: 699.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-gancini-padded-ski-boots-022276-771372.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+- us: '10'
+  native: US 10
+  cost: 370.32
+  price: 699.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-gancini-padded-ski-boots-022276-771372.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices.'

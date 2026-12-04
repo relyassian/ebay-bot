@@ -21,61 +21,31 @@ included:
 price: 249.99
 photos_product_only: true
 sizes:
-- us: '10'
-  native: EU 43
-  cost: 114.95
-  price: 249.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $114.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
-  url: https://www.jomashop.com/roberto-cavalli-firenze-python-flame-sneakers-nns108pza02d0071.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
 - us: '6'
   native: EU 39
   cost: 114.95
   price: 249.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $114.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/roberto-cavalli-firenze-python-flame-sneakers-nns108pza02d0071.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '7'
   native: EU 40
   cost: 114.95
   price: 249.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $114.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/roberto-cavalli-firenze-python-flame-sneakers-nns108pza02d0071.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
-- us: '8'
-  native: EU 41
-  cost: 114.95
-  price: 249.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $114.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
-  url: https://www.jomashop.com/roberto-cavalli-firenze-python-flame-sneakers-nns108pza02d0071.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '9'
   native: EU 42
-  cost: 114.95
+  cost: 127.95
   price: 249.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $114.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/roberto-cavalli-firenze-python-flame-sneakers-nns108pza02d0071.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
-photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another
-  eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices
-  before listing.'
+  checked_at: '2026-12-04T11:55:58Z'
+photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

@@ -21,59 +21,47 @@ price: 199.99
 sizes:
 - us: '10'
   native: EU 44
-  cost: 78.95
+  cost: 130.95
   price: 199.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $78.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/kenzo-dome-mixed-wool-low-top-sneakers-ff65sn0619pe-30.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '6'
   native: EU 39
-  cost: 78.95
+  cost: 188.0
   price: 199.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $78.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/kenzo-dome-mixed-wool-low-top-sneakers-ff65sn0619pe-30.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '8'
   native: EU 41
-  cost: 78.95
+  cost: 130.95
   price: 199.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $78.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/kenzo-dome-mixed-wool-low-top-sneakers-ff65sn0619pe-30.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '8.5'
   native: EU 42
-  cost: 78.95
+  cost: 130.95
   price: 199.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $78.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/kenzo-dome-mixed-wool-low-top-sneakers-ff65sn0619pe-30.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '9.5'
   native: EU 43
-  cost: 78.95
+  cost: 130.95
   price: 199.99
-  source: Jomashop public product page read 2026-12-03 ~05:30 ET via Firecrawl (45%
-    coupon BF45 -> $78.95, free shipping; size list on page, per-size stock and per-size
-    price unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/kenzo-dome-mixed-wool-low-top-sneakers-ff65sn0619pe-30.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-03T09:25:00Z'
-photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another
-  eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices
-  before listing.'
+  checked_at: '2026-12-04T11:55:58Z'
+photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

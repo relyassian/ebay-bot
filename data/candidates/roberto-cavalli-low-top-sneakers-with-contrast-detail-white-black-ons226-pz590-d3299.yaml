@@ -20,51 +20,15 @@ included:
 - Original box
 price: 239.99
 sizes:
-- us: '6'
-  native: EU 39
-  cost: 114.95
-  price: 239.99
-  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $114.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
-  url: https://www.jomashop.com/roberto-cavalli-low-top-sneakers-with-contrast-detail-ons226-pz590-d3299.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:55:00Z'
 - us: '7'
   native: EU 40
   cost: 114.95
   price: 239.99
-  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $114.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/roberto-cavalli-low-top-sneakers-with-contrast-detail-ons226-pz590-d3299.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:55:00Z'
-- us: '8'
-  native: EU 41
-  cost: 114.95
-  price: 239.99
-  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $114.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
-  url: https://www.jomashop.com/roberto-cavalli-low-top-sneakers-with-contrast-detail-ons226-pz590-d3299.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:55:00Z'
-- us: '9'
-  native: EU 42
-  cost: 114.95
-  price: 239.99
-  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $114.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
-  url: https://www.jomashop.com/roberto-cavalli-low-top-sneakers-with-contrast-detail-ons226-pz590-d3299.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:55:00Z'
-- us: '10'
-  native: EU 43
-  cost: 114.95
-  price: 239.99
-  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $114.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
-  url: https://www.jomashop.com/roberto-cavalli-low-top-sneakers-with-contrast-detail-ons226-pz590-d3299.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:55:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 upper_material: Leather
 made_in: Italy
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

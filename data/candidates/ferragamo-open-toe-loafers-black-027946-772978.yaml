@@ -23,72 +23,55 @@ sizes:
   native: US 6
   cost: 148.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $148.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-mens-open-toe-loafers-027946-772978.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '6.5'
   native: US 6.5
   cost: 147.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $147.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-mens-open-toe-loafers-027946-772978.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '7'
   native: US 7
   cost: 198.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $198.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-mens-open-toe-loafers-027946-772978.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '8'
   native: US 8
   cost: 199.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $199.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-mens-open-toe-loafers-027946-772978.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '9'
   native: US 9
   cost: 203.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $203.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-mens-open-toe-loafers-027946-772978.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '10'
   native: US 10
   cost: 304.95
   price: 499.99
-  source: Jomashop (45% coupon BF45 -> $304.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-mens-open-toe-loafers-027946-772978.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
-- us: '11'
-  native: US 11
-  cost: 241.95
-  price: 499.99
-  source: Jomashop (45% coupon BF45 -> $241.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
-  url: https://www.jomashop.com/ferragamo-mens-open-toe-loafers-027946-772978.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
-photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
-  Not another eBay seller's.
+  checked_at: '2026-12-04T11:55:58Z'
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's.
 upper_material: Leather

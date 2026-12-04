@@ -24,49 +24,35 @@ sizes:
   native: EU 34
   cost: 129.95
   price: 299.99
-  source: Jomashop (45% coupon BF45 -> $129.95, page read 2026-12-02 ~18:35 ET, free
-    shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-rome-f-qye-v-white-fuchsia.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '4.5'
   native: EU 34.5
   cost: 129.95
   price: 299.99
-  source: Jomashop (45% coupon BF45 -> $129.95, page read 2026-12-02 ~18:35 ET, free
-    shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-rome-f-qye-v-white-fuchsia.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '5'
   native: EU 35
   cost: 129.95
   price: 299.99
-  source: Jomashop (45% coupon BF45 -> $129.95, page read 2026-12-02 ~18:35 ET, free
-    shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-rome-f-qye-v-white-fuchsia.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '5.5'
   native: EU 35.5
-  cost: 129.95
+  cost: 156.95
   price: 299.99
-  source: Jomashop (45% coupon BF45 -> $129.95, page read 2026-12-02 ~18:35 ET, free
-    shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-rome-f-qye-v-white-fuchsia.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:40:00Z'
-- us: '6'
-  native: EU 36
-  cost: 129.95
-  price: 299.99
-  source: Jomashop (45% coupon BF45 -> $129.95, page read 2026-12-02 ~18:35 ET, free
-    shipping)
-  url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-rome-f-qye-v-white-fuchsia.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'

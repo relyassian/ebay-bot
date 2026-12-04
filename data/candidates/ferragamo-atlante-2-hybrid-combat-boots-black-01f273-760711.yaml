@@ -22,34 +22,22 @@ upper_material: Calfskin, Fabric
 made_in: Italy
 style: Combat
 sizes:
-- us: '5'
-  native: US 5
-  cost: 255.95
-  price: 699.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $255.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
-  url: https://www.jomashop.com/ferragamo-atlante-2-hybrid-combat-boots-01f273-760711.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
 - us: '5.5'
   native: US 5.5
   cost: 255.95
   price: 699.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $255.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-atlante-2-hybrid-combat-boots-01f273-760711.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '7'
   native: US 7
-  cost: 255.95
+  cost: 196.95
   price: 699.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $255.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-atlante-2-hybrid-combat-boots-01f273-760711.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

@@ -26,40 +26,18 @@ sizes:
   native: EU 39
   cost: 114.95
   price: 279.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $114.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/roberto-cavalli-low-top-leather-sneakers-ors105-pz992-mt338.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
-- us: '7'
-  native: EU 40
-  cost: 114.95
-  price: 279.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $114.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
-  url: https://www.jomashop.com/roberto-cavalli-low-top-leather-sneakers-ors105-pz992-mt338.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '8'
   native: EU 41
   cost: 114.95
   price: 279.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $114.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/roberto-cavalli-low-top-leather-sneakers-ors105-pz992-mt338.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
-- us: '9'
-  native: EU 42
-  cost: 114.95
-  price: 279.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $114.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
-  url: https://www.jomashop.com/roberto-cavalli-low-top-leather-sneakers-ors105-pz992-mt338.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

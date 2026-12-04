@@ -24,49 +24,9 @@ sizes:
   native: UK 5
   cost: 189.95
   price: 349.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: this size)'
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bally-mens-vita-parcours-lamb-leather-low-top-sneakers-6225471.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '6.5'
-  native: UK 5.5
-  cost: 218.44
-  price: 349.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/bally-mens-vita-parcours-lamb-leather-low-top-sneakers-6225471.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '7.5'
-  native: UK 6.5
-  cost: 218.44
-  price: 349.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/bally-mens-vita-parcours-lamb-leather-low-top-sneakers-6225471.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '8'
-  native: UK 7
-  cost: 218.44
-  price: 349.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/bally-mens-vita-parcours-lamb-leather-low-top-sneakers-6225471.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '9.5'
-  native: UK 8.5
-  cost: 218.44
-  price: 349.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/bally-mens-vita-parcours-lamb-leather-low-top-sneakers-6225471.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

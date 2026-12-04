@@ -1,0 +1,33 @@
+id: roberto-cavalli-buckled-ankle-boots-black-hnlza0-iza3b-z0014
+brand: Roberto Cavalli
+model: Leather Buckled Ankle Boots
+colorway: Black
+style_code: HNLZA0-IZA3B-Z0014
+category: boot
+department: Men
+color: Black
+size_system: US
+retail_price: 620.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-mens-black-leather-buckled-ankle-boots-hnlza0iza3bz0014.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-mens-black-leather-buckled-ankle-boots-hnlza0iza3bz0014_2.jpg
+included:
+- Shoes
+- Original box
+price: 399.99
+photos_product_only: true
+upper_material: Leather
+made_in: Italy
+style: Ankle
+sizes:
+- us: '7'
+  native: US 7
+  cost: 105.95
+  price: 399.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-mens-black-leather-buckled-ankle-boots-hnlza0-iza3b-z0014.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices.'

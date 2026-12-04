@@ -24,30 +24,9 @@ sizes:
   native: EU 35
   cost: 85.95
   price: 249.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $85.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/isabel-marant-ewie-sporty-leather-sneakers-ochre-24pbk0061fa-b1e02s-ochre.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
-- us: '6'
-  native: EU 36
-  cost: 85.95
-  price: 249.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $85.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
-  url: https://www.jomashop.com/isabel-marant-ewie-sporty-leather-sneakers-ochre-24pbk0061fa-b1e02s-ochre.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
-- us: '7'
-  native: EU 37
-  cost: 85.95
-  price: 249.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $85.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
-  url: https://www.jomashop.com/isabel-marant-ewie-sporty-leather-sneakers-ochre-24pbk0061fa-b1e02s-ochre.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

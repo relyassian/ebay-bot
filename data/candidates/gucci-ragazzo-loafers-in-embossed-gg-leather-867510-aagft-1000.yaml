@@ -24,34 +24,30 @@ style: Loafer
 sizes:
 - us: '8'
   native: UK 7.5
-  cost: 356.4
+  cost: 582.95
   price: 649.99
-  source: Jomashop (45% coupon BF45 -> $356.4, Cyber Monday, browser API read 2026-11-29;
-    US 8 = Gucci UK 7.5 per Jomashop variant name, free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/gucci-ragazzo-loafers-in-embossed-gg-leather-867510-aagft-1000.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-30T00:34:33Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '7.5'
   native: UK 7
-  cost: 356.4
+  cost: 582.95
   price: 649.99
-  source: Jomashop (45% coupon BF45 -> $356.4, Cyber Monday, browser API read 2026-11-29;
-    US 7.5 = Gucci UK 7 per Jomashop variant name, free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/gucci-ragazzo-loafers-in-embossed-gg-leather-867510-aagft-1000.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-30T00:34:33Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '12.5'
   native: UK 12
-  cost: 356.4
+  cost: 582.95
   price: 649.99
-  source: Jomashop (45% coupon BF45 -> $356.4, Cyber Monday, browser API read 2026-11-29;
-    US 12.5 = Gucci UK 12 per Jomashop variant name, free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/gucci-ragazzo-loafers-in-embossed-gg-leather-867510-aagft-1000.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-11-30T00:34:33Z'
-photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
-  Not another eBay seller's. Price from eBay sold comps (Gucci loafers med ~$595-600,
-  p75 ~$700); bot/market.py re-vets before listing.
+  checked_at: '2026-12-04T11:55:58Z'
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's. Price from eBay sold comps (Gucci loafers med ~$595-600, p75 ~$700); bot/market.py re-vets
+  before listing.

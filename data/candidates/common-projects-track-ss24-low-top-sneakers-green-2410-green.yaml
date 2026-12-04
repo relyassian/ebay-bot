@@ -26,44 +26,8 @@ sizes:
   native: EU 39
   cost: 126.95
   price: 299.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '7'
-  native: EU 40
-  cost: 126.95
-  price: 299.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '8'
-  native: EU 41
-  cost: 126.95
-  price: 299.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '9'
-  native: EU 42
-  cost: 126.95
-  price: 299.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '10'
-  native: EU 43
-  cost: 126.95
-  price: 299.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $126.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/common-projects-track-ss24-low-top-sneakers-2410-green.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
+  checked_at: '2026-12-04T11:55:58Z'

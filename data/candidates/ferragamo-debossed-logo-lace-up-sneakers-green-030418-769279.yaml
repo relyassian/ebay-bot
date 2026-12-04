@@ -23,30 +23,12 @@ photos_product_only: true
 made_in: Italy
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). First price estimate, no eBay comps; bot/market.py re-prices.'
 sizes:
-- us: '5'
-  native: US 5
-  cost: 178.95
-  price: 449.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/ferragamo-debossed-logo-lace-up-sneakers-030418-769279.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
-- us: '6'
-  native: US 6
-  cost: 178.95
-  price: 449.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
-  url: https://www.jomashop.com/ferragamo-debossed-logo-lace-up-sneakers-030418-769279.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
 - us: '7'
   native: US 7
   cost: 178.95
   price: 449.99
-  source: Jomashop public product page read 2026-12-02 ~19:10 ET via Firecrawl (45% coupon BF45 -> $178.95, free shipping; size list on page, per-size stock unverified)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-debossed-logo-lace-up-sneakers-030418-769279.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:58:00Z'
+  checked_at: '2026-12-04T11:55:58Z'

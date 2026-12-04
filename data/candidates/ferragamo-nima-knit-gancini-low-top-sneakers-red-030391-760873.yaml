@@ -23,112 +23,83 @@ made_in: Italy
 sizes:
 - us: '10'
   native: US 10
-  cost: 215.95
+  cost: 338.0
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
-- us: '10.5'
-  native: US 10.5
-  cost: 215.95
-  price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
-  url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '5.5'
   native: US 5.5
-  cost: 215.95
+  cost: 303.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '6'
   native: US 6
-  cost: 215.95
+  cost: 142.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '6.5'
   native: US 6.5
   cost: 215.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '7'
   native: US 7
-  cost: 215.95
+  cost: 206.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '7.5'
   native: US 7.5
-  cost: 215.95
+  cost: 263.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '8'
   native: US 8
-  cost: 215.95
+  cost: 175.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '8.5'
   native: US 8.5
-  cost: 215.95
+  cost: 169.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '9'
   native: US 9
-  cost: 215.95
+  cost: 220.95
   price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
-- us: '9.5'
-  native: US 9.5
-  cost: 215.95
-  price: 499.99
-  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $215.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
-    page price shown for the default size)
-  url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-030391-760873.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T05:36:34Z'
+  checked_at: '2026-12-04T11:55:58Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

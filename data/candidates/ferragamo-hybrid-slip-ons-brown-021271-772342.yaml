@@ -1,0 +1,33 @@
+id: ferragamo-hybrid-slip-ons-brown-021271-772342
+brand: Ferragamo
+model: Hybrid Slip-Ons
+colorway: Brown
+style_code: 021271 772342
+category: sneaker
+department: Men
+color: Brown
+size_system: US
+retail_price: 995.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-hybrid-slipons-021271-772342_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-hybrid-slipons-021271-772342_5.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-hybrid-slipons-021271-772342_3.jpg
+included:
+- Shoes
+- Original box
+price: 599.99
+photos_product_only: true
+upper_material: Rubber
+made_in: Italy
+sizes:
+- us: '9'
+  native: US 9
+  cost: 198.95
+  price: 599.99
+  source: Jomashop browser API read 2026-12-04 (productDetail per-size stock + plp now_price, BF45 45% coupon while has_coupon=1, free shipping)
+  url: https://www.jomashop.com/ferragamo-hybrid-slip-ons-021271-772342.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T12:30:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices.'

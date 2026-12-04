@@ -23,71 +23,29 @@ photos_product_only: true
 sizes:
 - us: '5'
   native: EU 35
-  cost: 166.69
+  cost: 133.95
   price: 279.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 36.5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-231rome-f-myo-v-wisteria-white.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '5.5'
   native: EU 35.5
-  cost: 166.69
+  cost: 121.95
   price: 279.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 36.5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-231rome-f-myo-v-wisteria-white.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '6'
-  native: EU 36
-  cost: 166.69
-  price: 279.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 36.5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-231rome-f-myo-v-wisteria-white.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 - us: '6.5'
   native: EU 36.5
   cost: 144.95
   price: 279.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 36.5 only: this size)'
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-231rome-f-myo-v-wisteria-white.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '7'
-  native: EU 37
-  cost: 166.69
-  price: 279.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 36.5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-231rome-f-myo-v-wisteria-white.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '9'
-  native: EU 39
-  cost: 166.69
-  price: 279.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 36.5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-231rome-f-myo-v-wisteria-white.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
-- us: '9.5'
-  native: EU 39.5
-  cost: 166.69
-  price: 279.99
-  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 36.5 only: cost = page price x1.15 as a cushion,
-    per-size price/stock unverified)'
-  url: https://www.jomashop.com/jimmy-choo-rome-f-leather-low-top-sneakers-231rome-f-myo-v-wisteria-white.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T09:40:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

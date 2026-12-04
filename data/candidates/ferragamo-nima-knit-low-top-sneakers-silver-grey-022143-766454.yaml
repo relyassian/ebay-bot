@@ -24,17 +24,8 @@ sizes:
   native: US 10
   cost: 366.95
   price: 649.99
-  source: Jomashop (45% coupon BF45, page read 2026-12-02 ~18:00 ET, free shipping)
+  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/ferragamo-nima-knit-low-top-sneakers-022143-766454.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-02T23:00:00Z'
-- us: '11'
-  native: US 11
-  cost: 366.95
-  price: 649.99
-  source: Jomashop (45% coupon BF45, page read 2026-12-02 ~18:00 ET, free shipping)
-  url: https://www.jomashop.com/ferragamo-nima-knit-low-top-sneakers-022143-766454.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:00:00Z'
+  checked_at: '2026-12-04T11:55:58Z'
