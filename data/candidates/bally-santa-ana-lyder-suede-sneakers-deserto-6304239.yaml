@@ -1,0 +1,83 @@
+id: bally-santa-ana-lyder-suede-sneakers-deserto-6304239
+brand: Bally
+model: Santa Ana Lyder Suede Sneakers
+colorway: Deserto
+style_code: '6304239'
+category: w_sneaker
+department: Women
+color: Deserto
+size_system: EU
+retail_price: 680.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-santa-ana-lyder-suede-sneakers-6304239.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-santa-ana-lyder-suede-sneakers-6304239_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-santa-ana-lyder-suede-sneakers-6304239_3.jpg
+included:
+- Shoes
+- Original box
+price: 339.99
+photos_product_only: true
+made_in: Italy
+sizes:
+- us: '4.5'
+  native: EU 35
+  cost: 119.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $119.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-santa-ana-lyder-suede-sneakers-6304239.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '5.5'
+  native: EU 36
+  cost: 119.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $119.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-santa-ana-lyder-suede-sneakers-6304239.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '6.5'
+  native: EU 37
+  cost: 119.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $119.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-santa-ana-lyder-suede-sneakers-6304239.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '7.5'
+  native: EU 38
+  cost: 119.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $119.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-santa-ana-lyder-suede-sneakers-6304239.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '8.5'
+  native: EU 39
+  cost: 119.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $119.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-santa-ana-lyder-suede-sneakers-6304239.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '9.5'
+  native: EU 40
+  cost: 119.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $119.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-santa-ana-lyder-suede-sneakers-6304239.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

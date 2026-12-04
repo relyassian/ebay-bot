@@ -1,0 +1,62 @@
+id: burberry-check-knit-box-low-top-sneakers-black-ip-chk-8083477
+brand: Burberry
+model: Check Knit Box Low-Top Sneakers
+colorway: Black Check
+style_code: '8083477'
+category: sneaker
+department: Men
+color: Black
+size_system: EU
+retail_price: 840.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-check-knit-box-lowtop-sneakers-8083477.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-check-knit-box-lowtop-sneakers-8083477_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-check-knit-box-lowtop-sneakers-8083477_3.jpg
+included:
+- Shoes
+- Original box
+price: 419.99
+made_in: Italy
+sizes:
+- us: '10'
+  native: EU 43
+  cost: 209.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $209.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-check-knit-box-low-top-sneakers-8083477.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '6'
+  native: EU 39
+  cost: 209.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $209.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-check-knit-box-low-top-sneakers-8083477.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '8'
+  native: EU 41
+  cost: 209.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $209.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-check-knit-box-low-top-sneakers-8083477.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '9'
+  native: EU 42
+  cost: 209.95
+  price: 419.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $209.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-check-knit-box-low-top-sneakers-8083477.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

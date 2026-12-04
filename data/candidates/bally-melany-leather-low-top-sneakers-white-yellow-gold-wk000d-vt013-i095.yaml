@@ -1,0 +1,44 @@
+id: bally-melany-leather-low-top-sneakers-white-yellow-gold-wk000d-vt013-i095
+brand: Bally
+model: Melany Leather Low-Top Sneakers
+colorway: White/Yellow Gold
+style_code: WK000D VT013 I095
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 675.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-melany-leather-lowtop-sneakers-wk000d-vt013-i095.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-melany-leather-lowtop-sneakers-wk000d-vt013-i095_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-melany-leather-lowtop-sneakers-wk000d-vt013-i095_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-melany-leather-lowtop-sneakers-wk000d-vt013-i095_4.jpg
+included:
+- Shoes
+- Original box
+price: 339.99
+photos_product_only: true
+upper_material: Leather
+sizes:
+- us: '10.5'
+  native: EU 41
+  cost: 99.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $99.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-sneakers-wk000d-vt013-i095.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '4.5'
+  native: EU 35
+  cost: 99.95
+  price: 339.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $99.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-sneakers-wk000d-vt013-i095.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

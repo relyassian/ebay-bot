@@ -1,0 +1,43 @@
+id: bally-weldy-low-top-leather-sneakers-white-lipstick-6300532
+brand: Bally
+model: Weldy Low-Top Leather Sneakers
+colorway: White/Lipstick
+style_code: '6300532'
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 650.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-weldy-lowtop-leather-sneakers-6300532.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-weldy-lowtop-leather-sneakers-6300532_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-weldy-lowtop-leather-sneakers-6300532_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-weldy-lowtop-leather-sneakers-6300532_4.jpg
+included:
+- Shoes
+- Original box
+price: 329.99
+photos_product_only: true
+sizes:
+- us: '5.5'
+  native: EU 36
+  cost: 99.95
+  price: 329.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $99.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-weldy-low-top-leather-sneakers-6300532.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '7.5'
+  native: EU 38
+  cost: 99.95
+  price: 329.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $99.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-weldy-low-top-leather-sneakers-6300532.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

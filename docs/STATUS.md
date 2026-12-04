@@ -3,6 +3,12 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Listing run #2, 2026-12-04 ~01:00 ET (manual fire; Rafael: "goal 1,000, widen the search")
+- Added 23 more Jomashop candidates (BF45 page price = cost; same caveats as run #1: default-size price, page-level stock only). Total pushed tonight: 55 (32 + 23), all pass bot/listing.make_draft. Publishing still waits for the 3am ET eBay quota reset.
+- Mix: Bally (Lyder zebra/leopard, Melany, Myron, Palmy, Parrel, Raise Royalty, Santa Ana, Sussex Sonney, Weldy, Giuli sage, Katy long boots), Burberry (Check Knit Box x2, Box Checked, Stock EKD, Terrace Check), Ferragamo (Detroit, Garda, patent-trim), Cavalli hair-on-calf Chelsea boots.
+- NOT DONE: Nike/Adidas/basketball, Foot Locker, Dick's, SSENSE, END, Mytheresa, Farfetch, GOAT, StockX, apparel. They need per-size stock reads in the Mac browser (the shell has no access and Firecrawl cannot read their per-size stock); only Jomashop was widened. Next Mac research run should do those. 82 more ranked Jomashop shoes remain in the same category pages (boots, loafers, Ferragamo widths need width support first).
+- Reminder: the 1,000 goal is limited by the eBay API quota and the account selling limit more than by candidates; apply for the Application Growth Check.
+
 ## Daily listing run 2026-12-04 ~00:30 ET (automated; Firecrawl only, no Mac browser)
 - QUOTA: eBay Trading API quota still exhausted until 3am ET (daily-sync runs at 03:30, 04:09, 04:17Z failed; the 05:17Z one passed). Candidates pushed now publish on the first sync after the reset.
 - New products live in the last ~24h: 0 (drafts_state live 227 / blocked 3, same as 24h ago; every candidate on disk was already built). No invalid drafts. 3 Burberry women's Sub sneakers still blocked (photos not confirmed product-only; Dec 3 fix may not have rebuilt them).

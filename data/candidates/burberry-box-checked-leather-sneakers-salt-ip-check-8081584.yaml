@@ -1,0 +1,84 @@
+id: burberry-box-checked-leather-sneakers-salt-ip-check-8081584
+brand: Burberry
+model: Box Checked Leather Sneakers
+colorway: Salt Check
+style_code: '8081584'
+category: sneaker
+department: Men
+color: Salt
+size_system: EU
+retail_price: 890.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-box-checked-leather-sneakers-8081584.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-box-checked-leather-sneakers-8081584_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-box-checked-leather-sneakers-8081584_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-box-checked-leather-sneakers-8081584_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-box-checked-leather-sneakers-8081584_5.jpg
+included:
+- Shoes
+- Original box
+price: 449.99
+made_in: Italy
+sizes:
+- us: '10'
+  native: EU 43
+  cost: 231.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $231.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-box-checked-leather-sneakers-8081584.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '11'
+  native: EU 44
+  cost: 231.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $231.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-box-checked-leather-sneakers-8081584.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '6'
+  native: EU 39
+  cost: 231.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $231.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-box-checked-leather-sneakers-8081584.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '7'
+  native: EU 40
+  cost: 231.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $231.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-box-checked-leather-sneakers-8081584.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '8'
+  native: EU 41
+  cost: 231.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $231.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-box-checked-leather-sneakers-8081584.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+- us: '9'
+  native: EU 42
+  cost: 231.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:39Z via Firecrawl (45% coupon BF45 -> $231.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/burberry-box-checked-leather-sneakers-8081584.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:39:20Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'
