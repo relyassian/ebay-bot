@@ -1069,3 +1069,7 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - International: yes for everything possible; confirm each store can ship to each destination the item can go; buyer pays international shipping (eBay International Shipping or own intl rates; check duties/Authenticity Guarantee eligibility, AG is US-only for sneakers so intl buyers likely non-AG items first); stores ship to Rafael in NJ first, then he reships.
 - Track everything and test every selling method (eBay, Shopify site, other platforms, offers, sale badges, returns, prices) and what item types sell: log per listing/method/category (views, watchers, sales, days to sell, profit) and report what works.
 - Work order: pricing rule on live listings, out-of-stock display + grace period, listing backup export, hourly monitoring + reliability, coupons/gift cards, higher-ticket research, price-drop watchlist, store-sale scanner, intl shipping, testing log.
+
+## Dec 3 late: pricing rule live in code
+- `pricing.undercut_cheapest: 20` (config.yaml): `sync.market_drops` now targets ~$20 under the cheapest comparable eBay listing (shipping included), min 1 comp, ending 4.99/9.99; $26 net floor unchanged; drops only (raises stay under the 15% auto-raise rule). Set to 0 for the old "just under median" rule. Test: tests/test_ads_market.py::test_undercut_cheapest_rule.
+- Next: out-of-stock display + 2-read grace period, listing backup export, hourly monitoring/health line.

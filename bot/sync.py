@@ -182,11 +182,15 @@ def market_drops(listing: Listing, sources: dict, cfg: dict, auto: list, discoun
     from bot.market import market_for
     from bot.profit import floor_price
     now = now or datetime.now(timezone.utc)
-    m = market_for(listing.item_id, min_n=int(cfg.get("pricing", {}).get("market_min_n", 3)))
+    undercut = float(cfg.get("pricing", {}).get("undercut_cheapest", 0) or 0)
+    # Rafael, Dec 3: price about $20 under the cheapest comparable new listing (incl. its shipping); $26 net stays the floor
+    m = market_for(listing.item_id, min_n=1 if undercut else int(cfg.get("pricing", {}).get("market_min_n", 3)))
     if not m:
         return []
     from bot.profit import charm_near
-    target_mkt = charm_near(m["median"] - 0.01, below=m["median"] - 0.01)   # at or just under the median, ending 4.99/9.99
+    ref = (m.get("cheapest") if undercut and m.get("cheapest") else m["median"])
+    ref = ref - undercut if undercut and m.get("cheapest") else ref
+    target_mkt = charm_near(ref - 0.01, below=ref - 0.01)   # just under the reference, ending 4.99/9.99
     mult = cfg.get("pricing", {}).get("decay_floor_mult", 1.0)
     # Rafael (Oct 8) test: on a few listings, matching the market may go down to the $100 minimum (1x), not 1.5x
     if str(listing.item_id) in set(map(str, cfg.get("pricing", {}).get("floor100_items", []))):

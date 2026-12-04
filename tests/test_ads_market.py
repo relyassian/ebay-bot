@@ -119,3 +119,20 @@ def test_category_fee_athletic_8_percent_casual_13_6():
     assert with_category_fee(cfg, athletic)["profit"]["ebay_fee_rate"] == 0.08
     assert with_category_fee(cfg, casual)["profit"]["ebay_fee_rate"] == cfg["profit"]["ebay_fee_rate"]
     assert net_profit(339.99, 165, with_category_fee(cfg, athletic)) > net_profit(339.99, 165, cfg)
+
+
+def test_undercut_cheapest_rule(monkeypatch):
+    from datetime import datetime, timezone
+    import bot.market as mk
+    from bot.sync import market_drops
+    cfg = load_config()
+    cfg = dict(cfg, pricing=dict(cfg["pricing"], undercut_cheapest=20, market_floor_net=26))
+    now = datetime.now(timezone.utc)
+    lst = NS(item_id="U1", variations=[NS(size="9", price=900.0, available=1), NS(size="10", price=900.0, available=1)],
+             price=None, quantity=None, sold=None)
+    src = {("U1", "9"): NS(cost=300.0, overseas=False, source="GOAT", checked_at=now),
+           ("U1", "10"): NS(cost=560.0, overseas=False, source="GOAT", checked_at=now)}
+    monkeypatch.setattr(mk, "market_for", lambda iid, **kw: {"median": 700.0, "cheapest": 650.0, "n": 3})
+    ch = {c.size: c.new_price for c in market_drops(lst, src, cfg, [], now=now)}
+    assert 620 <= ch["9"] <= 630            # ~$20 under the $650 cheapest
+    assert ch["10"] > 630                   # cost 560: held at the $26 net floor, not below it
