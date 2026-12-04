@@ -1107,3 +1107,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Ad rate finding: some listings are at 20% (Gucci sale paid $213.88 ad fee on $969.99; eBay suggests ~2%). ads_state says 8%; check actual vs state. Lowering the rate needs Rafael's OK.
 - Store: Starter $4.95/mo (250 free listings), Basic $21.95 (1,000 free). Recommended Basic for 500 listings. Not purchased; awaiting Rafael's yes.
 - Logos: brand/logo_a.png, logo_b.png, logo_c.png sent; waiting for his pick.
+
+## Dec 4 00:30 Rafael's new asks
+- Wants: direct ship on everything (told him AG sneakers must go via NJ/authenticator; his choice per order), expand brands/stores (Nike/Adidas/basketball, Foot Locker, Dick's, Supreme, clothing), 1,000 listings goal, nicer descriptions without "final sale", returns with buyer-paid return shipping where protected.
+- Done: removed "All sales are final" footer from descriptions (bot/listing.py). Existing live listings keep old text until revised.
+- Open: research new stores/brands (stock-after-sale risk, cancellation risk at Foot Locker/Dick's), returns policy per store (data/store_returns.yaml).

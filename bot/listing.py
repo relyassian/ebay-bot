@@ -260,8 +260,8 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
     out += [f"<h2 style='{_CSS['h2']}'>Shipping</h2><p style='{_CSS['p']}'>{ship}</p>",
             f"<h2 style='{_CSS['h2']}'>Questions</h2><p style='{_CSS['p']}'>Message us any time before you buy: "
             "sizing, details, extra photos. We reply quickly.</p>",
-            f"<p style='{_CSS['foot']}'>All sales are final; please check your size before you buy. "
-            "Thank you for shopping with us.</p></div>"]
+            f"<p style='{_CSS['foot']}'>Please check your size against the guide above, and message us if you are unsure. "
+            "Thank you for shopping with Rafs Select.</p></div>"]
     return "".join(out)
 
 
