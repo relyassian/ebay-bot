@@ -1063,3 +1063,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Rafael does the social posts. Rafael creates the Rafs Select email.
 - Priority now: bot never fails (quota-safe, self-healing), everything automated, hourly monitoring.
 - Dec 3 22:30 ET: daily Telegram update simplified (bot/digest.py): sent after 10am ET; only sales since yesterday, watchers (+change), unanswered buyer messages, and Needs you. Health/self-healing alerts still to add.
+
+## Dec 3 22:37 ET decisions (Rafael)
+- Feedback requests to buyers only when likely positive (delivered on time, no complaint/problem message, authentication passed); never to buyers who complained.
+- International: yes for everything possible; confirm each store can ship to each destination the item can go; buyer pays international shipping (eBay International Shipping or own intl rates; check duties/Authenticity Guarantee eligibility, AG is US-only for sneakers so intl buyers likely non-AG items first); stores ship to Rafael in NJ first, then he reships.
+- Track everything and test every selling method (eBay, Shopify site, other platforms, offers, sale badges, returns, prices) and what item types sell: log per listing/method/category (views, watchers, sales, days to sell, profit) and report what works.
+- Work order: pricing rule on live listings, out-of-stock display + grace period, listing backup export, hourly monitoring + reliability, coupons/gift cards, higher-ticket research, price-drop watchlist, store-sale scanner, intl shipping, testing log.
