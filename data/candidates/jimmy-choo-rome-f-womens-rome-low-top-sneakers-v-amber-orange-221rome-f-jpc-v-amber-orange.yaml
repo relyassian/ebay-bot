@@ -1,0 +1,42 @@
+id: jimmy-choo-rome-f-womens-rome-low-top-sneakers-v-amber-orange-221rome-f-jpc-v-amber-orange
+brand: Jimmy Choo
+model: Rome/F Womens Rome Low Top Sneakers
+colorway: V Amber Orange
+style_code: 221ROME/F JPC V AMBER ORANGE
+category: w_sneaker
+department: Women
+color: V
+size_system: EU
+retail_price: 820.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-romef-womens-rome-low-top-sneakers-221romef-jpc-v-amber-orange.jpg
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-romef-womens-rome-low-top-sneakers-221romef-jpc-v-amber-orange_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-romef-womens-rome-low-top-sneakers-221romef-jpc-v-amber-orange_3.jpg
+included:
+- Shoes
+- Original box
+upper_material: Leather
+price: 319.99
+photos_product_only: true
+sizes:
+- us: '4'
+  native: EU 34
+  cost: 170.95
+  price: 319.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 34 only: this size)'
+  url: https://www.jomashop.com/jimmy-choo-rome-f-womens-rome-low-top-sneakers-221rome-f-jpc-v-amber-orange.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '5'
+  native: EU 35
+  cost: 196.59
+  price: 319.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 34 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/jimmy-choo-rome-f-womens-rome-low-top-sneakers-221rome-f-jpc-v-amber-orange.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

@@ -1,0 +1,63 @@
+id: bally-athyna-calf-suede-low-top-sneakers-ghiaccio-6230351
+brand: Bally
+model: Athyna Calf Suede Low-Top Sneakers
+colorway: Ghiaccio
+style_code: '6230351'
+category: w_sneaker
+department: Women
+color: Ghiaccio
+size_system: EU
+retail_price: 365.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-athyna-calf-suede-lowtop-sneakers-6230351_1.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-athyna-calf-suede-lowtop-sneakers-6230351_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-athyna-calf-suede-lowtop-sneakers-6230351_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-athyna-calf-suede-lowtop-sneakers-6230351_4.jpg
+included:
+- Shoes
+- Original box
+upper_material: Suede
+price: 199.99
+photos_product_only: true
+sizes:
+- us: '4.5'
+  native: EU 35
+  cost: 106.89
+  price: 199.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-athyna-calf-suede-low-top-sneakers-6230351.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '5'
+  native: EU 35.5
+  cost: 92.95
+  price: 199.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: this size)'
+  url: https://www.jomashop.com/bally-athyna-calf-suede-low-top-sneakers-6230351.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '5.5'
+  native: EU 36
+  cost: 106.89
+  price: 199.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-athyna-calf-suede-low-top-sneakers-6230351.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '6'
+  native: EU 36.5
+  cost: 106.89
+  price: 199.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-athyna-calf-suede-low-top-sneakers-6230351.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

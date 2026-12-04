@@ -1,0 +1,42 @@
+id: bally-sussex-sonney-low-top-sneakers-sole-white-new-rhu-6304783
+brand: Bally
+model: Sussex Sonney Low-Top Sneakers
+colorway: Sole/White/New Rhu
+style_code: '6304783'
+category: w_sneaker
+department: Women
+color: Sole
+size_system: EU
+retail_price: 690.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-sussex-sonney-lowtop-sneakers-6304783.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-sussex-sonney-lowtop-sneakers-6304783_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-sussex-sonney-lowtop-sneakers-6304783_3.jpg
+included:
+- Shoes
+- Original box
+upper_material: Suede
+price: 269.99
+photos_product_only: true
+sizes:
+- us: '7'
+  native: EU 37.5
+  cost: 99.95
+  price: 269.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 37.5 only: this size)'
+  url: https://www.jomashop.com/bally-sussex-sonney-low-top-sneakers-6304783.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '7.5'
+  native: EU 38
+  cost: 114.94
+  price: 269.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 37.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-sussex-sonney-low-top-sneakers-6304783.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

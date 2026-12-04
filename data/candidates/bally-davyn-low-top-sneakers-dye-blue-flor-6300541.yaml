@@ -1,0 +1,53 @@
+id: bally-davyn-low-top-sneakers-dye-blue-flor-6300541
+brand: Bally
+model: Davyn Low-Top Sneakers
+colorway: Dye Blue/Flor
+style_code: '6300541'
+category: w_sneaker
+department: Women
+color: Dye
+size_system: EU
+retail_price: 630.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-davyn-lowtop-sneakers-6300541_1.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-davyn-lowtop-sneakers-6300541_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-davyn-lowtop-sneakers-6300541_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-davyn-lowtop-sneakers-6300541_4.jpg
+included:
+- Shoes
+- Original box
+upper_material: Leather
+price: 239.99
+photos_product_only: true
+sizes:
+- us: '5.5'
+  native: EU 36
+  cost: 131.04
+  price: 239.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 40 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-davyn-low-top-sneakers-6300541.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '6.5'
+  native: EU 37
+  cost: 131.04
+  price: 239.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 40 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-davyn-low-top-sneakers-6300541.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '9.5'
+  native: EU 40
+  cost: 113.95
+  price: 239.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 40 only: this size)'
+  url: https://www.jomashop.com/bally-davyn-low-top-sneakers-6300541.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

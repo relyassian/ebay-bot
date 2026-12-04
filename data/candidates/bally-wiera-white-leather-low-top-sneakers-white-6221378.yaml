@@ -1,0 +1,83 @@
+id: bally-wiera-white-leather-low-top-sneakers-white-6221378
+brand: Bally
+model: Wiera White Leather Low-top Sneakers
+colorway: White
+style_code: '6221378'
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 590.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-wiera-white-leather-lowtop-sneakers-6221378.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-wiera-white-leather-lowtop-sneakers-6221378_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-wiera-white-leather-lowtop-sneakers-6221378_3.jpg
+included:
+- Shoes
+- Original box
+upper_material: Leather
+price: 259.99
+photos_product_only: true
+made_in: Italy
+sizes:
+- us: '4.5'
+  native: EU 35
+  cost: 152.89
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-wiera-white-leather-low-top-sneakers-6221378.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '5'
+  native: EU 35.5
+  cost: 132.95
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: this size)'
+  url: https://www.jomashop.com/bally-wiera-white-leather-low-top-sneakers-6221378.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '5.5'
+  native: EU 36
+  cost: 152.89
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-wiera-white-leather-low-top-sneakers-6221378.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '6'
+  native: EU 36.5
+  cost: 152.89
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-wiera-white-leather-low-top-sneakers-6221378.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '6.5'
+  native: EU 37
+  cost: 152.89
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-wiera-white-leather-low-top-sneakers-6221378.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '7'
+  native: EU 37.5
+  cost: 152.89
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 35.5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-wiera-white-leather-low-top-sneakers-6221378.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

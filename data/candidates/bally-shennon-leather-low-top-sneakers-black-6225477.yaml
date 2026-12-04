@@ -1,0 +1,43 @@
+id: bally-shennon-leather-low-top-sneakers-black-6225477
+brand: Bally
+model: Shennon Leather Low-Top Sneakers
+colorway: Black
+style_code: '6225477'
+category: w_sneaker
+department: Women
+color: Black
+size_system: EU
+retail_price: 420.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-shennon-leather-lowtop-sneakers-6225477.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-shennon-leather-lowtop-sneakers-6225477_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-shennon-leather-lowtop-sneakers-6225477_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-shennon-leather-lowtop-sneakers-6225477_4.jpg
+included:
+- Shoes
+- Original box
+upper_material: Leather
+price: 259.99
+photos_product_only: true
+sizes:
+- us: '6.5'
+  native: EU 37
+  cost: 131.95
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 37 only: this size)'
+  url: https://www.jomashop.com/bally-shennon-leather-low-top-sneakers-6225477.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+- us: '7.5'
+  native: EU 38
+  cost: 151.74
+  price: 259.99
+  source: 'Jomashop public page read 2026-12-04 ~09:30Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 37 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/bally-shennon-leather-low-top-sneakers-6225477.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T09:40:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'
