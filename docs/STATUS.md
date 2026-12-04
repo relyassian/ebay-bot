@@ -1073,3 +1073,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 ## Dec 3 late: pricing rule live in code
 - `pricing.undercut_cheapest: 20` (config.yaml): `sync.market_drops` now targets ~$20 under the cheapest comparable eBay listing (shipping included), min 1 comp, ending 4.99/9.99; $26 net floor unchanged; drops only (raises stay under the 15% auto-raise rule). Set to 0 for the old "just under median" rule. Test: tests/test_ads_market.py::test_undercut_cheapest_rule.
 - Next: out-of-stock display + 2-read grace period, listing backup export, hourly monitoring/health line.
+
+## Dec 3 23:30: ramp-up batch 1 built (not yet live-verified)
+- DONE in code (68 tests pass): $20-under-cheapest pricing rule; out-of-stock grace period (`sync.out_of_stock_grace_reads: 2`, state `data/stock_misses.json`; sizes already stay on the listing at qty 0, which eBay shows as "Out of stock"); listing backup export (`python -m bot.export` -> data/exports/listings_backup.json/.csv, runs after every snapshot); health line in the daily Telegram message (`bot/digest._health`); returns table skeleton `data/store_returns.yaml` (all `to_verify`).
+- FOUND: eBay call quota is exhausted on most runs (237 listing errors in sync_errors.txt). This is the real bottleneck; the Growth Check (ticket 261202-000087) matters most. Fewer GetItem calls per run is the next code fix.
+- NEXT: cut GetItem polling (read from snapshot where possible), verify store return windows, coupons/gift cards research, higher-ticket research, price-drop watchlist, sale scanner, intl shipping, testing log, brand/new email.

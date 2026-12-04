@@ -99,6 +99,37 @@ def _views(ids: list[str]) -> tuple[dict, dict] | None:
     return out[0], out[1]
 
 
+def _health() -> str:
+    """One line: is the machine healthy? (Rafael, Dec 3: self-healing, one health line in the daily message.)"""
+    problems = []
+    f = ROOT / "data" / "last_daily_run.txt"
+    try:
+        age = (datetime.now(NY).date() - datetime.fromisoformat(f.read_text().strip()).date()).days
+        if age >= 2:
+            problems.append(f"daily sync last ran {age} days ago")
+    except Exception:
+        problems.append("daily sync status unknown")
+    src = ROOT / "data" / "source_prices.csv"
+    if src.exists():
+        age_h = (datetime.now().timestamp() - src.stat().st_mtime) / 3600
+        if age_h > 36:
+            problems.append(f"store prices are {age_h / 24:.0f} days old")
+    err = ROOT / "data" / "sync_errors.txt"
+    quota = 0
+    other = 0
+    if err.exists():
+        for ln in err.read_text().splitlines():
+            if "exceeded usage limit" in ln:
+                quota += 1
+            elif ln.strip():
+                other += 1
+    if quota:
+        problems.append(f"eBay call limit hit on {quota} listings (retries on its own)")
+    if other:
+        problems.append(f"{other} listings had errors")
+    return "✅ All systems normal" if not problems else "🛠 Health: " + "; ".join(problems)
+
+
 def build(token: str) -> str:
     from bot.notices import pop_all
     now = datetime.now(NY)
@@ -137,6 +168,7 @@ def build(token: str) -> str:
         un = []
     lines.append(f"Messages waiting for a reply: {len(un)}" + "".join(
         f"\n• {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:70])}" for m in un[:5]))
+    lines.append(_health())
     DAYLOG.write_text("{}")
     needs = pop_all()
     act = [n for n in needs if n["kind"] in ("approve", "problem")]

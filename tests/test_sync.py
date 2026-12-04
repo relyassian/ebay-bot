@@ -80,3 +80,15 @@ def test_sold_size_waits_for_store_check_after_sale():
     assert not auto and notes[0][0] == "waiting"
     auto, _, _ = decide(lst(("9", 899.99, 1, 1)), {("1", "9"): src(450, age_h=0.1)}, CFG, NOW, sold_at=sold)
     assert avail(auto) == {"9": 1}
+
+
+def test_grace_period_before_hiding():
+    from datetime import timedelta
+    misses = {}
+    cfg = dict(CFG, sync=dict(CFG.get("sync", {}), out_of_stock_grace_reads=2))
+    s1 = src(None); s1.checked_at = NOW - timedelta(hours=2)
+    auto, _, notes = decide(lst(("9", 899.99, 1, 0)), {("1", "9"): s1}, cfg, NOW, misses=misses)
+    assert auto == [] and notes[0][0] == "waiting"           # first sold-out read: keep it on sale
+    s2 = src(None); s2.checked_at = NOW - timedelta(hours=1)
+    auto, _, notes = decide(lst(("9", 899.99, 1, 0)), {("1", "9"): s2}, cfg, NOW, misses=misses)
+    assert auto and auto[0].new_available == 0               # second read: out of stock

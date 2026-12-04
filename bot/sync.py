@@ -85,8 +85,24 @@ def _sold_at() -> dict:
     return out
 
 
+MISSES = ROOT / "data" / "stock_misses.json"
+
+
+def load_misses() -> dict:
+    import json
+    try:
+        return json.loads(MISSES.read_text())
+    except Exception:
+        return {}
+
+
+def save_misses(m: dict) -> None:
+    import json
+    MISSES.write_text(json.dumps(m, indent=1, sort_keys=True))
+
+
 def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = None, discount: float = 0.0,
-           sold_at: dict | None = None):
+           sold_at: dict | None = None, misses: dict | None = None):
     """Return (auto_changes, proposals, notes). Pure function: easy to test.
     notes: (kind, size, detail) with kind in hidden | relisted | waiting."""
     now = now or datetime.now(timezone.utc)
@@ -100,6 +116,21 @@ def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = No
     for size, price, available, sold in rows:
         src = sources.get((listing.item_id, size))
         fresh = bool(src and src.checked_at and (now - src.checked_at).total_seconds() <= max_age * 3600)
+        key = f"{listing.item_id}|{size}"
+        if fresh and src.cost is not None:
+            if misses is not None:
+                misses.pop(key, None)
+        elif fresh and misses is not None and available > 0:
+            # Rafael, Dec 3: many stores hold several pairs, so one "sold out" read is not enough to pull a size.
+            # Hide only after `out_of_stock_grace_reads` DIFFERENT fresh reads in a row say sold out. Stale/missing data hides at once.
+            rec = misses.get(key) or {"n": 0, "last": ""}
+            stamp = src.checked_at.isoformat()
+            if rec["last"] != stamp:
+                rec = {"n": rec["n"] + 1, "last": stamp}
+            misses[key] = rec
+            if rec["n"] < int(cfg.get("sync", {}).get("out_of_stock_grace_reads", 2)):
+                notes.append(("waiting", size, f"sold-out read {rec['n']}, watching before taking it off"))
+                continue
         if not fresh or src.cost is None:
             # No current, in-stock source (none found, no data, or data too old) → never leave it on sale:
             # a sale there could only end in a cancellation. Hidden sizes stay hidden until fresh data says so.
@@ -299,6 +330,7 @@ def run(live: bool) -> list:
     from bot.pricing import load_log, save_log
     applied, groups, props, checked, errors = [], {}, [], 0, []
     price_log = load_log()
+    misses = load_misses()
     from bot import experiments as exp
     exp_state = exp.load()
 
@@ -353,7 +385,7 @@ def run(live: bool) -> list:
         disc = discount_for(item_id)
         from bot.ads import cfg_for
         icfg = cfg_for(cfg, listing.item_id)          # this listing's own ad rate (Oct 7)
-        auto, proposals, notes = decide(listing, sources, icfg, discount=disc, sold_at=_sold_at())
+        auto, proposals, notes = decide(listing, sources, icfg, discount=disc, sold_at=_sold_at(), misses=misses)
         drops = (decays(listing, sources, icfg, price_log, auto, discount=disc)
                  if cfg.get("pricing", {}).get("decay", True) else [])
         if cfg.get("pricing", {}).get("match_market", False):
@@ -410,6 +442,7 @@ def run(live: bool) -> list:
 
     if live:
         save_log(price_log)
+        save_misses(misses)
         exp.save(exp_state, cfg)
     raises = save_proposals(props)
     msgs = sync_report(live, applied, groups, raises, checked)

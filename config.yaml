@@ -100,6 +100,7 @@ alerts:
 sync:
   max_source_age_hours: 36    # older source data counts as unknown
   auto_raise_pct: 0.15        # Rafael, Oct 5: raises up to +15% happen automatically; bigger ones wouldn't sell → size stays off sale
+  out_of_stock_grace_reads: 2   # Rafael, Dec 3: stores often hold several pairs; hide a size only after 2 different fresh sold-out reads
   allow_single_source: true   # Rafael, Oct 1: list/relist with just 1 store in stock; he accepts the cancellation risk
   ignore_items: [358573823614]  # AirPods Max — Rafael's own item
   single_source_items: [356084785661]  # Ferragamo cufflinks: only Cettire stocks them; Rafael OK'd (Sept 30)

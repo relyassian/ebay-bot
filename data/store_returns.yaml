@@ -1,0 +1,13 @@
+# Per-store returns table (Rafael, Dec 3). Offer buyers returns on a listing ONLY if every store that supplies it has a return
+# window longer than: our eBay return window + delivery to us + repack/authentication time (rule of thumb: store window >= buyer window + 14 days).
+# status: to_verify = NOT yet read from the store's own policy page; never act on a to_verify row.
+stores:
+  GOAT:      {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  StockX:    {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Cettire:   {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Farfetch:  {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  SSENSE:    {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  END:       {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Italist:   {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Mytheresa: {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Jomashop:  {window_days: null, return_shipping_paid_by: null, status: to_verify}
