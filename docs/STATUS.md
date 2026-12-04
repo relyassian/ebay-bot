@@ -1091,3 +1091,7 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 ## Dec 3 23:55: rafsselect@gmail.com connected
 - Gmail connector for rafsselect@gmail.com is `Gmail_a46dbaf8` (mcp__Gmail_a46dbaf8__*). Inbox so far: only Google setup/security mail. Point order/tracking monitors here once store accounts are created under it.
 - Gucci buyer note (xbarron27, order 09-15515-21642): "need by December 19th tops", from the eBay order checkout note, not email. Still unanswered; GOAT delivery expected ~Dec 4-10; eBay ship-by Dec 7.
+
+## Dec 3 ~20:45 ET: Gucci buyer replied (browser)
+- Sent via eBay order page "Message buyer" to xbarron27 (order 09-15515-21642): thanks + "should have it by Dec 19 as long as there are no delays". MISTAKE: the text box did not clear (cmd+a no-op), so eBay sent BOTH drafts joined together; the first draft wrongly said the order "is already on its way". Buyer sees it twice. Not unsendable. Offered Rafael a one-line clarification. Lesson: in the eBay message box, check the box is empty / use ctrl+a or reload before retyping, and screenshot before Send.
+- Order page facts: eBay AG label created, tracking 386064083126, buyer est. delivery Dec 12-19; pair not yet in hand (GOAT 170403152).
