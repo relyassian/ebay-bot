@@ -381,84 +381,89 @@ def run(live: bool) -> list:
         words = [w.lower() for w in cfg.get("sync", {}).get("ignore_title_words", [])]
         if any(w in listing.title.lower() for w in words):
             continue
-        checked += 1
         try:
-            from bot.shipto import apply as _shipto
-            note = _shipto(cfg, item_id, token, live)
-            if note:
-                print("shipto", note)
-        except Exception as e:      # eBay may want an international service on this listing: log it, keep syncing
-            errors.append(f"{item_id}: couldn't open it to other countries ({str(e)[:200]})")
-        if cfg.get("listing", {}).get("fuller_titles"):
-            from bot.titles import enhance
-            new_title = enhance(listing.title, listing.specifics)
-            if new_title:
-                print(f"title {item_id}: {listing.title!r} -> {new_title!r}")
-                if live:
-                    try:
-                        from bot.ebay.trading import revise_title
-                        revise_title(item_id, new_title, token)
-                        groups.setdefault("titles", []).append((short_name(new_title), [None], 1, "", None, listing.url))
-                    except Exception as e:      # eBay may refuse title edits on some listings: not worth a warning
-                        print(f"title not updated for {item_id}: {str(e)[:200]}")
-        from bot.markdown import discount_for
-        disc = discount_for(item_id)
-        from bot.ads import cfg_for
-        icfg = cfg_for(cfg, listing.item_id)          # this listing's own ad rate (Oct 7)
-        auto, proposals, notes = decide(listing, sources, icfg, discount=disc, sold_at=_sold_at(), misses=misses)
-        drops = (decays(listing, sources, icfg, price_log, auto, discount=disc)
-                 if cfg.get("pricing", {}).get("decay", True) else [])
-        if cfg.get("pricing", {}).get("match_market", False):
-            mk = market_drops(listing, sources, icfg, auto, discount=disc)
-            drops = [c for c in drops if c.size not in {m.size for m in mk}] + mk
-        held = exp.active(cfg, item_id)             # price-test listing: held at its test price (Dec 1)
-        if held:
-            drops = []
-        auto += drops
-        notes += [("lowered", c.size, c.new_price) for c in drops]
-        if held:
-            if str(item_id) in exp.down_items(cfg):
-                def _step(size, price, _l=listing, _i=icfg):
-                    from bot.pricing import decay_price
-                    src = sources.get((_l.item_id, size))
-                    if not (src and src.cost is not None):
-                        return None
-                    return decay_price(price, src.cost, src.overseas, _i, taxable=is_taxable(cfg, _l.item_id),
-                                       shipping=store_shipping(cfg, src.source), base=item_min_net(cfg, _l.item_id))
-                xr = exp.drops(cfg, listing, auto, exp_state, _step)
-            else:
-                xr = exp.raises(cfg, listing, auto, exp_state)
-            auto += xr
-            notes += [("raised" if str(item_id) in exp.up_items(cfg) else "lowered", c.size, c.new_price) for c in xr]
-        if not disc and not held:         # listings in an eBay sale keep their price until the sale ends
-            auto += grid_raises(listing, auto)
-        if auto and live:
+            checked += 1
             try:
-                revise(listing, auto, token, cfg["listing"]["quantity_per_size"])
-            except Exception as e:      # one listing failing must not stop the others
-                errors.append(f"{short_name(listing.title)} ({item_id}): eBay refused the change ({str(e)[:300]})")
-                continue
-        if live:
-            from bot.pricing import track
-            for c in drops:
-                row = track(price_log, item_id, c.size, c.new_price, datetime.now(timezone.utc))
-                row["drops"] = row.get("drops", 0) + 1
-        name, total = short_name(listing.title), max(len(listing.variations), 1)
-        for kind in ("relisted", "hidden", "waiting", "lowered", "raised"):
-            rows = [n for n in notes if n[0] == kind]
-            if not rows:
-                continue
-            extra = ""
-            if kind in ("lowered", "raised"):
-                extra = "now from $" + f"{min(r[2] for r in rows):,.2f}"
-            if kind == "relisted":
-                nets = [r[2] for r in rows]
-                extra = (f"you'd make ${min(nets):.0f}" if min(nets) == max(nets)
-                         else f"you'd make ${min(nets):.0f}–${max(nets):.0f}")
-            groups.setdefault(kind, []).append((name, [r[1] for r in rows], total, extra, listing.photo, listing.url))
-        for p in proposals:
-            props.append({"item_id": item_id, "size": p[1], "old": p[2], "new": p[3], "name": name,
-                          "store": p[5], "cost": p[6], "photo": listing.photo, "url": listing.url})
+                from bot.shipto import apply as _shipto
+                note = _shipto(cfg, item_id, token, live)
+                if note:
+                    print("shipto", note)
+            except Exception as e:      # eBay may want an international service on this listing: log it, keep syncing
+                errors.append(f"{item_id}: couldn't open it to other countries ({str(e)[:200]})")
+            if cfg.get("listing", {}).get("fuller_titles"):
+                from bot.titles import enhance
+                new_title = enhance(listing.title, listing.specifics)
+                if new_title:
+                    print(f"title {item_id}: {listing.title!r} -> {new_title!r}")
+                    if live:
+                        try:
+                            from bot.ebay.trading import revise_title
+                            revise_title(item_id, new_title, token)
+                            groups.setdefault("titles", []).append((short_name(new_title), [None], 1, "", None, listing.url))
+                        except Exception as e:      # eBay may refuse title edits on some listings: not worth a warning
+                            print(f"title not updated for {item_id}: {str(e)[:200]}")
+            from bot.markdown import discount_for
+            disc = discount_for(item_id)
+            from bot.ads import cfg_for
+            icfg = cfg_for(cfg, listing.item_id)          # this listing's own ad rate (Oct 7)
+            auto, proposals, notes = decide(listing, sources, icfg, discount=disc, sold_at=_sold_at(), misses=misses)
+            drops = (decays(listing, sources, icfg, price_log, auto, discount=disc)
+                     if cfg.get("pricing", {}).get("decay", True) else [])
+            if cfg.get("pricing", {}).get("match_market", False):
+                mk = market_drops(listing, sources, icfg, auto, discount=disc)
+                drops = [c for c in drops if c.size not in {m.size for m in mk}] + mk
+            held = exp.active(cfg, item_id)             # price-test listing: held at its test price (Dec 1)
+            if held:
+                drops = []
+            auto += drops
+            notes += [("lowered", c.size, c.new_price) for c in drops]
+            if held:
+                if str(item_id) in exp.down_items(cfg):
+                    def _step(size, price, _l=listing, _i=icfg):
+                        from bot.pricing import decay_price
+                        src = sources.get((_l.item_id, size))
+                        if not (src and src.cost is not None):
+                            return None
+                        return decay_price(price, src.cost, src.overseas, _i, taxable=is_taxable(cfg, _l.item_id),
+                                           shipping=store_shipping(cfg, src.source), base=item_min_net(cfg, _l.item_id))
+                    xr = exp.drops(cfg, listing, auto, exp_state, _step)
+                else:
+                    xr = exp.raises(cfg, listing, auto, exp_state)
+                auto += xr
+                notes += [("raised" if str(item_id) in exp.up_items(cfg) else "lowered", c.size, c.new_price) for c in xr]
+            if not disc and not held:         # listings in an eBay sale keep their price until the sale ends
+                auto += grid_raises(listing, auto)
+            if auto and live:
+                try:
+                    revise(listing, auto, token, cfg["listing"]["quantity_per_size"])
+                except Exception as e:      # one listing failing must not stop the others
+                    errors.append(f"{short_name(listing.title)} ({item_id}): eBay refused the change ({str(e)[:300]})")
+                    continue
+            if live:
+                from bot.pricing import track
+                for c in drops:
+                    row = track(price_log, item_id, c.size, c.new_price, datetime.now(timezone.utc))
+                    row["drops"] = row.get("drops", 0) + 1
+            name, total = short_name(listing.title), max(len(listing.variations), 1)
+            for kind in ("relisted", "hidden", "waiting", "lowered", "raised"):
+                rows = [n for n in notes if n[0] == kind]
+                if not rows:
+                    continue
+                extra = ""
+                if kind in ("lowered", "raised"):
+                    extra = "now from $" + f"{min(r[2] for r in rows):,.2f}"
+                if kind == "relisted":
+                    nets = [r[2] for r in rows]
+                    extra = (f"you'd make ${min(nets):.0f}" if min(nets) == max(nets)
+                             else f"you'd make ${min(nets):.0f}–${max(nets):.0f}")
+                groups.setdefault(kind, []).append((name, [r[1] for r in rows], total, extra, listing.photo, listing.url))
+            for p in proposals:
+                props.append({"item_id": item_id, "size": p[1], "old": p[2], "new": p[3], "name": name,
+                              "store": p[5], "cost": p[6], "photo": listing.photo, "url": listing.url})
+        except Exception as e:      # Dec 4: one listing's bug must never stop the whole run
+            errors.append(f"{item_id}: skipped after an internal error ({type(e).__name__}: {str(e)[:200]})")
+            print(f"sync error on {item_id}:", repr(e))
+            continue
 
     if live:
         cur_f.write_text(_json.dumps(cursor))
