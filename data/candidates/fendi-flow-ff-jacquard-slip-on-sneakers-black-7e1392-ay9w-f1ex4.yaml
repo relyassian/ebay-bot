@@ -1,0 +1,51 @@
+id: fendi-flow-ff-jacquard-slip-on-sneakers-black-7e1392-ay9w-f1ex4
+brand: Fendi
+model: Flow FF Jacquard Slip-On Sneakers
+colorway: Black/Anthracite
+style_code: 7E1392-AY9W-F1EX4
+category: sneaker
+department: Men
+color: Black
+size_system: UK
+retail_price: 1196.27
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/fendi-flow-ff-jacquard-slipon-sneakers-7e1392ay9wf1ex4.jpg
+included:
+- Shoes
+- Original box
+upper_material: Nylon
+price: 1049.99
+photos_product_only: true
+sizes:
+- us: '9'
+  native: UK 8
+  cost: 657.95
+  price: 1049.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 9 only: this size)'
+  url: https://www.jomashop.com/fendi-flow-ff-jacquard-slip-on-sneakers-7e1392-ay9w-f1ex4.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '10'
+  native: UK 9
+  cost: 756.64
+  price: 1049.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 9 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/fendi-flow-ff-jacquard-slip-on-sneakers-7e1392-ay9w-f1ex4.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '11'
+  native: UK 10
+  cost: 756.64
+  price: 1049.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 9 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/fendi-flow-ff-jacquard-slip-on-sneakers-7e1392-ay9w-f1ex4.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'
+made_in: Italy

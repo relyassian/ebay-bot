@@ -3,6 +3,13 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Daily listing run 2026-12-04 ~5:00am ET, 2nd pass (automated; Firecrawl only, no Mac browser)
+- QUOTA: no block (daily-sync/sale-alerts green after the 3am ET reset). Live products: drafts_state live 280 (+53 vs 227 yesterday; minimum 18 met), blocked 3, invalid 2 (fixed below, rebuild on next daily-sync).
+- FIXED the 2 invalid drafts: Bally Ginny Chelsea boots got `upper_material: Leather` (Walmart/Jomashop-feed page states Leather); Bally Katy long boots got `style: Knee High` (Jomashop page: "Knee-High Boots").
+- NEW CANDIDATES: 7 (Jomashop, all pass make_draft): Fendi Flow Technical Fabric women's, Fendi Flow FF Jacquard slip-on men's, Fendi Match Denim men's, Autry Medalist Syrah men's, Autry Medalist Bicolor women's, Axel Arigato Dice-A men's (white/off white) and women's (white/beige). Same caveat as before: the page shows the BF45 coupon price of the default size only; other sizes cost = page price x1.15. Prices are first estimates without eBay comps (bot/market.py re-prices).
+- SKIPPED: Ferragamo Cassina (Cyber Week price $498, no BF45 coupon), Cavalli 'Box: No' items, kids, Fendi/Autry/Reebok/MM6/Veja items beyond these 7 (not read yet).
+- MONITOR: Jomashop rows fresh. GOAT (380) and StockX (85) rows expire Dec 5 ~00:50-01:20Z (Fri 7:50-8:20pm ET) and need the Mac browser; if not refreshed, those sizes go off sale for Shabbat. Stale >36h and off sale: END, Farfetch, Antonioli, Cettire (old).
+
 ## Daily listing run 2026-12-04 ~4:15am ET (automated; Firecrawl only, no Mac browser)
 - QUOTA: reset at 3am ET; daily-sync dispatched earlier ran green (08:31Z, 17m48s). No quota block now.
 - New products live in the last ~12h: drafts_state live 227 -> 275 (+48 vs the 18 minimum; the 55 Jomashop candidates from the 00:30/01:00 runs published after the reset). Blocked 3 (Burberry women's Sub sneakers, photos not confirmed product-only).

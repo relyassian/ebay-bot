@@ -1,0 +1,71 @@
+id: fendi-match-denim-low-top-sneakers-blue-7e1495-amf1-f1jid
+brand: Fendi
+model: Match Denim Low-Top Sneakers
+colorway: Denim/Blue
+style_code: 7E1495-AMF1-F1JID
+category: sneaker
+department: Men
+color: Blue
+size_system: UK
+retail_price: 1050.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/fendi-match-denim-lowtop-sneakers-7e1495amf1f1jid.jpg
+included:
+- Shoes
+- Original box
+upper_material: Denim
+price: 799.99
+photos_product_only: true
+sizes:
+- us: '7'
+  native: UK 6
+  cost: 536.99
+  price: 799.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 8 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/fendi-match-denim-low-top-sneakers-7e1495-amf1-f1jid.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '8'
+  native: UK 7
+  cost: 466.95
+  price: 799.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 8 only: this size)'
+  url: https://www.jomashop.com/fendi-match-denim-low-top-sneakers-7e1495-amf1-f1jid.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '9'
+  native: UK 8
+  cost: 536.99
+  price: 799.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 8 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/fendi-match-denim-low-top-sneakers-7e1495-amf1-f1jid.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '10'
+  native: UK 9
+  cost: 536.99
+  price: 799.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 8 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/fendi-match-denim-low-top-sneakers-7e1495-amf1-f1jid.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '11'
+  native: UK 10
+  cost: 536.99
+  price: 799.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 8 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/fendi-match-denim-low-top-sneakers-7e1495-amf1-f1jid.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'
+made_in: Italy

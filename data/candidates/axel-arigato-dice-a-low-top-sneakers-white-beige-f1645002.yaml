@@ -1,0 +1,71 @@
+id: axel-arigato-dice-a-low-top-sneakers-white-beige-f1645002
+brand: Axel Arigato
+model: Dice-A Low-Top Sneakers
+colorway: White/Beige
+style_code: F1645002-WHITE /BEIGE
+category: w_sneaker
+department: Women
+color: White
+size_system: EU
+retail_price: 249.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/a/x/axel-arigato-dicea-lowtop-sneakers-f1645002white-beige.jpg
+included:
+- Shoes
+- Original box
+upper_material: Leather
+price: 149.99
+photos_product_only: true
+sizes:
+- us: '5'
+  native: EU 35
+  cost: 53.95
+  price: 149.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: this size)'
+  url: https://www.jomashop.com/axel-arigato-dice-a-low-top-sneakers-f1645002-white-beige.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '6'
+  native: EU 36
+  cost: 62.04
+  price: 149.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/axel-arigato-dice-a-low-top-sneakers-f1645002-white-beige.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '6.5'
+  native: EU 37
+  cost: 62.04
+  price: 149.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/axel-arigato-dice-a-low-top-sneakers-f1645002-white-beige.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '7.5'
+  native: EU 38
+  cost: 62.04
+  price: 149.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/axel-arigato-dice-a-low-top-sneakers-f1645002-white-beige.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+- us: '8.5'
+  native: EU 39
+  cost: 62.04
+  price: 149.99
+  source: 'Jomashop public page read 2026-12-04 ~10:00Z via Firecrawl (45% coupon BF45, free shipping over $100; page shows the coupon price of the default size 5 only: cost = page price x1.15 as a cushion,
+    per-size price/stock unverified)'
+  url: https://www.jomashop.com/axel-arigato-dice-a-low-top-sneakers-f1645002-white-beige.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T10:00:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'
+made_in: Portugal
