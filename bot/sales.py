@@ -22,28 +22,44 @@ def run() -> list[str]:
         if key in seen:
             continue
         src = sources.get((s.item_id, s.size))
-        evtn = any("evtn" in l.lower() for l in s.ship_to)
         name = short_name(s.title, 60)
-        cfg_sync = load_config().get("sync", {})
+        cfg_all = load_config()
+        cfg_sync = cfg_all.get("sync", {})
         own = (s.item_id in set(map(str, cfg_sync.get("ignore_items", [])))
                or any(w.lower() in s.title.lower() for w in cfg_sync.get("ignore_title_words", [])))
+        from html import escape as e
+        from datetime import datetime, timedelta
+        profit_txt = ""
         if own:
-            buy = "1. This is your own item: just pack it up."
+            buy = "BUY: this is your own item, just pack it up."
         elif src and src.cost is not None:
             from bot.promos import lines_for
-            buy = (f"1. Buy US {s.size or '-'} at {src.source} for about ${src.cost:.2f}:\n{src.url}\n"
-                   + "\n".join(lines_for(src.source))
-                   + "\nTip: buy through Rakuten for cashback if the store is on it.")
+            store = src.source.split("(")[0].split()[0] if src.source else "the store"
+            from bot.profit import landed_cost, net_profit, with_category_fee, is_taxable
+            cfgc = with_category_fee(cfg_all, s.item_id)
+            landed = landed_cost(src.cost, cfgc, overseas=bool(getattr(src, "overseas", False)),
+                                 taxable=is_taxable(cfgc, s.item_id))
+            profit_txt = f"Profit: about ${net_profit(s.price, landed, cfgc):,.0f} (cost ${src.cost:,.0f} + shipping/tax)"
+            codes = [l for l in lines_for(store) if l.startswith("🏷")]
+            more = [l for l in lines_for(store) if not l.startswith("🏷")]
+            buy = (f"BUY US {s.size or '-'} at {store}, about ${src.cost:,.2f}:\n{src.url}\n"
+                   + ("\n".join(codes) if codes else "No code on file") + "\n" + "\n".join(more))
         else:
-            buy = f"1. Buy US {s.size or '-'}: ⚠️ no store on file. Check the stores now."
-        ship = "2. Ship it to this address (copy exactly):\n" + "\n".join(s.ship_to)
-        warn = ("\n\n⚠️ Put the line starting with evtn on address line 2. Ship direct from every store, "
-                "GOAT included, even if its form shortens that line." if evtn else "")
-        from html import escape as e
-        # Rafael (Oct 5): sales come through right away, in bold, as ONE message
-        text = (f"<b>💰 SOLD! {e(name)} · US {e(str(s.size or '-'))} · ${s.price:,.2f}</b>\n"
-                f"<b>Order {e(s.order_id)}</b>\n\n<b>{e(buy)}</b>\n\n{e(ship)}{e(warn)}"
-                f"\n\nListing: https://www.ebay.com/itm/{s.item_id}")
+            buy = f"BUY US {s.size or '-'}: ⚠️ no store on file. Check the stores now."
+        f = cfg_all.get("fulfillment", {})
+        ship = ("SHIP THE STORE ORDER TO (copy exactly):\n" + "\n".join(f.get("buy_ship_to", []))
+                + "\nThen repack plainly (no store paperwork) and send it with eBay's free label in this order.")
+        try:
+            by = (datetime.fromisoformat(s.created.replace("Z", "+00:00"))
+                  + timedelta(days=int(f.get("ship_by_days", 7)))).strftime("%a %b %-d")
+        except Exception:
+            by = "see the eBay sale email"
+        # Rafael (Dec 3): ONE bold message right away: item, sale price, profit, address, links, code, ship-by
+        text = (f"<b>💰 SOLD! {e(name)} · US {e(str(s.size or '-'))}</b>\n"
+                f"<b>Sold for ${s.price:,.2f}</b>" + (f" · <b>{e(profit_txt)}</b>" if profit_txt else "") + "\n"
+                f"Order {e(s.order_id)} · ship to eBay by about {e(by)}\n\n"
+                f"<b>{e(buy)}</b>\n\n{e(ship)}"
+                f"\n\nSale page: https://www.ebay.com/itm/{s.item_id}")
         alerts.append({"text": text, "html": True})
         new_keys.append(key)
         try:
