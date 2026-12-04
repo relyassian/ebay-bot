@@ -112,6 +112,17 @@ def cmd_show(args) -> int:
 
 
 def main(argv=None) -> int:
+    """Any command that only fails because eBay's daily call quota is spent exits 0: nothing was lost, it retries next run (Dec 3)."""
+    try:
+        return _main(argv)
+    except RuntimeError as e:
+        if "exceeded usage limit" in str(e):
+            print("eBay daily call quota used up; this run is skipped and retries on the next one:", str(e)[:200])
+            return 0
+        raise
+
+
+def _main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="bot")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("auth-url")
