@@ -1078,3 +1078,7 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - DONE in code (68 tests pass): $20-under-cheapest pricing rule; out-of-stock grace period (`sync.out_of_stock_grace_reads: 2`, state `data/stock_misses.json`; sizes already stay on the listing at qty 0, which eBay shows as "Out of stock"); listing backup export (`python -m bot.export` -> data/exports/listings_backup.json/.csv, runs after every snapshot); health line in the daily Telegram message (`bot/digest._health`); returns table skeleton `data/store_returns.yaml` (all `to_verify`).
 - FOUND: eBay call quota is exhausted on most runs (237 listing errors in sync_errors.txt). This is the real bottleneck; the Growth Check (ticket 261202-000087) matters most. Fewer GetItem calls per run is the next code fix.
 - NEXT: cut GetItem polling (read from snapshot where possible), verify store return windows, coupons/gift cards research, higher-ticket research, price-drop watchlist, sale scanner, intl shipping, testing log, brand/new email.
+
+## Dec 3 23:40: Rafs Select email
+- Rafael's new business email: rafsselect@gmail.com (replaces his personal email on new accounts). No Gmail connector for it yet: needs connecting before monitors can read it. I never enter its password; Rafael creates/logs in to accounts.
+- Rafael asked to reply to all customers: message desk checks eBay inbox hourly; the last read (21:24Z) showed 0 unanswered, and eBay call quota blocks later reads until 3am ET reset.
