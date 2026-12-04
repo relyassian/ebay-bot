@@ -125,4 +125,5 @@ fulfillment:                    # Rafael, Dec 3: stores ship to him in NJ (no fo
     - Rafael Elyassian
     - 2401 Woodland Rd
     - Manchester, NJ 08759-6135
-  ship_by_days: 7               # eBay Authenticity Guarantee ship-by window; the exact date is on the eBay sale email
+  ship_by_days: 7
+  direct_ship_non_ag: true    # Rafael, Dec 4: non-Authenticity-Guarantee orders ship straight from the store to the buyer; AG orders still go to NJ first (they must reach eBay's authenticator)               # eBay Authenticity Guarantee ship-by window; the exact date is on the eBay sale email

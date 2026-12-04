@@ -65,8 +65,14 @@ def run() -> list[str]:
         else:
             buy = f"BUY US {s.size or '-'}: ⚠️ no store on file. Check the stores now."
         f = cfg_all.get("fulfillment", {})
-        ship = ("SHIP THE STORE ORDER TO (copy exactly):\n" + "\n".join(f.get("buy_ship_to", []))
-                + "\nThen repack plainly (no store paperwork) and send it with eBay's free label in this order.")
+        ag = any("evtn" in l.lower() for l in (s.ship_to or []))
+        if f.get("direct_ship_non_ag") and not ag and s.ship_to:
+            # Rafael, Dec 4: ship straight to the buyer whenever possible (anything not going through Authenticity Guarantee).
+            ship = ("SHIP THE STORE ORDER STRAIGHT TO THE BUYER (copy exactly):\n" + "\n".join(s.ship_to)
+                    + "\nAsk the store for a plain box with no invoice or prices. Add the tracking number to eBay when the store sends it.")
+        else:
+            ship = ("SHIP THE STORE ORDER TO (copy exactly):\n" + "\n".join(f.get("buy_ship_to", []))
+                    + "\nThen repack plainly (no store paperwork) and send it with eBay's free label in this order.")
         try:
             by = (datetime.fromisoformat(s.created.replace("Z", "+00:00"))
                   + timedelta(days=int(f.get("ship_by_days", 7)))).strftime("%a %b %-d")

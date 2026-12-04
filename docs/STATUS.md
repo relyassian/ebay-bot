@@ -1100,3 +1100,10 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Goal: 500 live listings (157 now). eBay Store plans (annual billing, from eBay's fees page): Basic $21.95/mo = 1,000 free fixed-price listings; Premium $59.95 = 10,000. Recommended Basic. Not purchased: waiting on Rafael's yes (purchase). Store name: Rafs Select.
 - Fastest path to 500: raise API quota (Growth Check 261202-000087) and bulk upload via Seller Hub CSV (no API calls; Rafael uploads the file) in batches of 100+. Candidate research (source price + stock) is the other limit.
 - Rafael asked about shipping store orders directly to buyers to skip the return-window issue. Standing rule stays: NO direct ship (eBay drop-shipping policy; AG sneakers must go via authenticator; GOAT truncates eVTN). Waiting on his explicit decision if he wants to reverse for non-AG items.
+
+## Dec 4 (later) update
+- Direct ship: non-AG sales now alert "ship the store order straight to the buyer" (`fulfillment.direct_ship_non_ag: true`, bot/sales.py). AG items (eVTN in address) still go to NJ first. Risk: eBay drop-shipping policy.
+- eBay shows 248 active listings ($333,743.72, qty 579). data/snapshot.json was stale (157). Re-run the snapshot workflow after the 3am ET quota reset.
+- Ad rate finding: some listings are at 20% (Gucci sale paid $213.88 ad fee on $969.99; eBay suggests ~2%). ads_state says 8%; check actual vs state. Lowering the rate needs Rafael's OK.
+- Store: Starter $4.95/mo (250 free listings), Basic $21.95 (1,000 free). Recommended Basic for 500 listings. Not purchased; awaiting Rafael's yes.
+- Logos: brand/logo_a.png, logo_b.png, logo_c.png sent; waiting for his pick.
