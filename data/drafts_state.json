@@ -1,4 +1,24 @@
 {
+  "autry-medalist-leather-low-top-sneakers-white-syrah-aulmll68": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "autry-medalist-low-bicolor-sneakers-white-black-aulwwb01": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "axel-arigato-court-sneakers-white-pink-f1634004": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "axel-arigato-dice-a-low-top-sneakers-white-beige-f1645002": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "axel-arigato-dice-a-low-top-sneakers-white-off-white-f2591002": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "balenciaga-anatomic-runner-sneakers-grey-mix-829106-wanrn-1100": {
     "item_id": "820429838763",
     "status": "live"
@@ -32,7 +52,8 @@
     "status": "live"
   },
   "bally-asha-leather-high-top-sneakers-black-6220065": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-athyna-calf-suede-low-top-sneakers-ghiaccio-6230351": {
     "item_id": "820434858685",
@@ -59,7 +80,8 @@
     "status": "live"
   },
   "bally-bitti-nubuck-leather-sneakers-blue-sky-6231634": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-bitti-nubuck-leather-sneakers-caillou-6231635": {
     "errors": [
@@ -131,17 +153,15 @@
     "status": "live"
   },
   "bally-fridia-leather-low-top-sneakers-black-6222892": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-fridia-leather-low-top-sneakers-blanc-6222893": {
     "item_id": "820429894768",
     "status": "live"
   },
   "bally-ginny-chunky-chelsea-boots-silver-black-wb0013-te002-i751": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "bally-gioele-leather-and-recycled-polyester-boots-multiblack-black-wb000w-vt169-i991": {
     "item_id": "820434779038",
@@ -160,7 +180,8 @@
     "status": "live"
   },
   "bally-glendy-leather-low-top-sneakers-ink-blue-navy-6302697": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-grained-leather-perthy-loafers-black-black-bone-msd02p-vt002-i9s": {
     "item_id": "820415025031",
@@ -187,11 +208,7 @@
     "status": "live"
   },
   "bally-katy-patent-leather-long-boots-orchid-bone-wb8506-ve003-i436": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Warning 21920406: Authenticity Guarantee [Authenticity Guarantee, Authenticity Guarantee]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "bally-kuba-m-leather-low-top-sneakers-white-6234669": {
     "errors": [
@@ -286,6 +303,9 @@
     "item_id": "820434608864",
     "status": "live"
   },
+  "bally-rebby-leather-low-top-sneakers-marine-ballyred-msk08y-vt179-i5l8": {
+    "status": "waiting_limit"
+  },
   "bally-rebby-leather-low-top-sneakers-white-bally-red-msk08y-vt179-i0i0": {
     "item_id": "820429895111",
     "status": "live"
@@ -351,7 +371,8 @@
     "status": "live"
   },
   "bally-wiera-white-leather-low-top-sneakers-white-6221378": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-wiggles-calf-suede-sneakers-dusty-white-6303444": {
     "item_id": "820434609150",
@@ -496,6 +517,15 @@
   "dg-portofino-lambskin-off-white": {
     "item_id": "820253018496",
     "status": "live"
+  },
+  "fendi-flow-ff-jacquard-slip-on-sneakers-black-7e1392-ay9w-f1ex4": {
+    "status": "waiting_limit"
+  },
+  "fendi-flow-technical-fabric-sneakers-maya-giallino-8e8620-ay9h-f1u4m": {
+    "status": "waiting_limit"
+  },
+  "fendi-match-denim-low-top-sneakers-blue-7e1495-amf1-f1jid": {
+    "status": "waiting_limit"
   },
   "ferragamo-atlante-2-hybrid-combat-boots-black-01f273-760711": {
     "item_id": "820434609603",
