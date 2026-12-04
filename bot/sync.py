@@ -219,8 +219,15 @@ def market_drops(listing: Listing, sources: dict, cfg: dict, auto: list, discoun
     if not m:
         return []
     from bot.profit import charm_near
-    ref = (m.get("cheapest") if undercut and m.get("cheapest") else m["median"])
-    ref = ref - undercut if undercut and m.get("cheapest") else ref
+    ch = m.get("cheapest")
+    if isinstance(ch, dict):          # market.json stores the cheapest comp as a dict {price, ...}
+        ch = ch.get("price")
+    try:
+        ch = float(ch) if ch is not None else None
+    except (TypeError, ValueError):
+        ch = None
+    ref = ch if undercut and ch else m["median"]
+    ref = ref - undercut if undercut and ch else ref
     target_mkt = charm_near(ref - 0.01, below=ref - 0.01)   # just under the reference, ending 4.99/9.99
     mult = cfg.get("pricing", {}).get("decay_floor_mult", 1.0)
     # Rafael (Oct 8) test: on a few listings, matching the market may go down to the $100 minimum (1x), not 1.5x

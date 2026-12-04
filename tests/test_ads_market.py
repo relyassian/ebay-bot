@@ -136,3 +136,18 @@ def test_undercut_cheapest_rule(monkeypatch):
     ch = {c.size: c.new_price for c in market_drops(lst, src, cfg, [], now=now)}
     assert 620 <= ch["9"] <= 630            # ~$20 under the $650 cheapest
     assert ch["10"] > 630                   # cost 560: held at the $26 net floor, not below it
+
+
+def test_cheapest_may_be_a_dict(monkeypatch):
+    """market.json stores the cheapest comp as a dict; the undercut rule must not crash on it (Dec 4 sync failure)."""
+    from datetime import datetime, timezone
+    import bot.market as mk
+    from bot.sync import market_drops
+    cfg = load_config()
+    cfg = dict(cfg, pricing=dict(cfg["pricing"], undercut_cheapest=20, market_floor_net=26))
+    now = datetime.now(timezone.utc)
+    lst = NS(item_id="U2", variations=[NS(size="9", price=900.0, available=1)], price=None, quantity=None, sold=None)
+    src = {("U2", "9"): NS(cost=300.0, overseas=False, source="GOAT", checked_at=now)}
+    monkeypatch.setattr(mk, "market_for", lambda iid, **kw: {"median": 700.0, "cheapest": {"price": 650.0, "url": "x"}, "n": 3})
+    ch = {c.size: c.new_price for c in market_drops(lst, src, cfg, [], now=now)}
+    assert 620 <= ch["9"] <= 630
