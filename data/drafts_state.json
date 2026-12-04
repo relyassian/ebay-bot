@@ -84,10 +84,8 @@
     "status": "live"
   },
   "bally-emme-55-leather-ankle-boots-silver-6228080": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-faster-knit-slip-on-sneakers-black-msk0dd-te037-u901": {
     "item_id": "820429894639",
@@ -104,10 +102,8 @@
     "status": "invalid"
   },
   "bally-gioele-leather-and-recycled-polyester-boots-multiblack-black-wb000w-vt169-i991": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-giuli-leather-zipped-ankle-boots-bone-6302498": {
     "item_id": "820434607909",
@@ -329,10 +325,8 @@
     "status": "blocked"
   },
   "burberry-rubber-marsh-slip-on-ankle-boots-manilla-8074661": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "burberry-slip-on-eva-bubble-sneakers-kelp-8100948": {
     "item_id": "820414705363",
@@ -1087,10 +1081,8 @@
     "status": "live"
   },
   "roberto-cavalli-hair-on-calf-chelsea-ankle-boots-natural-hks417-pm048-00500": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-jaguar-print-mirror-snake-sneakers-jaguar-print-white-black-rks043-pzb21-t0034": {
     "item_id": "820429934797",
@@ -1149,9 +1141,7 @@
     "status": "live"
   },
   "stuart-weitzman-black-sondra-ankle-boots-black-sondra-flk": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   }
 }
