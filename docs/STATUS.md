@@ -1095,3 +1095,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 ## Dec 3 ~20:45 ET: Gucci buyer replied (browser)
 - Sent via eBay order page "Message buyer" to xbarron27 (order 09-15515-21642): thanks + "should have it by Dec 19 as long as there are no delays". MISTAKE: the text box did not clear (cmd+a no-op), so eBay sent BOTH drafts joined together; the first draft wrongly said the order "is already on its way". Buyer sees it twice. Not unsendable. Offered Rafael a one-line clarification. Lesson: in the eBay message box, check the box is empty / use ctrl+a or reload before retyping, and screenshot before Send.
 - Order page facts: eBay AG label created, tracking 386064083126, buyer est. delivery Dec 12-19; pair not yet in hand (GOAT 170403152).
+
+## Dec 4 00:15: store plan + 500-listing goal
+- Goal: 500 live listings (157 now). eBay Store plans (annual billing, from eBay's fees page): Basic $21.95/mo = 1,000 free fixed-price listings; Premium $59.95 = 10,000. Recommended Basic. Not purchased: waiting on Rafael's yes (purchase). Store name: Rafs Select.
+- Fastest path to 500: raise API quota (Growth Check 261202-000087) and bulk upload via Seller Hub CSV (no API calls; Rafael uploads the file) in batches of 100+. Candidate research (source price + stock) is the other limit.
+- Rafael asked about shipping store orders directly to buyers to skip the return-window issue. Standing rule stays: NO direct ship (eBay drop-shipping policy; AG sneakers must go via authenticator; GOAT truncates eVTN). Waiting on his explicit decision if he wants to reverse for non-AG items.
