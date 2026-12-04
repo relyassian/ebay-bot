@@ -20,6 +20,7 @@ included:
 price: 349.99
 photos_product_only: true
 style: Ankle
+upper_material: Leather
 sizes:
 - us: '4.5'
   native: EU 35
