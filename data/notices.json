@@ -1183,5 +1183,40 @@
   "kind": "problem",
   "text": "820429935039: couldn't read it from eBay (GetItem failed: ['Your application has exceeded usage limit on this call, please make call to GetAPIAccessRules to check your call usage.'])",
   "at": "2026-12-03T20:54:38+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "bally-emme-55-leather-ankle-boots-silver-6228080: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and the",
+  "at": "2026-12-04T08:49:01+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "bally-ginny-chunky-chelsea-boots-silver-black-wb0013-te002-i751: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid",
+  "at": "2026-12-04T08:49:01+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "bally-gioele-leather-and-recycled-polyester-boots-multiblack-black-wb000w-vt169-i991: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this l",
+  "at": "2026-12-04T08:49:01+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "bally-katy-patent-leather-long-boots-orchid-bone-wb8506-ve003-i436: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and the",
+  "at": "2026-12-04T08:49:01+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "burberry-rubber-marsh-slip-on-ankle-boots-manilla-8074661: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value",
+  "at": "2026-12-04T08:49:01+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-hair-on-calf-chelsea-ankle-boots-natural-hks417-pm048-00500: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, e",
+  "at": "2026-12-04T08:49:01+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "stuart-weitzman-black-sondra-ankle-boots-black-sondra-flk: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value",
+  "at": "2026-12-04T08:49:01+00:00"
  }
 ]

@@ -126,7 +126,7 @@ market 820414805787: ours None vs cheapest 702.5 (1 others) · Ferragamo Benford
 market 820414805985: ours None vs cheapest 425.0 (5 others) · Ferragamo Benford Gancini Bit Loafers Brown Leathe
 market 820414806270: ours None vs cheapest 577.9 (1 others) · Ferragamo Black Fergal Logo Debossed Loafers Leath
 market 820414806568: ours None vs cheapest - (0 others) · Ferragamo Black Gorin Lace Up Gancini Derby Shoe L
-market 820414806772: ours 439.99 vs cheapest 228.0 (67 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
+market 820414806772: ours 439.99 vs cheapest 228.0 (69 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
 market 820414807021: ours None vs cheapest - (0 others) · Ferragamo Debros Gancini Ornament Loafers Black Le
 market 820414807223: ours 359.99 vs cheapest - (0 others) · Ferragamo Derby With Squared Toe Black Men's New
 market 820414807492: ours None vs cheapest 499.99 (1 others) · Ferragamo Devis Chunky Leather Derby Shoes White M
@@ -219,26 +219,7 @@ market 820429894073: ours 129.99 vs cheapest 54.0 (11 others) · Bally Asaka Lea
 market 820429894164: ours 239.99 vs cheapest - (0 others) · Bally Athyna Calf Suede Sneakers Ink Women's New
 market 820429894248: ours 269.99 vs cheapest - (0 others) · Bally Bahati Calf Suede Sneakers Black/Blush Women
 market 820429894341: ours 219.99 vs cheapest - (0 others) · Bally Bienne Bise Leather Trainers Black Women's N
-market 820429894509: ours 249.99 vs cheapest - (0 others) · Bally Comiss Calf Embossed High-Top Sneakers BlackTraceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/cli.py", line 314, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/cli.py", line 117, in main
-    return _main(argv)
-           ^^^^^^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/cli.py", line 242, in _main
-    msgs = list(run(args.live))
-                ^^^^^^^^^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/sync.py", line 405, in run
-    mk = market_drops(listing, sources, icfg, auto, discount=disc)
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ebay-bot/ebay-bot/bot/sync.py", line 223, in market_drops
-    ref = ref - undercut if undercut and m.get("cheapest") else ref
-          ~~~~^~~~~~~~~~
-TypeError: unsupported operand type(s) for -: 'dict' and 'float'
-
+market 820429894509: ours 249.99 vs cheapest - (0 others) · Bally Comiss Calf Embossed High-Top Sneakers Black
 market 820429894639: ours 549.99 vs cheapest - (0 others) · Bally Faster Knit Slip-On Sneakers Black Men's Aut
 market 820429894768: ours 119.99 vs cheapest 24.95 (4 others) · Bally Fridia Leather Low-Top Sneakers Blanc Women'
 market 820429894877: ours 299.99 vs cheapest - (0 others) · Bally Maily Calf Hair Low-Top Sneakers Bianco/Cuer
@@ -268,3 +249,40 @@ market 820429935039: ours 239.99 vs cheapest - (0 others) · Roberto Cavalli Zeb
 market 820312366345: ours None vs cheapest - (0 others) · Rhude Split Petrol Logo Long Sleeve T-Shirt Vintag
 market 820312366372: ours None vs cheapest - (0 others) · Rick Owens x Moncler Jumbo Short Sleeve T-Shirt Da
 Price check: 246 listings compared, 50 priced more than 5% above another seller.
+📋 Daily eBay check · Fri Dec 4
+
+What I did: raised the price a little on 8 listings because the store got pricier; lowered the price 3% on 24 listings that hadn't sold in a week.
+Nothing for you to do.
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/YzYAAeSwTxJq1pUA/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci x adidas Gazelle Suede Low Top Sneakers…\nSizes: US 7.5 · now from $509.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820204075474"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/M4sAAeSwO~Zq1qXO/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Screener GG Canvas Low Top Sneakers…\nSizes: US 7.5, 8.5 · now from $689.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820204075830"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/aqMAAeSwdrhq1qXb/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Noel Driver Loafer Black Leather Driving…\nSizes: US 12.5 · now from $529.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820205221755"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/dsIAAeSwP1Rq1qWY/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Rhyton Interlocking G Star Leather Low…\nSizes: US 7 · now from $519.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820207186641"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/0BQAAeSwzvtq1qXr/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nFerragamo Cosma High Top Sneakers Black New\nSizes: all 2 sizes · now from $419.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820228649253"}
+Also changed:
+• Price Raised: Ferragamo Lunar Paneled Slip-On Sneakers Red New (all 6 sizes) https://www.ebay.com/itm/820229263683
+• Price Raised: Ferragamo Nima Knit Low Top Sneakers Blue New (US 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11.5) https://www.ebay.com/itm/820229263765
+• Price Raised: D&G DG Logo Lace-Up Low Top Sneakers… (US 11) https://www.ebay.com/itm/820416495580
+• Price Lowered 3%: Gucci MAC80 Low Top Sneakers White Blue Leather… (US 10) https://www.ebay.com/itm/820207186615
+• Price Lowered 3%: Gucci Run Low Top Sneakers Beige Ebony Monogram… (US 8, 9.5, 12, 12.5) https://www.ebay.com/itm/820207186744
+• Price Lowered 3%: Gucci Screener GG Supreme Black Grey Leather… (US 7.5, 9) https://www.ebay.com/itm/820207186853
+• Price Lowered 3%: Gucci MAC80 Low Top Sneakers Off-White/Black… (US 11.5, 12, 12.5) https://www.ebay.com/itm/820277097634
+• Price Lowered 3%: Gucci Re-Web Low Top Sneakers Black Leather New (US 9.5) https://www.ebay.com/itm/820277097979
+• Price Lowered 3%: Gucci Run Low Top Sneakers Light Grey/Brown… (all 10 sizes) https://www.ebay.com/itm/820277098381
+• Price Lowered 3%: Gucci Horsebit Loafers Black Leather New (US 12.5) https://www.ebay.com/itm/820281910460
+• Price Lowered 3%: Ferragamo Fidele Wide Toe Leather Loafers Black… (all 2 sizes) https://www.ebay.com/itm/820414643164
+• Price Lowered 3%: Ferragamo Nima Knit Running Sneakers Red New (US 5, 6, 6.5, 7, 7.5, 8, 9) https://www.ebay.com/itm/820414643548
+• Price Lowered 3%: Bally Bredy Black Low Top Sneakers New (US 5.5) https://www.ebay.com/itm/820414704829
+• Price Lowered 3%: Jimmy Choo Ultraviolet Mix Cosmos Low Top… (all 3 sizes) https://www.ebay.com/itm/820414705696
+• Price Lowered 3%: Ferragamo Black Loafers Leather New (all 2 sizes) https://www.ebay.com/itm/820414806772
+• Price Lowered 3%: Ferragamo Forest Side Buckle Leather Loafers… (US 6.5) https://www.ebay.com/itm/820414808262
+• Price Lowered 3%: Ferragamo Open Toe Loafers Black Leather New (US 6, 6.5, 7, 8, 9) https://www.ebay.com/itm/820414808742
+• Price Lowered 3%: Ferragamo Red Grenoble Penny Driver Suede… (US 8.5) https://www.ebay.com/itm/820414808966
+• Price Lowered 3%: Jimmy Choo Finnion Monkstrap In Sage New (all 2 sizes) https://www.ebay.com/itm/820415025115
+• Price Lowered 3%: D&G DG Logo Lace-Up Low Top Sneakers… (US 7.5) https://www.ebay.com/itm/820416495580
+• Price Lowered 3%: Gucci Ace Embroidered Bee Low Top Sneakers… (US 7.5, 8, 8.5) https://www.ebay.com/itm/355428079713
+• Price Lowered 3%: Gucci Ace GG Crystal Canvas Low Top Sneakers… (US 7.5) https://www.ebay.com/itm/355429355271
+• Price Lowered 3%: Ferragamo Fede Leather Combat Boots Yellow New (US 7, 8) https://www.ebay.com/itm/820429841762
+• Price Lowered 3%: Roberto Cavalli Low Top Leather Sneakers… (US 6) https://www.ebay.com/itm/820429843200
+• Price Lowered 3%: Bally Rebby Leather Low Top Sneakers… (US 7) https://www.ebay.com/itm/820429895111
+• Price Lowered 3%: Burberry Check Nylon Knitted Box Sneakers… (US 6, 7.5) https://www.ebay.com/itm/820429895325
+• Price Lowered 3%: Kenzo Pace 2.0 Low Top Sneakers Black New (US 6) https://www.ebay.com/itm/820429896283

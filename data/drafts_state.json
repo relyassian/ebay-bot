@@ -59,13 +59,35 @@
     "item_id": "820429894509",
     "status": "live"
   },
+  "bally-daily-emblem-suede-leather-loafers-deserto-6306870": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-dalyla-cashmere-and-leather-sneakers-dark-mineral-black-6301568": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-darsyl-leather-low-top-sneakers-black-msk09s-u901": {
     "item_id": "820429839637",
     "status": "live"
   },
+  "bally-dean-fabric-and-leather-sneakers-dusty-white-peachy-wk002y-te032-i0e4": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-delisa-black-leather-loafers-black-wf1053-vt182-u901": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-demmy-t-outline-low-top-sneakers-heritagered-white-mand-msk145ny": {
     "item_id": "820415025006",
     "status": "live"
+  },
+  "bally-emme-55-leather-ankle-boots-silver-6228080": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
   },
   "bally-faster-knit-slip-on-sneakers-black-msk0dd-te037-u901": {
     "item_id": "820429894639",
@@ -74,6 +96,30 @@
   "bally-fridia-leather-low-top-sneakers-blanc-6222893": {
     "item_id": "820429894768",
     "status": "live"
+  },
+  "bally-ginny-chunky-chelsea-boots-silver-black-wb0013-te002-i751": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "bally-gioele-leather-and-recycled-polyester-boots-multiblack-black-wb000w-vt169-i991": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
+  "bally-giuli-leather-zipped-ankle-boots-bone-6302498": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-giuli-leather-zipped-ankle-boots-sage-6302499": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-glenda-leather-boots-in-bone-bone-15-wb4501-vt005-u101": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-grained-leather-perthy-loafers-black-black-bone-msd02p-vt002-i9s": {
     "item_id": "820415025031",
@@ -91,9 +137,20 @@
     "item_id": "820414704898",
     "status": "live"
   },
+  "bally-janelle-buckle-leather-loafers-black-6238696": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-karl-low-top-leather-sneakers-white-6234661": {
     "item_id": "820414704966",
     "status": "live"
+  },
+  "bally-katy-patent-leather-long-boots-orchid-bone-wb8506-ve003-i436": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
+      "Warning 21920406: Authenticity Guarantee [Authenticity Guarantee, Authenticity Guarantee]"
+    ],
+    "status": "invalid"
   },
   "bally-kuba-t-leather-trainers-black-6226045": {
     "item_id": "820414705077",
@@ -103,6 +160,26 @@
     "item_id": "820429839833",
     "status": "live"
   },
+  "bally-leory-p-snakeskin-effect-sneakers-new-rhu-50-st010-new-rhu-50": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-lyder-leopart-print-low-top-sneakers-multi-deserto-msk08n-fu003-i8d5": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-lyder-leopart-print-low-top-sneakers-multideserto-wk006y-fu003-i8d5": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-lyder-zebra-print-hair-calf-sneakers-white-black-6304793": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-lyder-zebra-print-hair-calf-sneakers-white-black-msk07h-fu005-i013": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-maily-calf-hair-low-top-sneakers-bianco-cuero-cuero-6301691": {
     "item_id": "820429894877",
     "status": "live"
@@ -111,9 +188,17 @@
     "item_id": "820429839969",
     "status": "live"
   },
+  "bally-melany-leather-low-top-sneakers-white-yellow-gold-wk000d-vt013-i095": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-mikki-leather-low-top-sneakers-white-heritage-red-602996-26130-f028": {
     "item_id": "820429894981",
     "status": "live"
+  },
+  "bally-myron-monogram-leather-sneakers-multicuero-midnight-wk000x-te030-i849": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-nilder-leather-oxford-shoes-black-602460-25899-f140": {
     "item_id": "820429840119",
@@ -123,13 +208,33 @@
     "item_id": "820428255117",
     "status": "live"
   },
+  "bally-palmy-leather-low-top-sneakers-taffy-6306614": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-parrel-suede-low-top-sneakers-orchid-ambra-wk005f-su022-i432": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-perthy-leather-penny-loafers-black-msd02p-vt013-u901": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-plume-pebbled-leather-derby-shoes-black-6237909": {
     "item_id": "820414805537",
     "status": "live"
   },
+  "bally-raise-royalty-leather-sneakers-white-wk007f-vt592-u001": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-rebby-leather-low-top-sneakers-white-bally-red-msk08y-vt179-i0i0": {
     "item_id": "820429895111",
     "status": "live"
+  },
+  "bally-santa-ana-lyder-suede-sneakers-deserto-6304239": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bally-santa-ana-suede-low-top-sneakers-deserto-msk05x-su005-u852": {
     "item_id": "820415043820",
@@ -143,6 +248,10 @@
     "item_id": "820414705154",
     "status": "live"
   },
+  "bally-sussex-sonney-low-top-sneakers-orchid-white-new-rhu-wk004e-su022-i434": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "bally-webby-leather-loafer-blue": {
     "item_id": "820253018067",
     "status": "live"
@@ -150,6 +259,14 @@
   "bally-webby-logo-loafer-grey": {
     "item_id": "820253018257",
     "status": "live"
+  },
+  "bally-weldy-low-top-leather-sneakers-white-lipstick-6300532": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "bally-wiggles-calf-suede-sneakers-dusty-white-6303444": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bottega-veneta-eliot-mid-multicolor": {
     "item_id": "820228649208",
@@ -163,6 +280,14 @@
     "item_id": "820253018386",
     "status": "live"
   },
+  "burberry-box-checked-leather-sneakers-salt-ip-check-8081584": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "burberry-bubble-lace-up-sneakers-clay-8081772": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "burberry-bubble-lightweight-eva-sneakers-clay-8103959": {
     "item_id": "820414705234",
     "status": "live"
@@ -170,6 +295,18 @@
   "burberry-bubble-sneakers-knight-knight-8081600": {
     "item_id": "820414705282",
     "status": "live"
+  },
+  "burberry-check-knit-box-low-top-sneakers-black-ip-chk-8083477": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "burberry-check-knit-box-low-top-sneakers-lichen-ip-check-8088487": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "burberry-check-knit-box-low-top-sneakers-lichen-ip-check-8088494": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "burberry-check-nylon-knitted-box-sneakers-bright-navy-ip-chk-8088827": {
     "item_id": "820429895325",
@@ -191,13 +328,27 @@
     "reason": "women's item: photos not confirmed product-only (no women/models)",
     "status": "blocked"
   },
+  "burberry-rubber-marsh-slip-on-ankle-boots-manilla-8074661": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
+  },
   "burberry-slip-on-eva-bubble-sneakers-kelp-8100948": {
     "item_id": "820414705363",
     "status": "live"
   },
+  "burberry-stock-leather-ekd-logo-low-top-sneakers-white-8095424": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "burberry-sub-high-top-sneakers-black-8052335": {
     "reason": "women's item: photos not confirmed product-only (no women/models)",
     "status": "blocked"
+  },
+  "burberry-terrace-check-low-top-sneakers-breeze-ip-check-8105188": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "burberry-terrace-leather-sneaker-black": {
     "item_id": "820395124454",
@@ -259,6 +410,14 @@
     "item_id": "820253018496",
     "status": "live"
   },
+  "ferragamo-atlante-2-hybrid-combat-boots-black-01f273-760711": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "ferragamo-atlante-2-hybrid-combat-boots-black-021381-760644": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "ferragamo-benford-gancini-bit-loafers-black-02b151-755992": {
     "item_id": "820414805787",
     "status": "live"
@@ -266,6 +425,10 @@
   "ferragamo-benford-gancini-bit-loafers-brown-02b151-755993": {
     "item_id": "820414805985",
     "status": "live"
+  },
+  "ferragamo-black-cosma-low-top-sneakers-black-030349-758274": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ferragamo-black-fergal-logo-debossed-loafers-black-021723-766575": {
     "item_id": "820414806270",
@@ -351,6 +514,10 @@
     "item_id": "820414642913",
     "status": "live"
   },
+  "ferragamo-detroit-patent-leather-trim-sneakers-black-030619-773695": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "ferragamo-devis-chunky-leather-derby-shoes-white-022216-768459": {
     "item_id": "820414807492",
     "status": "live"
@@ -362,6 +529,10 @@
   "ferragamo-dinamic-lace-up-derby-black-027259-772459": {
     "item_id": "820428255228",
     "status": "live"
+  },
+  "ferragamo-fede-leather-combat-boots-black-021984-766278": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ferragamo-fede-leather-combat-boots-yellow-021984-766279": {
     "item_id": "820429841762",
@@ -399,6 +570,10 @@
     "item_id": "820414808497",
     "status": "live"
   },
+  "ferragamo-garda-low-top-sneaker-with-logo-lilac-030418-762272": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "ferragamo-grazioso-suede-driving-loafers-red-020983-762346": {
     "item_id": "820428186766",
     "status": "live"
@@ -435,6 +610,10 @@
     "item_id": "820229263683",
     "status": "live"
   },
+  "ferragamo-nima-knit-gancini-low-top-sneakers-red-030391-760873": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "ferragamo-nima-knit-low-top-sneaker-blue": {
     "item_id": "820229263765",
     "status": "live"
@@ -458,6 +637,10 @@
   "ferragamo-patent-leather-monk-strap-loafers-black-027188-772465": {
     "item_id": "820414644077",
     "status": "live"
+  },
+  "ferragamo-patent-leather-trim-sneaker-green-026533-773267": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ferragamo-red-grenoble-penny-driver-red-021293-760842": {
     "item_id": "820414808966",
@@ -747,6 +930,10 @@
     "item_id": "820281910571",
     "status": "live"
   },
+  "isabel-marant-ewie-sporty-leather-sneakers-ochre-24pbk0061fa-b1e02s-ochre": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "jimmy-choo-diamond-x-strap-crystal-embellishment-trainers-silver-cryst": {
     "item_id": "820414705446",
     "status": "live"
@@ -758,6 +945,10 @@
   "jimmy-choo-diamond-x-strap-m-low-top-trainers-black-mix": {
     "item_id": "820428207225",
     "status": "live"
+  },
+  "jimmy-choo-eh-p-ezra-f-artwork-loafers-black-white-218eh-p-ezra-f-zud-black-white": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "jimmy-choo-eh-p-florent-low-top-trainers-white-blue-218eh-p-florent-f-zuk-x-white-blue": {
     "item_id": "820429934053",
@@ -783,6 +974,14 @@
     "item_id": "820414705623",
     "status": "live"
   },
+  "jimmy-choo-osaka-crystal-buckle-low-top-sneakers-v-black-white-crystal-214osaka-lace-up-vc": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "jimmy-choo-osaka-crystal-buckle-low-top-sneakers-v-white-silver-crystal-214osaka-lace-up-x": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "jimmy-choo-rome-f-leather-low-top-sneakers-white-fuchsia-rome-f-qye-v-white-fuchsia": {
     "item_id": "820429934200",
     "status": "live"
@@ -798,6 +997,10 @@
   "jimmy-choo-ultraviolet-mix-cosmos-low-top-trainers-ultraviolet-mix-cos": {
     "item_id": "820414705696",
     "status": "live"
+  },
+  "joshua-sanders-ladies-red-sneakers-sock-all-strass-red-10567-red": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "kenzo-dome-mixed-wool-low-top-sneakers-rose-ff65sn0619pe-30": {
     "item_id": "820429896179",
@@ -863,6 +1066,10 @@
     "item_id": "820429934527",
     "status": "live"
   },
+  "roberto-cavalli-animal-print-sneakers-white-st-nns00f-pz968-d0284": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "roberto-cavalli-chunky-lace-up-sneakers-white-silver-green-iws656-ac079-t0790": {
     "item_id": "820429842761",
     "status": "live"
@@ -871,9 +1078,19 @@
     "item_id": "820429842987",
     "status": "live"
   },
+  "roberto-cavalli-embroidered-rc-logo-driving-loafers-black-inlzck-izbgr-z0014": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "roberto-cavalli-firenze-python-flame-sneakers-white-red-black-nns108-pza02-d0071": {
     "item_id": "820429934652",
     "status": "live"
+  },
+  "roberto-cavalli-hair-on-calf-chelsea-ankle-boots-natural-hks417-pm048-00500": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
   },
   "roberto-cavalli-jaguar-print-mirror-snake-sneakers-jaguar-print-white-black-rks043-pzb21-t0034": {
     "item_id": "820429934797",
@@ -891,9 +1108,17 @@
     "item_id": "820429843200",
     "status": "live"
   },
+  "roberto-cavalli-low-top-leather-sneakers-black-white-coral-silver-ors105-pz992-mt338": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
   "roberto-cavalli-low-top-sneakers-with-contrast-detail-white-black-ons226-pz590-d3299": {
     "item_id": "820429934962",
     "status": "live"
+  },
+  "roberto-cavalli-low-top-zebra-accent-sneakers-white-black-iqs569-pz103-d0027": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-studded-rc-crest-driving-loafers-blue-inlza9izbhqz0204": {
     "item_id": "820416364508",
@@ -918,5 +1143,15 @@
   "roberto-cavalli-zebra-print-panelled-sneakers-multicolor-pink-gold-oqs220-pza16-mt116": {
     "item_id": "820429935039",
     "status": "live"
+  },
+  "stella-mccartney-s-wave-1-panelled-sneakers-brown-810357e00170-white-natural": {
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
+  },
+  "stuart-weitzman-black-sondra-ankle-boots-black-sondra-flk": {
+    "errors": [
+      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
+    ],
+    "status": "invalid"
   }
 }
