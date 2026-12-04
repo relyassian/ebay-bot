@@ -7,7 +7,7 @@ profit:
   ebay_fee_rate: 0.136        # measured from a real $974 order (Casual Shoes: 13.6% + $0.40, fee also applies to buyer sales tax)
   fee_rate_by_category:       # Rafael, Nov 24: use each listing's real final value fee. Athletic Shoes at $150+ = 8%, no per-order fee (eBay fee page; real order 23-15364-04589: $27.20 on $339.99). Dress/Casual Shoes keep 13.6%.
     "15709": 0.08
-  promoted_rate: 0.0          # set when Promoted Listings are on
+  promoted_rate: 0.05         # Dec 4: = ads.rate so floors/prices count the ad fee (was 0.0, ads ate the margin)
   inad_buffer_rate: 0.01      # "not as described" safety buffer
   sales_tax_rate: 0.06625     # NJ — items ship to eBay's NJ authenticator; only charged on taxable items:
   taxable_items: [356084785661]        # NJ exempts clothing & footwear (shoes, belts, ties); jewelry (cufflinks) is taxed
@@ -42,11 +42,11 @@ listing:
   template_item_id: 355429340181   # copy business policies + location from this listing
 
 ads:
-  rate: 0.08                  # Promoted Listings ad rate on every shoe listing (Rafael, Oct 2); prices raised once to cover it
-  top_viewed_n: 10            # Rafael, Oct 15: the 10 most-viewed listings (7-day views) may take a higher ad rate down to the $100 profit floor
+  rate: 0.05                  # Dec 4: Rafael: lower the ad rates, losing money (old boosts took 10-20%, Gucci sale paid ~22%). Was 8%. Flat rate, no boosts
+  top_viewed_n: 0             # Rafael, Oct 15: the 10 most-viewed listings (7-day views) may take a higher ad rate down to the $100 profit floor
   top_viewed_mult: 1.0
   boost_floor_net: 45         # Rafael, Nov 15 (was 75): more sales. Rafael, Oct 21: "just raise ad rates" - every listing takes the highest ad step that keeps net >= $75 at its current price
-  boost_steps: [0.10, 0.12, 0.15, 0.18, 0.20]   # Rafael, Oct 7: higher rate per listing only while every live size keeps 1.5x the required profit (bot/ads.py tune)
+  boost_steps: []  # Dec 4: boosts OFF (Rafael: losing money on ads). Was [0.10, 0.12, 0.15, 0.18, 0.20];    # Rafael, Oct 7: higher rate per listing only while every live size keeps 1.5x the required profit (bot/ads.py tune)
 
 exclude:                      # Rafael, Oct 4: nothing connected to idol worship. Only brands HE confirmed; ask him before adding any. Dec 2: Nike REMOVED from this list (Rafael: Nike is fine as long as nothing idol-worship/Christian).
   brands: [Dior, Christian Dior, Hermes, Hermès, Christian Louboutin, Louboutin, Versace,

@@ -109,6 +109,19 @@ def setup(live: bool) -> list[str]:
                 already += 1
     else:
         out.append(f"⚠️ eBay didn't accept the ads ({r.status_code}): {r.text[:200]}")
+    # Dec 4 (Rafael: lower the ad rates): put EVERY ad on the flat configured rate, clearing old boosts.
+    try:
+        ru = requests.post(f"{API}/ad_campaign/{cid}/bulk_update_ads_bid_by_listing_id", headers=_h(mtok),
+                           json={"requests": [{"listingId": i, "bidPercentage": f"{rate * 100:.1f}"} for i in ids]}, timeout=60)
+        if ru.ok:
+            d["item_rates"] = {}
+            d["rate"] = rate
+            _save(d)
+            out.append(f"Ad rate set to {rate:.0%} on {sum(1 for x in ru.json().get('responses', []) if x.get('statusCode') in (200, 201, 204))} listings.")
+        else:
+            out.append(f"⚠️ eBay didn't accept the lower ad rate ({ru.status_code}): {ru.text[:200]}")
+    except Exception as e:
+        out.append(f"⚠️ Couldn't lower ad rates: {str(e)[:120]}")
     # raise prices once per listing so the ad fee doesn't eat the profit. Listings the bot created were
     # priced with the ad fee already included (promoted_rate in config), so they are never raised.
     token, raised = access_token(), []
