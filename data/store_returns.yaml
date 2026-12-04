@@ -1,13 +1,15 @@
 # Per-store returns table (Rafael, Dec 3). Offer buyers returns on a listing ONLY if every store that supplies it has a return
 # window longer than: our eBay return window + delivery to us + repack/authentication time (rule of thumb: store window >= buyer window + 14 days).
+# Timing rule (Dec 3): the store clock starts when the pair reaches US (~10-15 days before the buyer gets it via authentication),
+# so a buyer return window of 14 days needs a store window of roughly 30 days AND a fast delivery. Never offer returns on credit-only stores (GOAT).
 # status: to_verify = NOT yet read from the store's own policy page; never act on a to_verify row.
 stores:
   GOAT:      {window_days: 30, return_shipping_paid_by: buyer (refund reduced by shipping to and from; up to 15% processing fee), refund_as: GOAT Credit only, offer_ebay_returns: false, status: verified 2026-12-03 (support.goat.com article 115004770408)}
   StockX:    {window_days: null, return_shipping_paid_by: null, status: to_verify}
-  Cettire:   {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Cettire:   {window_days: 14, return_shipping_paid_by: unknown, conditions: unused, original packaging/tags, final-sale items excluded, status: unverified_third_party (supermoney.com summary of Cettire's help article, 2026-12-03; read cettire.com help page before relying)}
   Farfetch:  {window_days: null, return_shipping_paid_by: null, status: to_verify}
   SSENSE:    {window_days: null, return_shipping_paid_by: store (free US return label), conditions: original condition with all tags and packaging, status: partly_verified 2026-12-03 (window not stated on the page read; read the SSENSE Return Policy article)}
-  END:       {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  END:       {window_days: 30, return_shipping_paid_by: buyer likely (page says END does not cover return cost for international customers; US not stated), status: partly_verified 2026-12-03 (endclothing.zendesk.com en-ca article 206808729)}
   Italist:   {window_days: null, return_shipping_paid_by: null, status: to_verify}
-  Mytheresa: {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Mytheresa: {window_days: 30, return_shipping_paid_by: prepaid label per order (US terms not stated on page read), conditions: unworn, tags, boxes and dust bags, status: partly_verified 2026-12-03 (mytheresa.com int/en returns page, not the US page)}
   Jomashop:  {window_days: 30, return_shipping_paid_by: buyer (original shipping also deducted), restocking_fee: none under $7,000, offer_ebay_returns: only_if_margin_allows, status: verified 2026-12-03 (help.jomashop.com article 11923053295771)}
