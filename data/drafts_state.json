@@ -20,8 +20,8 @@
     "status": "live"
   },
   "bally-asaka-leather-low-top-sneakers-black-6230562": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820434858603",
+    "status": "live"
   },
   "bally-asaka-leather-low-top-sneakers-marine-6230332": {
     "item_id": "820429839102",
@@ -35,8 +35,8 @@
     "status": "waiting_limit"
   },
   "bally-athyna-calf-suede-low-top-sneakers-ghiaccio-6230351": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820434858685",
+    "status": "live"
   },
   "bally-athyna-calf-suede-sneakers-ink-6230350": {
     "item_id": "820429894164",
@@ -51,8 +51,8 @@
     "status": "live"
   },
   "bally-biara-woven-leather-low-top-sneakers-corda-6237787": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820434858782",
+    "status": "live"
   },
   "bally-bienne-bise-leather-trainers-black-6231629": {
     "item_id": "820429894341",
@@ -62,8 +62,11 @@
     "status": "waiting_limit"
   },
   "bally-bitti-nubuck-leather-sneakers-caillou-6231635": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-black-leather-oxford-shoes-black-msf0cw-vt006-u901": {
     "item_id": "820415024835",
@@ -94,12 +97,18 @@
     "status": "live"
   },
   "bally-davyn-low-top-sneakers-dye-blue-flor-6300541": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-davyn-mesh-low-top-sneakers-black-garconne-wk0062-te011-i956": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-dean-fabric-and-leather-sneakers-dusty-white-peachy-wk002y-te032-i0e4": {
     "item_id": "820434607776",
@@ -185,8 +194,11 @@
     "status": "invalid"
   },
   "bally-kuba-m-leather-low-top-sneakers-white-6234669": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-kuba-t-leather-trainers-black-6226045": {
     "item_id": "820414705077",
@@ -221,8 +233,11 @@
     "status": "live"
   },
   "bally-mardy-monogram-quilted-leather-sneakers-white-6239681": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 94.64 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-marlys-leather-low-top-sneakers-poudre-6234756": {
     "item_id": "820429839969",
@@ -276,8 +291,11 @@
     "status": "live"
   },
   "bally-ryver-leather-low-top-sneakers-white-red-fire-6306902": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-santa-ana-lyder-suede-sneakers-deserto-6304239": {
     "item_id": "820434608948",
@@ -292,8 +310,11 @@
     "status": "live"
   },
   "bally-shennon-leather-low-top-sneakers-black-6225477": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-smake-white-leather-low-top-sneakers-white-6223219": {
     "item_id": "820414705154",
@@ -304,12 +325,18 @@
     "status": "live"
   },
   "bally-sussex-sonney-low-top-sneakers-sole-white-new-rhu-6304783": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-vrey-leather-low-top-sneakers-white-6226173": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-webby-leather-loafer-blue": {
     "item_id": "820253018067",
@@ -1054,8 +1081,11 @@
     "status": "live"
   },
   "jimmy-choo-rome-f-womens-rome-low-top-sneakers-v-amber-orange-221rome-f-jpc-v-amber-orange": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "jimmy-choo-rome-low-top-lace-up-trainers-white-smoky-blue": {
     "item_id": "820428207446",
