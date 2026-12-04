@@ -1,5 +1,5 @@
-"""The one morning Telegram update (Rafael, Oct 5): short, to the point — sales, views/watchers, what changed,
-and only what needs him. New listings and price changes are not announced separately."""
+"""The one morning Telegram update (Rafael, Oct 5; simplified Dec 3, sent after 10am NY): very short — sales, watchers,
+unanswered buyer messages, and only what needs him. New listings and price changes are not announced separately."""
 from __future__ import annotations
 
 import csv
@@ -39,7 +39,7 @@ def _sent_on_remote() -> str:
 def due() -> bool:
     now = datetime.now(NY)
     today = now.strftime("%Y-%m-%d")
-    if now.hour < 6 or (SENT.exists() and SENT.read_text().strip() == today):
+    if now.hour < 10 or (SENT.exists() and SENT.read_text().strip() == today):
         return False
     return _sent_on_remote() != today
 
@@ -118,7 +118,7 @@ def build(token: str) -> str:
         for i, v in cur.items():
             v["views"], v["views_7d"] = views[0].get(i, 0), views[1].get(i, 0)
     STATS.write_text(json.dumps({k: hist[k] for k in sorted(hist)[-14:]}))
-    lines = [f"<b>☀️ Morning update · {now:%a %b %-d}</b>"]
+    lines = [f"<b>☀️ Daily update · {now:%a %b %-d}</b>"]
     # sales since the last update
     sold = []
     f = ROOT / "data" / "sales_log.csv"
@@ -128,55 +128,24 @@ def build(token: str) -> str:
     lines.append(f"<b>💰 Sales: {len(sold)} since yesterday</b>" + "".join(
         f"\n• {escape(r['title'][:40])} US {r['size']} · ${float(r['sold_price']):,.0f}" for r in sold)
         if sold else "Sales: none yet")
-    lines.append(f"On sale: {len(on_sale)} listings · {sum(cur[i]['live'] for i in on_sale)} sizes")
-    if views:
-        y, wk = views
-        lines.append(f"Views: {sum(y.values()):,} yesterday · {sum(wk.values()):,} this week")
-    else:
-        lines.append("Views: not connected yet (needs one eBay re-approval)")
     lines.append(f"Watchers: {watchers}{sign(dw)}")
-    wk = views[1] if views else {}
-    top = sorted(cur.items(), key=lambda kv: (kv[1]["watchers"], wk.get(kv[0], 0)), reverse=True)[:3]
-    if top and top[0][1]["watchers"] + wk.get(top[0][0], 0) > 0:
-        lines.append("Most interest: " + "; ".join(
-            f"{escape(v['name'])} ({v['watchers']} watching" + (f", {wk.get(i, 0)} views/wk" if views else "") + ")"
-            for i, v in top))
-    day = json.loads(DAYLOG.read_text()) if DAYLOG.exists() else {}
-    label = {"new": "new listings", "relisted": "sizes back on sale", "hidden": "sizes off sale",
-             "lowered": "price drops", "raised": "small raises", "titles": "titles improved"}
-    ch = [f"{day[k]} {label[k]}" for k in label if day.get(k)]
-    if ch:
-        lines.append("Since yesterday: " + " · ".join(ch))
+    # unanswered buyer messages (refreshed hourly by the message desk)
+    mo = ROOT / "data" / "messages_open.json"
+    try:
+        un = json.loads(mo.read_text()).get("unanswered", []) if mo.exists() else []
+    except Exception:
+        un = []
+    lines.append(f"Messages waiting for a reply: {len(un)}" + "".join(
+        f"\n• {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:70])}" for m in un[:5]))
     DAYLOG.write_text("{}")
     needs = pop_all()
-    # Rafael (Oct 6): only things he can actually act on go under "Needs you". Missing photos (he doesn't own the
-    # shoes) and eBay's selling limit are FYI, one short line each.
     act = [n for n in needs if n["kind"] in ("approve", "problem")]
-    photos = [n for n in needs if n["kind"] == "photos"]
-    st = ROOT / "data" / "drafts_state.json"
-    waiting = sum(1 for v in (json.loads(st.read_text()).values() if st.exists() else [])
-                  if v.get("status") == "waiting_limit")
-    fyi = []
-    if waiting:
-        fyi.append(f"{waiting} new products ready but waiting for eBay selling-limit room (lists itself when room opens)")
-    if photos:
-        fyi.append(f"{len(photos)} profitable products skipped: no eBay stock photo")
-    try:
-        from bot.market import summary_line
-        m = summary_line()
-        if m:
-            fyi.append(m)
-    except Exception as e:
-        print("market summary:", e)
-    if fyi:
-        lines.append("FYI: " + " · ".join(fyi))
     if act:
         lines.append("")
         lines.append("<b>⚠️ Needs you:</b>")
-        icon = {"approve": "⏳", "problem": "⚠️"}
-        lines += [f"{icon.get(n['kind'], '•')} {escape(n['text'])}" for n in act[:6]]
-        if len(act) > 6:
-            lines.append(f"…and {len(act) - 6} more")
+        lines += [f"⚠️ {escape(n['text'])}" for n in act[:4]]
+        if len(act) > 4:
+            lines.append(f"…and {len(act) - 4} more")
     else:
         lines.append("Nothing for you to do.")
     SENT.write_text(today + "\n")

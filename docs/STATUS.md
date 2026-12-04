@@ -1062,3 +1062,4 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Always keep asking eBay to raise selling/listing limits (and API call limits).
 - Rafael does the social posts. Rafael creates the Rafs Select email.
 - Priority now: bot never fails (quota-safe, self-healing), everything automated, hourly monitoring.
+- Dec 3 22:30 ET: daily Telegram update simplified (bot/digest.py): sent after 10am ET; only sales since yesterday, watchers (+change), unanswered buyer messages, and Needs you. Health/self-healing alerts still to add.
