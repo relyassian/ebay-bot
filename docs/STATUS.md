@@ -1087,3 +1087,7 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Daily digest stats now come from GetMyeBaySelling (WatchCount, 1 call per 200 listings) + data/snapshot.json instead of one GetItem per listing; falls back to the old path if eBay omits WatchCount. UNVERIFIED against live eBay (quota was spent): check the 10am digest shows non-zero watchers.
 - Sync visits listings oldest-checked first (`data/sync_cursor.json`) and stops at the first quota error instead of failing 200+ times.
 - All 230 candidate drafts are already live/blocked (227 live, 3 blocked): the new-listing queue is empty. New listings come only from the 4:13am "daily listing run (min 18)" task (trig_01FaG9Go4GVv7PfEnuwSfT6b) after the 3am quota reset.
+
+## Dec 3 23:55: rafsselect@gmail.com connected
+- Gmail connector for rafsselect@gmail.com is `Gmail_a46dbaf8` (mcp__Gmail_a46dbaf8__*). Inbox so far: only Google setup/security mail. Point order/tracking monitors here once store accounts are created under it.
+- Gucci buyer note (xbarron27, order 09-15515-21642): "need by December 19th tops", from the eBay order checkout note, not email. Still unanswered; GOAT delivery expected ~Dec 4-10; eBay ship-by Dec 7.
