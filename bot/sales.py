@@ -8,6 +8,24 @@ from bot.sync import load_sources
 SEEN = ROOT / "data" / "seen_orders.txt"
 
 
+def _cash_line() -> str:
+    """Money out on recent buys (last 21 days, eBay holds payouts) against the $5,000 cap."""
+    import csv
+    from datetime import date, timedelta
+    f = ROOT / "data" / "purchases.csv"
+    if not f.exists():
+        return ""
+    cutoff = (date.today() - timedelta(days=21)).isoformat()
+    tot = 0.0
+    for r in csv.DictReader(f.open()):
+        try:
+            if r["date"] >= cutoff:
+                tot += float(r["cost"])
+        except (ValueError, KeyError):
+            pass
+    return f"💵 Spent on buys in the last 21 days: ${tot:,.0f} of the $5,000 cap"
+
+
 def run() -> list[str]:
     from bot.ebay.auth import access_token
     from bot.ebay.trading import get_recent_sales
@@ -54,11 +72,18 @@ def run() -> list[str]:
                   + timedelta(days=int(f.get("ship_by_days", 7)))).strftime("%a %b %-d")
         except Exception:
             by = "see the eBay sale email"
+        extras = []
+        if src and getattr(src, "in_stock_sources", 1) is not None and int(getattr(src, "in_stock_sources", 2) or 0) <= 1 and not own:
+            extras.append("⚡ Buy fast: only one store has this size in stock.")
+        if s.buyer_note:
+            extras.append("📝 Buyer note: " + s.buyer_note[:200])
+        extras.append(_cash_line())
         # Rafael (Dec 3): ONE bold message right away: item, sale price, profit, address, links, code, ship-by
         text = (f"<b>💰 SOLD! {e(name)} · US {e(str(s.size or '-'))}</b>\n"
                 f"<b>Sold for ${s.price:,.2f}</b>" + (f" · <b>{e(profit_txt)}</b>" if profit_txt else "") + "\n"
                 f"Order {e(s.order_id)} · ship to eBay by about {e(by)}\n\n"
                 f"<b>{e(buy)}</b>\n\n{e(ship)}"
+                f"\n\n" + "\n".join(e(x) for x in extras if x) +
                 f"\n\nSale page: https://www.ebay.com/itm/{s.item_id}")
         alerts.append({"text": text, "html": True})
         new_keys.append(key)

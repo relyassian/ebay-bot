@@ -178,6 +178,7 @@ class Sale:
     created: str
     tracking: str = ""          # tracking number already on the order (empty = none)
     carrier: str = ""
+    buyer_note: str = ""        # BuyerCheckoutMessage: note the buyer left with the order
 
 
 def parse_orders(root: ET.Element) -> list[Sale]:
@@ -200,6 +201,7 @@ def parse_orders(root: ET.Element) -> list[Sale]:
                 ship_to=[l for l in lines if l], created=t(o, "e:CreatedTime"),
                 tracking=t(tr, "e:ShippingDetails/e:ShipmentTrackingDetails/e:ShipmentTrackingNumber"),
                 carrier=t(tr, "e:ShippingDetails/e:ShipmentTrackingDetails/e:ShippingCarrierUsed"),
+                buyer_note=t(o, "e:BuyerCheckoutMessage"),
             ))
     return out
 
