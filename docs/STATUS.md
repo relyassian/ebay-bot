@@ -3,6 +3,11 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Daily listing run 2026-12-04 ~5:30am ET, 3rd pass (Rafael: "can u list more on ebay now?"; Firecrawl only)
+- Read 12 more Jomashop sneaker pages. Only 2 clear the floor with real numbers: Bally Rebby men's ($256.95 coupon, list 499.99) and Axel Arigato Court women's ($83.95, list 169.99). Both pushed.
+- Rejected on numbers: Gucci Screener/Ace (coupon cost $606 default size, no margin at market), Balenciaga Stapler, Bottega Orbit (Cyber Week price, no BF45 coupon), Ferragamo Signature (page gives no colorway), Bally Darsyl (already a candidate).
+- NOT DONE (needs the Mac browser, shell/Firecrawl can't read per-size stock): Nike/Adidas/basketball, END, SSENSE, Mytheresa, Farfetch, GOAT, StockX, clothing. The next Mac research run should cover them. ~90 unread Jomashop sneaker URLs remain (Autry x8, Axel Arigato x6, Reebok Club C x8, Kenzo, New Balance 530, Chloe Nama, Stella Eclypse, Ferragamo Nima/Cosma/Garda).
+
 ## Daily listing run 2026-12-04 ~5:00am ET, 2nd pass (automated; Firecrawl only, no Mac browser)
 - QUOTA: no block (daily-sync/sale-alerts green after the 3am ET reset). Live products: drafts_state live 280 (+53 vs 227 yesterday; minimum 18 met), blocked 3, invalid 2 (fixed below, rebuild on next daily-sync).
 - FIXED the 2 invalid drafts: Bally Ginny Chelsea boots got `upper_material: Leather` (Walmart/Jomashop-feed page states Leather); Bally Katy long boots got `style: Knee High` (Jomashop page: "Knee-High Boots").
