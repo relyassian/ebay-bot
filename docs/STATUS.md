@@ -1155,3 +1155,11 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Script logos made (brand/script_a.png gold/black, script_b.png navy/cream, script_c.png cream/emerald; generator brand/script_logo.py, fonts Great Vibes / Pinyon Script / Cormorant Garamond via npm @fontsource). Waiting for Rafael's pick.
 - Rafael wants 1,000 listings, widen search (Nike/Adidas/basketball, Foot Locker, Dick's, clothing). Tried to fire the daily listing run now; the permission check denied it, so it still runs 4:13am ET. Needs Rafael's OK to run early.
 - Starter store (monthly billing) vs Basic: Starter = same 250 free listings as no store; Basic = 1,000 free. Rafael wants Starter first; not bought yet.
+
+## Dec 4 ~05:50 ET: Grailed drafts (Rafael asleep; asked for every listing as a draft, publish tomorrow after bank info)
+- Grailed account RafsSelect; ship-from is the family office address saved in the Grailed account; phone verified. NOT live: payout setup (bank/debit card) still needed, Rafael enters it himself, then I Publish.
+- Listing 114341585 (Gucci Ace White/Green/Red Web, US 7, $1,199, floor $1,059) built, unpublished. Drafts saved (Smart Pricing on, Accept Offers off, Luxury, country Italy assumed, New/Never Worn): Gucci Ace Black/Navy/Red 6.5 ($819/$726), Horsebit Ivory 8.5 ($1,059/$352), Ace Beige/Ebony GG 8 ($1,239/$554), MAC80 Dune 8.5 ($969/$419), Alexander McQueen penny loafers 7 ($939/$567). 6 total incl. #1.
+- Queue: scratchpad g/manifest.json (600 size-level entries); gen.py emits a browser_batch for sizes <=8.5, Italy brands, basic colors (196 left); done.json = finished. Photos in scratchpad g/<item_id>/1-4.jpg.
+- Draft recipe: /sell/new > Menswear/Footwear > subcategory > designer (first option; check not "Paolo Gucci") > size > name <=60 chars, no style codes > color > New/Never Worn > description > Luxury > Italy > price > Accept Offers off > floor > run find for file inputs, upload photos (refs change per page; wrong ref leaves the photo missing and the draft shows "Complete Draft") > Save as Draft.
+- Open: country of origin assumed Italy (Burberry/Bally/Kenzo/Balenciaga not drafted); by hand is ~10k tokens per draft, so a crosslisting tool is the volume route.
+- Grailed comps are far below our prices (Gucci low top median ~$230); listings may not sell.
