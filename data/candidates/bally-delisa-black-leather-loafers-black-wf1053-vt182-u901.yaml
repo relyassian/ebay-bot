@@ -1,0 +1,45 @@
+id: bally-delisa-black-leather-loafers-black-wf1053-vt182-u901
+brand: Bally
+model: Delisa Black Leather Loafers
+colorway: Black
+style_code: WF1053-VT182-U901
+category: w_flat
+department: Women
+color: Black
+size_system: EU
+retail_price: 750.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-delisa-black-leather-loafers-wf1053vt182u901.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-delisa-black-leather-loafers-wf1053vt182u901_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-delisa-black-leather-loafers-wf1053vt182u901_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-delisa-black-leather-loafers-wf1053vt182u901_4.jpg
+included:
+- Shoes
+- Original box
+price: 449.99
+photos_product_only: true
+upper_material: Leather
+style: Loafer
+sizes:
+- us: '7'
+  native: EU 37.5
+  cost: 264.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $264.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-delisa-black-leather-loafers-wf1053-vt182-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '7.5'
+  native: EU 38
+  cost: 264.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $264.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-delisa-black-leather-loafers-wf1053-vt182-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

@@ -1,0 +1,44 @@
+id: jimmy-choo-osaka-crystal-buckle-low-top-sneakers-v-black-white-crystal-214osaka-lace-up-vc
+brand: Jimmy Choo
+model: Osaka Crystal Buckle Low-Top Sneakers
+colorway: Black/White/Crystal
+style_code: 214OSAKA LACE UP VCY V BLACK/WHITE/CRYST
+category: w_sneaker
+department: Women
+color: Black
+size_system: EU
+retail_price: 950.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-osaka-crystal-buckle-lowtop-sneakers-214osaka-lace-up-vcy-v-blackwhitecryst.jpg
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-osaka-crystal-buckle-lowtop-sneakers-214osaka-lace-up-vcy-v-blackwhitecryst_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/j/i/jimmy-choo-osaka-crystal-buckle-lowtop-sneakers-214osaka-lace-up-vcy-v-blackwhitecryst_3.jpg
+included:
+- Shoes
+- Original box
+price: 399.99
+photos_product_only: true
+upper_material: Suede
+made_in: Italy
+sizes:
+- us: '4'
+  native: EU 34
+  cost: 138.95
+  price: 399.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $138.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/jimmy-choo-osaka-crystal-buckle-low-top-sneakers-214osaka-lace-up-vcy-v-black-white-cryst.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '5'
+  native: EU 35
+  cost: 138.95
+  price: 399.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $138.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/jimmy-choo-osaka-crystal-buckle-low-top-sneakers-214osaka-lace-up-vcy-v-black-white-cryst.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

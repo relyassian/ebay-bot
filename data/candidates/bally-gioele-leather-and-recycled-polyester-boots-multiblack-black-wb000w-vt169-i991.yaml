@@ -1,0 +1,45 @@
+id: bally-gioele-leather-and-recycled-polyester-boots-multiblack-black-wb000w-vt169-i991
+brand: Bally
+model: Gioele Leather and Recycled Polyester Boots
+colorway: Multiblack/Black
+style_code: WB000W VT169 I991
+category: w_boot
+department: Women
+color: Multiblack
+size_system: EU
+retail_price: 1080.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-gioele-leather-and-recycled-polyester-boots-wb000w-vt169-i991.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-gioele-leather-and-recycled-polyester-boots-wb000w-vt169-i991_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-gioele-leather-and-recycled-polyester-boots-wb000w-vt169-i991_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-gioele-leather-and-recycled-polyester-boots-wb000w-vt169-i991_4.jpg
+included:
+- Shoes
+- Original box
+price: 449.99
+photos_product_only: true
+made_in: Italy
+style: Ankle
+sizes:
+- us: '5.5'
+  native: EU 36
+  cost: 149.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $149.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-gioele-leather-and-recycled-polyester-boots-wb000w-vt169-i991.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '9.5'
+  native: EU 40
+  cost: 149.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $149.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-gioele-leather-and-recycled-polyester-boots-wb000w-vt169-i991.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

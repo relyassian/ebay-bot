@@ -1,0 +1,83 @@
+id: bally-perthy-leather-penny-loafers-black-msd02p-vt013-u901
+brand: Bally
+model: Perthy Leather Penny Loafers
+colorway: Black
+style_code: MSD02P-VT013-U901
+category: loafer
+department: Men
+color: Black
+size_system: UK
+retail_price: 620.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-perthy-leather-penny-loafers-msd02pvt013u901.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-perthy-leather-penny-loafers-msd02pvt013u901_2.jpg
+included:
+- Shoes
+- Original box
+price: 499.99
+upper_material: Leather
+made_in: Italy
+style: Loafer
+sizes:
+- us: '10'
+  native: UK 9
+  cost: 329.95
+  price: 499.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $329.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '11'
+  native: UK 10
+  cost: 329.95
+  price: 499.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $329.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '6'
+  native: UK 5
+  cost: 329.95
+  price: 499.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $329.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '7'
+  native: UK 6
+  cost: 329.95
+  price: 499.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $329.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '8'
+  native: UK 7
+  cost: 329.95
+  price: 499.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $329.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '9'
+  native: UK 8
+  cost: 329.95
+  price: 499.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $329.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

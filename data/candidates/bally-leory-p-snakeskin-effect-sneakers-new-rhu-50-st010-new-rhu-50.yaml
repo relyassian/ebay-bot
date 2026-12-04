@@ -1,0 +1,52 @@
+id: bally-leory-p-snakeskin-effect-sneakers-new-rhu-50-st010-new-rhu-50
+brand: Bally
+model: Leory-P Snakeskin-Effect Sneakers
+colorway: Snakeskin Print
+style_code: ST010-NEW RHU 50
+category: sneaker
+department: Men
+color: Multicolor
+size_system: EU
+retail_price: 750.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-leoryp-snakeskineffect-sneakers-st010new-rhu-50.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-leoryp-snakeskineffect-sneakers-st010new-rhu-50_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-leoryp-snakeskineffect-sneakers-st010new-rhu-50_3.jpg
+included:
+- Shoes
+- Original box
+price: 379.99
+upper_material: Rubber
+sizes:
+- us: '7'
+  native: EU 40
+  cost: 171.95
+  price: 379.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $171.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-leory-p-snakeskin-effect-sneakers-st010-new-rhu-50.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '7.5'
+  native: EU 40.5
+  cost: 171.95
+  price: 379.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $171.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-leory-p-snakeskin-effect-sneakers-st010-new-rhu-50.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '8.5'
+  native: EU 41.5
+  cost: 171.95
+  price: 379.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $171.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-leory-p-snakeskin-effect-sneakers-st010-new-rhu-50.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

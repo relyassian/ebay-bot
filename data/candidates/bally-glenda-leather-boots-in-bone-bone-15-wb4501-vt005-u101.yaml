@@ -1,0 +1,55 @@
+id: bally-glenda-leather-boots-in-bone-bone-15-wb4501-vt005-u101
+brand: Bally
+model: Glenda Leather Boots In Bone
+colorway: Bone
+style_code: WB4501 VT005 U101
+category: w_boot
+department: Women
+color: Bone
+size_system: EU
+retail_price: 1030.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-glenda-leather-boots-in-bone-wb4501-vt005-u101_1.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-glenda-leather-boots-in-bone-wb4501-vt005-u101_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-glenda-leather-boots-in-bone-wb4501-vt005-u101_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-glenda-leather-boots-in-bone-wb4501-vt005-u101_4.jpg
+included:
+- Shoes
+- Original box
+price: 449.99
+photos_product_only: true
+upper_material: Leather
+style: Ankle
+sizes:
+- us: '5.5'
+  native: EU 36
+  cost: 149.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $149.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-glenda-leather-boots-in-bone-wb4501-vt005-u101.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '6'
+  native: EU 36.5
+  cost: 149.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $149.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-glenda-leather-boots-in-bone-wb4501-vt005-u101.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '7'
+  native: EU 37.5
+  cost: 149.95
+  price: 449.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $149.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-glenda-leather-boots-in-bone-wb4501-vt005-u101.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

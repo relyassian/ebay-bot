@@ -1,0 +1,66 @@
+id: bally-janelle-buckle-leather-loafers-black-6238696
+brand: Bally
+model: Janelle Buckle Leather Loafers
+colorway: Black
+style_code: '6238696'
+category: w_flat
+department: Women
+color: Black
+size_system: EU
+retail_price: 790.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-janelle-buckle-leather-loafers-6238696.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-janelle-buckle-leather-loafers-6238696_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-janelle-buckle-leather-loafers-6238696_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-janelle-buckle-leather-loafers-6238696_4.jpg
+included:
+- Shoes
+- Original box
+price: 349.99
+photos_product_only: true
+upper_material: Leather
+made_in: Italy
+style: Loafer
+sizes:
+- us: '4.5'
+  native: EU 35
+  cost: 204.95
+  price: 349.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $204.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-janelle-buckle-leather-loafers-6238696.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '5'
+  native: EU 35.5
+  cost: 204.95
+  price: 349.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $204.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-janelle-buckle-leather-loafers-6238696.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '5.5'
+  native: EU 36
+  cost: 204.95
+  price: 349.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $204.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-janelle-buckle-leather-loafers-6238696.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '6'
+  native: EU 36.5
+  cost: 204.95
+  price: 349.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $204.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/bally-janelle-buckle-leather-loafers-6238696.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

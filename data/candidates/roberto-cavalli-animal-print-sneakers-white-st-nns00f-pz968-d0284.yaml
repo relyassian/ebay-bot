@@ -1,0 +1,65 @@
+id: roberto-cavalli-animal-print-sneakers-white-st-nns00f-pz968-d0284
+brand: Roberto Cavalli
+model: Animal Print Sneakers
+colorway: Leopard Print
+style_code: NNS00F-PZ968-D0284
+category: w_sneaker
+department: Women
+color: Multicolor
+size_system: EU
+retail_price: 640.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284_3.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284_4.jpg
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284_5.jpg
+included:
+- Shoes
+- Original box
+price: 279.99
+photos_product_only: true
+made_in: Italy
+sizes:
+- us: '10'
+  native: EU 40
+  cost: 105.95
+  price: 279.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $105.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '11'
+  native: EU 41
+  cost: 105.95
+  price: 279.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $105.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '12'
+  native: EU 42
+  cost: 105.95
+  price: 279.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $105.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+- us: '9'
+  native: EU 39
+  cost: 105.95
+  price: 279.99
+  source: Jomashop public product page read 2026-12-04 ~05:36Z via Firecrawl (45% coupon BF45 -> $105.95, free shipping; page-level IN STOCK + size list only; per-size stock and per-size price unverified;
+    page price shown for the default size)
+  url: https://www.jomashop.com/roberto-cavalli-animal-print-sneakers-nns00fpz968d0284.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-04T05:36:34Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'
