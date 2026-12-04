@@ -1178,3 +1178,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - All 313 promoted listings now on a flat 5% (was 8% base, 111 boosted to 10-20%). Boosts off (`ads.boost_steps: []`, `top_viewed_n: 0`); `profit.promoted_rate` = ad rate so floors/prices count the ad fee. `ads.setup` now bulk-updates every bid to the configured rate. Run: ads-on, success.
 - Women's categories now promoted (were missed).
 - Review after ~1 week of sales: if views/sales drop a lot, try 6%; if margins still thin, 3-4%.
+
+## Dec 4 ~15:55 ET: afternoon monitor (Fri, stopped before sunset)
+- New products today: day_log new=63 (drafts_state live 293, blocked 3 Burberry women's, 1 invalid). Min 18 met; no new candidates pushed (eBay monthly listing limit $470k reached, 21 waiting_limit; Trading API daily quota used up, sync skipped).
+- Rows: 292 items tracked, only 16 live items older than 12h: 14 are old Farfetch/END/Antonioli rows already off sale (no Mac browser this run, not re-read). Re-read Cettire (Firecrawl) for Golden Goose Soul Star (820416529511) and D&G logo lace-up (820416495580): in-stock sizes re-stamped, costs unchanged (per-size prices not readable; D&G headline now $267.86, was $309.11 min, so a cost drop is likely on some sizes).
+- Net at risk: Golden Goose US 6 cost $379.06 nets $2.93 at $559.99 (under $26 floor, bot hides it); US 9-13 net $32-40. All D&G sizes net $47-90. Jomashop rows (396) from 11:56Z: due for refresh tonight/tomorrow before 36h.
+- Fixed invalid draft: Ferragamo Atlante Lace-Up Hybrid red (021340 760601) added `style: Derby` (Jomashop only says "Oxfords & Derbys"; check if eBay rejects).
