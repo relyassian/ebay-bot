@@ -2,12 +2,12 @@
 # window longer than: our eBay return window + delivery to us + repack/authentication time (rule of thumb: store window >= buyer window + 14 days).
 # status: to_verify = NOT yet read from the store's own policy page; never act on a to_verify row.
 stores:
-  GOAT:      {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  GOAT:      {window_days: 30, return_shipping_paid_by: buyer (refund reduced by shipping to and from; up to 15% processing fee), refund_as: GOAT Credit only, offer_ebay_returns: false, status: verified 2026-12-03 (support.goat.com article 115004770408)}
   StockX:    {window_days: null, return_shipping_paid_by: null, status: to_verify}
   Cettire:   {window_days: null, return_shipping_paid_by: null, status: to_verify}
   Farfetch:  {window_days: null, return_shipping_paid_by: null, status: to_verify}
-  SSENSE:    {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  SSENSE:    {window_days: null, return_shipping_paid_by: store (free US return label), conditions: original condition with all tags and packaging, status: partly_verified 2026-12-03 (window not stated on the page read; read the SSENSE Return Policy article)}
   END:       {window_days: null, return_shipping_paid_by: null, status: to_verify}
   Italist:   {window_days: null, return_shipping_paid_by: null, status: to_verify}
   Mytheresa: {window_days: null, return_shipping_paid_by: null, status: to_verify}
-  Jomashop:  {window_days: null, return_shipping_paid_by: null, status: to_verify}
+  Jomashop:  {window_days: 30, return_shipping_paid_by: buyer (original shipping also deducted), restocking_fee: none under $7,000, offer_ebay_returns: only_if_margin_allows, status: verified 2026-12-03 (help.jomashop.com article 11923053295771)}
