@@ -84,8 +84,8 @@
     "status": "live"
   },
   "bally-bitti-nubuck-leather-sneakers-caillou-6231635": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204158",
+    "status": "live"
   },
   "bally-black-leather-oxford-shoes-black-msf0cw-vt006-u901": {
     "item_id": "820415024835",
@@ -116,12 +116,12 @@
     "status": "live"
   },
   "bally-davyn-low-top-sneakers-dye-blue-flor-6300541": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204243",
+    "status": "live"
   },
   "bally-davyn-mesh-low-top-sneakers-black-garconne-wk0062-te011-i956": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204372",
+    "status": "live"
   },
   "bally-dean-fabric-and-leather-sneakers-dusty-white-peachy-wk002y-te032-i0e4": {
     "item_id": "820434607776",
@@ -152,8 +152,8 @@
     "status": "live"
   },
   "bally-ginny-chunky-chelsea-boots-silver-black-wb0013-te002-i751": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204520",
+    "status": "live"
   },
   "bally-gioele-leather-and-recycled-polyester-boots-multiblack-black-wb000w-vt169-i991": {
     "item_id": "820434779038",
@@ -200,12 +200,12 @@
     "status": "live"
   },
   "bally-katy-patent-leather-long-boots-orchid-bone-wb8506-ve003-i436": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204663",
+    "status": "live"
   },
   "bally-kuba-m-leather-low-top-sneakers-white-6234669": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204786",
+    "status": "live"
   },
   "bally-kuba-t-leather-trainers-black-6226045": {
     "item_id": "820414705077",
@@ -240,8 +240,8 @@
     "status": "live"
   },
   "bally-mardy-monogram-quilted-leather-sneakers-white-6239681": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204886",
+    "status": "live"
   },
   "bally-marlys-leather-low-top-sneakers-poudre-6234756": {
     "item_id": "820429839969",
@@ -252,8 +252,8 @@
     "status": "live"
   },
   "bally-men-s-vita-parcours-lamb-leather-low-top-sneakers-white-6225471": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440204994",
+    "status": "live"
   },
   "bally-mikki-leather-low-top-sneakers-white-heritage-red-602996-26130-f028": {
     "item_id": "820429894981",
@@ -292,16 +292,19 @@
     "status": "live"
   },
   "bally-rebby-leather-low-top-sneakers-marine-ballyred-msk08y-vt179-i5l8": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 293.49 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 293.49 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 293.49 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-rebby-leather-low-top-sneakers-white-bally-red-msk08y-vt179-i0i0": {
     "item_id": "820429895111",
     "status": "live"
   },
   "bally-ryver-leather-low-top-sneakers-white-red-fire-6306902": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "item_id": "820440205137",
+    "status": "live"
   },
   "bally-santa-ana-lyder-suede-sneakers-deserto-6304239": {
     "item_id": "820434608948",
@@ -316,8 +319,11 @@
     "status": "live"
   },
   "bally-shennon-leather-low-top-sneakers-black-6225477": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-smake-white-leather-low-top-sneakers-white-6223219": {
     "item_id": "820414705154",
@@ -328,12 +334,18 @@
     "status": "live"
   },
   "bally-sussex-sonney-low-top-sneakers-sole-white-new-rhu-6304783": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-vrey-leather-low-top-sneakers-white-6226173": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "bally-webby-leather-loafer-blue": {
     "item_id": "820253018067",
@@ -496,16 +508,22 @@
     "status": "live"
   },
   "fendi-flow-ff-jacquard-slip-on-sneakers-black-7e1392-ay9w-f1ex4": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
+    ],
+    "status": "invalid"
   },
   "fendi-flow-technical-fabric-sneakers-maya-giallino-8e8620-ay9h-f1u4m": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
+    ],
+    "status": "invalid"
   },
   "fendi-match-denim-low-top-sneakers-blue-7e1495-amf1-f1jid": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
+    ],
+    "status": "invalid"
   },
   "ferragamo-atlante-2-hybrid-combat-boots-black-01f273-760711": {
     "item_id": "820434609603",
@@ -571,12 +589,18 @@
     "status": "live"
   },
   "ferragamo-cosma-gancini-low-top-sneakers-black-021175-758288": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "ferragamo-cosma-gancini-sock-sneakers-black-021219-759720": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "ferragamo-cosma-high-black": {
     "item_id": "820228649253",
@@ -675,8 +699,11 @@
     "status": "live"
   },
   "ferragamo-gancini-padded-ski-boots-black-022276-771372": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: Authenticity Guarantee [Authenticity Guarantee, Authenticity Guarantee]"
+    ],
+    "status": "invalid"
   },
   "ferragamo-gancini-plaque-round-toe-loafers-green-023610-773004": {
     "item_id": "820414808497",
@@ -691,8 +718,11 @@
     "status": "live"
   },
   "ferragamo-hybrid-slip-ons-brown-021271-772342": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "ferragamo-leather-ankle-boots-with-contrast-insert-black-022070-766207": {
     "item_id": "820429841982",
@@ -731,8 +761,11 @@
     "status": "live"
   },
   "ferragamo-nima-knit-gancini-low-top-sneakers-white-021221-760916": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "ferragamo-nima-knit-low-top-sneaker-blue": {
     "item_id": "820229263765",
@@ -1103,8 +1136,11 @@
     "status": "live"
   },
   "jimmy-choo-rome-f-leather-low-top-sneakers-v-wisteria-white-231rome-f-myo-v-wisteria-white": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "jimmy-choo-rome-f-leather-low-top-sneakers-white-fuchsia-rome-f-qye-v-white-fuchsia": {
     "item_id": "820429934200",
@@ -1115,8 +1151,11 @@
     "status": "live"
   },
   "jimmy-choo-rome-f-womens-rome-low-top-sneakers-v-amber-orange-221rome-f-jpc-v-amber-orange": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
   },
   "jimmy-choo-rome-low-top-lace-up-trainers-white-smoky-blue": {
     "item_id": "820428207446",
@@ -1199,8 +1238,10 @@
     "status": "live"
   },
   "roberto-cavalli-buckled-ankle-boots-black-hnlza0-iza3b-z0014": {
-    "approved_by": "auto (Rafael's standing rule, Oct 5)",
-    "status": "approved"
+    "errors": [
+      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
+    ],
+    "status": "invalid"
   },
   "roberto-cavalli-chunky-lace-up-sneakers-white-silver-green-iws656-ac079-t0790": {
     "item_id": "820429842761",
