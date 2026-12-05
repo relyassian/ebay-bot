@@ -20,20 +20,20 @@ included:
 sizes:
 - us: '7'
   native: US 7
-  cost: 184.95
+  cost: 336.27
   price: 361.99
   source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/burberry-bubble-lightweight-eva-sneakers-8103959.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '9'
   native: US 9
-  cost: 187.95
+  cost: 341.73
   price: 361.99
   source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/burberry-bubble-lightweight-eva-sneakers-8103959.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'

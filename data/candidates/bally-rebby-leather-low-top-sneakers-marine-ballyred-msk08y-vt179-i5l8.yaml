@@ -20,22 +20,22 @@ photos_product_only: true
 sizes:
 - us: '7'
   native: EU 40
-  cost: 256.95
+  cost: 467.18
   price: 499.99
   source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i5l8.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '8'
   native: EU 41
-  cost: 348.95
+  cost: 634.45
   price: 499.99
   source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i5l8.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '9'
   native: EU 42
   cost: 368.0
@@ -44,14 +44,14 @@ sizes:
   url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i5l8.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '10'
   native: EU 43
-  cost: 367.95
+  cost: 669.0
   price: 499.99
   source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bally-rebby-leather-low-top-sneakers-msk08y-vt179-i5l8.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

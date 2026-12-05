@@ -28,7 +28,7 @@ sizes:
   url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '6'
   native: UK 5
   cost: 329.95
@@ -37,7 +37,7 @@ sizes:
   url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '7'
   native: UK 6
   cost: 242.95
@@ -46,7 +46,7 @@ sizes:
   url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '8'
   native: UK 7
   cost: 242.95
@@ -55,7 +55,7 @@ sizes:
   url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '9'
   native: UK 8
   cost: 242.95
@@ -64,5 +64,5 @@ sizes:
   url: https://www.jomashop.com/bally-perthy-leather-penny-loafers-msd02p-vt013-u901.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

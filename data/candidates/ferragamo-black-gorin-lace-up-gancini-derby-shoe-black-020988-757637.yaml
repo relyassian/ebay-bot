@@ -15,18 +15,7 @@ photos:
 included:
 - Shoes
 - Original box
-sizes:
-- us: '6.5'
-  native: US 6.5
-  cost: 201.95
-  price: 349.99
-  source: Jomashop (45% coupon BF45 -> $201.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
-  url: https://www.jomashop.com/salvatore-ferragamo-mens-black-gorin-lace-up-gancini-derby-shoe-020988-757637.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-11-29T22:01:00Z'
-photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere').
-  Not another eBay seller's.
+sizes: []
+photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's.
 upper_material: Leather
 style: Derby

@@ -19,15 +19,6 @@ included:
 price: 379.99
 made_in: Italy
 sizes:
-- us: '10'
-  native: EU 43
-  cost: 129.95
-  price: 379.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
-  url: https://www.jomashop.com/bally-lyder-zebra-print-hair-calf-sneakers-msk07h-fu005-i013.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
 - us: '7'
   native: EU 40
   cost: 129.95
@@ -36,7 +27,7 @@ sizes:
   url: https://www.jomashop.com/bally-lyder-zebra-print-hair-calf-sneakers-msk07h-fu005-i013.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '7.5'
   native: EU 40.5
   cost: 129.95
@@ -45,5 +36,5 @@ sizes:
   url: https://www.jomashop.com/bally-lyder-zebra-print-hair-calf-sneakers-msk07h-fu005-i013.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

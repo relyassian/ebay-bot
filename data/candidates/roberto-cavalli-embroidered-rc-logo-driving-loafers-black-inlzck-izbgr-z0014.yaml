@@ -23,14 +23,5 @@ price: 249.99
 upper_material: Leather
 made_in: Italy
 style: Driving Shoe
-sizes:
-- us: '10'
-  native: EU 43
-  cost: 78.0
-  price: 249.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
-  url: https://www.jomashop.com/roberto-cavalli-embroidered-rc-logo-driving-loafers-inlzck-izbgr-z0014.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+sizes: []
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

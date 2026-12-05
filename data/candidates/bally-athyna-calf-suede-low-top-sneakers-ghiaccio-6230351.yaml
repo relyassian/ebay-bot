@@ -29,7 +29,7 @@ sizes:
   url: https://www.jomashop.com/bally-athyna-calf-suede-low-top-sneakers-6230351.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '5'
   native: EU 35.5
   cost: 92.95
@@ -38,7 +38,7 @@ sizes:
   url: https://www.jomashop.com/bally-athyna-calf-suede-low-top-sneakers-6230351.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '5.5'
   native: EU 36
   cost: 86.95
@@ -47,5 +47,5 @@ sizes:
   url: https://www.jomashop.com/bally-athyna-calf-suede-low-top-sneakers-6230351.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

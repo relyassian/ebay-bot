@@ -21,13 +21,13 @@ price: 1099.99
 sizes:
 - us: '10'
   native: EU 43
-  cost: 709.95
+  cost: 1290.82
   price: 1099.99
   source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bottega-veneta-orbit-technical-runner-sneakers-816635-v55b0-4058.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '8'
   native: EU 41
   cost: 748.0
@@ -36,14 +36,14 @@ sizes:
   url: https://www.jomashop.com/bottega-veneta-orbit-technical-runner-sneakers-816635-v55b0-4058.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '9'
   native: EU 42
-  cost: 672.95
+  cost: 1223.55
   price: 1099.99
   source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
   url: https://www.jomashop.com/bottega-veneta-orbit-technical-runner-sneakers-816635-v55b0-4058.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 photo_note: 'Jomashop product photos (Rafael: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

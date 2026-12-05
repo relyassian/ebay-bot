@@ -19,13 +19,4 @@ included:
 - Original box
 upper_material: Rubber
 price: 389.99
-sizes:
-- us: '17'
-  native: EU 43 44 45 46 47 48 49 50
-  cost: 192.95
-  price: 389.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
-  url: https://www.jomashop.com/burberry-mens-black-sub-high-top-sneakers-8052335.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+sizes: []

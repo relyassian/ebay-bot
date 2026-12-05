@@ -21,15 +21,6 @@ included:
 price: 259.99
 photos_product_only: true
 made_in: Italy
-sizes:
-- us: '7'
-  native: EU 37
-  cost: 123.95
-  price: 259.99
-  source: Jomashop public product page read 2026-12-02 ~19:00 ET via Firecrawl (45% coupon BF45 -> $123.95, free shipping; size list on page, sold-out sizes not marked so stock is only page-level IN STOCK)
-  url: https://www.jomashop.com/roberto-cavalli-tiger-stripe-high-top-sneakers-nns022zw061mt210.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:55:00Z'
+sizes: []
 upper_material: Leather
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

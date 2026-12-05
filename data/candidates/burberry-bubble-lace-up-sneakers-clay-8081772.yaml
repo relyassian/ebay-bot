@@ -30,7 +30,7 @@ sizes:
   url: https://www.jomashop.com/burberry-bubble-lace-up-sneakers-8081772.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '5'
   native: EU 35
   cost: 139.95
@@ -39,7 +39,7 @@ sizes:
   url: https://www.jomashop.com/burberry-bubble-lace-up-sneakers-8081772.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '6'
   native: EU 36
   cost: 139.95
@@ -48,7 +48,7 @@ sizes:
   url: https://www.jomashop.com/burberry-bubble-lace-up-sneakers-8081772.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 - us: '8'
   native: EU 38
   cost: 314.95
@@ -57,5 +57,5 @@ sizes:
   url: https://www.jomashop.com/burberry-bubble-lace-up-sneakers-8081772.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-04T11:55:58Z'
+  checked_at: '2026-12-05T12:01:56Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

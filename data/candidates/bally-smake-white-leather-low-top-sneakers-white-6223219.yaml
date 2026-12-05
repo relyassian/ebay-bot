@@ -17,17 +17,5 @@ included:
 - Shoes
 - Original box
 upper_material: Leather
-sizes:
-- us: '7'
-  native: US 7
-  cost: 70.95
-  price: 190.99
-  source: Jomashop (45% coupon BF45 -> $70.95, Cyber Monday, browser API read 2026-11-29,
-    free shipping)
-  url: https://www.jomashop.com/bally-mens-smake-white-leather-low-top-sneakers-6223219.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-11-29T22:30:00Z'
-photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere'').
-  Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against
-  other eBay sellers before listing.'
+sizes: []
+photo_note: 'Jomashop product photos; Rafael OK Nov 24 (''use photos from anywhere''). Not another eBay seller''s. Price is a first estimate: bot/market.py re-prices against other eBay sellers before listing.'

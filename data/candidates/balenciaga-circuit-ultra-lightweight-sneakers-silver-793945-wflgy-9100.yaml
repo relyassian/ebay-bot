@@ -19,31 +19,4 @@ included:
 - Original box
 upper_material: Mesh
 price: 699.99
-sizes:
-- us: '10'
-  native: EU 43
-  cost: 389.95
-  price: 699.99
-  source: Jomashop (45% coupon BF45, page read 2026-12-02 ~18:00 ET, free shipping)
-  url: https://www.jomashop.com/balenciaga-circuit-ultra-lightweight-sneakers-793945-wflgy-9100.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:00:00Z'
-- us: '11'
-  native: EU 44
-  cost: 389.95
-  price: 699.99
-  source: Jomashop (45% coupon BF45, page read 2026-12-02 ~18:00 ET, free shipping)
-  url: https://www.jomashop.com/balenciaga-circuit-ultra-lightweight-sneakers-793945-wflgy-9100.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:00:00Z'
-- us: '12'
-  native: EU 45
-  cost: 389.95
-  price: 699.99
-  source: Jomashop (45% coupon BF45, page read 2026-12-02 ~18:00 ET, free shipping)
-  url: https://www.jomashop.com/balenciaga-circuit-ultra-lightweight-sneakers-793945-wflgy-9100.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-02T23:00:00Z'
+sizes: []
