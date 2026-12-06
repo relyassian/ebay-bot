@@ -32,7 +32,7 @@ def test_ad_price_cover_keeps_profit():
     base = dict(cfg, profit=dict(cfg["profit"], promoted_rate=0.0))
     ads = dict(cfg, profit=dict(cfg["profit"], promoted_rate=0.08))
     new = covered_price(899.99, 0.08, cfg)
-    assert 985 < new < 1000
+    assert 1000 < new < 1025
     assert net_profit(new, 600, ads) >= net_profit(899.99, 600, base) - 1
 
 

@@ -60,7 +60,7 @@ def covered_price(price: float, rate: float, cfg: dict) -> float:
     p = cfg["profit"]
     keep = 1 - p["ebay_fee_rate"] - p["inad_buffer_rate"]
     from bot.profit import charm_up
-    return charm_up(price * keep / (keep - rate))
+    return charm_up(price * keep / (keep - rate * p.get("ad_base_factor", 1.0)))
 
 
 def _h(tok: str) -> dict:

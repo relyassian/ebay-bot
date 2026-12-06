@@ -29,6 +29,7 @@ price; no photos → the draft is blocked ("needs photos") instead of listed.
 """
 from __future__ import annotations
 
+from bot.profit import ad_fee_rate
 import html
 import json
 import re
@@ -328,7 +329,7 @@ def best_offer_xml(line: SizeLine, cfg: dict | None = None) -> str:
     cfg = cfg or load_config()
     if line.net < cfg["listing"].get("best_offer_min_net", 10**9):
         return ""
-    landed = line.price * (1 - cfg["profit"]["ebay_fee_rate"] - cfg["profit"]["promoted_rate"]
+    landed = line.price * (1 - cfg["profit"]["ebay_fee_rate"] - ad_fee_rate(cfg["profit"])
                            - cfg["profit"]["inad_buffer_rate"]) - line.net
     accept = min(floor_price(landed, cfg, net_target=cfg["profit"]["target"]), line.price)
     decline = floor_price(landed, cfg)

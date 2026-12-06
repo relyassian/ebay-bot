@@ -62,9 +62,15 @@ def with_category_fee(cfg: dict, item_id) -> dict:
     return c
 
 
+def ad_fee_rate(p: dict) -> float:
+    """Effective ad fee as a share of the ITEM price. eBay charges the ad rate on the buyer's total incl. sales tax
+    (real order Dec 3: 20% ad rate took $213.88 on a $969.99 item = 22%), so scale the rate by profit.ad_base_factor."""
+    return p["promoted_rate"] * p.get("ad_base_factor", 1.0)
+
+
 def net_profit(ebay_price: float, landed: float, cfg: dict, *, reship: bool = False) -> float:
     p = cfg["profit"]
-    keep = 1 - p["ebay_fee_rate"] - p["promoted_rate"] - p["inad_buffer_rate"]
+    keep = 1 - p["ebay_fee_rate"] - ad_fee_rate(p) - p["inad_buffer_rate"]
     return ebay_price * keep - landed - (p["reship_cost"] if reship else 0)
 
 
@@ -129,7 +135,7 @@ def floor_price(landed: float, cfg: dict, *, reship: bool = False, net_target: f
         return price
     p = cfg["profit"]
     target = net_target
-    keep = 1 - p["ebay_fee_rate"] - p["promoted_rate"] - p["inad_buffer_rate"]
+    keep = 1 - p["ebay_fee_rate"] - ad_fee_rate(p) - p["inad_buffer_rate"]
     raw = (target + landed + (p["reship_cost"] if reship else 0)) / keep
     return charm_up(raw)
 
