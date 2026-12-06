@@ -71,7 +71,7 @@ def test_market_drops_never_below_floor(monkeypatch):
     v2 = NS(size="10", price=900.0, available=1)
     lst = NS(item_id="X1", variations=[v1, v2], price=None, quantity=None, sold=None)
     src = {("X1", "9"): NS(cost=300.0, overseas=False, source="GOAT", checked_at=now),
-           ("X1", "10"): NS(cost=480.0, overseas=False, source="GOAT", checked_at=now)}
+           ("X1", "10"): NS(cost=540.0, overseas=False, source="GOAT", checked_at=now)}
     monkeypatch.setattr(mk, "market_for", lambda iid, **kw: {"median": 700.0, "n": 8})
     ch = {c.size: c.new_price for c in market_drops(lst, src, cfg, [], now=now)}
     assert ch["9"] == 699.99                       # matched the market
