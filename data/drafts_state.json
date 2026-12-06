@@ -427,14 +427,6 @@
     "item_id": "820429840230",
     "status": "live"
   },
-  "burberry-knitted-sub-high-top-sock-sneakers-black-8052333": {
-    "reason": "women's item: photos not confirmed product-only (no women/models)",
-    "status": "blocked"
-  },
-  "burberry-knitted-sub-high-top-sock-sneakers-vanilla-beige-8052334": {
-    "reason": "women's item: photos not confirmed product-only (no women/models)",
-    "status": "blocked"
-  },
   "burberry-rubber-marsh-slip-on-ankle-boots-manilla-8074661": {
     "item_id": "820434779071",
     "status": "live"
@@ -446,10 +438,6 @@
   "burberry-stock-leather-ekd-logo-low-top-sneakers-white-8095424": {
     "item_id": "820434609480",
     "status": "live"
-  },
-  "burberry-sub-high-top-sneakers-black-8052335": {
-    "reason": "women's item: photos not confirmed product-only (no women/models)",
-    "status": "blocked"
   },
   "burberry-terrace-check-low-top-sneakers-breeze-ip-check-8105188": {
     "item_id": "820434609560",
@@ -750,13 +738,6 @@
   "ferragamo-lunar-paneled-slip-on-sneaker-red": {
     "item_id": "820229263683",
     "status": "live"
-  },
-  "ferragamo-mark-leather-derby-shoes-020636-750550-black": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Warning 21920406: Authenticity Guarantee [Authenticity Guarantee, Authenticity Guarantee]"
-    ],
-    "status": "invalid"
   },
   "ferragamo-mens-cosma-gancini-slip-on-sneakers-021174-757644-black": {
     "item_id": "820444330553",
