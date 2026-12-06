@@ -116,7 +116,7 @@ def test_category_fee_athletic_8_percent_casual_13_6():
     from bot.profit import net_profit, with_category_fee
     cfg = load_config()
     athletic, casual = "820229263683", "355429385763"          # Ferragamo Lunar (15709) / Gucci Ace (24087)
-    assert with_category_fee(cfg, athletic)["profit"]["ebay_fee_rate"] == 0.08
+    assert with_category_fee(cfg, athletic)["profit"]["ebay_fee_rate"] == 0.107
     assert with_category_fee(cfg, casual)["profit"]["ebay_fee_rate"] == cfg["profit"]["ebay_fee_rate"]
     assert net_profit(339.99, 165, with_category_fee(cfg, athletic)) > net_profit(339.99, 165, cfg)
 

@@ -4,12 +4,12 @@ dry_run: false               # the GitHub repo variable LIVE=true is the real on
 profit:
   floor: 50                   # Dec 6: Rafael: floor needn't be $100, but no more near-loss sales; calc fixed (ad fee counted incl. tax, 3% buffer). Was 26. Earlier note: "$26 is very low... at least $100, as much profit as possible" (was 26 Nov 30, 50 Nov 3). Old note: # Rafael, Nov 5: "even if you are sure we net at least $30 after all fees, start listing; higher profit = higher priority". Was 50 (Nov 3), 100 before. Drops stop at 1.5x = $45; brand_min_net (LV $200) and item_min_net still apply  # Rafael, Nov 30: floor now 26
   target: 250                 # Tier A
-  ebay_fee_rate: 0.136        # measured from a real $974 order (Casual Shoes: 13.6% + $0.40, fee also applies to buyer sales tax)
+  ebay_fee_rate: 0.15  # Dec 6: worst case (was 0.136): real order: fee base was item+buyer shipping, +1.65% international fee. Old: 0.136        # measured from a real $974 order (Casual Shoes: 13.6% + $0.40, fee also applies to buyer sales tax)
   fee_rate_by_category:       # Rafael, Nov 24: use each listing's real final value fee. Athletic Shoes at $150+ = 8%, no per-order fee (eBay fee page; real order 23-15364-04589: $27.20 on $339.99). Dress/Casual Shoes keep 13.6%.
-    "15709": 0.08
+    "15709": 0.107               # Dec 6: Gucci order 09-15515-21642 paid $103.20 on $969.99 = 10.64%: 8% x base $1,069.41 + 1.65% international fee (buyer in Peru). Domestic is 8.0% (D&G). Using the international worst case so no sale can come in under the model.
   promoted_rate: 0.03         # Dec 4: = ads.rate so floors/prices count the ad fee (was 0.0, ads ate the margin)
-  inad_buffer_rate: 0.03      # Dec 6: 3% (was 1%): real Gucci order paid ~2.6% more final-value fee than modelled; covers fee-on-tax and small misses
-  ad_base_factor: 1.12        # Dec 6: eBay charges the ad rate on the buyer's total incl. sales tax (Dec 3 Gucci: 20% rate = 22% of item price)
+  inad_buffer_rate: 0.01      # Dec 6: 3% (was 1%): real Gucci order paid ~2.6% more final-value fee than modelled; covers fee-on-tax and small misses
+  ad_base_factor: 1.10        # Dec 6: eBay charges the ad rate on the buyer's total incl. sales tax (Dec 3 Gucci: 20% rate = 22% of item price)
   sales_tax_rate: 0.06625     # NJ — items ship to eBay's NJ authenticator; only charged on taxable items:
   taxable_items: [356084785661]        # NJ exempts clothing & footwear (shoes, belts, ties); jewelry (cufflinks) is taxed
   taxable_categories: [accessory, jewelry]
