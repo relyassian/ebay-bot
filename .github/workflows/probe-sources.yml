@@ -2,7 +2,6 @@ name: probe-sources
 # Discovery only: reads a few public product pages per store from a headless browser, saves data/probe/*.json. Writes nothing to eBay.
 on:
   workflow_dispatch: {}
-  schedule: [{cron: "17 */3 * * *"}]
 permissions: {contents: write}
 jobs:
   probe:

@@ -1266,3 +1266,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - bot/sales.py: sale alert now uses the listing's own ad rate, shows "Don't pay more than $X at the store (keeps >= floor profit)" and a LOW PROFIT warning when the sale is already under the floor.
 - ads-on succeeded: 2% on 340 listings, 57 thin listings lost their ad (state no_ads). Daily-sync Dec 6 21:06Z: raised 262, lowered 272, relisted 32, waiting 68, hidden 1.
 - Live count (listings with >=1 size on sale) last measured 260 of 340 before this sync; refresh pending.
+
+## Dec 6 evening: Jomashop stock reader
+- State: Jomashop stock was read for all 216 products via Rafael's Chrome (in-page GraphQL fetch, ~2-3 s per product; faster gets "Bot Protection Triggered"). Result applied STOCK-ONLY: 4 sizes now out of stock; prices untouched (data/jomashop_keys.json = product order, bot/sources/jomashop.py `parse_compact`/`apply_instock`).
+- Decision: GitHub-hosted reads of Jomashop don't work (bot protection blocks everything after the first page), so the every-3-hours probe schedule was removed. Do not use the browser read's `plp now_price` as cost (coupon is sometimes included, sometimes not): costs need final_price + has_coupon.
+- Next: a full priced read (final_price, has_coupon) in Chrome to price the sizes that came back in stock; repeat stock read from Chrome regularly; fresh live count; 500-listing goal; GOAT/StockX/Farfetch/Cettire still need browser runs.
+- Scheduled tasks unchanged: research non-stop trig_01FaG9Go4GVv7PfEnuwSfT6b; afternoon monitor trig_01SXejrWEyin9cMCgYYQys6q.
