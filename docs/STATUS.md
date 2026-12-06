@@ -1225,3 +1225,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Ad rate 3% -> 2%. New ads.no_ad_below_net $100: listings whose thinnest live size nets < $100 with the ad lose the ad (bot/ads.py trim_ads, state data/ads_state.json no_ads); priced with no ad fee; ad returns at >= $125. Runs in ads-on.
 - Drops and market matching now stop at $100 net (decay_floor_mult 2.0, market_floor_net 100); sale badges floor $100. Listing hard minimum stays $50.
 - Gucci Screener with a 3% ad would have netted ~$213 (actual $31, 20% boost).
+
+## Dec 6 15:50: goal is now 500 live listings, monitored frequently (Rafael)
+- Now ~340 live (325 bot-created + legacy). Need ~160 more.
+- Blockers: (1) eBay selling limit: amount remaining $1,734.44 (quantity 13,165 left); 21 drafts were already waiting_limit. Only eBay raises it: Starter store plan (Rafael hasn't said yes) and a limit-increase request in Seller Hub. (2) Trading API daily quota (ticket 261202-000087 open). (3) New candidates with source price + stock (330 candidates, almost all already listed).
+- Monitoring: daily-sync, afternoon monitor (3:41pm ET) and the always-on chain already run; stock re-checked daily.
