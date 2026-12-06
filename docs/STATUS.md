@@ -1215,3 +1215,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Profit math audit vs real orders: Gucci Screener actual net +$31 (payout $866.79 - ad fee $213.88 - cost $621.95); D&G about -$2. Causes: ad fee not in the model (promoted_rate 0), boosts to 20%, and eBay charges the ad rate on the buyer's total incl. tax (20% rate = 22% of item), plus the Gucci final-value fee was ~2.6% higher than modelled.
 - Fixes: `profit.ad_base_factor: 1.12` (ad fee scaled in net_profit, floor_price, covered_price, best-offer math), `inad_buffer_rate` 1% -> 3%, ads flat 3% (was 5%, 8%), floor $50 (was 26; Rafael: no need for $100 but no near-loss sales), market_floor_net 50, sale-badge floor 75. Model now under-predicts the two real orders by $7 (Gucci) and $17 (D&G): conservative on purpose.
 - Expect more sizes to be hidden by the sync until prices rise (raises up to 15% are automatic); re-check the live count after the next daily-sync.
+
+## Dec 6 15:50: fee model from the real fee breakdown (Gucci order 09-15515-21642, Seller Hub transaction details)
+- Final value fee: 8.0% x $1,069.41 (item $969.99 + buyer shipping $99.42; NOT sales tax) = $85.55, plus International Fee 1.65% x same base = $17.65 (buyer in Peru) = $103.20 = 10.64% of item. Promoted fee: 20% x $1,069.41 = $213.88 exactly. D&G (domestic): 8.0% of item only.
+- Model now uses worst case (international): athletic 15709 fee 10.7%, default 15%, ad rate x1.10, buffer 1%. At the real Gucci it predicts +$16 vs actual +$31; D&G -$22 vs actual -$2. Never above actual.
+- Floor $50 stays; with the corrected fees more sizes fall under it, so expect more "kept off sale" until prices rise (auto +15%).
