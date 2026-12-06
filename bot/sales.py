@@ -80,7 +80,19 @@ def run() -> list[str]:
             buy = f"BUY US {s.size or '-'}: ⚠️ no store on file. Check the stores now."
         f = cfg_all.get("fulfillment", {})
         ag = any("evtn" in l.lower() for l in (s.ship_to or []))
-        if f.get("direct_ship_non_ag") and not ag and s.ship_to:
+        # Dec 6 (Rafael): authenticated items too, store -> eBay authenticator directly, but ONLY from stores whose checkout is
+        # known to keep the eVTN intact on address line 2 (sources.yaml eVTN_ok: true). GOAT truncated it, so it stays on the NJ route.
+        _ag_direct = False
+        if ag and f.get("direct_ship_ag") and s.ship_to and src is not None:
+            import yaml
+            _sy = yaml.safe_load((ROOT / "sources.yaml").read_text()) or {}
+            _store = (src.source or "").split("(")[0].split()[0].lower() if src.source else ""
+            _ag_direct = _sy.get(_store, {}).get("eVTN_ok") is True
+        if _ag_direct:
+            ship = ("SHIP THE STORE ORDER STRAIGHT TO EBAY'S AUTHENTICATOR (copy EXACTLY, keep the eVTN on line 2):\n"
+                    + "\n".join(s.ship_to)
+                    + "\nAsk for a plain box, no invoice or prices. If checkout changes or cuts the eVTN line, cancel that checkout and use the NJ address instead.")
+        elif f.get("direct_ship_non_ag") and not ag and s.ship_to:
             # Rafael, Dec 4: ship straight to the buyer whenever possible (anything not going through Authenticity Guarantee).
             ship = ("SHIP THE STORE ORDER STRAIGHT TO THE BUYER (copy exactly):\n" + "\n".join(s.ship_to)
                     + "\nAsk the store for a plain box with no invoice or prices. Add the tracking number to eBay when the store sends it.")
