@@ -100,3 +100,64 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+def parse_compact(text: str, keys: list[str]) -> dict[str, dict[str, float]]:
+    """Browser-read format: 'idx size@price size@price/NVARIANTS ; idx ...' -> {url_key: {size: price}} (in-stock only).
+    Width-labelled sizes (e.g. 8_EEE) are dropped and the key is flagged by a '?width' entry."""
+    out: dict[str, dict[str, float]] = {}
+    for chunk in re.split(r"\s;\s|\n", text.strip()):
+        chunk = chunk.strip()
+        if not chunk:
+            continue
+        head, _, rest = chunk.partition(" ")
+        body = rest.rsplit("/", 1)[0] if "/" in rest else rest
+        d: dict[str, float] = {}
+        for tok in body.split():
+            s, _, p = tok.partition("@")
+            if "_" in s:
+                d["?width"] = 0.0
+            elif p:
+                d[s] = float(p)
+        out[keys[int(head)]] = d
+    return out
+
+
+def apply_instock(rows: list[dict], url_key: str, instock: dict[str, float], now: str) -> int:
+    """STOCK-ONLY update from a browser read. The browser read's plp now_price is not reliable as a cost (the coupon is
+    sometimes already in it, sometimes not), so prices are NEVER changed here: a priced row stays priced at its old cost
+    while the size is in stock, and becomes 'not in stock' when the size is gone. Rows with no cost stay as they are
+    until a full read (final_price + has_coupon) prices them. Items with width variants are skipped."""
+    if "?width" in instock:
+        return 0
+    items = {r["item_id"] for r in rows if r.get("url") and url_key in r["url"] and "Jomashop" in (r.get("source") or "")}
+    n = 0
+    for r in rows:
+        if r["item_id"] not in items or "Jomashop" not in (r.get("source") or ""):
+            continue
+        if not (r.get("cost") or "").strip():
+            continue
+        if _norm(r["size"]) in instock:
+            r["checked_at"] = now  # still in stock at the same cost
+        else:
+            r["cost"], r["in_stock_sources"] = "", "0"
+            r["source"] = f"not in stock at Jomashop (Chrome browser read {now[:10]})"
+            r["checked_at"] = now
+            n += 1
+    return n
+
+
+def apply_compact_file(path_in: str) -> None:
+    keys = json.loads((ROOT / "data" / "jomashop_keys.json").read_text())
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    res = parse_compact(open(path_in).read(), keys)
+    path = ROOT / "data" / "source_prices.csv"
+    with path.open() as f:
+        rd = csv.DictReader(f)
+        fields, rows = rd.fieldnames, list(rd)
+    changed = sum(apply_instock(rows, k, v, now) for k, v in res.items())
+    with path.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
+    print(f"jomashop (browser): {len(res)} products read, {changed} rows changed")
