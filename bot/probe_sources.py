@@ -45,7 +45,7 @@ def main() -> None:
                         ct = resp.headers.get("content-type", "")
                         if "json" in ct and resp.status == 200:
                             t = resp.text()
-                            if re.search(r"size|stock|inventor|available", t, re.I) and len(t) < 400000:
+                            if re.search(r"size|stock|inventor|available", t, re.I) and (len(t) < 400000 or "productDetail" in resp.url):
                                 calls.append({"url": resp.url[:300], "len": len(t), "body": t[:300000 if "productDetail" in resp.url else 20000]})
                     except Exception:
                         pass
@@ -57,7 +57,7 @@ def main() -> None:
                     row["status"] = r.status if r else None
                     row["title"] = page.title()
                     row["text"] = page.inner_text("body")[:3000]
-                    row["json_calls"] = calls[:8]
+                    row["json_calls"] = ([c for c in calls if "productDetail" in c["url"]] + [c for c in calls if "productDetail" not in c["url"]])[:8]
                 except Exception as e:
                     row["error"] = str(e)[:300]
                 (OUT / f"{store}-{n}.json").write_text(json.dumps(row, indent=1))
