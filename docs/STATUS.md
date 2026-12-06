@@ -1236,3 +1236,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Plan to 500 live: cheaper products (under ~$300 list) fit more listings under the dollar cap; no research cap; no restock of hidden sizes unless source in stock and size clears the floor.
 - Scheduled task "eBay daily listing run (min 18 new items)" (4:13am ET Sun-Fri) prompt rewritten: $50 hard min net, aim $100-200+, 500-live goal, uncapped research, cheaper items first. Fired once now (3:41pm ET). Afternoon monitor (3:41pm ET) prompt still says $26 floor: update next.
 - GOAT order 170403152 (Gucci Screener US 9): shows "shipped to GOAT". Not redirecting to the buyer (eBay drop-shipping policy + Authenticity Guarantee). Rafael checks GOAT app for delivery date.
+
+## Dec 6 ~15:50 ET: afternoon monitor (Sun)
+- New products today: 9 candidates added (min 18 NOT met). No new candidates pushed: eBay selling limit has $1,734 left and 21 drafts already wait on it, so more candidates would only queue; Mac browser not reachable this run.
+- Rows: newest Jomashop rows 12:04Z (under 12h, fresh). Re-read Cettire D&G logo lace-up (820416495580) and Golden Goose Soul Star (820416529511) via Firecrawl: same sizes in stock (D&G EU42.5 sold out), re-stamped with prior per-size costs (headline D&G $267.86 = size 9 cost).
+- Net at current eBay prices: all in-stock sizes of both clear $50 (D&G $65-107, GG $66-74); none under floor. Other 21 live items older than 12h are Farfetch/END/Antonioli/StockX/GOAT rows (16-44 days old) or have no rows: already off sale, not re-read (need Mac browser).
+- Live drafts 325 (4 blocked, 1 invalid: Ferragamo Mark Derby 020636 needs Style item specific, add `style: Derby`).
