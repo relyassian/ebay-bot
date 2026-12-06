@@ -324,3 +324,9 @@ def add_tracking(order_id: str, tracking: str, carrier: str, token: str) -> None
     _call("CompleteSale", f"<OrderID>{escape(order_id)}</OrderID><Shipped>true</Shipped>"
           f"<Shipment><ShipmentTrackingDetails><ShippingCarrierUsed>{escape(carrier)}</ShippingCarrierUsed>"
           f"<ShipmentTrackingNumber>{escape(tracking)}</ShipmentTrackingNumber></ShipmentTrackingDetails></Shipment>", token)
+
+
+def set_out_of_stock_option(token: str) -> None:
+    """Dec 6 (Rafael: listings must never end): with OutOfStockControl ON, a listing whose sizes are all at 0 stays
+    on eBay (hidden, no 'time to relist' emails) instead of ending, and the sync can raise quantity later."""
+    _call("SetUserPreferences", "<OutOfStockControlPreference>true</OutOfStockControlPreference>", token)

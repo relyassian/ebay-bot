@@ -186,6 +186,13 @@ def _main(argv=None) -> int:
         from bot.alerts import send as tg_send
         log = ROOT / "data" / "ads_last_run.txt"
         try:
+            if args.live:   # Dec 6: listings must never end when sizes hit 0 (eBay "out of stock" option)
+                from bot.ebay.trading import set_out_of_stock_option
+                from bot.ebay.auth import access_token as _tok
+                try:
+                    set_out_of_stock_option(_tok()); print("Out-of-stock option ON: listings stay up at zero stock.")
+                except Exception as e:
+                    print(f"Couldn't set out-of-stock option: {str(e)[:200]}")
             msgs = setup(args.live)
         except Exception:
             log.write_text(traceback.format_exc()); raise
