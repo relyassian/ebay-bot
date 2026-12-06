@@ -100,3 +100,8 @@ As many NEW products as possible every day, hard minimum 18 (Rafael raised it fr
 
 ## Hide the source (Rafael, Dec 3)
 Nothing a buyer can see (title, subtitle, description, item specifics, photo file names/metadata, messages) may help find the item cheaper elsewhere: no style code/SKU/MPN, no store or marketplace names, no source URLs or store watermarks, no supplier shipping or packing-slip text. Real retail price is allowed only as the brand's own retail price, never naming a store. Strip EXIF/metadata and file names from store photos; reverse-image search can't be fully prevented, so prefer catalog or own-edited photos where possible.
+
+## Rafael's Dec 6 decisions (chat, 16:27 ET)
+- **Direct shipping chosen** for orders that do NOT go through eBay Authenticity Guarantee: the store ships straight to the buyer (`fulfillment.direct_ship_non_ag: true`; ask for a plain box, no invoice). This overrides the Dec 3 "never ship straight" rule for those items only. Risk disclosed to Rafael: eBay's drop-shipping policy (https://www.ebay.com/help/selling/posting-items/setting-postage-options/drop-shipping?id=4176). AG items (sneakers, loafers, authenticated brands) still go to the NJ address first, then eBay's authenticator label.
+- Profit: hard minimum $50 net; drop/market floors $100; ads 2%, removed from listings netting < $100 (`ads.no_ad_below_net`); sale alerts show the max store price that keeps the floor (`bot/sales.py`); real profit per order in `data/profit_actuals.csv` (`bot/reconcile.py`).
+- Goal: 500 live listings; eBay monthly limit $470k listed value (increase refused Dec 6). Fill with lower-priced items.
