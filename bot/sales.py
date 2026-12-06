@@ -54,10 +54,24 @@ def run() -> list[str]:
             from bot.promos import lines_for
             store = src.source.split("(")[0].split()[0] if src.source else "the store"
             from bot.profit import landed_cost, net_profit, with_category_fee, is_taxable
-            cfgc = with_category_fee(cfg_all, s.item_id)
-            landed = landed_cost(src.cost, cfgc, overseas=bool(getattr(src, "overseas", False)),
-                                 taxable=is_taxable(cfgc, s.item_id))
-            profit_txt = f"Profit: about ${net_profit(s.price, landed, cfgc):,.0f} (cost ${src.cost:,.0f} + shipping/tax)"
+            from bot.ads import cfg_for
+            cfgc = cfg_for(cfg_all, s.item_id)           # this listing's own ad rate (0 if its ad was removed) + category fee
+            _ov, _tx = bool(getattr(src, "overseas", False)), is_taxable(cfgc, s.item_id)
+            landed = landed_cost(src.cost, cfgc, overseas=_ov, taxable=_tx)
+            _net = net_profit(s.price, landed, cfgc)
+            profit_txt = f"Profit: about ${_net:,.0f} (cost ${src.cost:,.0f} + shipping/tax)"
+            _floor = float(cfgc.get("profit", {}).get("floor", 50))
+            # Dec 6 (Rafael: never lose money again): the most the store may cost and still keep the floor profit
+            lo, hi = 0.0, float(s.price)
+            for _ in range(40):
+                mid = (lo + hi) / 2
+                if net_profit(s.price, landed_cost(mid, cfgc, overseas=_ov, taxable=_tx), cfgc) >= _floor:
+                    lo = mid
+                else:
+                    hi = mid
+            profit_txt += f"\nDon't pay more than ${lo:,.2f} at the store (keeps at least ${_floor:,.0f} profit)."
+            if _net < _floor:
+                profit_txt = ("⚠️ LOW PROFIT: " + profit_txt + f"\nThis sale is already under ${_floor:,.0f}. Look for a cheaper store or a code before buying.")
             codes = [l for l in lines_for(store) if l.startswith("🏷")]
             more = [l for l in lines_for(store) if not l.startswith("🏷")]
             buy = (f"BUY US {s.size or '-'} at {store}, about ${src.cost:,.2f}:\n{src.url}\n"
