@@ -1,0 +1,30 @@
+id: bally-demmy-t-low-top-sneakers-msk145-ny084-i00t-white-tide
+brand: Bally
+model: Demmy-T Low-Top Sneakers
+colorway: White/Tide
+style_code: MSK145 NY084 I00T
+category: sneaker
+department: Men
+color: White
+size_system: UK
+retail_price: 630.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-demmyt-lowtop-sneakers-msk145-ny084-i00t.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-demmyt-lowtop-sneakers-msk145-ny084-i00t_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-demmyt-lowtop-sneakers-msk145-ny084-i00t_3.jpg
+included:
+- Shoes
+- Original box
+price: 499.99
+sizes:
+- us: '7'
+  native: UK 6
+  cost: 148.0
+  price: 499.99
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 where category has_coupon=1; free shipping)
+  url: https://www.jomashop.com/bally-demmy-t-low-top-sneakers-msk145-ny084-i00t.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-06T12:04:08Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps (Part E 2026-12-06); bot/market.py re-prices before listing.'

@@ -1,0 +1,40 @@
+id: bally-payler-leather-driving-shoes-msd03r-u901-black
+brand: Bally
+model: Payler Leather Driving Shoes
+colorway: Black
+style_code: MSD03R-U901
+category: loafer
+department: Men
+color: Black
+size_system: UK
+retail_price: 705.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-payler-leather-driving-shoes-msd03ru901.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-payler-leather-driving-shoes-msd03ru901_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-payler-leather-driving-shoes-msd03ru901_3.jpg
+included:
+- Shoes
+- Original box
+price: 559.99
+upper_material: Leather
+sizes:
+- us: '6'
+  native: UK 5
+  cost: 271.0
+  price: 559.99
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 where category has_coupon=1; free shipping)
+  url: https://www.jomashop.com/bally-payler-leather-driving-shoes-msd03r-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-06T12:04:08Z'
+- us: '9'
+  native: UK 8
+  cost: 388.0
+  price: 559.99
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 where category has_coupon=1; free shipping)
+  url: https://www.jomashop.com/bally-payler-leather-driving-shoes-msd03r-u901.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-06T12:04:08Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps (Part E 2026-12-06); bot/market.py re-prices before listing.'

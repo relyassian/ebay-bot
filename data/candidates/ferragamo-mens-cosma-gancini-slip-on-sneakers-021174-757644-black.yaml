@@ -1,0 +1,31 @@
+id: ferragamo-mens-cosma-gancini-slip-on-sneakers-021174-757644-black
+brand: Ferragamo
+model: Cosma Gancini Slip-On Sneakers
+colorway: Black
+style_code: 021174 757644
+category: sneaker
+department: Men
+color: Black
+size_system: US
+retail_price: 895.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-cosma-gancini-slipon-sneakers-021174-757644.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-cosma-gancini-slipon-sneakers-021174-757644_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mens-cosma-gancini-slipon-sneakers-021174-757644_3.jpg
+included:
+- Shoes
+- Original box
+price: 699.99
+upper_material: Leather
+sizes:
+- us: '9'
+  native: US 9
+  cost: 388.0
+  price: 699.99
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 where category has_coupon=1; free shipping)
+  url: https://www.jomashop.com/ferragamo-mens-cosma-gancini-slip-on-sneakers-021174-757644.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-06T12:04:08Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps (Part E 2026-12-06); bot/market.py re-prices before listing.'

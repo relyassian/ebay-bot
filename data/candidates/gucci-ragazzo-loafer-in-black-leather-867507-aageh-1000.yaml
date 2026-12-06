@@ -26,27 +26,27 @@ sizes:
   native: UK 9.5
   cost: 1059.91
   price: 649.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/gucci-ragazzo-loafer-in-black-leather-867507-aageh-1000.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '7.5'
   native: UK 7
   cost: 1059.91
   price: 649.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/gucci-ragazzo-loafer-in-black-leather-867507-aageh-1000.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '10.5'
   native: UK 10
   cost: 1076.27
   price: 649.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/gucci-ragazzo-loafer-in-black-leather-867507-aageh-1000.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 photo_note: Jomashop product photos; Rafael OK Nov 24 ('use photos from anywhere'). Not another eBay seller's. Price from eBay sold comps (Gucci loafers med ~$595-600, p75 ~$700); bot/market.py re-vets before listing.

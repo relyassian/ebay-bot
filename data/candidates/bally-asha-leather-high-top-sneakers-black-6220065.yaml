@@ -23,56 +23,56 @@ photos_product_only: true
 sizes:
 - us: '4.5'
   native: EU 35
-  cost: 72.95
+  cost: 132.64
   price: 219.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/bally-asha-leather-high-top-sneakers-6220065.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '5'
   native: EU 35.5
-  cost: 117.95
+  cost: 214.45
   price: 219.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/bally-asha-leather-high-top-sneakers-6220065.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '5.5'
   native: EU 36
-  cost: 70.95
+  cost: 129.0
   price: 219.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/bally-asha-leather-high-top-sneakers-6220065.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '6'
   native: EU 36.5
-  cost: 102.95
+  cost: 187.18
   price: 219.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/bally-asha-leather-high-top-sneakers-6220065.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '6.5'
   native: EU 37
-  cost: 70.95
+  cost: 129.0
   price: 219.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/bally-asha-leather-high-top-sneakers-6220065.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '7'
   native: EU 37.5
-  cost: 102.95
+  cost: 187.18
   price: 219.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/bally-asha-leather-high-top-sneakers-6220065.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps; bot/market.py re-prices before listing.'

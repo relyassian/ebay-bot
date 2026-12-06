@@ -23,17 +23,17 @@ sizes:
   native: EU 39
   cost: 250.95
   price: 359.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095227.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'
 - us: '7'
   native: EU 40
   cost: 256.95
   price: 359.99
-  source: Jomashop browser API per-size read 2026-12-04 (productDetail stock + plp now_price = BF45 coupon price, free shipping)
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping)
   url: https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095227.html
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-05T12:01:56Z'
+  checked_at: '2026-12-06T11:57:02Z'

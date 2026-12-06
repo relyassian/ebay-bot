@@ -1,0 +1,31 @@
+id: ferragamo-mark-leather-derby-shoes-020636-750550-black
+brand: Ferragamo
+model: Mark Leather Derby Shoes
+colorway: Black
+style_code: 020636 750550
+category: dress_shoe
+department: Men
+color: Black
+size_system: US
+retail_price: 1040.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mark-leather-derby-shoes-020636-750550.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mark-leather-derby-shoes-020636-750550_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-mark-leather-derby-shoes-020636-750550_3.jpg
+included:
+- Shoes
+- Original box
+price: 799.99
+upper_material: Leather
+sizes:
+- us: '7.5'
+  native: US 7.5
+  cost: 435.0
+  price: 799.99
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 where category has_coupon=1; free shipping)
+  url: https://www.jomashop.com/ferragamo-mark-leather-derby-shoes-020636-750550.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-06T12:04:08Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps (Part E 2026-12-06); bot/market.py re-prices before listing.'

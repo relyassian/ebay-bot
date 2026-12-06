@@ -1,0 +1,39 @@
+id: ferragamo-nima-knit-gancini-low-top-sneakers-021221-760934-purple
+brand: Ferragamo
+model: Nima Knit Gancini Low-Top Sneakers
+colorway: Purple
+style_code: 021221 760934
+category: sneaker
+department: Men
+color: Purple
+size_system: US
+retail_price: 895.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-nima-knit-gancini-lowtop-sneakers-021221-760934.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-nima-knit-gancini-lowtop-sneakers-021221-760934_2.jpg
+- https://cdn2.jomashop.com/media/catalog/product/f/e/ferragamo-nima-knit-gancini-lowtop-sneakers-021221-760934_3.jpg
+included:
+- Shoes
+- Original box
+price: 699.99
+sizes:
+- us: '6'
+  native: US 6
+  cost: 398.0
+  price: 699.99
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 where category has_coupon=1; free shipping)
+  url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-021221-760934.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-06T12:04:08Z'
+- us: '10'
+  native: US 10
+  cost: 346.0
+  price: 699.99
+  source: Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 where category has_coupon=1; free shipping)
+  url: https://www.jomashop.com/ferragamo-nima-knit-gancini-low-top-sneakers-021221-760934.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-06T12:04:08Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never another eBay seller). Price is a first estimate without eBay comps (Part E 2026-12-06); bot/market.py re-prices before listing.'
