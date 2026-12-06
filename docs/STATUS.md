@@ -1220,3 +1220,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Final value fee: 8.0% x $1,069.41 (item $969.99 + buyer shipping $99.42; NOT sales tax) = $85.55, plus International Fee 1.65% x same base = $17.65 (buyer in Peru) = $103.20 = 10.64% of item. Promoted fee: 20% x $1,069.41 = $213.88 exactly. D&G (domestic): 8.0% of item only.
 - Model now uses worst case (international): athletic 15709 fee 10.7%, default 15%, ad rate x1.10, buffer 1%. At the real Gucci it predicts +$16 vs actual +$31; D&G -$22 vs actual -$2. Never above actual.
 - Floor $50 stays; with the corrected fees more sizes fall under it, so expect more "kept off sale" until prices rise (auto +15%).
+
+## Dec 6 15:45: cost cuts + higher minimums (Rafael: "cut costs", "want 100, 200")
+- Ad rate 3% -> 2%. New ads.no_ad_below_net $100: listings whose thinnest live size nets < $100 with the ad lose the ad (bot/ads.py trim_ads, state data/ads_state.json no_ads); priced with no ad fee; ad returns at >= $125. Runs in ads-on.
+- Drops and market matching now stop at $100 net (decay_floor_mult 2.0, market_floor_net 100); sale badges floor $100. Listing hard minimum stays $50.
+- Gucci Screener with a 3% ad would have netted ~$213 (actual $31, 20% boost).

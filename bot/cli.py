@@ -194,6 +194,11 @@ def _main(argv=None) -> int:
                 except Exception as e:
                     print(f"Couldn't set out-of-stock option: {str(e)[:200]}")
             msgs = setup(args.live)
+            try:
+                from bot.ads import trim_ads
+                msgs += trim_ads(args.live)
+            except Exception as e:
+                msgs.append(f"⚠️ Couldn't trim ads: {str(e)[:150]}")
         except Exception:
             log.write_text(traceback.format_exc()); raise
         log.write_text("\n".join(msgs))

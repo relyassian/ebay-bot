@@ -90,7 +90,7 @@ def setup(live: bool) -> list[str]:
     rate = float(cfg["ads"]["rate"])
     live = live and not cfg.get("dry_run", True)
     d, out = _load(), []
-    ids = shoe_item_ids()
+    ids = [i for i in shoe_item_ids() if i not in d.get("no_ads", [])]
     if not live:
         return [f"(test mode) would advertise {len(ids)} shoe listings at {rate:.0%} and raise their prices to cover it."]
     mtok = access_token(marketing=True)
@@ -171,7 +171,12 @@ def cfg_for(cfg: dict, item_id: str) -> dict:
     """Copy of cfg whose profit math uses this listing's own ad rate."""
     from bot.profit import with_category_fee
     cfg = with_category_fee(cfg, item_id)          # this listing's category fee (Athletic Shoes $150+ = 8%)
-    rates = _load().get("item_rates", {})
+    st = _load()
+    if str(item_id) in st.get("no_ads", []):       # Dec 6: ad removed -> no ad fee in this listing's math
+        c = dict(cfg)
+        c["profit"] = dict(cfg["profit"], promoted_rate=0.0)
+        return c
+    rates = st.get("item_rates", {})
     if str(item_id) not in rates:
         return cfg
     c = dict(cfg)
@@ -274,3 +279,66 @@ def tune(live: bool) -> list[str]:
     d["item_rates"] = cur
     _save(d)
     return [msg + f"; eBay accepted {len(done)} of {len(want)}"]
+
+
+def trim_ads(live: bool) -> list[str]:
+    """Dec 6 (Rafael: cut costs, ads off the lowest-profit items). A listing whose thinnest live size nets less than
+    ads.no_ad_below_net WITH the ad fee gets its ad deleted and joins state["no_ads"] (priced with no ad fee).
+    It gets the ad back once every live size nets >= no_ad_below_net + 25 with the ad."""
+    from bot.ebay.auth import access_token
+    from bot.ebay.trading import get_item
+    from bot.profit import is_taxable, landed_cost, net_profit, store_shipping, with_category_fee
+    from bot.sync import load_sources
+    cfg = load_config()
+    thr = float(cfg.get("ads", {}).get("no_ad_below_net", 0))
+    if thr <= 0:
+        return []
+    d = _load()
+    no = set(d.get("no_ads", []))
+    token, sources = access_token(), load_sources()
+    base = float(cfg["ads"]["rate"])
+    off, on = [], []
+    for iid in shoe_item_ids():
+        try:
+            lst = get_item(iid, token)
+        except Exception as e:
+            print("ads trim: can't read", iid, e)
+            continue
+        c = with_category_fee(cfg, iid)
+        c["profit"] = dict(c["profit"], promoted_rate=base)
+        rows = ([(v.size, v.price) for v in lst.variations if v.available > 0] if lst.variations else [(None, lst.price)])
+        nets = []
+        for size, price in rows:
+            src = sources.get((iid, size))
+            if not src or src.cost is None:
+                continue
+            landed = landed_cost(src.cost, c, overseas=src.overseas, taxable=is_taxable(c, iid),
+                                 shipping=store_shipping(c, src.source))
+            nets.append(net_profit(price, landed, c))
+        if not nets:
+            continue
+        lo = min(nets)
+        if iid not in no and lo < thr:
+            off.append(iid)
+        elif iid in no and lo >= thr + 25:
+            on.append(iid)
+    msg = f"Ads trimmed: {len(off)} thin listings lose the ad, {len(on)} get it back ({len(no)} were already off)."
+    if not live or cfg.get("dry_run", True) or not (off or on):
+        return [("(test mode) " if not live else "") + msg]
+    mtok = access_token(marketing=True)
+    cid = d.get("campaign_id")
+    if off:
+        r = requests.post(f"{API}/ad_campaign/{cid}/bulk_delete_ads_by_listing_id", headers=_h(mtok),
+                          json={"requests": [{"listingId": i} for i in off]}, timeout=60)
+        if r.ok:
+            no |= set(off)
+        else:
+            msg += f" ⚠️ eBay refused the removal ({r.status_code}): {r.text[:200]}"
+    if on:
+        r = requests.post(f"{API}/ad_campaign/{cid}/bulk_create_ads_by_listing_id", headers=_h(mtok),
+                          json={"requests": [{"listingId": i, "bidPercentage": f"{base * 100:.1f}"} for i in on]}, timeout=60)
+        if r.ok:
+            no -= set(on)
+    d["no_ads"] = sorted(no)
+    _save(d)
+    return [msg]

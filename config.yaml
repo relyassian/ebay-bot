@@ -7,7 +7,7 @@ profit:
   ebay_fee_rate: 0.15  # Dec 6: worst case (was 0.136): real order: fee base was item+buyer shipping, +1.65% international fee. Old: 0.136        # measured from a real $974 order (Casual Shoes: 13.6% + $0.40, fee also applies to buyer sales tax)
   fee_rate_by_category:       # Rafael, Nov 24: use each listing's real final value fee. Athletic Shoes at $150+ = 8%, no per-order fee (eBay fee page; real order 23-15364-04589: $27.20 on $339.99). Dress/Casual Shoes keep 13.6%.
     "15709": 0.107               # Dec 6: Gucci order 09-15515-21642 paid $103.20 on $969.99 = 10.64%: 8% x base $1,069.41 + 1.65% international fee (buyer in Peru). Domestic is 8.0% (D&G). Using the international worst case so no sale can come in under the model.
-  promoted_rate: 0.03         # Dec 4: = ads.rate so floors/prices count the ad fee (was 0.0, ads ate the margin)
+  promoted_rate: 0.02         # Dec 4: = ads.rate so floors/prices count the ad fee (was 0.0, ads ate the margin)
   inad_buffer_rate: 0.01      # Dec 6: 3% (was 1%): real Gucci order paid ~2.6% more final-value fee than modelled; covers fee-on-tax and small misses
   ad_base_factor: 1.10        # Dec 6: eBay charges the ad rate on the buyer's total incl. sales tax (Dec 3 Gucci: 20% rate = 22% of item price)
   sales_tax_rate: 0.06625     # NJ — items ship to eBay's NJ authenticator; only charged on taxable items:
@@ -43,7 +43,8 @@ listing:
   template_item_id: 355429340181   # copy business policies + location from this listing
 
 ads:
-  rate: 0.03                  # Dec 6: 3% (eBay suggests ~2%; Rafael wants max profit; ad fee is counted in every floor). Was 5% Dec 4, 8% before. # Dec 4: Rafael: lower the ad rates, losing money (old boosts took 10-20%, Gucci sale paid ~22%). Was 8%. Flat rate, no boosts
+  no_ad_below_net: 100        # Dec 6 (Rafael: cut costs): listings whose thinnest size nets < $100 with the ad lose the ad
+  rate: 0.02                  # Dec 6 (cut costs): 2% = eBay's suggested minimum area. Was 3%. Old: 3% (eBay suggests ~2%; Rafael wants max profit; ad fee is counted in every floor). Was 5% Dec 4, 8% before. # Dec 4: Rafael: lower the ad rates, losing money (old boosts took 10-20%, Gucci sale paid ~22%). Was 8%. Flat rate, no boosts
   top_viewed_n: 0             # Rafael, Oct 15: the 10 most-viewed listings (7-day views) may take a higher ad rate down to the $100 profit floor
   top_viewed_mult: 1.0
   boost_floor_net: 45         # Rafael, Nov 15 (was 75): more sales. Rafael, Oct 21: "just raise ad rates" - every listing takes the highest ad step that keeps net >= $75 at its current price
@@ -59,7 +60,7 @@ exclude:                      # Rafael, Oct 4: nothing connected to idol worship
 markdown:                     # Rafael, Oct 5: eBay sale badges ("X% off", crossed-out price) — bot/markdown.py
   enabled: true
   days: 14
-  floor_net: 75               # Dec 6: sale badges only where net stays >= $100 (was 45). Old: # Rafael, Nov 15 (was 75): sale badges may go to $45 net. Rafael, Oct 21: sale badges may go down to $75 net
+  floor_net: 100              # Dec 6 (Rafael: want 100+): sale badges only where net stays >= $100 (was 45). Old: # Rafael, Nov 15 (was 75): sale badges may go to $45 net. Rafael, Oct 21: sale badges may go down to $75 net
   steps: [25, 20, 15, 10, 5]      # biggest step where every live size still makes 1.5× the required profit
   tagline: Authentic designer shoes on sale
 
@@ -67,8 +68,8 @@ pricing:
   decay: true                 # unsold 7 days at the same price → −3% (pre-approved), never below the $100 floor
   decay_after_days: 7
   decay_step: 0.03
-  decay_floor_mult: 1.5       # Rafael, Oct 5: drops never go below 1.5× the required profit ($150; LV $300); listing minimum stays $100
-  market_floor_net: 50 # Dec 6: = profit floor (Rafael: at least $100). Old:        # Rafael, Nov 5/15: "net at least $30 is fine" + "more sales" (was 75, Oct 21). Rafael, Oct 21: "anything at 75 now" (was 80, Oct 20): "willing to bring it down to $80" - market matching (not new listings) may go to $80 net
+  decay_floor_mult: 2.0       # Rafael, Oct 5: drops never go below 1.5× the required profit ($150; LV $300); listing minimum stays $100
+  market_floor_net: 100 # Dec 6: = profit floor (Rafael: at least $100). Old:        # Rafael, Nov 5/15: "net at least $30 is fine" + "more sales" (was 75, Oct 21). Rafael, Oct 21: "anything at 75 now" (was 80, Oct 20): "willing to bring it down to $80" - market matching (not new listings) may go to $80 net
   undercut_cheapest: 20       # Rafael, Dec 3: price ~$20 under the cheapest comparable new eBay listing (0 = old rule: just under the median); $26 net floor still applies
   market_min_n: 2             # Nov 18: 2 competing listings are enough to match (was 3); floor still protects net
   list_uncompetitive: true    # Oct 26 (Rafael: use all the room): new products that can't reach the market are listed at planned prices instead of parked; live-listing market drops stay on
