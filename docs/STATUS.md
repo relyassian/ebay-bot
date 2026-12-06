@@ -1253,3 +1253,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Rows: newest Jomashop rows 12:04Z (under 12h, fresh). Re-read Cettire D&G logo lace-up (820416495580) and Golden Goose Soul Star (820416529511) via Firecrawl: same sizes in stock (D&G EU42.5 sold out), re-stamped with prior per-size costs (headline D&G $267.86 = size 9 cost).
 - Net at current eBay prices: all in-stock sizes of both clear $50 (D&G $65-107, GG $66-74); none under floor. Other 21 live items older than 12h are Farfetch/END/Antonioli/StockX/GOAT rows (16-44 days old) or have no rows: already off sale, not re-read (need Mac browser).
 - Live drafts 325 (4 blocked, 1 invalid: Ferragamo Mark Derby 020636 needs Style item specific, add `style: Derby`).
+
+## Dec 6 16:20: non-stop research + sale-time profit check (Rafael: "just do it")
+- Scheduled task renamed "eBay non-stop listing research (every 2 hours)": 5:13am-9:13pm ET every 2h, Sun-Fri (Friday: stop before sunset, no Saturday). Same rules as the Dec 6 prompt: $50 hard min, aim $100-200+, 500-live goal, cheaper items first. Afternoon monitor (3:41pm) also updated.
+- bot/sales.py: sale alert now uses the listing's own ad rate, shows "Don't pay more than $X at the store (keeps >= floor profit)" and a LOW PROFIT warning when the sale is already under the floor.
+- ads-on succeeded: 2% on 340 listings, 57 thin listings lost their ad (state no_ads). Daily-sync Dec 6 21:06Z: raised 262, lowered 272, relisted 32, waiting 68, hidden 1.
+- Live count (listings with >=1 size on sale) last measured 260 of 340 before this sync; refresh pending.
