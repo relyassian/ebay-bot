@@ -1230,3 +1230,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Now ~340 live (325 bot-created + legacy). Need ~160 more.
 - Blockers: (1) eBay selling limit: amount remaining $1,734.44 (quantity 13,165 left); 21 drafts were already waiting_limit. Only eBay raises it: Starter store plan (Rafael hasn't said yes) and a limit-increase request in Seller Hub. (2) Trading API daily quota (ticket 261202-000087 open). (3) New candidates with source price + stock (330 candidates, almost all already listed).
 - Monitoring: daily-sync, afternoon monitor (3:41pm ET) and the always-on chain already run; stock re-checked daily.
+
+## Dec 6 15:45: eBay limit increase refused; research uncapped
+- Requested a higher selling limit in Seller Hub: eBay answered "not currently eligible" (build sales history / wait for monthly reset). Limit stays $470,000 listed value; Starter store is NOT expected to raise it (unconfirmed, community snippets only), so not buying it for that.
+- Plan to 500 live: cheaper products (under ~$300 list) fit more listings under the dollar cap; no research cap; no restock of hidden sizes unless source in stock and size clears the floor.
+- Scheduled task "eBay daily listing run (min 18 new items)" (4:13am ET Sun-Fri) prompt rewritten: $50 hard min net, aim $100-200+, 500-live goal, uncapped research, cheaper items first. Fired once now (3:41pm ET). Afternoon monitor (3:41pm ET) prompt still says $26 floor: update next.
+- GOAT order 170403152 (Gucci Screener US 9): shows "shipped to GOAT". Not redirecting to the buyer (eBay drop-shipping policy + Authenticity Guarantee). Rafael checks GOAT app for delivery date.
