@@ -12,7 +12,7 @@ from bot.config import ROOT
 OUT = ROOT / "data" / "probe"
 
 
-def urls(per_store: int = 3) -> dict[str, list[str]]:
+def urls(per_store: int = 5) -> dict[str, list[str]]:
     seen: dict[str, list[str]] = {}
     for r in csv.DictReader((ROOT / "data" / "source_prices.csv").open()):
         store = (r["source"] or "").split()[0] if r["source"] else ""
@@ -43,7 +43,7 @@ def main() -> None:
                         if "json" in ct and resp.status == 200:
                             t = resp.text()
                             if re.search(r"size|stock|inventor|available", t, re.I) and len(t) < 400000:
-                                calls.append({"url": resp.url[:300], "len": len(t), "body": t[:20000]})
+                                calls.append({"url": resp.url[:300], "len": len(t), "body": t[:300000 if "productDetail" in resp.url else 20000]})
                     except Exception:
                         pass
                 page.on("response", on_resp)
