@@ -1398,5 +1398,15 @@
   "kind": "problem",
   "text": "roberto-cavalli-buckled-ankle-boots-black-hnlza0-iza3b-z0014: eBay refused to list it: Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total ",
   "at": "2026-12-05T12:09:36+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Bally Davyn Mesh Low-Top Sneakers\u2026 (820440204372): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in to",
+  "at": "2026-12-06T12:25:18+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "ferragamo-mark-leather-derby-shoes-020636-750550-black: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again.",
+  "at": "2026-12-06T12:25:59+00:00"
  }
 ]
