@@ -1,19 +1,23 @@
 name: probe-sources
 # Discovery only: reads a few public product pages per store from a headless browser, saves data/probe/*.json. Writes nothing to eBay.
-on: {workflow_dispatch: {}}
+on:
+  workflow_dispatch: {}
+  schedule: [{cron: "17 */3 * * *"}]
 permissions: {contents: write}
 jobs:
   probe:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q -r requirements.txt playwright && playwright install --with-deps chromium
       - run: python -m bot.probe_sources
+      - run: python -m bot.sources.jomashop
       - name: Save results
         if: ${{ always() }}
         run: |
           git config user.name "ebay-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/probe || true
+          git add data/probe data/source_prices.csv || true
           git diff --cached --quiet || (git commit -m "bot: probe results" && git pull -q --rebase && git push -q)

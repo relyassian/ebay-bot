@@ -12,14 +12,15 @@ from bot.config import ROOT
 OUT = ROOT / "data" / "probe"
 
 
-def urls(per_store: int = 5) -> dict[str, list[str]]:
+def urls(per_store: int = 5, jomashop_all: bool = True) -> dict[str, list[str]]:
     seen: dict[str, list[str]] = {}
     for r in csv.DictReader((ROOT / "data" / "source_prices.csv").open()):
         store = (r["source"] or "").split()[0] if r["source"] else ""
         u = r.get("url") or ""
         if store in ("Jomashop", "GOAT", "Cettire", "StockX", "Farfetch", "END") and u.startswith("http"):
             lst = seen.setdefault(store, [])
-            if u not in lst and len(lst) < per_store:
+            cap = 400 if (store == "Jomashop" and jomashop_all) else per_store
+            if u not in lst and len(lst) < cap:
                 lst.append(u)
     return seen
 
@@ -27,6 +28,8 @@ def urls(per_store: int = 5) -> dict[str, list[str]]:
 def main() -> None:
     from playwright.sync_api import sync_playwright
     OUT.mkdir(parents=True, exist_ok=True)
+    for old in OUT.glob("Jomashop-*.json"):
+        old.unlink()
     summary = []
     with sync_playwright() as pw:
         b = pw.chromium.launch()
