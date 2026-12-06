@@ -3,6 +3,10 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Manual fire 2026-12-06 ~4pm ET (Rafael: research as much as possible, lower-priced first; Firecrawl only)
+- Read Jomashop Designer Footwear Clearance (55 items). 0 candidates written. Items not yet candidates (Wimbledon 035303, Nadine 030153, Iulia 030290 x2, Cosimina 030431, Borg 030284, Terrace 8099414/8095227, Cassina low 030346, Parigi driver 024728, Gaudino 021095) are mostly women's or width-labelled, and the product page shows only the DEFAULT size price (Wimbledon: $279.95 vs $119.95 category headline) with no per-size stock. Writing them would mean unverified per-size cost/stock, which risks cancellations, so they wait for the Mac productDetail read (Dec 7 run should mine them, lower-priced first).
+- Other stores (Nordstrom Rack, Neiman Last Call, Century 21, etc.) not read: not reachable with per-size stock from the cloud.
+
 ## Daily listing run 2026-12-06 ~3:45pm ET (automated, cloud, Firecrawl only; no Mac browser)
 - QUOTA/HEALTH: daily-sync and sale-alerts green earlier today (some daily-sync runs cancelled by newer pushes, normal). eBay limit still the blocker: AmountLimitRemaining $1,734 of $470,000; eBay refused an increase. Live listings (stats.json, live>0): 260 of 340 products.
 - FIXED invalid: Ferragamo Mark derby 020636 750550 (Error 21919303 Style missing): added `style: Derby`. Reset its state and 3 blocked Burberry women's Sub sneakers (they already have photos_product_only: true) so daily-sync rebuilds them. No other invalid drafts; 70 tests pass.
