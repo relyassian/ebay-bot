@@ -1316,3 +1316,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - EXCLUDE: Antonioli "VLogo Signature Loafers" $570/$1140 is Valentino (title has no brand; filter by SKU/brand field, not title).
 - Coats/jackets $2.6-5k at 40-50% off exist (Antonioli) but are thin on eBay and eat the $470k listed-value cap; skip unless comps prove.
 - Profit check: Fendi Match cost $640+$30 ship=$670; at $1,100 eBay, 2% ad: net $1,100*(1-.136-.02-.01)-670=$247. Needs a sold comp before listing.
+
+## Dec 7 00:45 ET: Nugnes1920 sweep (nugnes1920.com/en-us feed, 699 products; women's collections returned 0)
+- 45 items $120-900, >=35% off, >=2 sizes. Top (price/retail): Moncler+RIMOWA Flight Parka $815/$1630; Moncler Genius Thurn Windstopper $788/$1575; Moncler Jayel frgmt $683/$1365; Rick Owens DRKSHDW Convertible Jumbo Peter $690/$1380; Rick Owens Mastodon cargo $530/$1060; Rick Owens wool cardigan $548/$1095; Brunello Cucinelli sweater $578/$1155; Givenchy denim overshirt $578/$1155; Balenciaga $578/$1155; Fendi polo $658/$1315; Gucci shorts $693/$1260.
+- Handles end in style code. Prices are USD feed prices; shipping/duty to confirm at cart (not read).
+- Need eBay sold comps before listing; jackets need apparel categories (supported in listing.py).
+- Incognito idea (Rafael): NOT used to get around Cettire's block; the block is bot detection and I don't evade it. Cettire retried slowly after a few hours.
