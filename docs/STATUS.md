@@ -1285,3 +1285,13 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Decision: GitHub-hosted reads of Jomashop don't work (bot protection blocks everything after the first page), so the every-3-hours probe schedule was removed. Do not use the browser read's `plp now_price` as cost (coupon is sometimes included, sometimes not): costs need final_price + has_coupon.
 - Next: a full priced read (final_price, has_coupon) in Chrome to price the sizes that came back in stock; repeat stock read from Chrome regularly; fresh live count; 500-listing goal; GOAT/StockX/Farfetch/Cettire still need browser runs.
 - Scheduled tasks unchanged: research non-stop trig_01FaG9Go4GVv7PfEnuwSfT6b; afternoon monitor trig_01SXejrWEyin9cMCgYYQys6q.
+
+## Dec 6 late evening: store sweep via Rafael's Chrome (in-page fetch)
+- GOAT: all 72 pages read and applied (bot/sources/goat.py, data/goat_read_2026-12-06.txt). Done.
+- Jomashop: stock read (bot/sources/jomashop.py). Done earlier.
+- StockX: product page size menu reads work by navigating (menu-button-pdp-size-selector, then "US M <size> $<ask>"); hidden iframes do NOT work. Rows were read 2026-12-06 11:53, so still fresh until ~Dec 8 midday; re-read next run (29 urls in sheet).
+- Italist: works (fetch /search?q=..&page=N for handles, /products/<h>.js for sizes; SKU is style code + extra digit, prefix-match 11 chars). 786 non-BGW products scanned; only 8 match our items; prices $756-1060 before 10% duty -> not competitive. Not added.
+- Nugnes1920: works (/collections/shoes-man/products.json?limit=250&page=N, USD). Gucci Ace $650, Fendi/Tod's/D&G present; NO style code in descriptions (internal SKU only), so matching is by title/photo only. Not yet wired; needs photo/title match + shipping/duty check.
+- Mytheresa: product listing page returned "Error" in Chrome (bot block); try product URLs directly.
+- Cettire: product page redirected to a sign-in page in Chrome (session not signed in now). Rafael must sign in to Cettire in Chrome; 75 Cettire rows are from Dec 2 (stale, >36h).
+- Next: Farfetch (9 urls), END (4), Antonioli, FWRD, Luisaviaroma, Nordstrom Rack, Saks; Nugnes matching; StockX re-read.
