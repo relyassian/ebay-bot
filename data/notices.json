@@ -33,5 +33,35 @@
   "kind": "problem",
   "text": "palm-angels-embroidered-graphic-t-shirt-white-rack9356637: eBay rejected the draft: Error 21920468: \"XXL\" is not a valid value for Size. Select a value from the available options. [Enter a valid value",
   "at": "2026-12-07T16:54:04+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Roberto Cavalli Crip Bit Leather Loafers Black\u2026 (820448321910): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470",
+  "at": "2026-12-07T17:34:24+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Roberto Cavalli Crip Leather Chelsea Boots\u2026 (820448321971): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
+  "at": "2026-12-07T17:34:24+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Roberto Cavalli Knit and Leather Low Top\u2026 (820448322003): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.0",
+  "at": "2026-12-07T17:34:24+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Roberto Cavalli Knit and Leather Low Top\u2026 (820448322025): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.0",
+  "at": "2026-12-07T17:34:24+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Roberto Cavalli Lug Sole Leather Loafers Black\u2026 (820448322061): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470",
+  "at": "2026-12-07T17:34:24+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "eBay call quota spent after 39 listings; the rest go first next run",
+  "at": "2026-12-07T17:34:24+00:00"
  }
 ]
