@@ -1375,6 +1375,61 @@
     "item_id": "820448321599",
     "status": "live"
   },
+  "off-white-arrows-smooth-leather-belt-black-rack9290372": {
+    "status": "waiting_limit"
+  },
+  "off-white-classic-leather-card-holder-black-rack8956222": {
+    "errors": [
+      "Error 21671: SKU is limited to 50 characters."
+    ],
+    "status": "invalid"
+  },
+  "off-white-drawstring-backpack-black-rack8840766": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
+      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
+    ],
+    "status": "invalid"
+  },
+  "off-white-logo-plaque-smooth-leather-belt-black-rack9290369": {
+    "status": "waiting_limit"
+  },
+  "off-white-north-south-bifold-wallet-black-rack8840774": {
+    "errors": [
+      "Error 21671: SKU is limited to 50 characters."
+    ],
+    "status": "invalid"
+  },
+  "off-white-north-south-flight-crossbody-bag-black-rack8840767": {
+    "errors": [
+      "Error 21671: SKU is limited to 50 characters."
+    ],
+    "status": "invalid"
+  },
+  "off-white-north-south-slim-sling-bag-black-rack8840770": {
+    "errors": [
+      "Error 21671: SKU is limited to 50 characters."
+    ],
+    "status": "invalid"
+  },
+  "off-white-pixel-diagonal-skate-hoodie-black-white-rack8650904": {
+    "errors": [
+      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
+    ],
+    "status": "invalid"
+  },
+  "palm-angels-classic-logo-oversized-t-shirt-black-white-rack9304385": {
+    "status": "waiting_limit"
+  },
+  "palm-angels-embroidered-graphic-t-shirt-white-rack9356637": {
+    "errors": [
+      "Error 21920468: \"XXL\" is not a valid value for Size. Select a value from the available options. [Enter a valid value for Size., \"XXL\" is not a valid value for Size. Select a value from the available options., 500, Size, XXL]"
+    ],
+    "status": "invalid"
+  },
+  "palm-angels-newspaper-graphic-t-shirt-white-black-rack9292194": {
+    "status": "waiting_limit"
+  },
   "prada-monolith-loafer-black": {
     "item_id": "820228649857",
     "status": "live"

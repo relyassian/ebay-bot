@@ -1,4 +1,4 @@
-scan: 13
+scan: 25
 demand: 4
 explore: 0
 order fees: 4
@@ -31,13 +31,13 @@ market 820277097445: ours 909.99 vs cheapest - (0 others) · Gucci MAC80 High To
 market 820277097634: ours 699.99 vs cheapest 490.0 (4 others) · Gucci MAC80 Low Top Sneakers Off-White/Black Leath
 market 820277097802: ours 889.99 vs cheapest - (0 others) · Gucci MAC80 Low Top Sneakers Off-White/Green Leath
 market 820277097979: ours 889.99 vs cheapest 279.0 (2 others) · Gucci Re-Web Low Top Sneakers Black Leather Men's 
-market 820277098190: ours 999.99 vs cheapest 275.0 (23 others) · Gucci Re-Web Low Top Sneakers White Leather Men's 
+market 820277098190: ours 999.99 vs cheapest 275.0 (22 others) · Gucci Re-Web Low Top Sneakers White Leather Men's 
 market 820277098381: ours 729.99 vs cheapest 750.0 (1 others) · Gucci Run Low Top Sneakers Light Grey/Brown Suede 
 market 820277098563: ours 819.99 vs cheapest 605.95 (2 others) · Gucci Screener GG Supreme Low Top Sneakers Dark Bl
 market 820281910101: ours 1399.99 vs cheapest - (0 others) · Gucci Cordovan Lux Lace-Up Shoe Black Men's New
 market 820281910201: ours 609.99 vs cheapest 380.0 (10 others) · Gucci Driver Horsebit Black Leather Driving Shoes 
 market 820281910306: ours 439.99 vs cheapest 340.49 (19 others) · Gucci Driver Horsebit Green Suede Driving Shoes Me
-market 820281910460: ours 489.99 vs cheapest 310.0 (27 others) · Gucci Horsebit Loafers Black Leather Men's Authent
+market 820281910460: ours 489.99 vs cheapest 310.0 (26 others) · Gucci Horsebit Loafers Black Leather Men's Authent
 market 820281910571: ours 539.99 vs cheapest 400.0 (4 others) · Gucci Tennis 1977 White Green Red Leather Low Top 
 market 355066429434: ours None vs cheapest - (0 others) · Salvatore Ferragamo Grandioso Moccasin with Gancin
 market 355066509978: ours None vs cheapest - (0 others) · Salvatore Ferragamo Rolo Moccasin with Reversible 
@@ -79,7 +79,7 @@ market 820414805787: ours None vs cheapest 702.5 (1 others) · Ferragamo Benford
 market 820414805985: ours None vs cheapest 425.0 (5 others) · Ferragamo Benford Gancini Bit Loafers Brown Leathe
 market 820414806270: ours None vs cheapest 577.9 (1 others) · Ferragamo Black Fergal Logo Debossed Loafers Leath
 market 820414806568: ours None vs cheapest - (0 others) · Ferragamo Black Gorin Lace Up Gancini Derby Shoe L
-market 820414806772: ours 359.99 vs cheapest 228.0 (69 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
+market 820414806772: ours 359.99 vs cheapest 228.0 (68 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
 market 820414807021: ours None vs cheapest - (0 others) · Ferragamo Debros Gancini Ornament Loafers Black Le
 market 820414807223: ours 409.99 vs cheapest - (0 others) · Ferragamo Derby With Squared Toe Black Men's New
 market 820414807492: ours None vs cheapest 499.99 (1 others) · Ferragamo Devis Chunky Leather Derby Shoes White M
@@ -293,7 +293,7 @@ market 820440204886: ours 379.99 vs cheapest - (0 others) · Bally Mardy Monogra
 market 820440204994: ours 369.99 vs cheapest - (0 others) · Bally Vita-parcours Lamb Leather Low Top Sneakers 
 market 820440205137: ours None vs cheapest - (0 others) · Bally Ryver Leather Low-Top Sneakers White/Red Fir
 market 820207186160: ours None vs cheapest 749.0 (1 others) · Balenciaga Runner Low Top Sneakers Black Matte Mes
-market 820207186196: ours 1139.99 vs cheapest 893.9 (7 others) · Balenciaga Runner Low Top Sneakers White Mesh Men'
+market 820207186196: ours 1139.99 vs cheapest 700.0 (8 others) · Balenciaga Runner Low Top Sneakers White Mesh Men'
 market 820207186222: ours 709.99 vs cheapest - (0 others) · Gucci Ace GG Embossed White Leather Low Top Sneake
 market 820207186253: ours 659.99 vs cheapest 375.0 (11 others) · Gucci Basket Black Red Demetra Low Top Sneakers Me
 market 820207186287: ours 489.99 vs cheapest 295.0 (35 others) · Gucci Basket Green Demetra Low Top Sneakers Men's 
@@ -340,7 +340,7 @@ market 820444330667: ours 699.99 vs cheapest - (0 others) · Ferragamo Nima Knit
 market 820444330803: ours 559.99 vs cheapest - (0 others) · Ferragamo Nima Knit Gancini Low Top Sneakers White
 market 820444330891: ours 349.99 vs cheapest - (0 others) · Jimmy Choo Rome/F Leather Low-Top Sneakers V Wiste
 market 820444331029: ours 469.99 vs cheapest - (0 others) · Jimmy Choo Rome/F Womens Rome Low Top Sneakers V A
-market 820444331185: ours 199.99 vs cheapest 125.08 (1 others) · Roberto Cavalli Leather Buckled Ankle Boots Black 
+market 820444331185: ours 199.99 vs cheapest - (0 others) · Roberto Cavalli Leather Buckled Ankle Boots Black 
 market 820447747640: ours 799.99 vs cheapest - (0 others) · Ferragamo Mark Leather Derby Shoes Black Men's New
 market 820448320784: ours 199.99 vs cheapest - (0 others) · Bruno Magli Domenico Leather Low Top Sneakers Blac
 market 820448320832: ours 199.99 vs cheapest - (0 others) · Bruno Magli Domenico Leather Low Top Sneakers Blac
@@ -377,15 +377,15 @@ market 820448322025: ours None vs cheapest - (0 others) · Roberto Cavalli Knit 
 market 820448322061: ours None vs cheapest - (0 others) · Roberto Cavalli Lug Sole Leather Loafers Black Men
 market 820448384641: ours 339.99 vs cheapest - (0 others) · Stuart Weitzman Arden Chelsea Boots Black Men's Ne
 market 820448384740: ours 339.99 vs cheapest - (0 others) · Stuart Weitzman Arden Chelsea Boots Tan/Black Men'
-Price check: 375 listings compared, 44 priced more than 5% above another seller.
+Price check: 375 listings compared, 43 priced more than 5% above another seller.
 SYNC ERRORS:
 Roberto Cavalli Crip Bit Leather Loafers Black… (820448321910): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 Roberto Cavalli Crip Leather Chelsea Boots… (820448321971): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 Roberto Cavalli Knit and Leather Low Top… (820448322003): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Roberto Cavalli Knit and Leather Low Top… (820448322025): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Roberto Cavalli Knit and Leather Low Top… (820448322025): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 Roberto Cavalli Lug Sole Leather Loafers Black… (820448322061): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Louis Vuitton LV Skate Low Top Sneakers… (820205389034): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Gucci Run Low Top Sneakers White Black Knit New (820207186802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Louis Vuitton LV Skate Low Top Sneakers… (820205389034): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Gucci Run Low Top Sneakers White Black Knit New (820207186802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 📋 Daily eBay check · Mon Dec 7
 
 What I did: raised the price a little on 5 listings because the store got pricier; kept 19 off sale until a 2nd store has them.
