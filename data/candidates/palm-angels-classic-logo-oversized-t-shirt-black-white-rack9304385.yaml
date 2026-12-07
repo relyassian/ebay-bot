@@ -1,0 +1,46 @@
+id: palm-angels-classic-logo-oversized-t-shirt-black-white-rack9304385
+brand: Palm Angels
+model: Classic Logo Oversized T-Shirt
+colorway: Black/White
+style_code: NRACK9304385-bw
+category: tshirt
+department: Men
+color: Black
+size_system: US
+retail_price: 510.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/9f2bd40e-705e-49c0-bf80-dd8cbe4e2d1f.jpeg
+- https://n.nordstrommedia.com/it/e1df737b-b35e-4516-b212-f6ec012f316b.jpeg
+- https://n.nordstrommedia.com/it/120b2ea3-922d-4c13-a643-0c4a02453061.jpeg
+- https://n.nordstrommedia.com/it/a93fe18f-d33f-466b-b2ff-32d4f00b1fe8.jpeg
+included:
+- Item
+- Original tags
+price: 299.99
+handling_days: 3
+material: Cotton
+extra_specifics:
+  Sleeve Length: Short Sleeve
+sizes:
+- us: XS
+  native: XS
+  cost: 159.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9304385
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+- us: M
+  native: M
+  cost: 159.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9304385
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified. Price is a first estimate without eBay comps; bot/market.py
+  re-prices before listing. Style code is the store''s own product id (internal only).'

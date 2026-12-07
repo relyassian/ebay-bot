@@ -180,6 +180,10 @@ def build_specifics(c: dict) -> dict:
         s["Model"] = c.get("model") if c.get("model_specific", True) else None
         # only verified extras from the candidate file (Sleeve Length, Neckline, Fit, Rise, Pattern, ...)
         s.update(c.get("extra_specifics") or {})
+    elif c["category"] in ("bag", "wallet", "belt", "tie", "w_bag", "w_scarf"):
+        # accessories use "Material", not the shoe-only "Upper Material" (only when the candidate states it)
+        s["Material"] = c.get("material") or c.get("upper_material")
+        s["Upper Material"] = None
     return {k: v for k, v in s.items() if v}
 
 

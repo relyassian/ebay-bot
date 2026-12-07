@@ -1,0 +1,64 @@
+id: palm-angels-newspaper-graphic-t-shirt-white-black-rack9292194
+brand: Palm Angels
+model: Newspaper Graphic T-Shirt
+colorway: White/Black
+style_code: NRACK9292194-wb
+category: tshirt
+department: Men
+color: White
+size_system: US
+retail_price: 560.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/72a5078a-3c44-47b4-82dc-4c6a98126201.jpeg
+- https://n.nordstrommedia.com/it/dc1eabe8-938f-4869-8d7b-e12cd7efb5be.jpeg
+- https://n.nordstrommedia.com/it/39409726-99a7-4aac-bc4b-fd15e839e5d4.jpeg
+- https://n.nordstrommedia.com/it/8a690308-bec0-4ee6-9b6b-e0710933789a.jpeg
+included:
+- Item
+- Original tags
+price: 319.99
+handling_days: 3
+material: Cotton
+extra_specifics:
+  Sleeve Length: Short Sleeve
+sizes:
+- us: S
+  native: S
+  cost: 169.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9292194
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+- us: M
+  native: M
+  cost: 169.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9292194
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+- us: L
+  native: L
+  cost: 169.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9292194
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+- us: XL
+  native: XL
+  cost: 169.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9292194
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified. Price is a first estimate without eBay comps; bot/market.py
+  re-prices before listing. Style code is the store''s own product id (internal only).'
