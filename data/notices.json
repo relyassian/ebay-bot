@@ -3,5 +3,15 @@
   "kind": "problem",
   "text": "ferragamo-mark-leather-derby-shoes-020636-750550-black: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again.",
   "at": "2026-12-06T16:31:36+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "stuart-weitzman-arden-chelsea-boots-black-rack9414729: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, an",
+  "at": "2026-12-07T10:43:34+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "stuart-weitzman-arden-chelsea-boots-tan-black-rack9414729: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value",
+  "at": "2026-12-07T10:43:34+00:00"
  }
 ]
