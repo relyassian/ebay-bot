@@ -1,0 +1,36 @@
+id: longchamp-small-3d-rock-leather-backpack-black-rack8903620
+brand: Longchamp
+model: Small 3D Rock Leather Backpack
+colorway: Black
+style_code: NRACK8903620-black
+category: bag
+department: Men
+color: Black
+size_system: US
+retail_price: 985.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/40a999a8-7687-4bf3-8c3b-468c8ff6faee.jpeg
+- https://n.nordstrommedia.com/it/955c3875-5910-4d52-a97d-1fb7899eb94d.jpeg
+- https://n.nordstrommedia.com/it/2d23b9e0-a638-4c0f-8633-8b12419bf4dd.jpeg
+- https://n.nordstrommedia.com/it/8e19aa72-3d6a-4afd-b02e-c4fa1048bd75.jpeg
+included:
+- Item
+- Original tags
+price: 519.99
+handling_days: 3
+material: Leather
+sizes:
+- us: ''
+  native: ''
+  cost: 309.18
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89) +NJ tax 6.625% added (accessory)
+  url: https://www.nordstromrack.com/s/longchamp-small-3d-rock-leather-backpack/8903620
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'
+style: Backpack

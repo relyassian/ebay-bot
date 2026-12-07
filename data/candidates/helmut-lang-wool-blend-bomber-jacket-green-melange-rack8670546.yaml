@@ -1,0 +1,71 @@
+id: helmut-lang-wool-blend-bomber-jacket-green-melange-rack8670546
+brand: Helmut Lang
+model: Wool Blend Bomber Jacket
+colorway: Green Melange
+style_code: NRACK8670546-green-me
+category: jacket
+department: Men
+color: Green Melange
+size_system: US
+retail_price: 625.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/2773e90c-bc18-457f-bb35-370f4c3071d2.jpeg
+- https://n.nordstrommedia.com/it/30809379-9306-41c2-a15f-fff8ca947bb7.jpeg
+- https://n.nordstrommedia.com/it/5b9e2177-9506-462f-99a2-7b973be9e3a7.jpeg
+- https://n.nordstrommedia.com/it/e28018f3-77d6-46d1-afac-b77887dc9ca3.jpeg
+included:
+- Item
+- Original tags
+price: 429.99
+handling_days: 3
+material: Wool Blend
+sizes:
+- us: S
+  native: S
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/helmut-lang-wool-blend-bomber-jacket/8670546
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: M
+  native: M
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/helmut-lang-wool-blend-bomber-jacket/8670546
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: L
+  native: L
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/helmut-lang-wool-blend-bomber-jacket/8670546
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: XL
+  native: XL
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/helmut-lang-wool-blend-bomber-jacket/8670546
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: 2XL
+  native: 2XL
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/helmut-lang-wool-blend-bomber-jacket/8670546
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'

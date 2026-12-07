@@ -1,0 +1,37 @@
+id: palm-angels-graphic-t-shirt-ivory-black-rack9078455
+brand: Palm Angels
+model: Graphic T-Shirt
+colorway: Ivory/Black
+style_code: NRACK9078455-ivory-bl
+category: tshirt
+department: Men
+color: Ivory
+size_system: US
+retail_price: 370.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/80ed8688-0c3d-4b41-a672-9958e5fba484.jpeg
+- https://n.nordstrommedia.com/it/5d186f13-0d1c-4f81-b820-5d51c6125e06.jpeg
+- https://n.nordstrommedia.com/it/bd42ac90-cf77-4a07-9d29-76f10b76652d.jpeg
+- https://n.nordstrommedia.com/it/4e8ec2b2-e3f9-42cc-89c5-1fa166228ff6.jpeg
+included:
+- Item
+- Original tags
+price: 289.99
+handling_days: 3
+material: Cotton
+extra_specifics:
+  Sleeve Length: Short Sleeve
+sizes:
+- us: S
+  native: S
+  cost: 129.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-graphic-t-shirt/9078455
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'

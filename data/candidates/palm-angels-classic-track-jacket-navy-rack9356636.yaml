@@ -1,0 +1,62 @@
+id: palm-angels-classic-track-jacket-navy-rack9356636
+brand: Palm Angels
+model: Classic Track Jacket
+colorway: Navy
+style_code: NRACK9356636-navy
+category: jacket
+department: Men
+color: Navy
+size_system: US
+retail_price: 705.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/1aa18988-ac5f-4e6f-9a7b-19c62087f5d0.jpeg
+- https://n.nordstrommedia.com/it/1e8fcd40-cbd4-4243-adf0-61d1bdb9564d.jpeg
+- https://n.nordstrommedia.com/it/466386f1-3b7f-4a52-9a21-892eaeaede7e.jpeg
+- https://n.nordstrommedia.com/it/bae0824d-b55f-4dc5-9840-cadae2414899.jpeg
+included:
+- Item
+- Original tags
+price: 429.99
+handling_days: 3
+material: Polyester
+sizes:
+- us: S
+  native: S
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-activewear/9356636
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+- us: M
+  native: M
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-activewear/9356636
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+- us: L
+  native: L
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-activewear/9356636
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+- us: XL
+  native: XL
+  cost: 249.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-activewear/9356636
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'

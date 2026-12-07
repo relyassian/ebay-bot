@@ -1,0 +1,71 @@
+id: helmut-lang-cotton-blend-bomber-jacket-black-rack8633713
+brand: Helmut Lang
+model: Cotton Blend Bomber Jacket
+colorway: Black
+style_code: NRACK8633713-black
+category: jacket
+department: Men
+color: Black
+size_system: US
+retail_price: 895.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/593cfa8f-cf31-4783-8390-7fe609872ea8.jpeg
+- https://n.nordstrommedia.com/it/949b03e9-ae6e-4709-a62f-3cdd22ff7325.jpeg
+- https://n.nordstrommedia.com/it/7a63b7e4-c853-4d81-bf11-b37efd82ac95.jpeg
+- https://n.nordstrommedia.com/it/cb713265-7a06-451c-a0e9-dc1dea9ec68d.jpeg
+included:
+- Item
+- Original tags
+price: 549.99
+handling_days: 3
+material: Organic Cotton Blend
+sizes:
+- us: XS
+  native: XS
+  cost: 349.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/cotton-blend-bomber-jacket/8633713
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: S
+  native: S
+  cost: 349.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/cotton-blend-bomber-jacket/8633713
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: M
+  native: M
+  cost: 349.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/cotton-blend-bomber-jacket/8633713
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: L
+  native: L
+  cost: 349.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/cotton-blend-bomber-jacket/8633713
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: XL
+  native: XL
+  cost: 349.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/cotton-blend-bomber-jacket/8633713
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'

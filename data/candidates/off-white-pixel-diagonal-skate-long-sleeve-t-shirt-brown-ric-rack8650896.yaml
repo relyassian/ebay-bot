@@ -1,0 +1,47 @@
+id: off-white-pixel-diagonal-skate-long-sleeve-t-shirt-brown-ric-rack8650896
+brand: Off-White
+model: Pixel Diagonal Skate Long Sleeve T-Shirt
+colorway: Brown Rice-Black
+style_code: NRACK8650896-brown-ri
+category: tshirt
+department: Men
+color: Brown Rice
+size_system: US
+retail_price: 690.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/3792c595-b328-4e7c-9881-c088fb7c0577.jpeg
+- https://n.nordstrommedia.com/it/d09bdbf0-223b-43c7-9058-618c3d3df621.jpeg
+- https://n.nordstrommedia.com/it/bdf8972b-fe1a-4796-96aa-9add9b93481a.jpeg
+- https://n.nordstrommedia.com/it/f4338f4e-387d-4ccb-b628-7dd6a0d1af8e.jpeg
+included:
+- Item
+- Original tags
+price: 359.99
+handling_days: 3
+material: Cotton
+made_in: Portugal
+extra_specifics:
+  Sleeve Length: Long Sleeve
+sizes:
+- us: XS
+  native: XS
+  cost: 189.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/off-white-pixel-diagonal-skate-long-sleeve-t-shirt/8650896
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+- us: S
+  native: S
+  cost: 189.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/off-white-pixel-diagonal-skate-long-sleeve-t-shirt/8650896
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'

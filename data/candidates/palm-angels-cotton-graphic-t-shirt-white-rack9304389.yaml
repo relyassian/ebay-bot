@@ -1,0 +1,37 @@
+id: palm-angels-cotton-graphic-t-shirt-white-rack9304389
+brand: Palm Angels
+model: Cotton Graphic T-Shirt
+colorway: White
+style_code: NRACK9304389-white
+category: tshirt
+department: Men
+color: White
+size_system: US
+retail_price: 639.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/421ef446-0fa5-4442-a7e9-4abeea713522.jpeg
+- https://n.nordstrommedia.com/it/a0c53860-18ba-4dd9-b00a-5f4b77cec0a5.jpeg
+- https://n.nordstrommedia.com/it/ee5e95a4-ab24-4d07-a515-ce41db59369c.jpeg
+- https://n.nordstrommedia.com/it/21d79a19-7077-4558-942c-d267e2408b8d.jpeg
+included:
+- Item
+- Original tags
+price: 369.99
+handling_days: 3
+material: Cotton
+extra_specifics:
+  Sleeve Length: Short Sleeve
+sizes:
+- us: XS
+  native: XS
+  cost: 199.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9304389
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:18:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'

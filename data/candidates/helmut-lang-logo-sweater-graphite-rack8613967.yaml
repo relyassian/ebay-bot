@@ -1,0 +1,44 @@
+id: helmut-lang-logo-sweater-graphite-rack8613967
+brand: Helmut Lang
+model: Logo Sweater
+colorway: Graphite
+style_code: NRACK8613967-graphite
+category: sweater
+department: Men
+color: Graphite
+size_system: US
+retail_price: 425.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/60c9dfc2-7311-4058-bb45-d141ec944943.jpeg
+- https://n.nordstrommedia.com/it/f9b113e8-cf4d-4615-8cbf-465b033a5d9b.jpeg
+- https://n.nordstrommedia.com/it/bbd684ac-d8be-4383-86fd-88fb2ecd684e.jpeg
+- https://n.nordstrommedia.com/it/cf95c446-904c-428b-b5f1-b68462e653c8.jpeg
+included:
+- Item
+- Original tags
+price: 329.99
+handling_days: 3
+material: Acrylic Blend
+sizes:
+- us: S
+  native: S
+  cost: 169.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/logo-sweater/8613967
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: M
+  native: M
+  cost: 169.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/logo-sweater/8613967
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'

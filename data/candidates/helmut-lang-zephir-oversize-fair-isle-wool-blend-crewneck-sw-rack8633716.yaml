@@ -1,0 +1,62 @@
+id: helmut-lang-zephir-oversize-fair-isle-wool-blend-crewneck-sw-rack8633716
+brand: Helmut Lang
+model: Zephir Oversize Fair Isle Wool Blend Crewneck Sweater
+colorway: Black/Ivory
+style_code: NRACK8633716-black-iv
+category: sweater
+department: Men
+color: Black
+size_system: US
+retail_price: 465.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/8723fca5-03ff-4d67-a444-3febcfa01998.jpeg
+- https://n.nordstrommedia.com/it/c0796886-b3ff-49e6-867c-50c132cd9389.jpeg
+- https://n.nordstrommedia.com/it/57cca7f9-48e5-45f1-a0d7-c3e188fd5559.jpeg
+- https://n.nordstrommedia.com/it/a235f59b-0064-4d63-ac19-620a9f1ed68c.jpeg
+included:
+- Item
+- Original tags
+price: 349.99
+handling_days: 3
+material: Wool Blend
+sizes:
+- us: S
+  native: S
+  cost: 179.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/zephir-oversize-fair-isle-wool-blend-crewneck-sweater/8633716
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: M
+  native: M
+  cost: 179.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/zephir-oversize-fair-isle-wool-blend-crewneck-sweater/8633716
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: L
+  native: L
+  cost: 179.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/zephir-oversize-fair-isle-wool-blend-crewneck-sweater/8633716
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+- us: XL
+  native: XL
+  cost: 179.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/zephir-oversize-fair-isle-wool-blend-crewneck-sweater/8633716
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T18:19:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
+  comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'
