@@ -1,0 +1,46 @@
+id: palm-angels-embroidered-graphic-t-shirt-white-rack9356637
+brand: Palm Angels
+model: Embroidered Graphic T-Shirt
+colorway: White
+style_code: NRACK9356637-white
+category: tshirt
+department: Men
+color: White
+size_system: US
+retail_price: 339.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/ff0ff0fa-0db1-4bf7-8a13-50d76fb98bb3.jpeg
+- https://n.nordstrommedia.com/it/3e7794df-505a-498b-ae49-a8974993a68d.jpeg
+- https://n.nordstrommedia.com/it/d6cdb771-68c6-4294-9aad-1fa3e1b968fa.jpeg
+- https://n.nordstrommedia.com/it/0cdef1ef-3831-45ba-b57c-5d03ce8ed2c6.jpeg
+included:
+- Item
+- Original tags
+price: 229.99
+handling_days: 3
+material: Cotton
+extra_specifics:
+  Sleeve Length: Short Sleeve
+sizes:
+- us: XL
+  native: XL
+  cost: 99.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9356637
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+- us: XXL
+  native: XXL
+  cost: 99.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/palm-angels-t-shirt/9356637
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified. Price is a first estimate without eBay comps; bot/market.py
+  re-prices before listing. Style code is the store''s own product id (internal only).'

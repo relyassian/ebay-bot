@@ -1,0 +1,46 @@
+id: off-white-pixel-diagonal-skate-hoodie-black-white-rack8650904
+brand: Off-White
+model: Pixel Diagonal Skate Hoodie
+colorway: Black/White
+style_code: NRACK8650904-bw
+category: hoodie
+department: Men
+color: Black
+size_system: US
+retail_price: 975.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/67cd50ff-7167-4d6b-a2c6-4c3de6059676.jpeg
+- https://n.nordstrommedia.com/it/ca887b10-256c-43d0-86cf-951a4379baa9.jpeg
+- https://n.nordstrommedia.com/it/ef2489d6-043c-4376-acf4-b158b3275994.jpeg
+- https://n.nordstrommedia.com/it/883aa3dc-f579-4c7a-9dd9-2311e0d590a6.jpeg
+- https://n.nordstrommedia.com/it/0403dcb4-a1de-4c78-951c-e4c2e0f3cb82.jpeg
+included:
+- Item
+- Original tags
+price: 449.99
+handling_days: 3
+material: Cotton
+made_in: Portugal
+sizes:
+- us: L
+  native: L
+  cost: 289.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/off-white-pixel-diagonal-skate-hoodie/8650904
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+- us: XL
+  native: XL
+  cost: 289.97
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/off-white-pixel-diagonal-skate-hoodie/8650904
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T16:25:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price unverified. Price is a first estimate without eBay comps; bot/market.py
+  re-prices before listing. Style code is the store''s own product id (internal only).'
