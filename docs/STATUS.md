@@ -3,6 +3,13 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Daily listing run 2026-12-06 ~9:15pm ET (automated, cloud, no Mac browser)
+- HEALTH: daily-sync green (22:47Z), sale-alerts chain running, no quota errors. eBay limit unchanged: AmountLimitRemaining $1,734.44 of $470,000 (increase refused), so nothing new can publish until the monthly reset.
+- COUNT: stats.json Dec 6: 260 of 340 products with live>0 (goal 500). notices.json: only the already-fixed Ferragamo Mark derby Style note; 0 invalid.
+- RESEARCH: 0 new candidates (same blocker as the 7:15pm run: per-size stock/price needs the Mac browser; nothing unverified written).
+- MONITOR: newest source_prices checked_at 22:47Z Dec 6; no new rows. Dec 6 Jomashop/GOAT/StockX rows expire ~7pm ET Dec 7: the Dec 7 Mac run must refresh them first.
+- No notification sent (nothing new since the limit alert earlier today).
+
 ## Daily listing run 2026-12-06 ~7:15pm ET (automated, cloud, Firecrawl only)
 - HEALTH: sale-alerts chain running, daily-sync green (22:47Z). eBay limit unchanged: AmountLimitRemaining $1,734.44 of $470,000 (publishing blocked until the monthly reset; increase refused).
 - COUNT: stats.json Dec 6: 260 of 340 products with live>0. drafts_state: 325 live, 1 approved, 4 blocked (Burberry women's Sub x3 + Fendi Match Denim, photos not confirmed product-only), 0 invalid. notices.json: only the already-fixed Ferragamo Mark derby Style note.
