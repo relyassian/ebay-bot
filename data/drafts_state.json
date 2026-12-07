@@ -267,6 +267,9 @@
     "item_id": "820440204994",
     "status": "live"
   },
+  "bally-merry-leather-high-top-sneakers-red-black-rack7645211": {
+    "status": "waiting_limit"
+  },
   "bally-mikki-leather-low-top-sneakers-white-heritage-red-602996-26130-f028": {
     "item_id": "820429894981",
     "status": "live"
@@ -623,6 +626,9 @@
     "item_id": "820428206927",
     "status": "live"
   },
+  "ferragamo-cassina-mix-lace-up-sneakers-green-rack8459576": {
+    "status": "waiting_limit"
+  },
   "ferragamo-cassina-slip-on-sneakers-light-yellow-030358-758456": {
     "item_id": "820414642620",
     "status": "live"
@@ -634,6 +640,9 @@
   "ferragamo-cassio-high-top-leather-sneakers-black-cream-sole-rack8633812": {
     "item_id": "820448321287",
     "status": "live"
+  },
+  "ferragamo-cassio-high-top-leather-sneakers-bone-rack9252991": {
+    "status": "waiting_limit"
   },
   "ferragamo-cassio-high-top-leather-sneakers-white-cream-sole-rack8633812": {
     "item_id": "820448321320",
@@ -707,6 +716,12 @@
     "item_id": "820414807492",
     "status": "live"
   },
+  "ferragamo-devis-leather-plain-toe-derby-shoes-black-rack9252981": {
+    "status": "waiting_limit"
+  },
+  "ferragamo-devis-leather-plain-toe-derby-shoes-white-rack9252981": {
+    "status": "waiting_limit"
+  },
   "ferragamo-dimitri-metal-tip-leather-loafers-black-022441-768487": {
     "item_id": "820414643023",
     "status": "live"
@@ -738,6 +753,12 @@
   "ferragamo-fiorino-leather-oxford-shoes-black-021967-766220": {
     "item_id": "820414807988",
     "status": "live"
+  },
+  "ferragamo-flash-platform-chelsea-boots-black-rack8807043": {
+    "status": "waiting_limit"
+  },
+  "ferragamo-forbes-leather-driving-loafers-red-rack8727927": {
+    "status": "waiting_limit"
   },
   "ferragamo-forest-side-buckle-leather-loafers-black-021697-762940": {
     "item_id": "820414808262",
@@ -771,6 +792,9 @@
     "item_id": "820434609850",
     "status": "live"
   },
+  "ferragamo-giasone-leather-ankle-chukka-boots-brown-rack8633822": {
+    "status": "waiting_limit"
+  },
   "ferragamo-grazioso-suede-driving-loafers-red-020983-762346": {
     "item_id": "820428186766",
     "status": "live"
@@ -779,9 +803,21 @@
     "item_id": "820444330453",
     "status": "live"
   },
+  "ferragamo-iuri-leather-combat-boots-black-rack8807036": {
+    "status": "waiting_limit"
+  },
   "ferragamo-leather-ankle-boots-with-contrast-insert-black-022070-766207": {
     "item_id": "820429841982",
     "status": "live"
+  },
+  "ferragamo-leather-chelsea-boots-purple-rack8462729": {
+    "status": "waiting_limit"
+  },
+  "ferragamo-leather-lace-up-combat-boots-yellow-rack8459564": {
+    "status": "waiting_limit"
+  },
+  "ferragamo-leonida-high-top-sneakers-blue-rack8810539": {
+    "status": "waiting_limit"
   },
   "ferragamo-logo-patch-panelled-sneakers-red-021271-766299": {
     "item_id": "820414781179",
@@ -790,6 +826,9 @@
   "ferragamo-low-top-logo-print-sneakers-blue-030618-773754": {
     "item_id": "820429842125",
     "status": "live"
+  },
+  "ferragamo-lulio-low-top-sneakers-blue-rack9252979": {
+    "status": "waiting_limit"
   },
   "ferragamo-lunar-hybrid-slip-on-sneakers-black-01h063-767914": {
     "item_id": "820429842239",
@@ -854,6 +893,12 @@
   "ferragamo-nima-knit-running-sneakers-red-021285-760861": {
     "item_id": "820414643548",
     "status": "live"
+  },
+  "ferragamo-nima-knit-sneakers-green-rack8459578": {
+    "status": "waiting_limit"
+  },
+  "ferragamo-nima-knit-sneakers-orange-rack8459578": {
+    "status": "waiting_limit"
   },
   "ferragamo-open-toe-loafers-black-027946-772978": {
     "item_id": "820414808742",
@@ -1420,30 +1465,16 @@
     "status": "live"
   },
   "roberto-cavalli-lug-sole-leather-loafers-ebano-rack9042500": {
-    "errors": [
-      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "roberto-cavalli-lugged-leather-hiking-boots-black-rack9115107": {
-    "errors": [
-      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "roberto-cavalli-olympia-leather-low-top-sneakers-white-black-rack9042544": {
-    "errors": [
-      "Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 . [This listing would cause you to exceed the amount (USD 470,000.00) you can list. , This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ., https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more in total sales this month. Please consider reducing the Buy It Now price or <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">request to list more</a>.</div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "roberto-cavalli-olympia-logo-low-top-sneakers-off-white-black-rack9042501": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "roberto-cavalli-studded-rc-crest-driving-loafers-blue-inlza9izbhqz0204": {
     "item_id": "820416364508",
@@ -1469,9 +1500,30 @@
     "item_id": "820429935039",
     "status": "live"
   },
+  "santoni-dilate-leather-derby-sneakers-light-brown-rack7465447": {
+    "status": "waiting_limit"
+  },
+  "santoni-easy-leather-wingtip-brogue-derby-shoes-brown-rack8970046": {
+    "status": "waiting_limit"
+  },
+  "santoni-elisir-leather-loafers-black-rack8747005": {
+    "status": "waiting_limit"
+  },
   "stella-mccartney-s-wave-1-panelled-sneakers-brown-810357e00170-white-natural": {
     "item_id": "820434610474",
     "status": "live"
+  },
+  "stuart-weitzman-adam-leather-lace-up-boots-black-rack7834200": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-adam-leather-lace-up-boots-tan-black-rack7834200": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-aiden-leather-chelsea-boots-black-rack7834197": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-aiden-leather-chelsea-boots-taupe-black-rack7834197": {
+    "status": "waiting_limit"
   },
   "stuart-weitzman-arden-chelsea-boots-black-rack9414729": {
     "item_id": "820448384641",
@@ -1486,21 +1538,42 @@
     "status": "live"
   },
   "stuart-weitzman-carter-leather-chukka-boots-camel-tan-rack8571440": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-carter-leather-chukka-boots-ebony-rack8571440": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-chris-leather-chelsea-boots-black-rack9411579": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-chris-leather-chelsea-boots-espresso-rack9411579": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-club-leather-penny-loafers-blue-rack7801838": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-club-leather-penny-loafers-camel-rack7801838": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-cooper-leather-boots-black-rack8571455": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-cooper-leather-boots-dark-brown-rack8571455": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-crew-leather-buckle-boots-black-rack8571445": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-crew-leather-buckle-boots-ebony-rack8571445": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-cyrus-leather-boots-black-rack9411580": {
+    "status": "waiting_limit"
+  },
+  "stuart-weitzman-cyrus-leather-boots-cognac-black-rack9411580": {
+    "status": "waiting_limit"
   },
   "tod-s-ideal-suede-chukka-boots-dark-brown-rack7914818": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   }
 }
