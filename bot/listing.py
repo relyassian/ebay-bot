@@ -344,9 +344,10 @@ def best_offer_xml(line: SizeLine, cfg: dict | None = None) -> str:
             f"<MinimumBestOfferPrice>{decline:.2f}</MinimumBestOfferPrice></ListingDetails>")
 
 
-def _sku(item_id: str, suffix: str = "") -> str:
-    """eBay SKUs max out at 80 characters (error 21916607): shorten long ids, keep short ones unchanged."""
-    return item_id[: max(1, 80 - len(suffix))] + suffix
+def _sku(item_id: str, suffix: str = "", limit: int = 80) -> str:
+    """eBay SKUs max out at 80 characters on variations (error 21916607) and 50 on single items (error 21671):
+    shorten long ids, keep short ones unchanged."""
+    return item_id[: max(1, limit - len(suffix))] + suffix
 
 
 def build_add_xml(d: Draft, seller_profiles_xml: str, postal_code: str, size_name: str | None = "US Shoe Size") -> str:
@@ -359,7 +360,7 @@ def build_add_xml(d: Draft, seller_profiles_xml: str, postal_code: str, size_nam
         f"<VariationSpecifics><NameValueList><Name>{escape(size_name or '')}</Name><Value>{escape(s.us)}</Value>"
         "</NameValueList></VariationSpecifics></Variation>" for s in d.sizes)
     if size_name is None:        # one-size item (e.g. a tie): single SKU at the single line's price
-        body = (f"<StartPrice>{d.sizes[0].price:.2f}</StartPrice><Quantity>1</Quantity><SKU>{escape(_sku(d.id))}</SKU>")
+        body = (f"<StartPrice>{d.sizes[0].price:.2f}</StartPrice><Quantity>1</Quantity><SKU>{escape(_sku(d.id, limit=50))}</SKU>")
         body += best_offer_xml(d.sizes[0])
     else:
         body = (f"<Variations><VariationSpecificsSet><NameValueList><Name>{escape(size_name)}</Name>{size_values}"

@@ -1,41 +1,6 @@
 [
  {
   "kind": "problem",
-  "text": "off-white-classic-leather-card-holder-black-rack8956222: eBay rejected the draft: Error 21671: SKU is limited to 50 characters.",
-  "at": "2026-12-07T16:54:04+00:00"
- },
- {
-  "kind": "problem",
-  "text": "off-white-drawstring-backpack-black-rack8840766: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The i",
-  "at": "2026-12-07T16:54:04+00:00"
- },
- {
-  "kind": "problem",
-  "text": "off-white-north-south-bifold-wallet-black-rack8840774: eBay rejected the draft: Error 21671: SKU is limited to 50 characters.",
-  "at": "2026-12-07T16:54:04+00:00"
- },
- {
-  "kind": "problem",
-  "text": "off-white-north-south-flight-crossbody-bag-black-rack8840767: eBay rejected the draft: Error 21671: SKU is limited to 50 characters.",
-  "at": "2026-12-07T16:54:04+00:00"
- },
- {
-  "kind": "problem",
-  "text": "off-white-north-south-slim-sling-bag-black-rack8840770: eBay rejected the draft: Error 21671: SKU is limited to 50 characters.",
-  "at": "2026-12-07T16:54:04+00:00"
- },
- {
-  "kind": "problem",
-  "text": "off-white-pixel-diagonal-skate-hoodie-black-white-rack8650904: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try",
-  "at": "2026-12-07T16:54:04+00:00"
- },
- {
-  "kind": "problem",
-  "text": "palm-angels-embroidered-graphic-t-shirt-white-rack9356637: eBay rejected the draft: Error 21920468: \"XXL\" is not a valid value for Size. Select a value from the available options. [Enter a valid value",
-  "at": "2026-12-07T16:54:04+00:00"
- },
- {
-  "kind": "problem",
   "text": "Roberto Cavalli Crip Bit Leather Loafers Black\u2026 (820448321910): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470",
   "at": "2026-12-07T17:34:24+00:00"
  },
