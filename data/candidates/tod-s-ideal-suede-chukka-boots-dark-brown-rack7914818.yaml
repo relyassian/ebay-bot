@@ -1,0 +1,38 @@
+id: tod-s-ideal-suede-chukka-boots-dark-brown-rack7914818
+brand: Tod's
+model: Ideal Suede Chukka Boots
+colorway: Dark Brown
+style_code: NRACK7914818-444444P2YB
+category: boot
+department: Men
+color: Brown
+size_system: US
+retail_price: 595.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/7a9ebff1-e64e-472e-994b-1fdb1cf79d56.jpeg
+- https://n.nordstrommedia.com/it/7fa84af7-52ea-4259-b579-b260f51e6ab0.jpeg
+- https://n.nordstrommedia.com/it/a957429d-fe86-4473-a5ac-f13e1a64773a.jpeg
+- https://n.nordstrommedia.com/it/e1c24e24-a5c7-44d3-813d-649c5d76d927.jpeg
+included:
+- Shoes
+- Original box
+price: 399.99
+upper_material: Leather
+made_in: Italy
+sizes:
+- us: '8'
+  native: UK 6.5
+  cost: 249.97
+  price: 399.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/tods-ideal-suede-chukka-boot-men/7914818
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay
+  seller; strip metadata/names before upload). retail_price is the store''s ''comparable
+  value'', not verified brand retail. Price is a first estimate without eBay comps;
+  bot/market.py re-prices before listing. Style code is the store''s own product id
+  (internal only, never shown on eBay).'

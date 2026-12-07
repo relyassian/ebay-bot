@@ -25,6 +25,7 @@ profit:
     StockX: 14.95             # (StockX's ~6% fee is already in the cost rows; GOAT charges no fee; no NJ tax on shoes)
     GOAT: 14.95
     Jomashop: 0               # Dec 2: Nov 5 real order M40FV9XM had free Standard shipping and no tax (STATUS Nov 5); one order measured, re-verify if a Jomashop order ever shows a shipping charge
+    Nordstrom Rack: 0         # Dec 7: product pages say 'This item qualifies for free shipping on orders over $89' (policy text read on the page, NOT a checkout measurement; all Rack candidates cost > $89)
     Cettire: 25            # Dec 2: measured at real checkout (International Priority Express, flat "nominal fee" on every order); Cettire prices each size separately
     Antonioli: 30             # Dec 2: from Antonioli's US shipping page (DHL Express $30, free only above $880 on full-price items); prices include VAT+duty. Policy page, NOT a checkout measurement
     SSENSE: 14                # Dec 2: from SSENSE shipping page ($14 under $100 full-price/$200 sale, free above; DDP). Policy page, NOT checkout-measured. Over threshold the real cost is 0, so this over-counts on big orders

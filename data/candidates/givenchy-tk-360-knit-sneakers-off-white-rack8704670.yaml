@@ -1,0 +1,69 @@
+id: givenchy-tk-360-knit-sneakers-off-white-rack8704670
+brand: Givenchy
+model: TK-360 Knit Sneakers
+colorway: Off White
+style_code: NRACK8704670-444445TPV2
+category: sneaker
+department: Men
+color: Ivory
+size_system: US
+retail_price: 895.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/90c107c5-30c3-4df8-8851-64b93aea53da.jpeg
+- https://n.nordstrommedia.com/it/c3833901-41d5-4f7c-ac90-cf7cf134f53c.jpeg
+- https://n.nordstrommedia.com/it/016f16a7-d3a2-4867-8bc2-a5d3797c532e.jpeg
+- https://n.nordstrommedia.com/it/f6aeaaf9-3eaf-4bd1-9251-41ea1b5cdeec.jpeg
+- https://n.nordstrommedia.com/it/54e09a88-d876-4ee6-ae57-1e513b15c4df.jpeg
+- https://n.nordstrommedia.com/it/21628722-1b93-433f-b486-52951d2f16e8.jpeg
+included:
+- Shoes
+- Original box
+price: 619.99
+made_in: Italy
+sizes:
+- us: '7'
+  native: EU 40
+  cost: 369.97
+  price: 619.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/givenchy-tk-360-knit-sneaker-men/8704670
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+- us: '8'
+  native: EU 41
+  cost: 369.97
+  price: 619.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/givenchy-tk-360-knit-sneaker-men/8704670
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+- us: '9'
+  native: EU 42
+  cost: 369.97
+  price: 619.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/givenchy-tk-360-knit-sneaker-men/8704670
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+- us: '14'
+  native: EU 47
+  cost: 369.97
+  price: 619.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/givenchy-tk-360-knit-sneaker-men/8704670
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay
+  seller; strip metadata/names before upload). retail_price is the store''s ''comparable
+  value'', not verified brand retail. Price is a first estimate without eBay comps;
+  bot/market.py re-prices before listing. Style code is the store''s own product id
+  (internal only, never shown on eBay).'

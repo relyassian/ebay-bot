@@ -1,0 +1,60 @@
+id: bruno-magli-ricci-leather-oxfords-cognac-rack7105565
+brand: Bruno Magli
+model: Ricci Leather Oxfords
+colorway: Cognac
+style_code: NRACK7105565-44444AKZV9
+category: dress_shoe
+department: Men
+color: Brown
+size_system: US
+retail_price: 395.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/927ee257-d70f-46db-a5b3-2c556f5b9ab5.jpeg
+- https://n.nordstrommedia.com/it/bd852d81-de1f-46de-8e85-7b02074d516b.jpeg
+- https://n.nordstrommedia.com/it/6686581d-d948-4726-af59-e3d5b62ef9ac.jpeg
+- https://n.nordstrommedia.com/it/0b73c566-64d7-4ea4-ac2c-7d017e326c79.jpeg
+- https://n.nordstrommedia.com/it/e09550b9-283e-4126-8e3f-f560848cbdfc.jpeg
+- https://n.nordstrommedia.com/it/47dfc7e9-12ea-492d-b817-d45b12b879cd.jpeg
+included:
+- Shoes
+- Original box
+price: 219.99
+upper_material: Leather
+sizes:
+- us: '8'
+  native: US 8
+  cost: 99.97
+  price: 219.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/bruno-magli-ricci-leather-oxford-men/7105565
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+- us: '9'
+  native: US 9
+  cost: 99.97
+  price: 219.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/bruno-magli-ricci-leather-oxford-men/7105565
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+- us: '11'
+  native: US 11
+  cost: 99.97
+  price: 219.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/bruno-magli-ricci-leather-oxford-men/7105565
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay
+  seller; strip metadata/names before upload). retail_price is the store''s ''comparable
+  value'', not verified brand retail. Price is a first estimate without eBay comps;
+  bot/market.py re-prices before listing. Style code is the store''s own product id
+  (internal only, never shown on eBay).'
+style: Oxford

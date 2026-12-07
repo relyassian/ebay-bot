@@ -1,0 +1,50 @@
+id: ferragamo-lunar-paneled-slip-on-sneakers-blue-rack9252982
+brand: Ferragamo
+model: Lunar Paneled Slip-On Sneakers
+colorway: Blue
+style_code: NRACK9252982-44444H48P5
+category: sneaker
+department: Men
+color: Blue
+size_system: US
+retail_price: 995.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/78b84715-d70c-4aff-b345-5c9b44f58d8f.jpeg
+- https://n.nordstrommedia.com/it/915d3947-e082-4f33-87c2-fa383f668b92.jpeg
+- https://n.nordstrommedia.com/it/3c38fb1b-5b48-477a-b270-74584d9f9894.jpeg
+- https://n.nordstrommedia.com/it/c2a72e8b-5e71-462f-96d8-d839eae0e2d1.jpeg
+- https://n.nordstrommedia.com/it/1ea7f075-706b-4717-afd3-658c0d74df3e.jpeg
+- https://n.nordstrommedia.com/it/23bc1df8-aedb-4c97-98a4-052f226598e6.jpeg
+included:
+- Shoes
+- Original box
+price: 429.99
+upper_material: Rubber
+made_in: Italy
+sizes:
+- us: '6'
+  native: US 6
+  cost: 199.97
+  price: 429.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/ferragamo-lunar-paneled-slip-on-sneakers/9252982
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+- us: '7'
+  native: US 7
+  cost: 199.97
+  price: 429.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/ferragamo-lunar-paneled-slip-on-sneakers/9252982
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay
+  seller; strip metadata/names before upload). retail_price is the store''s ''comparable
+  value'', not verified brand retail. Price is a first estimate without eBay comps;
+  bot/market.py re-prices before listing. Style code is the store''s own product id
+  (internal only, never shown on eBay).'

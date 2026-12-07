@@ -1,0 +1,50 @@
+id: ferragamo-fulvio-leather-ankle-boots-black-rack8807022
+brand: Ferragamo
+model: Fulvio Leather Ankle Boots
+colorway: Black
+style_code: NRACK8807022-444445YAY7
+category: boot
+department: Men
+color: Black
+size_system: US
+retail_price: 1450.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/9158a4a9-9756-4bcf-8814-bc716341119e.jpeg
+- https://n.nordstrommedia.com/it/328fe294-9f71-4e56-bff9-01822c6263af.jpeg
+- https://n.nordstrommedia.com/it/adb6f0e3-9b53-46e1-9eac-248f987ee1cb.jpeg
+- https://n.nordstrommedia.com/it/805dc1f6-0ec5-4d61-8955-63ccd37b357e.jpeg
+- https://n.nordstrommedia.com/it/c185b921-d076-4627-9104-a8858ae6b7e9.jpeg
+- https://n.nordstrommedia.com/it/c4a7e2a9-6868-483c-8cdd-afb4c42210de.jpeg
+included:
+- Shoes
+- Original box
+price: 799.99
+upper_material: Leather
+made_in: Italy
+sizes:
+- us: '8.5'
+  native: US 8.5
+  cost: 371.98
+  price: 799.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/ferragamo-fulvio-ankle-boot-men/8807022
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+- us: '10'
+  native: US 10
+  cost: 371.98
+  price: 799.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data;
+    free shipping over $89)
+  url: https://www.nordstromrack.com/s/ferragamo-fulvio-ankle-boot-men/8807022
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T11:10:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay
+  seller; strip metadata/names before upload). retail_price is the store''s ''comparable
+  value'', not verified brand retail. Price is a first estimate without eBay comps;
+  bot/market.py re-prices before listing. Style code is the store''s own product id
+  (internal only, never shown on eBay).'
