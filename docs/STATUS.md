@@ -1357,3 +1357,10 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Baseblu (baseblu.com/products.json): Shopify feed works, 3000+ products, but NO compare_at (retail) price in the feed, so discounts can't be seen from it; many sizes sold out. Use only for price lookup of known style codes. Not vetted for reviews yet.
 - Coltorti Boutique redirects to gaudenziboutique.com (no feed); Tessabit: no feed.
 - Incognito suggestion: not used to evade Cettire's bot block (that would be bypassing bot detection); retry Cettire slowly after the block clears.
+
+## Dec 7 ~13:10 ET: StockX stale rows refreshed; audit
+- Read 11 StockX pages live in Chrome (size menu, asks x1.06): 24 large-size rows (11.5-13.5) updated and pushed; daily-sync applies them. Two Gucci Ayrton 11.5 rows moved >15% (531->787, 428->495): sync keeps those off sale if above the 15% raise cap.
+- Live count (bot data data/stats.json Dec 7): 376 tracked, 302 with >=1 size live, 889 sizes live. eBay itself showed 248 active earlier; goal 500.
+- Profit audit (price_log vs source_prices, fresh rows only): 384 size rows >=$100 net, 374 at $50-99, 314 below $50, 62 stale, 581 no cost. price_log keeps last price of hidden sizes, so the <$50 group includes sizes that are off sale; the sync enforces the $50 floor on live sizes. A true live-only audit needs a fresh eBay snapshot (run snapshot workflow after 3am ET quota reset).
+- Cettire: block cleared at ~12:10 ET; per-size click method returned identical prices for all sizes (unreliable, discarded). Do not retry fast; 1 page / 10-15 s max.
+- Still stale: END (11 rows), Farfetch (30 rows): need a browser read.
