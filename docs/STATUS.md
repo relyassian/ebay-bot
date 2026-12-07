@@ -1322,3 +1322,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Handles end in style code. Prices are USD feed prices; shipping/duty to confirm at cart (not read).
 - Need eBay sold comps before listing; jackets need apparel categories (supported in listing.py).
 - Incognito idea (Rafael): NOT used to get around Cettire's block; the block is bot detection and I don't evade it. Cettire retried slowly after a few hours.
+
+## Dec 7 00:55 ET: more store feeds tested
+- Baseblu (baseblu.com/products.json): Shopify feed works, 3000+ products, but NO compare_at (retail) price in the feed, so discounts can't be seen from it; many sizes sold out. Use only for price lookup of known style codes. Not vetted for reviews yet.
+- Coltorti Boutique redirects to gaudenziboutique.com (no feed); Tessabit: no feed.
+- Incognito suggestion: not used to evade Cettire's bot block (that would be bypassing bot detection); retry Cettire slowly after the block clears.
