@@ -3,6 +3,12 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Daily listing run 2026-12-06 ~7:15pm ET (automated, cloud, Firecrawl only)
+- HEALTH: sale-alerts chain running, daily-sync green (22:47Z). eBay limit unchanged: AmountLimitRemaining $1,734.44 of $470,000 (publishing blocked until the monthly reset; increase refused).
+- COUNT: stats.json Dec 6: 260 of 340 products with live>0. drafts_state: 325 live, 1 approved, 4 blocked (Burberry women's Sub x3 + Fendi Match Denim, photos not confirmed product-only), 0 invalid. notices.json: only the already-fixed Ferragamo Mark derby Style note.
+- RESEARCH: 0 new candidates. A Firecrawl read of a guessed Jomashop sale URL returned 404; per-size stock and exact per-size prices are not readable from the cloud, and earlier runs today already read the Jomashop clearance and sneaker sale pages. Not writing unverified numbers (cancellation risk).
+- MONITOR: source_prices.csv 1,397 rows: 466 under 12h, 472 at 12-36h, 459 over 36h (already off sale). The Dec 6 Jomashop/GOAT/StockX rows expire ~Dec 7 7pm ET: the Dec 7 Mac run must refresh them first, then read the unread stores (Nordstrom Rack, Neiman Last Call, Century 21, Level, Tessabit, Luisaviaroma, Gilt, SSENSE, Mytheresa, END), lower-priced items first.
+
 ## Daily listing run 2026-12-06 ~5:15pm ET (automated, cloud; no Mac browser)
 - HEALTH: daily-sync green (21:37Z), sale-alerts and probe-sources running. eBay limit unchanged: AmountLimitRemaining $1,734 of $470,000, so nothing new can publish until the monthly reset. Live listings (stats.json live>0): 260 of 340 products; drafts_state: 325 live, 1 approved, 4 blocked (3 Burberry women's Sub sneakers + Fendi Match Denim: photos not confirmed product-only).
 - INVALID: none left. The only notice (Ferragamo Mark derby, Style missing) is already fixed (`style: Derby`) and the draft is live.
