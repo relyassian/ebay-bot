@@ -3,6 +3,12 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Daily listing run 2026-12-07 ~3:15pm ET (scheduled, cloud) - NO RESEARCH POSSIBLE
+- Firecrawl daily MCP credits are out (resets 2026-12-08 04:35Z = 11:35pm ET); WebFetch needs a per-URL approval nobody can give in a scheduled run; the shell cannot reach stores. So 0 new candidates, 0 source rows refreshed this run.
+- HEALTH: daily-sync green (18:27Z). sale-alerts: 18:59Z success, one run queued since 19:25Z. `messages` workflow had a startup_failure at 19:27Z (check Actions minutes/limits if it repeats). eBay monthly limit unchanged: AmountLimitRemaining $1,734.44 of $470,000, so everything new waits as waiting_limit.
+- RISK TONIGHT: Jomashop rows from the 18:50Z batch are fresh (260 rows), but ~179 Jomashop rows and 376 GOAT rows (<36h now) expire from ~23:45Z (6:45pm ET) and go off sale until refreshed. Mac research run or the Dec 8 04:35Z+ Firecrawl run must refresh them first.
+- NEXT: after 04:35Z refresh the 58 stale Jomashop keys, GOAT/StockX via Mac, then Rack candidates, then Neiman/Italist/Antonioli.
+
 ## Daily listing run 2026-12-07 ~1:10pm-2:10pm ET (scheduled, cloud, Firecrawl only)
 - HEALTH: daily-sync green, sale-alerts chain running. eBay call quota spent today ("quota spent after 39 listings", resets 3am ET) and monthly limit unchanged: AmountLimitRemaining $1,734.44 of $470,000, so new candidates wait as waiting_limit (59 now). stats.json Dec 7: 302 of 376 products live>0 (goal 500).
 - FIXED 7 invalid drafts (pushed, states cleared so daily-sync rebuilds): bot/listing.py now caps single-item SKUs at 50 chars (Error 21671: Off-White card holder, bifold wallet, flight crossbody, sling bag); `style: Backpack` (Off-White drawstring/roll-top backpack) and `style: Hoodie` (Off-White Pixel hoodie) for Error 21919303; Palm Angels embroidered tee XXL -> 2XL (Error 21920468). Hoodie-category candidates now carry `style:` too (Hoodie/Sweatshirt: values untested, a new notice will show if eBay rejects). 74 tests pass.
