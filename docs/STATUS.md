@@ -1377,3 +1377,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Profit audit (price_log vs source_prices, fresh rows only): 384 size rows >=$100 net, 374 at $50-99, 314 below $50, 62 stale, 581 no cost. price_log keeps last price of hidden sizes, so the <$50 group includes sizes that are off sale; the sync enforces the $50 floor on live sizes. A true live-only audit needs a fresh eBay snapshot (run snapshot workflow after 3am ET quota reset).
 - Cettire: block cleared at ~12:10 ET; per-size click method returned identical prices for all sizes (unreliable, discarded). Do not retry fast; 1 page / 10-15 s max.
 - Still stale: END (11 rows), Farfetch (30 rows): need a browser read.
+
+## Dec 7 ~3:45pm ET: afternoon monitor (cloud run, NO research possible)
+- Live: 302 of 376 tracked products have >=1 size live (data/stats.json Dec 7); goal 500. drafts_state: 361 live, 59 waiting_limit, 4 blocked, 0 invalid. No new candidates today from this run.
+- Blocked: Firecrawl out of credits (resets ~04:35 UTC Dec 8); WebFetch to Jomashop needed a permission nobody answered; no Mac browser in a cloud run. Zero rows refreshed, no prices read.
+- Stale: 209 of 360 sourced products have a newest source row >12h old (105 Jomashop browser-API, 61 GOAT Chrome read, rest Farfetch/END/Antonioli/Cettire/StockX). Rows >36h go off sale in the sync.
+- Needs a Chrome-capable run (Rafael's Mac) or Firecrawl credits: Jomashop priced read first, then GOAT, StockX, Farfetch, END.
