@@ -1099,7 +1099,7 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820434609560,5,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
 820434609560,6,556.27,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/burberry-terrace-check-low-top-sneakers-8105188.html,false,1,2026-12-06T22:47:00Z
 820434609560,7,405.36,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/burberry-terrace-check-low-top-sneakers-8105188.html,false,1,2026-12-06T22:47:00Z
-820434609560,8,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
+820434609560,8,438.09,"Jomashop Chrome browser read 2026-12-06 (final_price, NO coupon assumed = conservative; free shipping)",https://www.jomashop.com/burberry-terrace-check-low-top-sneakers-8105188.html,false,1,2026-12-06T23:30:00Z
 820434609560,9,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
 820434609603,5,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
 820434609603,5.5,465.36,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/ferragamo-atlante-2-hybrid-combat-boots-01f273-760711.html,false,1,2026-12-06T22:47:00Z
@@ -1144,7 +1144,7 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820434609791,7,249.95,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/ferragamo-fede-leather-combat-boots-021984-766278.html,false,1,2026-12-06T22:47:00Z
 820434609791,7.5,243.95,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/ferragamo-fede-leather-combat-boots-021984-766278.html,false,1,2026-12-06T22:47:00Z
 820434609791,8,282.95,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/ferragamo-fede-leather-combat-boots-021984-766278.html,false,1,2026-12-06T22:47:00Z
-820434609791,8.5,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
+820434609791,8.5,598.00,"Jomashop Chrome browser read 2026-12-06 (final_price, NO coupon assumed = conservative; free shipping)",https://www.jomashop.com/ferragamo-fede-leather-combat-boots-021984-766278.html,false,1,2026-12-06T23:30:00Z
 820434609791,9,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
 820434609791,9.5,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
 820434609850,6,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
@@ -1179,7 +1179,7 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820434610024,5,156.27,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/isabel-marant-ewie-sporty-leather-sneakers-ochre-24pbk0061fa-b1e02s-ochre.html,false,1,2026-12-06T22:47:00Z
 820434610024,6,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
 820434610024,7,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
-820434610059,10,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
+820434610059,10,348.00,"Jomashop Chrome browser read 2026-12-06 (final_price, NO coupon assumed = conservative; free shipping)",https://www.jomashop.com/jimmy-choo-eh-p-ezra-f-artwork-loafers-218eh-p-ezra-f-zud-black-white.html,false,1,2026-12-06T23:30:00Z
 820434610059,4,272.64,Jomashop browser API per-size read 2026-12-06 (productDetail stock + final price; BF45 coupon x0.55 only where category has_coupon=1; free shipping),https://www.jomashop.com/jimmy-choo-eh-p-ezra-f-artwork-loafers-218eh-p-ezra-f-zud-black-white.html,false,1,2026-12-06T22:47:00Z
 820434610059,5,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
 820434610059,5.5,,not in stock at Jomashop (browser API per-size read 2026-12-04),,false,0,2026-12-04T11:55:58Z
