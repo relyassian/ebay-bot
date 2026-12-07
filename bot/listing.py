@@ -54,6 +54,8 @@ CATEGORY_IDS = {           # eBay US leaf categories (eBay's Verify step rejects
     "boot": "11498",        # Men's Boots (confirmed on ebay.com/b/Mens-Boots/11498, Dec 2)
     "belt": "2993",         # Men's Accessories > Belts
     "tie": "15662",         # Men's Accessories > Ties
+    "bag": "52357",         # Men's Bags (Rafael Dec 7: sell everything; IDs from memory, Verify confirms)
+    "wallet": "2996",       # Men's Wallets
     # Apparel (Rafael, Oct 28 / Nov 3: clothing in scope). eBay's Verify step rejects a wrong category or a missing
     # required specific before anything lists, so a mistake here shows up as an "invalid" draft, never a bad listing.
     "tshirt": "15687",      # Men's T-Shirts
@@ -72,7 +74,7 @@ CATEGORY_IDS = {           # eBay US leaf categories (eBay's Verify step rejects
     "w_dress": "63861",     # Women's Dresses
     "w_pants": "63863",     # Women's Pants
     "w_jeans": "11554",     # Women's Jeans
-    "w_sweater": "11498",   # Women's Sweaters
+    "w_sweater": "63866",   # Women's Sweaters (was 11498 = Men's Boots, a copy error; Verify confirms)
     "w_jacket": "63862",    # Women's Coats, Jackets & Vests
     "w_skirt": "63864",     # Women's Skirts
     "w_bag": "169291",      # Women's Handbags & Bags
@@ -81,14 +83,14 @@ CATEGORY_IDS = {           # eBay US leaf categories (eBay's Verify step rejects
 WOMENS = tuple(k for k in CATEGORY_IDS if k.startswith("w_"))
 APPAREL = ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie", "w_top", "w_dress", "w_pants", "w_jeans",
            "w_sweater", "w_jacket", "w_skirt")
-TYPE = {"sneaker": "Sneaker", "loafer": "Loafer", "dress_shoe": "Dress", "boot": "Boots", "belt": "Belt", "tie": "Tie",
+TYPE = {"sneaker": "Sneaker", "loafer": "Loafer", "dress_shoe": "Dress", "boot": "Boots", "belt": "Belt", "tie": "Tie", "bag": "Bag", "wallet": "Wallet",
         "tshirt": "T-Shirt", "pants": "Pants", "jeans": "Jeans", "jacket": "Jacket", "sweater": "Sweater",
         "hoodie": "Hoodie", "w_sneaker": "Sneaker", "w_flat": "Flats", "w_heel": "Heels", "w_boot": "Boots",
         "w_sandal": "Sandals", "w_top": "Top", "w_dress": "Dress", "w_pants": "Pants", "w_jeans": "Jeans",
         "w_sweater": "Sweater", "w_jacket": "Jacket", "w_skirt": "Skirt", "w_bag": "Handbag", "w_scarf": "Scarf"}
 # variation name per category; None = one-size item (single SKU, quantity 1)
 SIZE_NAME = {"sneaker": "US Shoe Size", "loafer": "US Shoe Size", "dress_shoe": "US Shoe Size", "boot": "US Shoe Size",
-             "belt": "Size", "tie": None, **{k: "Size" for k in ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie")},
+             "belt": "Size", "tie": None, "bag": None, "wallet": None, **{k: "Size" for k in ("tshirt", "pants", "jeans", "jacket", "sweater", "hoodie")},
              **{k: "US Shoe Size" for k in ("w_sneaker", "w_flat", "w_heel", "w_boot", "w_sandal")},
              **{k: "Size" for k in APPAREL if k.startswith("w_")}, "w_bag": None, "w_scarf": None}
 
