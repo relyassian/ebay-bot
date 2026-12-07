@@ -1,0 +1,39 @@
+id: bally-merry-leather-high-top-sneakers-red-black-rack7645211
+brand: Bally
+model: Merry Leather High-Top Sneakers
+colorway: Red/Black
+style_code: NRACK7645211-44BHVU
+category: sneaker
+department: Men
+color: Red
+size_system: US
+retail_price: 770.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/5ff17b19-10de-4eee-9c58-c2c59f79d0f0.jpeg
+- https://n.nordstrommedia.com/it/4fde14e6-b00c-493f-85c4-f0f6cf49aa13.jpeg
+- https://n.nordstrommedia.com/it/3bd2b075-926f-4591-8723-faa6f020be28.jpeg
+- https://n.nordstrommedia.com/it/10b84aef-4557-4dad-b6ae-22194385af83.jpeg
+- https://n.nordstrommedia.com/it/4bd54ebe-743e-461a-bbc0-032376ee2380.jpeg
+- https://n.nordstrommedia.com/it/7daf2587-f964-4516-beb5-e6247a13d141.jpeg
+included:
+- Shoes
+- Original box
+price: 469.99
+upper_material: Leather
+made_in: Switzerland
+sizes:
+- us: '8'
+  native: US 8
+  cost: 299.97
+  price: 469.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/bally-merry-high-top-sneaker-men/7645211
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T12:17:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price is the store''s ''comparable value'', not verified brand retail. Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing. Style code is the store''s
+  own product id (internal only, never shown on eBay).'

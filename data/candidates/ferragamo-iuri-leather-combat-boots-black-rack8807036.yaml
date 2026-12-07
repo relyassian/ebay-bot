@@ -1,0 +1,50 @@
+id: ferragamo-iuri-leather-combat-boots-black-rack8807036
+brand: Ferragamo
+model: Iuri Leather Combat Boots
+colorway: Black
+style_code: NRACK8807036-45YAZY
+category: boot
+department: Men
+color: Black
+size_system: US
+retail_price: 1190.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/ca12e47c-0a91-4131-af48-ae3d7eb0d964.jpeg
+- https://n.nordstrommedia.com/it/f1c8a23f-57f9-44c8-b82f-bd4c4fcdfe70.jpeg
+- https://n.nordstrommedia.com/it/cacb97da-be20-4a72-98fa-90518610e04f.jpeg
+- https://n.nordstrommedia.com/it/cb59d8c6-8de6-4f3b-a7cc-39227bc03bed.jpeg
+- https://n.nordstrommedia.com/it/48301417-19fb-492d-a89e-99e9de84a7b7.jpeg
+- https://n.nordstrommedia.com/it/5d573e60-5a46-4288-9409-d756b9deb8b4.jpeg
+included:
+- Shoes
+- Original box
+price: 719.99
+upper_material: Leather
+style: Combat
+made_in: Italy
+sizes:
+- us: '6.5'
+  native: US 6.5
+  cost: 499.97
+  price: 719.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/ferragamo-iuri-combat-boot-men/8807036
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T12:17:00Z'
+- us: '7'
+  native: US 7
+  cost: 499.97
+  price: 719.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/ferragamo-iuri-combat-boot-men/8807036
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T12:17:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price is the store''s ''comparable value'', not verified brand retail. Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing. Style code is the store''s
+  own product id (internal only, never shown on eBay).'

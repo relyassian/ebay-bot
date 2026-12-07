@@ -1,0 +1,48 @@
+id: santoni-elisir-leather-loafers-black-rack8747005
+brand: Santoni
+model: Elisir Leather Loafers
+colorway: Black
+style_code: NRACK8747005-45VK5X
+category: loafer
+department: Men
+color: Black
+size_system: US
+retail_price: 3730.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/7c6678d3-a662-494f-8395-31a207db8dfe.jpeg
+- https://n.nordstrommedia.com/it/c47eca4f-09fc-4990-9e40-ce1a404e41bf.jpeg
+- https://n.nordstrommedia.com/it/92b717a4-053d-4e4e-b21c-5142e034faff.jpeg
+- https://n.nordstrommedia.com/it/77a088cc-5e86-45a3-a334-72e46ebdc900.jpeg
+- https://n.nordstrommedia.com/it/a1b10be7-5426-4b0b-b5c1-276f340dd7dc.jpeg
+included:
+- Shoes
+- Original box
+price: 1399.99
+upper_material: Leather
+made_in: Italy
+sizes:
+- us: '9.5'
+  native: US 9.5
+  cost: 999.97
+  price: 1399.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/santoni-elisir-loafer-men/8747005
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T12:17:00Z'
+- us: '10'
+  native: US 10
+  cost: 999.97
+  price: 1399.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/santoni-elisir-loafer-men/8747005
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T12:17:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price is the store''s ''comparable value'', not verified brand retail. Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing. Style code is the store''s
+  own product id (internal only, never shown on eBay).'

@@ -1,0 +1,39 @@
+id: ferragamo-nima-knit-sneakers-orange-rack8459578
+brand: Ferragamo
+model: Nima Knit Sneakers
+colorway: Orange
+style_code: NRACK8459578-45GREB
+category: sneaker
+department: Men
+color: Orange
+size_system: US
+retail_price: 995.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/408cfc9b-f77a-4a62-a90c-00bd18f75af2.jpeg
+- https://n.nordstrommedia.com/it/ff0a6a3d-fd61-4d29-8a99-3e68bb184d5e.jpeg
+- https://n.nordstrommedia.com/it/a2e41b1f-28f5-47c2-9d06-c4c0b2002d31.jpeg
+- https://n.nordstrommedia.com/it/89cec6ae-1df4-4778-8c89-f6c2057a0be6.jpeg
+- https://n.nordstrommedia.com/it/fb06b684-3e0b-4ca4-a621-da5b635d4b62.jpeg
+- https://n.nordstrommedia.com/it/53f120d9-6af1-4f0e-9e26-5fdb5b62e6bb.jpeg
+included:
+- Shoes
+- Original box
+price: 599.99
+upper_material: Leather
+made_in: Italy
+sizes:
+- us: '8'
+  native: US 8
+  cost: 399.97
+  price: 599.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/ferragamo-nima-knit-sneaker-men/8459578
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T12:17:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price is the store''s ''comparable value'', not verified brand retail. Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing. Style code is the store''s
+  own product id (internal only, never shown on eBay).'
