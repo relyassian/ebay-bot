@@ -1,96 +1,222 @@
 {
- "checked": "2026-12-07T14:18:23Z",
+ "checked": "2026-12-07T16:16:04Z",
  "items": {
-  "sf_grazioso_suede_020983": {
+  "off_hoodie_pixel": {
+   "n": 4,
+   "median": 274.99,
+   "cheapest": 241.99,
+   "p25": 274.99,
+   "top": [
+    "NEW OFF-WHITE MEN'S PIXEL DIAGONAL SKATE BLACK HOODIE SIZE M",
+    "$975 Mens OFF-WHITE Pixel Diagonal Skate Pullover Hoodie White/Black Medium"
+   ]
+  },
+  "off_hoodie_bookish": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "sf_cosimo_028298": {
+  "off_tee_brick": {
+   "n": 2,
+   "median": 186.97,
+   "cheapest": 150.0,
+   "p25": 150.0,
+   "top": [
+    "H14 Off-White Brick Skate LS Tee Black Long Sleeve Graphic Crewneck T-Shirt Sz M",
+    "Off-White Mens Large Light Stone Brick Skate Long Sleeve Graphic T-Shirt NWT \ud83d\udd25"
+   ]
+  },
+  "off_belt_arrows": {
+   "n": 2,
+   "median": 230.0,
+   "cheapest": 230.0,
+   "p25": 230.0,
+   "top": [
+    "NWT Off White Men's Black Arrows Smooth Leather Belt Mens Size 38 105",
+    "NWT Off White Men's Black Arrows Smooth Leather Belt Size 36 100"
+   ]
+  },
+  "off_belt_plaque": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "sf_nima_knit_low_022143": {
+  "off_card": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "sf_fiorello_021965": {
+  "off_bifold": {
+   "n": 1,
+   "median": 134.99,
+   "cheapest": 134.99,
+   "p25": 134.99,
+   "top": [
+    "Off-White\u2122 North/South Bifold Wallet Men's Black"
+   ]
+  },
+  "off_backpack": {
+   "n": 4,
+   "median": 57.49,
+   "cheapest": 41.99,
+   "p25": 45.0,
+   "top": [
+    "Canvas Drawstring Backpack with Coin pouch, Large Money Dollar Sign Off-white ",
+    "Vanessa Williams Off-White Backpack Gold Hardware Drawstring Snap w/ Dust Bag"
+   ]
+  },
+  "off_sling": {
+   "n": 1,
+   "median": 281.99,
+   "cheapest": 281.99,
+   "p25": 281.99,
+   "top": [
+    "Off-White\u2122 North/South Slim Sling Bag Men's Black"
+   ]
+  },
+  "off_cross": {
+   "n": 6,
+   "median": 283.94,
+   "cheapest": 175.0,
+   "p25": 215.0,
+   "top": [
+    "S17 NEW Off-White Black Crossbody Messenger Bag Adjustable Strap ",
+    "Off-White Men\u2019s Crossbody Messenger Bag Zip Adjustable Strap"
+   ]
+  },
+  "pa_news": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "sf_florida_021619": {
+  "pa_classic": {
+   "n": 4,
+   "median": 213.94,
+   "cheapest": 136.99,
+   "p25": 137.87,
+   "top": [
+    "NWT Palm Angels Oversized Black Classic Logo Over T-Shirt 100% Cotton Size L",
+    "NWT Palm Angels Oversized Black Classic Logo Over T-Shirt 100% Cotton Size L"
+   ]
+  },
+  "pa_shorts": {
+   "n": 40,
+   "median": 129.11,
+   "cheapest": 60.87,
+   "p25": 128.84,
+   "top": [
+    "Palm Angels Men\u2019s Blue Athletic Activewear Shorts Logo Stripe Drawstring Size L",
+    "Palm Angels Men's Black Drawstring Shorts Pockets Logo Regular Size M NWT"
+   ]
+  },
+  "pa_emb": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "sf_signature_low_021572": {
+  "pa_dome": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "sf_clayton_026363": {
+  "canali_sport": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "sf_calipso_028999": {
+  "canali_polo": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "bally_darsyl_msk09s": {
+  "canali_shirt": {
+   "n": 20,
+   "median": 194.98,
+   "cheapest": 89.94,
+   "p25": 130.24,
+   "top": [
+    "Canali Impeccabile Dress Shirt Italy Mens 17.5 / 44 Gray White Cotton Striped XL",
+    "NEW CANALI IMPECCABLE DRESS SHIRT size 42(16.5) 100% COTTON"
+   ]
+  },
+  "helmut_jacket": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "bally_charlex_msf0ha": {
+  "helmut_util": {
+   "n": 6,
+   "median": 171.0,
+   "cheapest": 133.0,
+   "p25": 142.09,
+   "top": [
+    "New Helmut Lang Mens Utility Parka Jacket Ice Gray Cotton Nylon Twill Size M",
+    "Helmut Lang Mens Utility Parka Ice Grey Twill Cotton Nylon Jacket M. NWT $498"
+   ]
+  },
+  "ea_bomber": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "balenciaga_circuit_793945": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "mcm_stark": {
+   "n": 5,
+   "median": 745.0,
+   "cheapest": 499.99,
+   "p25": 600.0,
+   "top": [
+    "MCM Stark Visetos Logo Black Backpack Zip Stud small-meduim (E16003787)",
+    "MCM Stark Backpack Black Leather Logo Print Zipper Adjustable Strap Men's"
+   ]
   },
-  "gucci_g75_black_840330": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "tf_52": {
+   "n": 1,
+   "median": 220.0,
+   "cheapest": 220.0,
+   "p25": 220.0,
+   "top": [
+    "Tom Ford FT TF0574 52P Round Havana/Blue Gradient 52mm Sunglasses Authentic"
+   ]
   },
-  "fendi_flow_7e1392": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "gucci_avi": {
+   "n": 10,
+   "median": 313.51,
+   "cheapest": 159.0,
+   "p25": 263.6,
+   "top": [
+    "Gucci GG1223S 002 60mm Aviator Sunglasses in Gold/Gray Lens",
+    "Gucci GG1676S 001 Silver Grey Aviator Sunglasses 60mm New Authentic"
+   ]
+  },
+  "givenchy_beanie": {
+   "n": 15,
+   "median": 240.0,
+   "cheapest": 116.51,
+   "p25": 187.5,
+   "top": [
+    "Givenchy Mens Yellow Logo Wool Beanie Hat One Size",
+    "Givenchy Unisex Houndstooth Logo Wool Blend Beanie Black Red"
+   ]
   }
  }
 }
