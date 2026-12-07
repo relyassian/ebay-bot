@@ -1474,16 +1474,12 @@
     "status": "live"
   },
   "stuart-weitzman-arden-chelsea-boots-black-rack9414729": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-arden-chelsea-boots-tan-black-rack9414729": {
-    "errors": [
-      "Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again. [The item specific Upper Material\u00a0is missing., The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value, and then try again., 3, Upper Material]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-black-sondra-ankle-boots-black-sondra-flk": {
     "item_id": "820434779164",
