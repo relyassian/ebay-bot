@@ -138,3 +138,4 @@ photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another e
   bot/market.py re-prices before listing. Style code is the store''s own product id
   (internal only, never shown on eBay).'
 style: Chelsea
+upper_material: Leather, Textile
