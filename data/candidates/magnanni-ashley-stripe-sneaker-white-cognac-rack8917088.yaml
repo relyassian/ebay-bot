@@ -1,0 +1,69 @@
+id: magnanni-ashley-stripe-sneaker-white-cognac-rack8917088
+brand: Magnanni
+model: Ashley Stripe Sneaker
+colorway: White/Cognac
+style_code: NRACK8917088-4444464Z2H
+category: sneaker
+department: Men
+color: White
+size_system: US
+retail_price: 445.0
+discontinued_verified: false
+photos:
+- https://n.nordstrommedia.com/it/854dc48f-bfa5-4919-9860-bb8a3a0e2784.jpeg
+- https://n.nordstrommedia.com/it/fd995dec-fbac-4174-a3a6-38868f0fc154.jpeg
+- https://n.nordstrommedia.com/it/78a0cabf-ec76-40ab-a8cd-ab4a74331ac0.jpeg
+- https://n.nordstrommedia.com/it/1657797a-9d5e-49fd-9bce-a8d82e0af8f2.jpeg
+- https://n.nordstrommedia.com/it/bad4c0e9-16f2-49b3-99b7-1f83612ba608.jpeg
+- https://n.nordstrommedia.com/it/bba91278-b967-4953-b39e-6e4531e7bc41.jpeg
+included:
+- Shoes
+- Original box
+price: 329.99
+upper_material: Leather
+made_in: Spain
+sizes:
+- us: '8'
+  native: US 8
+  cost: 160.96
+  price: 329.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/magnanni-ashley-stripe-sneaker-men/8917088
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T14:35:00Z'
+- us: '11.5'
+  native: US 11.5
+  cost: 160.96
+  price: 329.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/magnanni-ashley-stripe-sneaker-men/8917088
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T14:35:00Z'
+- us: '12'
+  native: US 12
+  cost: 160.96
+  price: 329.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/magnanni-ashley-stripe-sneaker-men/8917088
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T14:35:00Z'
+- us: '13'
+  native: US 13
+  cost: 160.96
+  price: 329.99
+  source: Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over
+    $89)
+  url: https://www.nordstromrack.com/s/magnanni-ashley-stripe-sneaker-men/8917088
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-07T14:35:00Z'
+photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
+  before upload). retail_price is the store''s ''comparable value'', not verified brand retail. Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing. Style code is the store''s
+  own product id (internal only, never shown on eBay).'
