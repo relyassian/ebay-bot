@@ -93,7 +93,7 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 355423513413,10.5,517.28,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-tennis-1977-gg-canvas,false,1,2026-12-06T11:53:43Z
 355423513413,11,,GOAT: no new ask for this size 2026-12-06,https://www.goat.com/sneakers/gucci-tennis-1977-ebony-606111-hvk20-9766,false,0,2026-12-06T23:00:00Z
 355423513413,11.5,568,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-tennis-1977-ebony-606111-hvk20-9766,false,1,2026-12-06T23:00:00Z
-355423513413,12,534.24,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-gg-canvas,false,1,2026-12-05T12:01:07Z
+355423513413,12,534.24,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-gg-canvas,false,1,2026-12-07T17:20:13Z
 355423513413,12.5,580,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-tennis-1977-ebony-606111-hvk20-9766,false,1,2026-12-06T23:00:00Z
 355423513413,13,611,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-tennis-1977-ebony-606111-hvk20-9766,false,1,2026-12-06T23:00:00Z
 355423513413,13.5,462,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-tennis-1977-ebony-606111-hvk20-9766,false,1,2026-12-06T23:00:00Z
@@ -205,8 +205,8 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820204075517,8.5,504,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-horsebit-black-green-red-624698-1xh10-1066,false,1,2026-12-06T23:00:00Z
 820204075517,10.5,385,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-horsebit-black-green-red-624698-1xh10-1066,false,1,2026-12-06T23:00:00Z
 820204075517,11,535,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-horsebit-black-green-red-624698-1xh10-1066,false,1,2026-12-06T23:00:00Z
-820204075517,11.5,531.06,"StockX ask x1.06 fee, browser read 2026-12-04, US 11.5",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-black,false,1,2026-12-04T11:56:33Z
-820204075517,12,415.52,"StockX ask x1.06 fee, browser read 2026-12-04, US 12",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-black,false,1,2026-12-04T11:56:33Z
+820204075517,11.5,786.52,"StockX ask x1.06 fee, browser read 2026-12-04, US 11.5",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-black,false,1,2026-12-07T17:20:13Z
+820204075517,12,416.58,"StockX ask x1.06 fee, browser read 2026-12-04, US 12",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-black,false,1,2026-12-07T17:20:13Z
 820204075517,12.5,441,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-horsebit-black-green-red-624698-1xh10-1066,false,1,2026-12-06T23:00:00Z
 820204075517,13.5,512,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-horsebit-black-green-red-624698-1xh10-1066,false,1,2026-12-06T23:00:00Z
 820204075592,6.5,450,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-loafer-horsebit-black-752621-d3v00-1000,false,1,2026-12-06T23:00:00Z
@@ -231,7 +231,7 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820205221528,9,463,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-interlocking-g-brown-sugar-730148-1xh60-2361,false,1,2026-12-06T23:00:00Z
 820205221528,10.5,445,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-interlocking-g-brown-sugar-730148-1xh60-2361,false,1,2026-12-06T23:00:00Z
 820205221528,11,,StockX: no ask for this size 2026-12-06,https://stockx.com/gucci-interlocking-g-moccasins-brown,false,0,2026-12-06T11:53:43Z
-820205221528,13.5,473.82,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-interlocking-g-moccasins-brown,false,1,2026-12-05T12:01:07Z
+820205221528,13.5,472.76,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-interlocking-g-moccasins-brown,false,1,2026-12-07T17:20:13Z
 820205221563,5.5,436,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-interlocking-g-washed-indigo-692379-1xh00-4246,false,1,2026-12-06T23:00:00Z
 820205221563,6,340,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-interlocking-g-washed-indigo-692379-1xh00-4246,false,1,2026-12-06T23:00:00Z
 820205221563,8.5,523,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-interlocking-g-washed-indigo-692379-1xh00-4246,false,1,2026-12-06T23:00:00Z
@@ -239,16 +239,16 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820205221563,9.5,,"no in-stock source found 2026-10-22 (checked: GOAT, StockX)",,false,0,2026-10-22T11:07:00Z
 820205221563,10,,StockX: no ask for this size 2026-12-06,https://stockx.com/gucci-interlocking-g-driver-washed-indigo,false,0,2026-12-06T11:53:43Z
 820205221563,12.5,378,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-driver-interlocking-g-washed-indigo-692379-1xh00-4246,false,1,2026-12-06T23:00:00Z
-820205221563,13,355.1,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-interlocking-g-driver-washed-indigo,false,1,2026-12-05T12:01:07Z
+820205221563,13,320.12,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-interlocking-g-driver-washed-indigo,false,1,2026-12-07T17:20:13Z
 820205221628,6,517,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-kaveh-loafer-black-green-red-644724-17x10-1060,false,1,2026-12-06T23:00:00Z
 820205221628,12,513,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-kaveh-loafer-black-green-red-644724-17x10-1060,false,1,2026-12-06T23:00:00Z
 820205221628,12.5,421,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-kaveh-loafer-black-green-red-644724-17x10-1060,false,1,2026-12-06T23:00:00Z
 820205221669,7.5,2235,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-black-off-white-756811-aab79-1051,false,1,2026-12-06T23:00:00Z
 820205221669,11.5,622,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-black-off-white-756811-aab79-1051,false,1,2026-12-06T23:00:00Z
-820205221669,12,409.16,"StockX ask x1.06 fee, browser read 2026-12-04, US 12",https://stockx.com/gucci-mac80-black-off-white,false,1,2026-12-04T11:56:33Z
-820205221669,12.5,528.94,"StockX ask x1.06 fee, browser read 2026-12-04, US 12.5",https://stockx.com/gucci-mac80-black-off-white,false,1,2026-12-04T11:56:33Z
+820205221669,12,409.16,"StockX ask x1.06 fee, browser read 2026-12-04, US 12",https://stockx.com/gucci-mac80-black-off-white,false,1,2026-12-07T17:20:13Z
+820205221669,12.5,528.94,"StockX ask x1.06 fee, browser read 2026-12-04, US 12.5",https://stockx.com/gucci-mac80-black-off-white,false,1,2026-12-07T17:20:13Z
 820205221669,13,589,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-black-off-white-756811-aab79-1051,false,1,2026-12-06T23:00:00Z
-820205221669,13.5,505.62,"StockX ask x1.06 fee, browser read 2026-12-04, US 13.5",https://stockx.com/gucci-mac80-black-off-white,false,1,2026-12-04T11:56:33Z
+820205221669,13.5,505.62,"StockX ask x1.06 fee, browser read 2026-12-04, US 13.5",https://stockx.com/gucci-mac80-black-off-white,false,1,2026-12-07T17:20:13Z
 820205221669,14,529,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-black-off-white-756811-aab79-1051,false,1,2026-12-06T23:00:00Z
 820205221755,12.5,367,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-noel-driver-loafer-black-450891-dtm10-1060,false,1,2026-12-06T23:00:00Z
 820205221755,13.5,488,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-noel-driver-loafer-black-450891-dtm10-1060,false,1,2026-12-06T23:00:00Z
@@ -278,14 +278,14 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820205329783,9.5,513,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-tennis-1977-high-beige-ebony-625807-hvk70-9765,false,1,2026-12-06T23:00:00Z
 820205329783,10.5,451,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-tennis-1977-high-beige-ebony-625807-hvk70-9765,false,1,2026-12-06T23:00:00Z
 820205329783,11.5,466,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-tennis-1977-high-beige-ebony-625807-hvk70-9765,false,1,2026-12-06T23:00:00Z
-820205329783,12,583,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-canvas-high-top-beige-gg-print,false,1,2026-12-05T12:01:07Z
-820205329783,12.5,486.54,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-canvas-high-top-beige-gg-print,false,1,2026-12-05T12:01:07Z
-820205329783,13,464.28,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-canvas-high-top-beige-gg-print,false,1,2026-12-05T12:01:07Z
+820205329783,12,581.94,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-canvas-high-top-beige-gg-print,false,1,2026-12-07T17:20:13Z
+820205329783,12.5,487.6,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-canvas-high-top-beige-gg-print,false,1,2026-12-07T17:20:13Z
+820205329783,13,464.28,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-tennis-1977-canvas-high-top-beige-gg-print,false,1,2026-12-07T17:20:13Z
 820205329783,13.5,,StockX: no ask for this size 2026-12-04,https://stockx.com/gucci-tennis-1977-canvas-high-top-beige-gg-print,false,0,2026-12-04T11:56:33Z
 820205389034,6,1696,StockX ask x1.06 read 2026-12-06,https://stockx.com/louis-vuitton-lv-skate-sneaker-beige-white,false,1,2026-12-06T11:53:43Z
 820205389034,10,1590,StockX ask x1.06 read 2026-12-06,https://stockx.com/louis-vuitton-lv-skate-sneaker-beige-white,false,1,2026-12-06T11:53:43Z
 820205389034,11,2004.46,StockX ask x1.06 read 2026-12-06,https://stockx.com/louis-vuitton-lv-skate-sneaker-beige-white,false,1,2026-12-06T11:53:43Z
-820205389034,12,2034.14,StockX ask x1.06 read 2026-12-05,https://stockx.com/louis-vuitton-lv-skate-sneaker-beige-white,false,1,2026-12-05T12:01:07Z
+820205389034,12,2034.14,StockX ask x1.06 read 2026-12-05,https://stockx.com/louis-vuitton-lv-skate-sneaker-beige-white,false,1,2026-12-07T17:20:13Z
 820205698211,5,581,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-ace-gg-embossed-black-625787-1xk10-1000,false,1,2026-12-06T23:00:00Z
 820205698211,5.5,535,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-ace-gg-embossed-black-625787-1xk10-1000,false,1,2026-12-06T23:00:00Z
 820205698211,6,634,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-ace-gg-embossed-black-625787-1xk10-1000,false,1,2026-12-06T23:00:00Z
@@ -502,9 +502,9 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820229263903,6.5,311.64,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-06T11:53:43Z
 820229263903,7.5,,no in-stock source found 2026-10-22 (checked: StockX),,false,0,2026-10-22T11:07:00Z
 820229263903,11,734.58,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-06T11:53:43Z
-820229263903,11.5,428.24,"StockX ask x1.06 fee, browser read 2026-12-04, US 11.5",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-04T11:56:33Z
-820229263903,12,421.88,"StockX ask x1.06 fee, browser read 2026-12-04, US 12",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-04T11:56:33Z
-820229263903,12.5,478.06,"StockX ask x1.06 fee, browser read 2026-12-04, US 12.5",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-04T11:56:33Z
+820229263903,11.5,495.02,"StockX ask x1.06 fee, browser read 2026-12-04, US 11.5",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-07T17:20:13Z
+820229263903,12,421.88,"StockX ask x1.06 fee, browser read 2026-12-04, US 12",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-07T17:20:13Z
+820229263903,12.5,445.2,"StockX ask x1.06 fee, browser read 2026-12-04, US 12.5",https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,1,2026-12-07T17:20:13Z
 820229263903,13,,StockX: no ask for this size 2026-12-04,https://stockx.com/gucci-ayrton-webbing-trimmed-horsebit-leather-driver-loafers-brown,false,0,2026-12-04T11:56:33Z
 820229265137,7,360,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/alexander-mcqueen-contrast-sole-leather-penny-loafers-black-white-683571-whz8n-1090,false,1,2026-12-06T23:00:00Z
 820229265137,8,,GOAT: no new ask for this size 2026-12-06,https://www.goat.com/sneakers/alexander-mcqueen-contrast-sole-leather-penny-loafers-black-white-683571-whz8n-1090,false,0,2026-12-06T23:00:00Z
@@ -572,11 +572,11 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820277097634,8.5,530,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-06T11:53:43Z
 820277097634,10,659,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-off-white-black-741656-aab79-9151,false,1,2026-12-06T23:00:00Z
 820277097634,11,623.28,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-06T11:53:43Z
-820277097634,11.5,351.92,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-05T12:01:07Z
-820277097634,12,358.28,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-05T12:01:07Z
-820277097634,12.5,364.64,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-05T12:01:07Z
-820277097634,13,464.28,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-05T12:01:07Z
-820277097634,13.5,501.38,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-05T12:01:07Z
+820277097634,11.5,351.92,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-07T17:20:13Z
+820277097634,12,358.28,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-07T17:20:13Z
+820277097634,12.5,364.64,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-07T17:20:13Z
+820277097634,13,464.28,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-07T17:20:13Z
+820277097634,13.5,501.38,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-black,false,1,2026-12-07T17:20:13Z
 820277097802,6,761,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-off-white-green-749896-aab79-9148,false,1,2026-12-06T23:00:00Z
 820277097802,7,729.28,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-mac80-off-white-green,false,1,2026-12-06T11:53:43Z
 820277097802,8,425,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-off-white-green-749896-aab79-9148,false,1,2026-12-06T23:00:00Z
@@ -585,7 +585,7 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820277097802,10.5,479.12,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-mac80-off-white-green,false,1,2026-12-06T11:53:43Z
 820277097802,11,756,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-off-white-green-749896-aab79-9148,false,1,2026-12-06T23:00:00Z
 820277097802,12.5,390,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-mac80-sneaker-off-white-green-749896-aab79-9148,false,1,2026-12-06T23:00:00Z
-820277097802,13,453.68,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-green,false,1,2026-12-05T12:01:07Z
+820277097802,13,452.62,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-mac80-off-white-green,false,1,2026-12-07T17:20:13Z
 820277097979,5.5,693,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-re-web-sneaker-black-786186-aadj9-1044,false,1,2026-12-06T23:00:00Z
 820277097979,6.5,693,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-re-web-sneaker-black-786186-aadj9-1044,false,1,2026-12-06T23:00:00Z
 820277097979,7,787,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-re-web-sneaker-black-786186-aadj9-1044,false,1,2026-12-06T23:00:00Z
@@ -619,9 +619,9 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820277098563,10,775.92,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-06T11:53:43Z
 820277098563,10.5,662.5,StockX ask x1.06 read 2026-12-06,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-06T11:53:43Z
 820277098563,11.5,,StockX: no ask for this size 2026-12-05,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,0,2026-12-05T12:01:07Z
-820277098563,12,774.86,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-05T12:01:07Z
-820277098563,13,983.68,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-05T12:01:07Z
-820277098563,13.5,652.96,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-05T12:01:07Z
+820277098563,12,774.86,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-07T17:20:13Z
+820277098563,13,983.68,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-07T17:20:13Z
+820277098563,13.5,652.96,StockX ask x1.06 read 2026-12-05,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,1,2026-12-07T17:20:13Z
 820277098563,14.5,,StockX: no ask for this size 2026-12-04,https://stockx.com/gucci-screener-gg-supreme-dark-blue-red,false,0,2026-12-04T11:56:33Z
 820281910101,10.5,584,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-cordovan-lux-lace-up-black-723694-ds800-1000,false,1,2026-12-06T23:00:00Z
 820281910101,11.5,753,GOAT (Chrome read 2026-12-06),https://www.goat.com/sneakers/gucci-cordovan-lux-lace-up-black-723694-ds800-1000,false,1,2026-12-06T23:00:00Z
