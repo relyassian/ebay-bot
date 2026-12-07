@@ -1309,3 +1309,10 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Rule: no parallel or iframe loads on Cettire. Max ~1 page per 10-15 s, a few dozen per session, only after the block clears (retry in a few hours). Tile data (data/probe/cettire_*.csv) stays valid.
 - Per-size read of top 24 men's shoes still to do: queue = highest (retail-price) discount >=45%, non-excluded brands.
 - Rafael (Dec 7 00:24): check every size; keep source hidden in title/description (retail price may be shown); extend bot to sell all categories (apparel/bags) in bot/listing.py.
+
+## Dec 7 00:40 ET: Antonioli full sweep (read from live Shopify feed at antonioli.eu/en-us, man/woman shoes + clothing, 1,591 products)
+- Method: /en-us/collections/<c>/products.json, 1 request per 1.5 s, in Chrome. Price = incl. VAT+duty, plus $30 DHL. Price/compare_at from feed (compare_at = full retail).
+- 117 items priced $150-700, >=40% off, >=3 sizes in stock. Top (price / retail / sizes in stock): Fendi Match 7E1971B1RG-F1Y21 $640/$1280 (5); Fendi Collapse canvas 1E459OM8M-F0161 $572/$1145 (6, new); Givenchy Yard Court BH00B5H1XV-111 $570/$1140 (6); Fendi 8E9124AY0T-F08M4 $570/$1140 (5); Margiela Sprinter S57WS0512P7549-H9046 $525/$1050 (3).
+- EXCLUDE: Antonioli "VLogo Signature Loafers" $570/$1140 is Valentino (title has no brand; filter by SKU/brand field, not title).
+- Coats/jackets $2.6-5k at 40-50% off exist (Antonioli) but are thin on eBay and eat the $470k listed-value cap; skip unless comps prove.
+- Profit check: Fendi Match cost $640+$30 ship=$670; at $1,100 eBay, 2% ad: net $1,100*(1-.136-.02-.01)-670=$247. Needs a sold comp before listing.
