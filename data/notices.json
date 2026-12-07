@@ -13,5 +13,40 @@
   "kind": "problem",
   "text": "stuart-weitzman-arden-chelsea-boots-tan-black-rack9414729: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a valid value",
   "at": "2026-12-07T10:43:34+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-lug-sole-leather-loafers-ebano-rack9042500: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 more ",
+  "at": "2026-12-07T10:55:29+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-lugged-leather-hiking-boots-black-rack9115107: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 328.25 mo",
+  "at": "2026-12-07T10:55:29+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-olympia-leather-low-top-sneakers-white-black-rack9042544: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to US",
+  "at": "2026-12-07T10:55:29+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-olympia-logo-low-top-sneakers-off-white-black-rack9042501: eBay refused to list it: Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000",
+  "at": "2026-12-07T10:55:29+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "stuart-weitzman-carter-leather-chukka-boots-camel-tan-rack8571440: eBay refused to list it: Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in t",
+  "at": "2026-12-07T10:55:29+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "stuart-weitzman-carter-leather-chukka-boots-ebony-rack8571440: eBay refused to list it: Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total",
+  "at": "2026-12-07T10:55:29+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "tod-s-ideal-suede-chukka-boots-dark-brown-rack7914818: eBay refused to list it: Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales t",
+  "at": "2026-12-07T10:55:29+00:00"
  }
 ]
