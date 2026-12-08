@@ -111,3 +111,13 @@ Nothing a buyer can see (title, subtitle, description, item specifics, photo fil
 - **Sources**: as many stores as possible, no discount threshold; any item that clears the $50 net floor. Items with no retail comparison are priced by us.
 - **Sizes**: unmappable sizes are listed in the store's own size with a conversion table, not skipped.
 - **Staleness**: Rafael accepts the cancellation risk: sizes stay live regardless of data age; hide only on a check showing sold out or below the floor. Monitor oldest rows and sale-prone stores (END) first. (Supersedes the 36h hide rule once implemented in bot/sync.py; not yet changed.)
+
+## Rafael's Dec 8 decisions, part 2 (chat, 01:00 ET)
+- **Scan history**: keep a record of everything scanned, even items never listed (`bot/history.py` -> `data/scan_history.csv`, changes only).
+- **No price decay**: `pricing.decay: false`. Hold prices; report listings with no traction at 2 weeks and 1 month and ask Rafael. Supersedes Pricing rule 3.
+- **Sizes stay live regardless of data age** (`max_source_age_hours: 8760`); a sold size is only relisted on a store read <= 36h old (`relist_max_age_hours`).
+- **$50 floor must be after ALL fees**; verify against real orders (`data/profit_actuals.csv`).
+- **Ads**: may raise the price a little and add a promoted ad instead of lowering margin.
+- **Returns**: eBay shoe categories only allow 30/60 days (no 14). Enable where the loss from a return is manageable (see docs/PLAN.md).
+- **Bot blocks**: never bypassed (CAPTCHA/bot-detection is off-limits); use official feeds, APIs, slower reads, Rafael's own logged-in browser.
+- **Stores**: read reviews, do not dismiss on a hunch; a doubtful store gets at most a test order by Rafael.

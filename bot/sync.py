@@ -168,6 +168,10 @@ def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = No
             # Dec 3 (Rafael): a sold size comes back as soon as a store has it again. But right after a sale the stored
             # row still shows the pair Rafael is about to buy (single unit): relisting on that stale read could sell
             # the same pair twice. Only relist on a source read taken AFTER the sale.
+            relist_age = cfg.get("sync", {}).get("relist_max_age_hours", 36)   # Dec 8: staying live is unrestricted, but BRINGING a size back needs a recent read
+            if not (src.checked_at and (now - src.checked_at).total_seconds() <= relist_age * 3600):
+                notes.append(("waiting", size, "sold: waiting for a recent store check before relisting"))
+                continue
             sale_t = (sold_at or {}).get((listing.item_id, size))
             if sale_t and src.checked_at and src.checked_at <= sale_t:
                 notes.append(("waiting", size, "sold: waiting for a fresh store check taken after the sale"))

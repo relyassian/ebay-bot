@@ -65,7 +65,7 @@ markdown:                     # Rafael, Oct 5: eBay sale badges ("X% off", cross
   tagline: Authentic designer shoes on sale
 
 pricing:
-  decay: true                 # unsold 7 days at the same price → −3% (pre-approved), never below the $100 floor
+  decay: false                # Dec 8 Rafael: NO price drops after 7 days. Hold prices; report no-traction listings at 2 weeks / 1 month and ask. Was true: unsold 7 days at the same price → −3% (pre-approved), never below the $100 floor
   decay_after_days: 7
   decay_step: 0.03
   decay_floor_mult: 2.0       # Rafael, Oct 5: drops never go below 1.5× the required profit ($150; LV $300); listing minimum stays $100
@@ -100,7 +100,8 @@ alerts:
   channel: telegram           # telegram | whatsapp
 
 sync:
-  max_source_age_hours: 36    # older source data counts as unknown
+  relist_max_age_hours: 36   # Dec 8: a sold size only comes back on a store read this fresh
+  max_source_age_hours: 8760  # Dec 8 Rafael: sizes stay live regardless of data age; hide only on a check showing sold out / below floor. Was 36
   auto_raise_pct: 0.15        # Rafael, Oct 5: raises up to +15% happen automatically; bigger ones wouldn't sell → size stays off sale
   out_of_stock_grace_reads: 2   # Rafael, Dec 3: stores often hold several pairs; hide a size only after 2 different fresh sold-out reads
   allow_single_source: true   # Rafael, Oct 1: list/relist with just 1 store in stock; he accepts the cancellation risk
