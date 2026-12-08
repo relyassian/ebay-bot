@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T12:33:37Z",
+ "checked": "2026-12-08T20:30:15Z",
  "items": {
   "off_hoodie_pixel": {
    "n": 4,
@@ -190,20 +190,22 @@
    ]
   },
   "tf_52": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+   "n": 1,
+   "median": 220.0,
+   "cheapest": 220.0,
+   "p25": 220.0,
+   "top": [
+    "Tom Ford FT TF0574 52P Round Havana/Blue Gradient 52mm Sunglasses Authentic"
+   ]
   },
   "gucci_avi": {
-   "n": 11,
-   "median": 292.42,
-   "cheapest": 158.86,
-   "p25": 229.0,
+   "n": 10,
+   "median": 313.51,
+   "cheapest": 159.0,
+   "p25": 263.6,
    "top": [
     "Gucci GG1223S 002 60mm Aviator Sunglasses in Gold/Gray Lens",
-    "Gucci GG1223S 002 60mm Aviator Sunglasses in Gold/Gray Lens"
+    "Gucci GG1676S 001 Silver Grey Aviator Sunglasses 60mm New Authentic"
    ]
   },
   "givenchy_beanie": {
