@@ -225,7 +225,7 @@ def summarize_needs(act: list[dict]) -> list[str]:
     for n in rest:
         t = n["text"]
         m = re.search(r"item specific (.+?) is missing", t)
-        name = re.split(r": |\(", t)[0].replace("-", " ").strip()[:44].title()
+        name = re.sub(r"\s*rack\d+.*$", "", re.split(r": |\(", t)[0].replace("-", " "), flags=re.I).strip()[:44].title()
         if m:
             out.append(f"📝 {name}: eBay wants “{m.group(1)}” filled in")
         elif "waiting" in t.lower() or n["kind"] == "approve":
