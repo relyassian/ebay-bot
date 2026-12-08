@@ -7,7 +7,7 @@ def test_digest_is_grouped_and_plain():
         {"kind": "problem", "text": "ferragamo-mark-leather-derby-shoes-black: eBay rejected the draft: Error 21919303: The item specific Style is missing. Add"}]
     out = format_digest(datetime(2026, 12, 8, 10), [], 296, 280, 359, 4, ({"a": 3}, {"a": 20}), [], "✅ All systems normal", act, 59)
     assert "📦 eBay · Tue, Dec 8" in out and "Listings on eBay: 296 (280 with sizes for sale)" in out and "Stores we check for prices: 59" in out and "SOLD" not in out and "Past week" in out
-    assert "listing limit is full: 5 changes" in out and "wants “Style” filled in" in out
+    assert "listing limit is full" in out and "5 price/stock changes" in out and "“Style” detail is empty" in out
     assert "21919303" not in out and out.count("\n") < 20
 
 

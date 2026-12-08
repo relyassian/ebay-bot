@@ -166,6 +166,34 @@ def _health() -> str:
     return "✅ All systems normal" if not problems else "🛠 Health: " + "; ".join(problems)
 
 
+def _ago(ts) -> str:
+    if not ts:
+        return "unknown"
+    t = ts.astimezone(NY)
+    n = datetime.now(NY)
+    day = "today" if t.date() == n.date() else "yesterday" if (n.date() - t.date()).days == 1 else t.strftime("%b %-d")
+    return f"{day} {t:%-I:%M%p}".lower().replace("am", " AM").replace("pm", " PM")
+
+
+def _latest(path, col):
+    try:
+        rows = [r[col] for r in csv.DictReader(path.open()) if r.get(col)]
+        return max(datetime.fromisoformat(x.replace("Z", "+00:00")) for x in rows) if rows else None
+    except Exception:
+        return None
+
+
+def _room() -> tuple[float, float]:
+    """(listed value estimate, room left under eBay's monthly cap) from data/snapshot.json (price x units available)."""
+    cap = float(load_config().get("listing", {}).get("monthly_limit_value", 470000))
+    try:
+        used = sum(float(z.get("price") or r["price"]) * int(z.get("available") or 0)
+                   for r in json.loads((ROOT / "data" / "snapshot.json").read_text()) for z in (r.get("sizes") or []))
+    except Exception:
+        return 0.0, cap
+    return used, max(0.0, cap - used)
+
+
 def build(token: str) -> str:
     from bot.notices import pop_all
     now = datetime.now(NY)
@@ -200,7 +228,8 @@ def build(token: str) -> str:
     DAYLOG.write_text("{}")
     needs = pop_all()
     msg = format_digest(now, sold, len(cur), len(on_sale), watchers, dw, views, un, _health(),
-                        [n for n in needs if n["kind"] in ("approve", "problem")], _store_count(), dw7)
+                        [n for n in needs if n["kind"] in ("approve", "problem")], _store_count(), dw7, _latest(ROOT / "data" / "feed_history.csv", "checked_at"),
+                        _latest(ROOT / "data" / "source_prices.csv", "checked_at"), _room())
     SENT.write_text(today + "\n")
     return msg
 
@@ -214,30 +243,31 @@ def _store_count() -> int:
 
 
 def summarize_needs(act: list[dict]) -> list[str]:
-    """Plain-English 'Needs you' lines: repeated eBay errors collapse into one line each; item names stay short."""
+    """Specific, plain lines: what is wrong, how many items, and what happens next."""
     import re
     cap = [n for n in act if "reached the amount you can list" in n["text"]]
     quota = [n for n in act if "quota" in n["text"].lower() and n not in cap]
     rest = [n for n in act if n not in cap and n not in quota]
     out = []
     if cap:
-        out.append(f"🔴 eBay's listing limit is full: {len(cap)} changes were refused (request sent weekly)")
+        out.append(f"🔴 eBay's $470k listing limit is full, so it refused {len(cap)} price/stock changes. "
+                   "Those listings keep their old price and stock until room opens. Fix: limit request goes in every Tuesday; I can also end low-profit listings to free room.")
     if quota:
-        out.append("🟡 eBay's daily call limit was used up; the rest goes first after the 3am reset")
+        out.append("🟡 eBay's daily call limit was used up, so some updates were skipped. They run first after the 3am reset, nothing to do.")
     for n in rest:
         t = n["text"]
         m = re.search(r"item specific (.+?) is missing", t)
         name = re.sub(r"\s*rack\d+.*$", "", re.split(r": |\(", t)[0].replace("-", " "), flags=re.I).strip()[:44].title()
         if m:
-            out.append(f"📝 {name}: eBay wants “{m.group(1)}” filled in")
-        elif "waiting" in t.lower() or n["kind"] == "approve":
-            out.append(f"🕐 {t[:80]}")
+            out.append(f"📝 {name}: eBay won't accept the new listing because its “{m.group(1)}” detail is empty. I'm fixing it, or tell me the value.")
+        elif n["kind"] == "approve":
+            out.append(f"🕐 Waiting for your OK: {t[:90]}")
         else:
-            out.append(f"⚠️ {t[:80]}")
+            out.append(f"⚠️ {t[:90]}")
     return out
 
 
-def format_digest(now, sold, listings, live, watchers, dw, views, unanswered, health, act, stores, dw7=None) -> str:
+def format_digest(now, sold, listings, live, watchers, dw, views, unanswered, health, act, stores, dw7=None, scan=None, prices=None, room=None) -> str:
     """Plain labels (Rafael, Dec 8): sales only when there is one; watchers and views for yesterday and the week."""
     d = lambda x: "" if x is None else f"{'+' if x >= 0 else ''}{x}"
     L = [f"<b>📦 eBay · {now:%a, %b %-d}</b>", ""]
@@ -252,6 +282,14 @@ def format_digest(now, sold, listings, live, watchers, dw, views, unanswered, he
     if views:
         L.append(f"👁 Views: {sum(views[0].values()):,} yesterday · {sum(views[1].values()):,} past week")
     L.append(f"Stores we check for prices: {stores}")
+    L.append(f"   Last store scan: {_ago(scan)}")
+    L.append(f"   Last price/stock check at stores: {_ago(prices)}")
+    try:
+        L.append(f"   Last eBay update sent: {datetime.fromisoformat((ROOT / 'data' / 'last_daily_run.txt').read_text().strip()):%b %-d}")
+    except Exception:
+        pass
+    if room:
+        L.append(f"📦 Room left to list: ${room[1]:,.0f} of eBay's $470k limit (about ${room[0]:,.0f} listed)")
     L.append(f"Buyer messages waiting for you: {len(unanswered)}" + "".join(
         f"\n   • {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:60])}" for m in unanswered[:5]))
     L += ["", health]
