@@ -1456,3 +1456,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - State: eBay limit AmountLimitRemaining $1,734 (selling_limits.json), drafts: 361 live, 79 waiting_limit, 8 approved, 4 blocked, 0 invalid. New candidates queue behind waiting_limit; nothing publishes until limit room opens.
 - Not refreshed this run (no browser, Firecrawl out until Dec 9 04:35 UTC): Jomashop, GOAT, StockX, END, Farfetch, Cettire, Nordstrom Rack rows.
 - Local clone note: the cloud clone's `main` was an unrelated old history; reset to origin/main (old copy kept as local branch old-local-main).
+
+## Dec 8 ~3:45pm ET: afternoon monitor (cloud, no Mac browser) - NO REFRESH POSSIBLE
+- Live: 302 of 376 tracked products with >=1 size live (stats.json Dec 7); goal 500. drafts_state: 361 live, 79 waiting_limit, 8 approved, 4 blocked, 0 invalid (nothing to fix). eBay limit room $1,734, so new candidates would only queue; none pushed this run (Antonioli feed already mined twice today).
+- Stale (newest row >12h) live products: 42 = 30 Nordstrom Rack (read Dec 7), 5 with no cost rows (105h), 3 StockX (57h), 2 Cettire (40h), 2 StockX Gucci Screener/Ayrton (27h). Jomashop (207) and GOAT (67) rows are ~8h old and turn stale after ~00:30 UTC.
+- Blocked: Firecrawl out of credits until 2026-12-09 04:35 UTC; Nordstrom Rack returns a bot-check page to plain HTTP (not bypassed); WebFetch returns a stored copy dated Nov 27 (not usable as a live read). 0 rows refreshed, 0 prices read, no source_prices.csv change.
+- Needs a Mac-browser run (Rafael's Chrome): Nordstrom Rack, StockX, Cettire, then Jomashop/GOAT before they pass 12h.
