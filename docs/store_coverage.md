@@ -1,0 +1,24 @@
+# Store coverage tracker (Rafael, Dec 8: "look at every website possible")
+Status: FEED = Shopify /products.json or .js works (cheapest, 1 request per 250 items); PAGE = readable in Rafael's Chrome one page at a time;
+BLOCKED = bot protection, not bypassed (use affiliate feed or Rafael's own browser at human pace); TODO = not tested yet.
+Every read goes to data/scan_history.csv (changes only) even if the item is never listed.
+
+| Store | Status | Tested | Notes |
+|---|---|---|---|
+| Jomashop | FEED (GraphQL) | daily | main source |
+| GOAT, StockX | PAGE (Mac browser) | daily | |
+| Nordstrom Rack | PAGE | daily | return policy verified Dec 8: 40 days from order |
+| Farfetch | PAGE | Dec 8 | open size dropdown: navigate, wait 4s, click [role=combobox], read [role=option]; prices differ per size; ~6s per page, no block |
+| END | FEED | Dec 8 | /en-us/products/<handle>.js gives per-size availability |
+| Antonioli, Nugnes1920 | FEED | Dec 7 | collections/<c>/products.json; duty/shipping to verify |
+| Baseblu, Coltorti, Tessabit | FEED | Dec 7 | no compare_at on Baseblu |
+| Kith, Undefeated, Eleonora Bonucci | FEED | Dec 8 | compare_at present on Undefeated; mostly sportswear (thin margins) |
+| Italist | FEED | | skip Vendor::BGW |
+| Cettire | PAGE, slow | | block triggered by rapid loads Dec 7; 1 page per 10-15s only |
+| SSENSE, Mytheresa, Luisaviaroma | BLOCKED | | affiliate feed (Awin/Rakuten/CJ) is the legitimate route: needs Rafael's signup |
+| TODO (test feed/page next) | | | A Ma Maniere, Concepts, Extra Butter, Bodega, Slam Jam, Julian Fashion, Giglio, Vitkac, Sugar, Yoox, Century 21, Neiman Last Call, Foot Locker, Flight Club, Stadium Goods, Shoe Palace, Finish Line, Zappos/6pm, Shopbop, Revolve, FWRD, Brownsfashion, Level Shoes, Ounass, Harrods, Selfridges, Net-a-Porter, Mr Porter, Luisaviaroma, Orchard Mile, Gilt, Rue La La, Saks (not Off 5th), Bloomingdale's Outlet, Macy's, Bergdorf |
+## Vetting
+Read independent reviews (Trustpilot, Reddit) before the first order from any store; a doubtful store is not dismissed, it gets one test order by Rafael. See docs/store_vetting.md.
+## eBay sold research (Terapeak, Rafael's Seller Hub, Dec 8)
+URL: https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=<q>&dayRange=90&tabName=SOLD ; read avg sold price, sell-through, total sellers.
+Results so far: Fendi Match sneakers avg $276 (mixed, 38 sellers); Fendi Collapse canvas: no sales in 90d; Givenchy Yard Court: no sales in 90d; Margiela Sprinter avg $294 (6 sellers, mostly women's): Antonioli prices ($525-640) do NOT clear the floor on these.
