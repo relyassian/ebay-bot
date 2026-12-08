@@ -111,3 +111,20 @@ def test_parked_listing_is_zeroed_and_never_relisted():
     cfg = copy.deepcopy(CFG); cfg["sync"]["parked_items"] = ["1"]
     auto, _, notes = decide(lst(("9", 899.99, 1, 0), ("10", 899.99, 0, 1)), {("1", "9"): src(450), ("1", "10"): src(450)}, cfg, NOW)
     assert avail(auto) == {"9": 0} and notes[0][2] == "parked to free listing room"
+
+
+def test_not_adding_value_drops_raises_and_relists_when_cap_is_full():
+    from bot.sync import not_adding_value
+    from bot.ebay.trading import Change, Listing, Variation
+    import inspect
+    fields = set(inspect.signature(Variation).parameters)
+    kw = dict(price=100.0, quantity=1, sold=0)
+    if "specifics" in fields:
+        kw["specifics"] = {"US Shoe Size": "9"}
+    v = Variation(**kw)
+    l = Listing(item_id="1", title="t", price=None, quantity=None, sold=None, variations=[v])
+    size = v.size
+    changes = [Change("1", size, new_price=120.0), Change("1", size, new_price=90.0), Change("1", size, new_available=0)]
+    keep = not_adding_value(l, changes)
+    assert [c.new_price for c in keep] == [90.0, None]
+    assert not_adding_value(l, [Change("1", size, new_available=1)]) != []   # same quantity is fine

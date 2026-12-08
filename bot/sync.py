@@ -101,6 +101,24 @@ def save_misses(m: dict) -> None:
     MISSES.write_text(json.dumps(m, indent=1, sort_keys=True))
 
 
+
+def not_adding_value(listing, changes):
+    """Changes that don't raise the listed value (price down or unchanged, stock down or unchanged).
+    Used once eBay says the monthly listing limit is full: raises and relists would be refused anyway and each
+    refusal spends one of the day's eBay calls."""
+    keep = []
+    for c in changes:
+        v = next((x for x in listing.variations if x.size == c.size), None)
+        cur_price = v.price if v else listing.price
+        cur_avail = v.available if v else max((listing.quantity or 0) - (listing.sold or 0), 0)
+        if c.new_price is not None and cur_price is not None and c.new_price > cur_price:
+            continue
+        if c.new_available is not None and c.new_available > cur_avail:
+            continue
+        keep.append(c)
+    return keep
+
+
 def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = None, discount: float = 0.0,
            sold_at: dict | None = None, misses: dict | None = None):
     """Return (auto_changes, proposals, notes). Pure function: easy to test.
@@ -346,6 +364,7 @@ def run(live: bool) -> list:
     ignore = set(map(str, cfg.get("sync", {}).get("ignore_items", [])))
     from bot.pricing import load_log, save_log
     applied, groups, props, checked, errors = [], {}, [], 0, []
+    cap_hit = False
     price_log = load_log()
     misses = load_misses()
     from bot import experiments as exp
@@ -443,10 +462,14 @@ def run(live: bool) -> list:
                 notes += [("raised" if str(item_id) in exp.up_items(cfg) else "lowered", c.size, c.new_price) for c in xr]
             if not disc and not held:         # listings in an eBay sale keep their price until the sale ends
                 auto += grid_raises(listing, auto)
+            if auto and cap_hit:
+                auto = not_adding_value(listing, auto)
             if auto and live:
                 try:
                     revise(listing, auto, token, cfg["listing"]["quantity_per_size"])
                 except Exception as e:      # one listing failing must not stop the others
+                    if "exceed the amount you can list" in str(e):
+                        cap_hit = True      # the monthly limit is full: stop sending changes that add value
                     errors.append(f"{short_name(listing.title)} ({item_id}): eBay refused the change ({str(e)[:300]})")
                     continue
             if live:
