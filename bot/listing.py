@@ -205,6 +205,11 @@ _CSS = {  # inline styles only: eBay strips <style>/<script>; this reads well on
 SHOES = ("sneaker", "loafer", "dress_shoe", "boot", "w_sneaker", "w_flat", "w_heel", "w_boot", "w_sandal")
 
 
+def _lbl(us: str) -> str:
+    """'10.5' -> 'US 10.5'; an own-size label such as 'EU 43' stays as is."""
+    return us if any(ch.isalpha() for ch in str(us)) else f"US {us}"
+
+
 def _rows(pairs: list[tuple[str, str]]) -> str:
     return "".join(f"<tr><td style='{_CSS['td']}width:38%;color:#555;'>{html.escape(k)}</td>"
                    f"<td style='{_CSS['td']}'>{html.escape(str(v))}</td></tr>" for k, v in pairs if v)
@@ -218,7 +223,9 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
     badges = ["Brand new", f"With {box}"] + (["eBay Authenticity Guarantee"] if shoe else []) + ["Free shipping"]
     details = [("Brand", c["brand"]), ("Model", c["model"]), ("Colour", c.get("colorway") or c.get("color")),
 ("Material", c.get("upper_material")),
-               ("Made in", c.get("made_in")), ("Condition", f"New with {box}, never worn")]
+               ("Made in", c.get("made_in")),
+               ("Brand's retail price", f"${float(c['retail_price']):,.0f}" if c.get("retail_price") else ""),
+               ("Condition", f"New with {box}, never worn")]
     out = [f"<div style='{_CSS['wrap']}'>",
            f"<p style='{_CSS['brand']}'>{e(c['brand'])}</p>",
            f"<h1 style='{_CSS['h1']}'>{e(c['model'])}</h1>",
@@ -237,7 +244,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
     out += [f"<h2 style='{_CSS['h2']}'>Details</h2><table style='{_CSS['table']}'>{_rows(details)}</table>"]
     if shoe and sizes:
         system = c.get("size_system", "US")
-        rows = "".join(f"<tr><td style='{_CSS['td']}'>US {e(s.us)}</td><td style='{_CSS['td']}'>{e(system)} {e(s.native)}</td></tr>"
+        rows = "".join(f"<tr><td style='{_CSS['td']}'>{e(_lbl(s.us))}</td><td style='{_CSS['td']}'>{e(system)} {e(s.native)}</td></tr>"
                        for s in sizes)
         out += [f"<h2 style='{_CSS['h2']}'>Size guide</h2>",
                 f"<p style='{_CSS['p']}'>Choose your <b>US</b> size from the menu. The label inside the shoe shows "
@@ -281,6 +288,8 @@ def excluded_reason(c: dict, cfg: dict) -> str | None:
     if any(brand == b.lower() or brand.startswith(b.lower() + " ") for b in ex.get("brands", [])):
         return f"excluded brand ({c.get('brand')})"
     text = " ".join(str(c.get(k, "")) for k in ("model", "colorway", "title")).lower()
+    for ph in ex.get("allow_phrases", []):          # place names etc. that contain a banned word (Saint Tropez)
+        text = text.replace(ph.lower(), " ")
     if brand:                       # Dec 8: the brand's own name must not trip a word (Saint Laurent, Palm Angels)
         text = text.replace(brand, " ")
     for w in ex.get("words", []):
@@ -295,10 +304,13 @@ def make_draft(c: dict, cfg: dict | None = None) -> Draft:
     single_ok = cfg.get("sync", {}).get("allow_single_source", False)
     lines, skipped = [], []
     for s in c.get("sizes", []):
+        if not str(s.get("us") or "").strip() and str(s.get("native") or "").strip():
+            # Dec 8 (Rafael): a size we can't convert is listed in the store's own size, never skipped
+            s = {**s, "us": f"{c.get('size_system') or 'EU'} {s['native']}"}
         if s.get("cost") in (None, ""):
-            skipped.append(f"US {s['us']}: no source"); continue
+            skipped.append(f"{_lbl(s['us'])}: no source"); continue
         if s.get("in_stock_sources", 0) < min_src and not single_ok:
-            skipped.append(f"US {s['us']}: only {s.get('in_stock_sources', 0)} store(s)"); continue
+            skipped.append(f"{_lbl(s['us'])}: only {s.get('in_stock_sources', 0)} store(s)"); continue
         landed = landed_cost(float(s["cost"]), cfg, overseas=bool(s.get("overseas")),
                              taxable=is_taxable(cfg, category=c.get("category")),
                              shipping=store_shipping(cfg, s.get("source")))
@@ -307,7 +319,7 @@ def make_draft(c: dict, cfg: dict | None = None) -> Draft:
         price = charm_near(float(s.get("price") or c.get("price") or 0), _fl)
         net = net_profit(price, landed, cfg)
         if net < required_net(price, cfg, base):
-            skipped.append(f"US {s['us']}: net ${net:.0f}"); continue
+            skipped.append(f"{_lbl(s['us'])}: net ${net:.0f}"); continue
         lines.append(SizeLine(str(s["us"]), str(s.get("native", "")), round(price, 2), float(s["cost"]),
                               s.get("source", ""), s.get("url", ""), round(net, 2), tier(net, cfg)))
     from bot.titles import enhance

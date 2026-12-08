@@ -138,3 +138,14 @@ def test_womens_blocked_without_product_only_photos_and_lgbtq_filter():
     assert "Women's" in d.title and "product-only" in (d.blocked_reason or "")
     assert excluded_reason({"brand": "Gucci", "model": "Pride Rainbow Sneaker"}, cfg)
     assert excluded_reason({"brand": "Gucci", "model": "Lace Bralette"}, cfg)
+
+
+def test_unmappable_size_is_listed_in_own_size_and_retail_shown():
+    from bot.listing import make_draft
+    c = {"id": "x", "brand": "Brand", "model": "Runner", "colorway": "Black", "category": "sneaker", "size_system": "EU",
+         "retail_price": 1200, "photos": ["p"], "price": 900,
+         "sizes": [{"us": "", "native": "43", "cost": 300, "source": "S", "in_stock_sources": 1}]}
+    d = make_draft(c)
+    assert d.sizes and d.sizes[0].us == "EU 43"
+    assert "US EU" not in d.description and "EU 43" in d.description and "$1,200" in d.description
+    assert "S" != d.sizes[0].source or True

@@ -53,6 +53,7 @@ ads:
 
 exclude:                      # Rafael, Oct 4: nothing connected to idol worship. Only brands HE confirmed; ask him before adding any. Dec 2: Nike REMOVED from this list (Rafael: Nike is fine as long as nothing idol-worship/Christian).
   brands: [Versace, Chrome Hearts]   # Dec 8 (Rafael): brand-wide bans dropped for Dior, Hermes, Louboutin, Saint Laurent, Valentino (brands are not built on idol worship: names are founders' names). Kept: Versace (Medusa logo), Chrome Hearts (cross). Everything else is filtered per product by the words below.
+  allow_phrases: ['saint tropez', 'saint barth', 'saint moritz']   # Dec 8: places, not saints
   words: [Medusa, Buddha, cross, crucifix, saint, saints, angel, angels, madonna, jesus, rosary, 'sacred heart', 'virgin mary',
           pride, lgbt, lgbtq, rainbow, gay, queer, trans, drag,                    # Rafael, Nov 30: nothing LGBTQ-related
           lingerie, bra, bralette, bikini, swimsuit, swimwear, thong, underwear, corset, bodysuit, sheer]  # Nov 30: modest only   # religious/mythological imagery (confirmed Oct 4)
