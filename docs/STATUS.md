@@ -1399,3 +1399,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Blocked: Firecrawl out of credits (resets ~04:35 UTC Dec 8); WebFetch to Jomashop needed a permission nobody answered; no Mac browser in a cloud run. Zero rows refreshed, no prices read.
 - Stale: 209 of 360 sourced products have a newest source row >12h old (105 Jomashop browser-API, 61 GOAT Chrome read, rest Farfetch/END/Antonioli/Cettire/StockX). Rows >36h go off sale in the sync.
 - Needs a Chrome-capable run (Rafael's Mac) or Firecrawl credits: Jomashop priced read first, then GOAT, StockX, Farfetch, END.
+
+## Dec 8 00:35 ET: Rafael's plan decisions
+- Brand bans dropped except Versace and Chrome Hearts (config.yaml, listing.py, tests, CLAUDE.md). Apify connected (free $5/mo; never use it to defeat a store's bot block). Firecrawl credits are exhausted: do not depend on it.
+- Free engine: GitHub Actions (repo is PUBLIC -> free minutes), bot/probe_sources.py style direct HTTP reads, Mac collector (tools/collector.mjs), Chrome only for exceptions.
+- SECURITY FLAG: repo is public and contains his NJ ship-to address (config.yaml fulfillment.buy_ship_to) plus every source store/URL and cost (data/source_prices.csv). This defeats the "hide the source" rule. Recommend making the repo private; private repos get only 2,000 free Actions minutes/month, so the always-on sale-alerts chain must first be made event-driven. Rafael to decide.
+- TODO (code): remove 36h hide rule; own-size labels for unmappable sizes; scan live listings with new filter (D&G); ranking by profit+demand for scarce listing room; Terapeak read via Chrome.
