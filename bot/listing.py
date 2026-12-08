@@ -281,6 +281,8 @@ def excluded_reason(c: dict, cfg: dict) -> str | None:
     if any(brand == b.lower() or brand.startswith(b.lower() + " ") for b in ex.get("brands", [])):
         return f"excluded brand ({c.get('brand')})"
     text = " ".join(str(c.get(k, "")) for k in ("model", "colorway", "title")).lower()
+    if brand:                       # Dec 8: the brand's own name must not trip a word (Saint Laurent, Palm Angels)
+        text = text.replace(brand, " ")
     for w in ex.get("words", []):
         if re.search(rf"\b{re.escape(w.lower())}\b", text):
             return f"excluded word in the product name ({w})"

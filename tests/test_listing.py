@@ -87,9 +87,12 @@ def test_excluded_brands_and_motifs_never_list():
     from bot.config import load_config
     from bot.listing import excluded_reason
     cfg = load_config()
-    assert excluded_reason({"brand": "Christian Dior", "model": "B23"}, cfg)
-    assert excluded_reason({"brand": "Hermès", "model": "Oran"}, cfg)
-    assert excluded_reason({"brand": "Saint Laurent", "model": "Court Classic"}, cfg)
+    assert excluded_reason({"brand": "Versace", "model": "Chain Reaction"}, cfg)       # Dec 8: Medusa brand stays out
+    assert excluded_reason({"brand": "Chrome Hearts", "model": "Tee"}, cfg)
+    assert not excluded_reason({"brand": "Christian Dior", "model": "B23"}, cfg)       # Dec 8: brand-wide bans dropped
+    assert not excluded_reason({"brand": "Hermès", "model": "Oran"}, cfg)
+    assert not excluded_reason({"brand": "Saint Laurent", "model": "Court Classic", "title": "Saint Laurent Court Classic"}, cfg)
+    assert excluded_reason({"brand": "Dior", "model": "Cross Pendant Sneaker"}, cfg)   # product-level filter still works
     assert excluded_reason({"brand": "Gucci", "model": "Ace", "colorway": "Medusa Print"}, cfg)
     assert not excluded_reason({"brand": "Gucci", "model": "Ace Sneaker with Web", "colorway": "White"}, cfg)
     assert not excluded_reason({"brand": "Gucci", "model": "Horsebit Driver Loafer", "colorway": "Black"}, cfg)
