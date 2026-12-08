@@ -1,0 +1,16 @@
+name: discover-feeds
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: python -m bot.discover
+      - run: |
+          git config user.name "ebay-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/discovered_feeds.csv; git diff --cached --quiet || (git commit -m "bot: discovered feeds" && git pull -q --rebase && git push -q)
