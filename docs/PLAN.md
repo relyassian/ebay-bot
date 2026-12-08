@@ -46,3 +46,8 @@
 
 ## K. Known gaps (as of Dec 8)
 1. 36h hide rule still in code. 2. Unmappable sizes still skipped in code. 3. Live listings not yet rescanned with new filter (D&G). 4. END/Farfetch rows stale. 5. Cettire per-size method broken. 6. No eBay sold comps for Antonioli/Nugnes finds. 7. Only 3 sales so far: demand unproven. 8. Listing limit reached. 9. Repo is public (address and sources visible; Rafael chose to keep it).
+
+## Growth targets (Rafael, Dec 8 01:55 ET): raise every week
+- Phase 1: 100 stores read automatically + 500 items live. Phase 2: 500 stores + 1,000 items live. Then raise again each week.
+- Status Dec 8: 59 feed stores, ~296 live listings. Blockers: eBay $470k listed-value cap (weekly Tuesday 11:17 ET limit request is scheduled), daily API quota (resets 3am ET).
+- Weekly routine: discover new store feeds (bot/discover.py + new domain batch), screen (bot/screen.py), Terapeak-check top men's candidates, request limit increase, report counts vs targets.
