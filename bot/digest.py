@@ -179,6 +179,8 @@ def build(token: str) -> str:
     on_sale = [i for i, v in cur.items() if v["live"]]
     watchers = sum(v["watchers"] for v in cur.values())
     dw = watchers - sum(v.get("watchers", 0) for v in prev.values()) if prev else None
+    wk = [k for k in hist if k <= (now - __import__('datetime').timedelta(days=7)).strftime('%Y-%m-%d')]
+    dw7 = watchers - sum(v.get("watchers", 0) for v in hist[max(wk)].values()) if wk else None
     sign = lambda x: "" if x is None else f" ({'+' if x >= 0 else ''}{x})"
     views = _views(list(cur))
     if views:                                   # keep per-listing views (yesterday / last 7 days) for later decisions
@@ -198,7 +200,7 @@ def build(token: str) -> str:
     DAYLOG.write_text("{}")
     needs = pop_all()
     msg = format_digest(now, sold, len(cur), len(on_sale), watchers, dw, views, un, _health(),
-                        [n for n in needs if n["kind"] in ("approve", "problem")], _store_count())
+                        [n for n in needs if n["kind"] in ("approve", "problem")], _store_count(), dw7)
     SENT.write_text(today + "\n")
     return msg
 
@@ -235,31 +237,32 @@ def summarize_needs(act: list[dict]) -> list[str]:
     return out
 
 
-def format_digest(now, sold, listings, live, watchers, dw, views, unanswered, health, act, stores) -> str:
-    sign = lambda x: "" if x is None else f" ({'+' if x >= 0 else ''}{x})"
+def format_digest(now, sold, listings, live, watchers, dw, views, unanswered, health, act, stores, dw7=None) -> str:
+    """Plain labels (Rafael, Dec 8): sales only when there is one; watchers and views for yesterday and the week."""
+    d = lambda x: "" if x is None else f"{'+' if x >= 0 else ''}{x}"
     L = [f"<b>📦 eBay · {now:%a, %b %-d}</b>", ""]
     if sold:
         total = sum(float(r["sold_price"]) for r in sold)
-        L.append(f"<b>💰 Sales: {len(sold)} · ${total:,.0f}</b>")
+        L.append(f"<b>💰 SOLD: {len(sold)} · ${total:,.0f}</b>")
         L += [f"   • {escape(r['title'][:38])} · US {r['size']} · ${float(r['sold_price']):,.0f}" for r in sold]
-    else:
-        L.append("💰 Sales: none yet")
-    L.append(f"Live listings: {live} of {listings}")
-    L.append(f"Watchers: {watchers}{sign(dw)}")
+        L.append("")
+    L.append(f"Listings on eBay: {listings} ({live} with sizes for sale)")
+    L.append(f"👀 Watchers: {watchers} total")
+    L.append(f"   Yesterday: {d(dw) or 'n/a'} · Past week: {d(dw7) or 'n/a'}")
     if views:
-        L.append(f"Views: {sum(views[0].values()):,} yesterday · {sum(views[1].values()):,} past week")
-    L.append(f"Stores watched: {stores}")
-    L.append(f"Messages waiting: {len(unanswered)}" + "".join(
+        L.append(f"👁 Views: {sum(views[0].values()):,} yesterday · {sum(views[1].values()):,} past week")
+    L.append(f"Stores we check for prices: {stores}")
+    L.append(f"Buyer messages waiting for you: {len(unanswered)}" + "".join(
         f"\n   • {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:60])}" for m in unanswered[:5]))
     L += ["", health]
     lines = summarize_needs(act)
     L.append("")
     if lines:
-        L.append(f"<b>⚠️ Needs you ({len(lines)})</b>")
+        L.append(f"<b>⚠️ Problems to look at ({len(lines)})</b>")
         L += [escape(x, quote=False) for x in lines[:6]]
         if len(lines) > 6:
             L.append(f"…and {len(lines) - 6} more")
     else:
-        L.append("✅ Nothing for you to do")
+        L.append("✅ No problems, nothing for you to do")
     return "\n".join(L)
 
