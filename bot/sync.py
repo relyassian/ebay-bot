@@ -113,7 +113,13 @@ def decide(listing: Listing, sources: dict, cfg: dict, now: datetime | None = No
     rows = ([(v.size, v.price, v.available, v.sold) for v in listing.variations] if listing.variations
             else [(None, listing.price, (listing.quantity or 0) - (listing.sold or 0), listing.sold or 0)])
 
+    parked = listing.item_id in set(map(str, cfg.get("sync", {}).get("parked_items", [])))
     for size, price, available, sold in rows:
+        if parked:      # Rafael, Dec 8: park slow listings (quantity 0, listing and watchers kept) to free room; remove from the list to bring back
+            if available > 0:
+                auto.append(Change(listing.item_id, size, new_available=0))
+                notes.append(("hidden", size, "parked to free listing room"))
+            continue
         src = sources.get((listing.item_id, size))
         fresh = bool(src and src.checked_at and (now - src.checked_at).total_seconds() <= max_age * 3600)
         key = f"{listing.item_id}|{size}"

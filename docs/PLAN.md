@@ -54,3 +54,8 @@
 
 ## New channel idea (Rafael, Dec 8 02:27 ET): eBay Motors car parts store
 Not started. Shares the same eBay account and the same $470k listed-value cap, so the limit increase comes first. Needs: parts-compatibility (year/make/model) data, supplier with real stock feed, return policy (eBay Motors expects returns), niche pick. Research before any purchase or listing.
+
+## Parking (Rafael, Dec 8): free listing room without losing listings
+`sync.parked_items: [item ids]` in config.yaml sets every size to quantity 0 (listing, watchers and history stay) and blocks relisting. Remove the id to bring it back; the normal sync relists sizes that are sourceable. Nothing is parked yet. Plan: after 14 days, park the zero-view/zero-watcher ones and confirm eBay's listed-value count drops (untested whether eBay excludes quantity-0 listings from the cap).
+## Car parts store (Rafael, Dec 8): NEW separate eBay account
+Rafael opens it himself (account creation, ID and passwords stay with him). eBay's multiple-accounts policy allows separate accounts per product line but prohibits registering accounts to avoid limits: use it only for car parts, never to hold shoe listings. Linked accounts can share restrictions. Next: find a reliable parts supplier with a stock feed and fitment data.

@@ -105,3 +105,9 @@ def test_cheap_stats_parse(monkeypatch):
     monkeypatch.setattr(tr, "_call", lambda *a, **k: ET.fromstring(xml))
     out = _stats_cheap("t", set(), {})
     assert out["1"]["watchers"] == 3 and out["1"]["live"] == 1
+
+
+def test_parked_listing_is_zeroed_and_never_relisted():
+    cfg = copy.deepcopy(CFG); cfg["sync"]["parked_items"] = ["1"]
+    auto, _, notes = decide(lst(("9", 899.99, 1, 0), ("10", 899.99, 0, 1)), {("1", "9"): src(450), ("1", "10"): src(450)}, cfg, NOW)
+    assert avail(auto) == {"9": 0} and notes[0][2] == "parked to free listing room"
