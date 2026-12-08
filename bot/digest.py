@@ -185,36 +185,81 @@ def build(token: str) -> str:
         for i, v in cur.items():
             v["views"], v["views_7d"] = views[0].get(i, 0), views[1].get(i, 0)
     STATS.write_text(json.dumps({k: hist[k] for k in sorted(hist)[-14:]}))
-    lines = [f"<b>☀️ Daily update · {now:%a %b %-d}</b>"]
-    # sales since the last update
     sold = []
     f = ROOT / "data" / "sales_log.csv"
     last = SENT.read_text().strip() if SENT.exists() else ""
     if f.exists():
         sold = [r for r in csv.DictReader(f.open()) if r["date"][:10] >= last]
-    lines.append(f"<b>💰 Sales: {len(sold)} since yesterday</b>" + "".join(
-        f"\n• {escape(r['title'][:40])} US {r['size']} · ${float(r['sold_price']):,.0f}" for r in sold)
-        if sold else "Sales: none yet")
-    lines.append(f"Watchers: {watchers}{sign(dw)}")
-    # unanswered buyer messages (refreshed hourly by the message desk)
     mo = ROOT / "data" / "messages_open.json"
     try:
         un = json.loads(mo.read_text()).get("unanswered", []) if mo.exists() else []
     except Exception:
         un = []
-    lines.append(f"Messages waiting for a reply: {len(un)}" + "".join(
-        f"\n• {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:70])}" for m in un[:5]))
-    lines.append(_health())
     DAYLOG.write_text("{}")
     needs = pop_all()
-    act = [n for n in needs if n["kind"] in ("approve", "problem")]
-    if act:
-        lines.append("")
-        lines.append("<b>⚠️ Needs you:</b>")
-        lines += [f"⚠️ {escape(n['text'])}" for n in act[:4]]
-        if len(act) > 4:
-            lines.append(f"…and {len(act) - 4} more")
-    else:
-        lines.append("Nothing for you to do.")
+    msg = format_digest(now, sold, len(cur), len(on_sale), watchers, dw, views, un, _health(),
+                        [n for n in needs if n["kind"] in ("approve", "problem")], _store_count())
     SENT.write_text(today + "\n")
-    return "\n".join(lines)
+    return msg
+
+
+def _store_count() -> int:
+    try:
+        import yaml
+        return len(yaml.safe_load((ROOT / "data" / "feeds.yaml").read_text()).get("stores", []))
+    except Exception:
+        return 0
+
+
+def summarize_needs(act: list[dict]) -> list[str]:
+    """Plain-English 'Needs you' lines: repeated eBay errors collapse into one line each; item names stay short."""
+    import re
+    cap = [n for n in act if "reached the amount you can list" in n["text"]]
+    quota = [n for n in act if "quota" in n["text"].lower() and n not in cap]
+    rest = [n for n in act if n not in cap and n not in quota]
+    out = []
+    if cap:
+        out.append(f"🔴 eBay's listing limit is full: {len(cap)} changes were refused (request sent weekly)")
+    if quota:
+        out.append("🟡 eBay's daily call limit was used up; the rest goes first after the 3am reset")
+    for n in rest:
+        t = n["text"]
+        m = re.search(r"item specific (.+?) is missing", t)
+        name = re.split(r": |\(", t)[0].replace("-", " ").strip()[:44].title()
+        if m:
+            out.append(f"📝 {name}: eBay wants “{m.group(1)}” filled in")
+        elif "waiting" in t.lower() or n["kind"] == "approve":
+            out.append(f"🕐 {t[:80]}")
+        else:
+            out.append(f"⚠️ {t[:80]}")
+    return out
+
+
+def format_digest(now, sold, listings, live, watchers, dw, views, unanswered, health, act, stores) -> str:
+    sign = lambda x: "" if x is None else f" ({'+' if x >= 0 else ''}{x})"
+    L = [f"<b>📦 eBay · {now:%a, %b %-d}</b>", ""]
+    if sold:
+        total = sum(float(r["sold_price"]) for r in sold)
+        L.append(f"<b>💰 Sales: {len(sold)} · ${total:,.0f}</b>")
+        L += [f"   • {escape(r['title'][:38])} · US {r['size']} · ${float(r['sold_price']):,.0f}" for r in sold]
+    else:
+        L.append("💰 Sales: none yet")
+    L.append(f"Live listings: {live} of {listings}")
+    L.append(f"Watchers: {watchers}{sign(dw)}")
+    if views:
+        L.append(f"Views: {sum(views[0].values()):,} yesterday · {sum(views[1].values()):,} past week")
+    L.append(f"Stores watched: {stores}")
+    L.append(f"Messages waiting: {len(unanswered)}" + "".join(
+        f"\n   • {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:60])}" for m in unanswered[:5]))
+    L += ["", health]
+    lines = summarize_needs(act)
+    L.append("")
+    if lines:
+        L.append(f"<b>⚠️ Needs you ({len(lines)})</b>")
+        L += [escape(x, quote=False) for x in lines[:6]]
+        if len(lines) > 6:
+            L.append(f"…and {len(lines) - 6} more")
+    else:
+        L.append("✅ Nothing for you to do")
+    return "\n".join(L)
+
