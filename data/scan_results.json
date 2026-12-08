@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T10:35:57Z",
+ "checked": "2026-12-08T11:55:02Z",
  "items": {
   "off_hoodie_pixel": {
    "n": 4,
@@ -190,13 +190,11 @@
    ]
   },
   "tf_52": {
-   "n": 1,
-   "median": 220.0,
-   "cheapest": 220.0,
-   "p25": 220.0,
-   "top": [
-    "Tom Ford FT TF0574 52P Round Havana/Blue Gradient 52mm Sunglasses Authentic"
-   ]
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
   },
   "gucci_avi": {
    "n": 11,
