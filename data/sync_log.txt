@@ -1,87 +1,87 @@
 scan: 25
-demand: 0
+demand: 4
 explore: 0
 order fees: 4
-market: 820223864929 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820223865172 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820228649208 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820228649230 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820228649253 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820228649857 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820229263569 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820229263683 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820229263765 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820229263903 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820229265137 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820253018067 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820253018257 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820253018386 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820253018496 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820253018812 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820253018968 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820253019164 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820256466735 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820259478300 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820395041791 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820395124454 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820395124651 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277097048 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277097224 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277097445 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277097634 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277097802 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277097979 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277098190 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277098381 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820277098563 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820281910101 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820281910201 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820281910306 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820281910460 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820281910571 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355066429434 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355066509978 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355066574768 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355420832785 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355420948879 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355420967506 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355422678861 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355422689102 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355422702908 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414642197 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414642405 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414642620 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414642767 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414642913 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414643023 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414643164 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414643320 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414643548 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414643790 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414644077 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414644351 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414704829 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414704898 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414704966 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705077 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705154 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705234 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705282 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705363 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705446 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705549 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705623 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414705696 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 355422763143 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414781179 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414805537 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414805787 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414805985 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414806270 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414806568 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414806772 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414807021 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
-market: 820414807223 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
+market 820223864929: ours 489.99 vs cheapest 399.5 (8 others) · Gucci Loafers with Interlocking G Brown Leather Me
+market 820223865172: ours 649.99 vs cheapest 450.0 (8 others) · Gucci MAC80 Low Top Sneakers Blue Leather Men's Au
+market 820228649208: ours 884.99 vs cheapest - (0 others) · Bottega Veneta Eliot Mid Top Sneakers Multi-Color 
+market 820228649230: ours 939.99 vs cheapest - (0 others) · Ferragamo Cassini Low Top Sneakers Blue Men's Auth
+market 820228649253: ours 419.99 vs cheapest - (0 others) · Ferragamo Cosma High Top Sneakers Black Men's Auth
+market 820228649857: ours None vs cheapest - (0 others) · Prada Monolith Brushed Leather Loafers Black Men's
+market 820229263569: ours 573.74 vs cheapest - (0 others) · Ferragamo Lunar Paneled Slip-On Sneakers Medium Br
+market 820229263683: ours 269.99 vs cheapest - (0 others) · Ferragamo Lunar Paneled Slip-On Sneakers Red Men's
+market 820229263765: ours 379.99 vs cheapest - (0 others) · Ferragamo Nima Knit Low Top Sneakers Blue Men's Au
+market 820229263903: ours 729.99 vs cheapest 565.0 (1 others) · Gucci Horsebit Driver Loafer with Web Brown Leathe
+market 820229265137: ours 909.99 vs cheapest - (0 others) · Alexander McQueen Contrast Sole Leather Penny Loaf
+market 820253018067: ours None vs cheapest 194.9 (3 others) · Bally Leather Loafers Blue Men's Authentic New
+market 820253018257: ours None vs cheapest - (0 others) · Bally Logo-Plaque Leather Loafers Grey Men's Authe
+market 820253018386: ours None vs cheapest - (0 others) · Brunello Cucinelli Panelled Suede Low Top Sneakers
+market 820253018496: ours None vs cheapest - (0 others) · Dolce & Gabbana Portofino Lambskin Low Top Sneaker
+market 820253018812: ours None vs cheapest - (0 others) · Givenchy Padded Nylon and Leather Trainer Low Top 
+market 820253018968: ours None vs cheapest - (0 others) · Lanvin Curb Cut-Out Lace-Up Low Top Sneakers Pink 
+market 820253019164: ours None vs cheapest - (0 others) · Maison Margiela Sprinters Low Top Sneakers Black L
+market 820256466735: ours None vs cheapest - (0 others) · Givenchy Gent Leather Derby Black Men's New
+market 820259478300: ours 829.99 vs cheapest - (0 others) · Maison Margiela Sprinters Low Top Sneakers White/G
+market 820395041791: ours 349.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Loch Men
+market 820395124454: ours 409.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Black Me
+market 820395124651: ours 409.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers White Me
+market 820277097048: ours 1119.99 vs cheapest - (0 others) · Gucci Horsebit Loafers Ivory Merino Wool Men's Aut
+market 820277097224: ours 969.99 vs cheapest - (0 others) · Gucci MAC80 Low Top Sneakers Dune Leather Men's Au
+market 820277097445: ours 909.99 vs cheapest - (0 others) · Gucci MAC80 High Top Sneakers Black/Off-White Leat
+market 820277097634: ours 699.99 vs cheapest 490.0 (4 others) · Gucci MAC80 Low Top Sneakers Off-White/Black Leath
+market 820277097802: ours 889.99 vs cheapest - (0 others) · Gucci MAC80 Low Top Sneakers Off-White/Green Leath
+market 820277097979: ours 889.99 vs cheapest 279.0 (2 others) · Gucci Re-Web Low Top Sneakers Black Leather Men's 
+market 820277098190: ours 999.99 vs cheapest 275.0 (22 others) · Gucci Re-Web Low Top Sneakers White Leather Men's 
+market 820277098381: ours 729.99 vs cheapest 750.0 (1 others) · Gucci Run Low Top Sneakers Light Grey/Brown Suede 
+market 820277098563: ours 819.99 vs cheapest 605.95 (2 others) · Gucci Screener GG Supreme Low Top Sneakers Dark Bl
+market 820281910101: ours 1399.99 vs cheapest - (0 others) · Gucci Cordovan Lux Lace-Up Shoe Black Men's New
+market 820281910201: ours 609.99 vs cheapest 380.0 (10 others) · Gucci Driver Horsebit Black Leather Driving Shoes 
+market 820281910306: ours 439.99 vs cheapest 340.49 (18 others) · Gucci Driver Horsebit Green Suede Driving Shoes Me
+market 820281910460: ours 489.99 vs cheapest 310.0 (26 others) · Gucci Horsebit Loafers Black Leather Men's Authent
+market 820281910571: ours 539.99 vs cheapest 400.0 (4 others) · Gucci Tennis 1977 White Green Red Leather Low Top 
+market 355066429434: ours None vs cheapest - (0 others) · Salvatore Ferragamo Grandioso Moccasin with Gancin
+market 355066509978: ours None vs cheapest - (0 others) · Salvatore Ferragamo Rolo Moccasin with Reversible 
+market 355066574768: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Gancini Ornament
+market 355420832785: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Reversible Ganci
+market 355420948879: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Painted Gancini 
+market 355420967506: ours None vs cheapest 434.99 (2 others) · Gucci Horsebit Loafers with Web Black Leather Made
+market 355422678861: ours None vs cheapest - (0 others) · Dolce & Gabbana Portofino Vintage Sneakers Black C
+market 355422689102: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers Black Calfsk
+market 355422702908: ours None vs cheapest - (0 others) · Dolce & Gabbana New Roma Sneakers Black Calfskin N
+market 820414642197: ours None vs cheapest 559.9 (1 others) · Ferragamo Blue Leather Gancini Ornament Moccasins 
+market 820414642405: ours 249.99 vs cheapest 213.5 (1 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
+market 820414642620: ours 329.99 vs cheapest - (0 others) · Ferragamo Cassina Slip On Sneakers Light Yellow Me
+market 820414642767: ours 479.99 vs cheapest - (0 others) · Ferragamo Demi Leather Summer Loafers Black Men's 
+market 820414642913: ours None vs cheapest 315.0 (3 others) · Ferragamo Detroit Low Top Sneakers Black Men's Aut
+market 820414643023: ours 589.99 vs cheapest - (0 others) · Ferragamo Dimitri Metal Tip Leather Loafers Black 
+market 820414643164: ours 369.99 vs cheapest 399.99 (1 others) · Ferragamo Fidele Wide Toe Leather Loafers Black Me
+market 820414643320: ours 299.99 vs cheapest - (0 others) · Ferragamo Lunar Hybrid Sneakers Black Men's Authen
+market 820414643548: ours 229.99 vs cheapest 236.2 (4 others) · Ferragamo Nima Knit Running Sneakers Red Men's Aut
+market 820414643790: ours 469.99 vs cheapest 499.99 (1 others) · Ferragamo Patent Leather Monk Strap Loafers Black 
+market 820414644077: ours 469.99 vs cheapest 499.99 (1 others) · Ferragamo Patent Leather Monk Strap Loafers Black 
+market 820414644351: ours 479.99 vs cheapest - (0 others) · Ferragamo Rubber Deatiled Leather Loafers Black Me
+market 820414704829: ours None vs cheapest 204.9 (2 others) · Bally Bredy Black Low Top Sneakers Men's Authentic
+market 820414704898: ours 179.99 vs cheapest - (0 others) · Bally Heimberg Heckie Low Top Sneakers Black Men's
+market 820414704966: ours 229.99 vs cheapest - (0 others) · Bally Karl Low Top Leather Sneakers White Men's Au
+market 820414705077: ours None vs cheapest 18.15 (1 others) · Bally Kuba-T Leather Trainers Black Low Top Sneake
+market 820414705154: ours None vs cheapest 232.99 (1 others) · Bally Smake White Leather Low Top Sneakers Men's A
+market 820414705234: ours None vs cheapest - (0 others) · Burberry Bubble Lightweight EVA Sneakers Clay Men'
+market 820414705282: ours None vs cheapest 490.99 (1 others) · Burberry Bubble Sneakers Knight Men's Authentic Ne
+market 820414705363: ours 339.99 vs cheapest - (0 others) · Burberry Slip-on EVA Bubble Sneakers Kelp Men's Au
+market 820414705446: ours 1019.99 vs cheapest - (0 others) · Jimmy Choo Diamond X Strap Crystal Embellishment T
+market 820414705549: ours 319.99 vs cheapest - (0 others) · Jimmy Choo Marti Reverse Velvet Suede Loafers Blac
+market 820414705623: ours 319.99 vs cheapest - (0 others) · Jimmy Choo Marti Reverse Velvet Suede Loafers Prus
+market 820414705696: ours 319.99 vs cheapest 344.99 (1 others) · Jimmy Choo Ultraviolet Mix Cosmos Low Top Trainers
+market 355422763143: ours 1059.99 vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers White Calfsk
+market 820414781179: ours 299.99 vs cheapest - (0 others) · Ferragamo Logo-Patch Panelled Sneakers Red Men's A
+market 820414805537: ours None vs cheapest - (0 others) · Bally Plume Pebbled Leather Derby Shoes Black Men'
+market 820414805787: ours None vs cheapest 702.5 (1 others) · Ferragamo Benford Gancini Bit Loafers Black Leathe
+market 820414805985: ours None vs cheapest 425.0 (6 others) · Ferragamo Benford Gancini Bit Loafers Brown Leathe
+market 820414806270: ours None vs cheapest 577.9 (1 others) · Ferragamo Black Fergal Logo Debossed Loafers Leath
+market 820414806568: ours None vs cheapest - (0 others) · Ferragamo Black Gorin Lace Up Gancini Derby Shoe L
+market 820414806772: ours 359.99 vs cheapest 228.0 (72 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
+market 820414807021: ours None vs cheapest - (0 others) · Ferragamo Debros Gancini Ornament Loafers Black Le
+market 820414807223: ours 409.99 vs cheapest - (0 others) · Ferragamo Derby With Squared Toe Black Men's New
 market 820414807492: ours None vs cheapest 499.99 (1 others) · Ferragamo Devis Chunky Leather Derby Shoes White M
 market 820414807694: ours 329.99 vs cheapest - (0 others) · Ferragamo Festo Wing Tip Leather Oxfords Black Men
 market 820414807988: ours 329.99 vs cheapest 305.9 (1 others) · Ferragamo Fiorino Leather Oxford Shoes Black Men's
@@ -101,7 +101,7 @@ market 820415043820: ours 249.99 vs cheapest - (0 others) · Bally Santa Ana Sue
 market 820415043890: ours 229.99 vs cheapest - (0 others) · Bally Santa Ana Suede Low Top Sneakers Vanana Men'
 market 355423513413: ours 699.99 vs cheapest 524.99 (4 others) · Gucci Tennis 1977 Low Top Sneakers Beige/Ebony GG 
 market 820416364159: ours None vs cheapest 364.25 (1 others) · Ferragamo Gancini Driver Moccasin Rust Driving Sho
-market 820416364224: ours None vs cheapest - (0 others) · Gucci Driver With Horsebit Black Leather Driving S
+market 820416364224: ours None vs cheapest 380.0 (3 others) · Gucci Driver With Horsebit Black Leather Driving S
 market 820416364247: ours None vs cheapest - (0 others) · Gucci Havel Leather Driver Loafers Black/Black Dri
 market 820416364275: ours None vs cheapest 800.0 (1 others) · Gucci Ragazzo Loafers Black Leather Men's Authenti
 market 820416364405: ours None vs cheapest - (0 others) · Gucci Ragazzo Loafers In Embossed GG Leather Black
@@ -136,7 +136,7 @@ market 820428255228: ours None vs cheapest - (0 others) · Ferragamo Dinamic Lac
 market 820429838763: ours 649.99 vs cheapest - (0 others) · Balenciaga Anatomic Runner Sneakers Grey Mix Men's
 market 820429838943: ours 799.99 vs cheapest - (0 others) · Balenciaga Anatomic Runner Sneakers White Men's Au
 market 820429839102: ours None vs cheapest - (0 others) · Bally Asaka Leather Low-Top Sneakers Marine Women'
-market 820429839404: ours None vs cheapest - (0 others) · Bally Bahati Calf Suede Sneakers Black Women's New
+market 820429839404: ours 169.99 vs cheapest - (0 others) · Bally Bahati Calf Suede Sneakers Black Women's New
 market 820429839637: ours 699.99 vs cheapest - (0 others) · Bally Darsyl Leather Low Top Sneakers Black Men's 
 market 820429839833: ours None vs cheapest - (0 others) · Bally Kuba White Lambskin Sneakers Women's New
 market 820429839969: ours None vs cheapest - (0 others) · Bally Marlys Leather Low-Top Sneakers Poudre Women
@@ -174,7 +174,7 @@ market 820429894248: ours 269.99 vs cheapest - (0 others) · Bally Bahati Calf S
 market 820429894341: ours 249.99 vs cheapest - (0 others) · Bally Bienne Bise Leather Trainers Black Women's N
 market 820429894509: ours 249.99 vs cheapest - (0 others) · Bally Comiss Calf Embossed High-Top Sneakers Black
 market 820429894639: ours 549.99 vs cheapest - (0 others) · Bally Faster Knit Slip-On Sneakers Black Men's Aut
-market 820429894768: ours None vs cheapest 24.95 (4 others) · Bally Fridia Leather Low-Top Sneakers Blanc Women'
+market 820429894768: ours 169.99 vs cheapest 24.95 (4 others) · Bally Fridia Leather Low-Top Sneakers Blanc Women'
 market 820429894877: ours 299.99 vs cheapest - (0 others) · Bally Maily Calf Hair Low-Top Sneakers Bianco/Cuer
 market 820429894981: ours None vs cheapest - (0 others) · Bally Mikki Leather Low-Top Sneakers White/Heritag
 market 820429895111: ours 359.99 vs cheapest 387.95 (2 others) · Bally Rebby Leather Low Top Sneakers White/Bally R
@@ -188,14 +188,14 @@ market 820429896055: ours 449.99 vs cheapest - (0 others) · Ferragamo Storm Lea
 market 820429896179: ours None vs cheapest - (0 others) · Kenzo Dome Mixed Wool Low Top Sneakers Rose Men's 
 market 820429896283: ours 229.99 vs cheapest 255.0 (1 others) · Kenzo Pace 2.0 Low Top Sneakers Black Men's Authen
 market 820429896454: ours 309.99 vs cheapest 431.9 (1 others) · Kenzo Pace Low Top Trainers White Sneakers Men's A
-market 820429896561: ours 309.99 vs cheapest - (0 others) · Roberto Cavalli The Tiger Tooth High Top Sneakers 
+market 820429896561: ours 339.99 vs cheapest - (0 others) · Roberto Cavalli The Tiger Tooth High Top Sneakers 
 market 820429933919: ours 439.99 vs cheapest - (0 others) · Jimmy Choo Diamond X Strap/F Leather Trainers Whit
 market 820429934053: ours 349.99 vs cheapest - (0 others) · Jimmy Choo Eh/P Florent Low-Top Trainers White/Blu
 market 820429934200: ours 369.99 vs cheapest - (0 others) · Jimmy Choo Rome/F Leather Low-Top Sneakers White/F
-market 820429934346: ours 369.99 vs cheapest - (0 others) · Jimmy Choo Rome/F Leather Low-Top Trainers White/S
-market 820429934527: ours None vs cheapest - (0 others) · Roberto Cavalli Animal-Print Low-Top Sneakers Ivor
+market 820429934346: ours 299.99 vs cheapest - (0 others) · Jimmy Choo Rome/F Leather Low-Top Trainers White/S
+market 820429934527: ours 279.99 vs cheapest - (0 others) · Roberto Cavalli Animal-Print Low-Top Sneakers Ivor
 market 820429934652: ours 249.99 vs cheapest - (0 others) · Roberto Cavalli Firenze Python Flame Sneakers Whit
-market 820429934797: ours None vs cheapest - (0 others) · Roberto Cavalli Jaguar Print Mirror Snake Sneakers
+market 820429934797: ours 209.99 vs cheapest - (0 others) · Roberto Cavalli Jaguar Print Mirror Snake Sneakers
 market 820429934873: ours None vs cheapest - (0 others) · Roberto Cavalli Logo-Print High-Top Sneakers White
 market 820429934962: ours 249.99 vs cheapest - (0 others) · Roberto Cavalli Low Top Sneakers with Contrast Det
 market 820429935039: ours None vs cheapest - (0 others) · Roberto Cavalli Zebra Print Panelled Sneakers Mult
@@ -211,8 +211,8 @@ market 820434608038: ours 469.99 vs cheapest - (0 others) · Bally Glenda Leathe
 market 820434608104: ours 399.99 vs cheapest - (0 others) · Bally Janelle Buckle Leather Loafers Black Women's
 market 820434608190: ours 379.99 vs cheapest - (0 others) · Bally Leory-P Snakeskin-Effect Sneakers Snakeskin 
 market 820434608247: ours 379.99 vs cheapest - (0 others) · Bally Lyder Leopart Print Low Top Sneakers Multi d
-market 820434608331: ours 379.99 vs cheapest - (0 others) · Bally Lyder Leopart Print Low-Top Sneakers Multide
-market 820434608380: ours 379.99 vs cheapest - (0 others) · Bally Lyder Zebra Print Hair Calf Sneakers White/B
+market 820434608331: ours 399.99 vs cheapest - (0 others) · Bally Lyder Leopart Print Low-Top Sneakers Multide
+market 820434608380: ours 399.99 vs cheapest - (0 others) · Bally Lyder Zebra Print Hair Calf Sneakers White/B
 market 820434608448: ours 379.99 vs cheapest - (0 others) · Bally Lyder Zebra Print Hair Calf Sneakers White/B
 market 820434608517: ours 359.99 vs cheapest - (0 others) · Bally Melany Leather Low-Top Sneakers White/Yellow
 market 820434608551: ours 359.99 vs cheapest - (0 others) · Bally Myron Monogram Leather Sneakers Multicuero/M
@@ -377,72 +377,52 @@ market 820448322025: ours None vs cheapest - (0 others) · Roberto Cavalli Knit 
 market 820448322061: ours None vs cheapest - (0 others) · Roberto Cavalli Lug Sole Leather Loafers Black Men
 market 820448384641: ours 339.99 vs cheapest - (0 others) · Stuart Weitzman Arden Chelsea Boots Black Men's Ne
 market 820448384740: ours 339.99 vs cheapest - (0 others) · Stuart Weitzman Arden Chelsea Boots Tan/Black Men'
-Price check: 295 listings compared, 30 priced more than 5% above another seller.
+Price check: 375 listings compared, 44 priced more than 5% above another seller.
 SYNC ERRORS:
-Bally Giuli Leather Zipped Ankle Boots Bone… (820434607909): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Burberry Bubble Lace-Up Sneakers Clay Women's… (820434609256): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
-Burberry Check Knit Box Low-Top Sneakers Lichen… (820434609413): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Burberry Terrace Check Low-Top Sneakers Breeze… (820434609560): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
-Ferragamo Black Cosma Low Top Sneakers Women's… (820434609681): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Ferragamo Detroit Patent Leather Trim Sneakers… (820434609718): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Ferragamo Garda Low-Top Sneaker With Logo Lilac… (820434609850): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Ferragamo Nima Knit Gancini Low-Top Sneakers… (820434609909): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Gucci Interlocking G Driver Moccasin Washed… (820205221563): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
-Gucci MAC80 Low Top Sneakers Black/Off-White… (820205221669): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
 Gucci Tennis 1977 High Top Sneakers Beige/Ebony… (820205329783): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 Louis Vuitton LV Skate Low Top Sneakers… (820205389034): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
-Gucci Run Low Top Sneakers White Black Knit New (820207186802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Gucci Horsebit Driver Loafer with Web Brown… (820229263903): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
+Gucci Run Low Top Sneakers White Black Knit New (820207186802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Gucci Horsebit Driver Loafer with Web Brown… (820229263903): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 Bally Logo-Plaque Leather Loafers Grey New (820253018257): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Brunello Cucinelli Panelled Suede Low Top… (820253018386): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Brunello Cucinelli Panelled Suede Low Top… (820253018386): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 D&G Portofino Lambskin Low Top Sneakers… (820253018496): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Givenchy Padded Nylon and Leather Trainer Low… (820253018812): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Givenchy Padded Nylon and Leather Trainer Low… (820253018812): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
 Lanvin Curb Cut-Out Lace-Up Low Top Sneakers… (820253018968): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Maison Margiela Sprinters Low Top Sneakers… (820253019164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Maison Margiela Sprinters Low Top Sneakers… (820253019164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
 Givenchy Gent Leather Derby Black New (820256466735): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
-Gucci MAC80 Low Top Sneakers Off-White/Black… (820277097634): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Gucci MAC80 Low Top Sneakers Off-White/Green… (820277097802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
-Gucci Screener GG Supreme Low Top Sneakers Dark… (820277098563): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Gucci MAC80 Low Top Sneakers Off-White/Black… (820277097634): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Gucci MAC80 Low Top Sneakers Off-White/Green… (820277097802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Gucci Screener GG Supreme Low Top Sneakers Dark… (820277098563): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
 Ferragamo Moccasin with Reversible Gancini Bit… (355420832785): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
 Burberry Bubble Lightweight EVA Sneakers Clay… (820414705234): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Burberry Bubble Sneakers Knight New (820414705282): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Burberry Bubble Sneakers Knight New (820414705282): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 Rick Owens x Moncler Drawstring Jogger Dark… (820416407649): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Bally Kuba White Lambskin Sneakers Women's New (820429839833): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Common Projects Tournament Canvas Sneakers… (820429841062): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Y)
-Common Projects Tournament Low-Top Leather… (820429841219): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Y)
-Ferragamo Dania Gancini Low-Top Sneakers White… (820429841620): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Y)
-Ferragamo Low-Top Logo-Print Sneakers Blue… (820429842125): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Ferragamo Lunar Hybrid Slip-On Sneakers Black… (820429842239): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Roberto Cavalli Tiger Tooth Low-Top Sneakers… (820429843519): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Y)
-Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 243.28 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 73.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Fu)
-Common Projects Track Premium Sneakers Coffee… (820429895485): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 73.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Yo)
-Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 73.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Yo)
-Jimmy Choo Rome/F Leather Low-Top Sneakers… (820429934200): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 73.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Yo)
-Roberto Cavalli Logo-Print High-Top Sneakers… (820429934873): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Y)
-Roberto Cavalli Zebra Print Panelled Sneakers… (820429935039): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Rick Owens x Moncler Jumbo Short Sleeve T-Shirt… (820312366372): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Roberto Cavalli Crip Bit Leather Loafers Black… (820448321910): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Roberto Cavalli Crip Leather Chelsea Boots… (820448321971): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Roberto Cavalli Knit and Leather Low Top… (820448322003): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Y)
-Roberto Cavalli Knit and Leather Low Top… (820448322025): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
-Roberto Cavalli Lug Sole Leather Loafers Black… (820448322061): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 223.29 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
+Bally Kuba White Lambskin Sneakers Women's New (820429839833): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Common Projects Tournament Canvas Sneakers… (820429841062): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Common Projects Tournament Low-Top Leather… (820429841219): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Ferragamo Dania Gancini Low-Top Sneakers White… (820429841620): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Ferragamo Low-Top Logo-Print Sneakers Blue… (820429842125): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Ferragamo Lunar Hybrid Slip-On Sneakers Black… (820429842239): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Roberto Cavalli Tiger Tooth Low-Top Sneakers… (820429843519): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Common Projects Track Premium Sneakers Coffee… (820429895485): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Jimmy Choo Rome/F Leather Low-Top Sneakers… (820429934200): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Roberto Cavalli Logo-Print High-Top Sneakers… (820429934873): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Roberto Cavalli Zebra Print Panelled Sneakers… (820429935039): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Rick Owens x Moncler Jumbo Short Sleeve T-Shirt… (820312366372): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Roberto Cavalli Crip Bit Leather Loafers Black… (820448321910): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Roberto Cavalli Crip Leather Chelsea Boots… (820448321971): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Roberto Cavalli Knit and Leather Low Top… (820448322003): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Roberto Cavalli Knit and Leather Low Top… (820448322025): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Roberto Cavalli Lug Sole Leather Loafers Black… (820448322061): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
 📋 Daily eBay check · Tue Dec 8
 
-What I did: took 6 listings (or some sizes) off sale because stores ran out; put 4 listings back on sale; raised the price a little on 6 listings because the store got pricier; kept 14 off sale until a 2nd store has them.
+What I did: took 7 listings (or some sizes) off sale because stores ran out; put 6 listings back on sale; raised the price a little on 7 listings because the store got pricier; kept 15 off sale until a 2nd store has them.
 Nothing for you to do.
 
-⚠️ Couldn't update 48 listing(s); I'm looking into it:
-• Bally Giuli Leather Zipped Ankle Boots Bone… (820434607909): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
-• Burberry Bubble Lace-Up Sneakers Clay Women's… (820434609256): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
-• Burberry Check Knit Box Low-Top Sneakers Lichen… (820434609413): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
-• Burberry Terrace Check Low-Top Sneakers Breeze… (820434609560): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
-• Ferragamo Black Cosma Low Top Sneakers Women's… (820434609681): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
-• Ferragamo Detroit Patent Leather Trim Sneakers… (820434609718): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
-• Ferragamo Garda Low-Top Sneaker With Logo Lilac… (820434609850): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
-• Ferragamo Nima Knit Gancini Low-Top Sneakers… (820434609909): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
-• Gucci Interlocking G Driver Moccasin Washed… (820205221563): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
-• Gucci MAC80 Low Top Sneakers Black/Off-White… (820205221669): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+⚠️ Couldn't update 38 listing(s); I'm looking into it:
 • Gucci Tennis 1977 High Top Sneakers Beige/Ebony… (820205329783): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
 • Louis Vuitton LV Skate Low Top Sneakers… (820205389034): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can
 • Gucci Run Low Top Sneakers White Black Knit New (820207186802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
@@ -461,47 +441,52 @@ Nothing for you to do.
 • Burberry Bubble Lightweight EVA Sneakers Clay… (820414705234): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
 • Burberry Bubble Sneakers Knight New (820414705282): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list
 • Rick Owens x Moncler Drawstring Jogger Dark… (820416407649): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
-• Bally Kuba White Lambskin Sneakers Women's New (820429839833): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed th
-• Common Projects Tournament Canvas Sneakers… (820429841062): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the a
-• Common Projects Tournament Low-Top Leather… (820429841219): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the a
-• Ferragamo Dania Gancini Low-Top Sneakers White… (820429841620): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed t
-• Ferragamo Low-Top Logo-Print Sneakers Blue… (820429842125): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the a
-• Ferragamo Lunar Hybrid Slip-On Sneakers Black… (820429842239): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed th
-• Roberto Cavalli Tiger Tooth Low-Top Sneakers… (820429843519): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the
-• Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the
-• Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amou
-• Common Projects Track Premium Sneakers Coffee… (820429895485): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed th
-• Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed t
-• Jimmy Choo Rome/F Leather Low-Top Sneakers… (820429934200): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the a
-• Roberto Cavalli Logo-Print High-Top Sneakers… (820429934873): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the
-• Roberto Cavalli Zebra Print Panelled Sneakers… (820429935039): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed th
-• Rick Owens x Moncler Jumbo Short Sleeve T-Shirt… (820312366372): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed 
-• Roberto Cavalli Crip Bit Leather Loafers Black… (820448321910): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed t
-• Roberto Cavalli Crip Leather Chelsea Boots… (820448321971): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the a
-• Roberto Cavalli Knit and Leather Low Top… (820448322003): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amo
-• Roberto Cavalli Knit and Leather Low Top… (820448322025): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amo
-• Roberto Cavalli Lug Sole Leather Loafers Black… (820448322061): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed t
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/dRoAAeSwlnprETdW/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Bahati Calf Suede Sneakers Black Women's…\nSizes: US 4.5 · you'd make $69\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429839404"}
-{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/roMAAeSwXNNrET-m/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nJimmy Choo Rome/F Leather Low-Top Trainers…\nSizes: US 5.5 · you'd make $88\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429934346"}
-{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/p28AAeSwzPNrET-n/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nRoberto Cavalli Animal-Print Low-Top Sneakers…\nSizes: US 7 · you'd make $96\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429934527"}
-{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/ru8AAeSwPMdrET-2/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nRoberto Cavalli Jaguar Print Mirror Snake…\nSizes: US 7 · you'd make $74\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429934797"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/aqMAAeSwdrhq1qXb/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Noel Driver Loafer Black Leather Driving…\nSizes: US 12.5 · now from $529.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820205221755"}
+• Bally Kuba White Lambskin Sneakers Women's New (820429839833): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Common Projects Tournament Canvas Sneakers… (820429841062): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Common Projects Tournament Low-Top Leather… (820429841219): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Ferragamo Dania Gancini Low-Top Sneakers White… (820429841620): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Ferragamo Low-Top Logo-Print Sneakers Blue… (820429842125): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Ferragamo Lunar Hybrid Slip-On Sneakers Black… (820429842239): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Roberto Cavalli Tiger Tooth Low-Top Sneakers… (820429843519): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can
+• Common Projects Track Premium Sneakers Coffee… (820429895485): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Jimmy Choo Rome/F Leather Low-Top Sneakers… (820429934200): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Roberto Cavalli Logo-Print High-Top Sneakers… (820429934873): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Roberto Cavalli Zebra Print Panelled Sneakers… (820429935039): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Rick Owens x Moncler Jumbo Short Sleeve T-Shirt… (820312366372): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
+• Roberto Cavalli Crip Bit Leather Loafers Black… (820448321910): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Roberto Cavalli Crip Leather Chelsea Boots… (820448321971): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Roberto Cavalli Knit and Leather Low Top… (820448322003): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you ca
+• Roberto Cavalli Knit and Leather Low Top… (820448322025): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you ca
+• Roberto Cavalli Lug Sole Leather Loafers Black… (820448322061): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/3OgAAeSwh2prEn7v/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBurberry Check Knit Box Low-Top Sneakers Lichen…\nSizes: US 6.5 · you'd make $154\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434609413"}
+{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/XD8AAeSwUPlrEn75/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nFerragamo Black Cosma Low Top Sneakers Women's…\nSizes: US 6, 6.5, 7 · you'd make $70\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434609681"}
+{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/XQsAAeSw8KRrEn79/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nFerragamo Detroit Patent Leather Trim Sneakers…\nSizes: US 6 · you'd make $101\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434609718"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/XP0AAeSwPmlrEn8D/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nFerragamo Nima Knit Gancini Low-Top Sneakers…\nSizes: US 5.5, 7.5 · you'd make $116–$156\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434609909"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/KxAAAeSwiHJq1qV3/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nGucci Interlocking G Driver Moccasin Washed…\nSizes: US 13 · you'd make $148\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820205221563"}
 Also changed:
+• Back On Sale: Gucci MAC80 Low Top Sneakers Black/Off-White… (US 12, 12.5, 13.5) https://www.ebay.com/itm/820205221669
+• Price Raised: Burberry Bubble Lace-Up Sneakers Clay Women's… (US 8) https://www.ebay.com/itm/820434609256
+• Price Raised: Ferragamo Black Cosma Low Top Sneakers Women's… (US 5.5, 7.5, 8) https://www.ebay.com/itm/820434609681
+• Price Raised: Gucci Noel Driver Loafer Black Leather Driving… (US 12.5) https://www.ebay.com/itm/820205221755
 • Price Raised: Gucci Rhyton Interlocking G Star Leather Low… (US 7) https://www.ebay.com/itm/820207186641
 • Price Raised: Ferragamo Cosma High Top Sneakers Black New (all 2 sizes) https://www.ebay.com/itm/820228649253
 • Price Raised: Ferragamo Lunar Paneled Slip-On Sneakers Red New (all 6 sizes) https://www.ebay.com/itm/820229263683
 • Price Raised: Ferragamo Nima Knit Low Top Sneakers Blue New (US 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11.5) https://www.ebay.com/itm/820229263765
-• Price Raised: Bally Fridia Leather Low-Top Sneakers Blanc… (US 5.5) https://www.ebay.com/itm/820429894768
-• Taken Off Sale: Bally Lyder Leopart Print Low-Top Sneakers… (US 9.5) https://www.ebay.com/itm/820434608331
-• Taken Off Sale: Bally Lyder Zebra Print Hair Calf Sneakers… (US 9.5) https://www.ebay.com/itm/820434608380
-• Taken Off Sale: Bally Lyder Zebra Print Hair Calf Sneakers… (US 10) https://www.ebay.com/itm/820434608448
-• Taken Off Sale: Jimmy Choo Diamond X Strap Crystal… (US 6.5) https://www.ebay.com/itm/820414705446
-• Taken Off Sale: Ferragamo Gancini Ornament Ankle Boots Black New (US 8.5) https://www.ebay.com/itm/820428207039
-• Taken Off Sale: Roberto Cavalli The Tiger Tooth High Top… (US 8, 9, 10) https://www.ebay.com/itm/820429896561
+• Taken Off Sale: Bally Giuli Leather Zipped Ankle Boots Bone… (US 5.5, 6.5) https://www.ebay.com/itm/820434607909
+• Taken Off Sale: Bally Giuli Leather Zipped Ankle Boots Sage… (US 5.5) https://www.ebay.com/itm/820434607954
+• Taken Off Sale: Bally Lyder Leopart Print Low Top Sneakers… (US 11) https://www.ebay.com/itm/820434608247
+• Taken Off Sale: Bally Lyder Zebra Print Hair Calf Sneakers… (US 5.5, 6.5, 7, 7.5, 8.5) https://www.ebay.com/itm/820434608380
+• Taken Off Sale: Bally Santa Ana Lyder Suede Sneakers Deserto… (all 6 sizes) https://www.ebay.com/itm/820434608948
+• Taken Off Sale: Burberry Box Checked Leather Sneakers Salt… (US 7) https://www.ebay.com/itm/820434609206
+• Taken Off Sale: Ferragamo Nima Knit Gancini Low-Top Sneakers… (US 8.5) https://www.ebay.com/itm/820434609909
 • Kept Off Sale: Roberto Cavalli Leather Buckled Ankle Boots… (US 7) https://www.ebay.com/itm/820444331185
 • Kept Off Sale: Bally Daily Emblem Suede Leather Loafers… (US 5.5) https://www.ebay.com/itm/820434607682
 • Kept Off Sale: Bally Dalyla Cashmere and Leather Sneakers Dark… (US 5.5) https://www.ebay.com/itm/820434607725
-• Kept Off Sale: Bally Giuli Leather Zipped Ankle Boots Sage… (US 5.5) https://www.ebay.com/itm/820434607954
+• Kept Off Sale: Burberry Bubble Lace-Up Sneakers Clay Women's… (US 10) https://www.ebay.com/itm/820434609256
+• Kept Off Sale: Burberry Check Knit Box Low-Top Sneakers Lichen… (US 7) https://www.ebay.com/itm/820434609413
 • Kept Off Sale: Ferragamo Atlante 2 Hybrid Combat Boots Black… (US 7) https://www.ebay.com/itm/820434609603
 • Kept Off Sale: Jimmy Choo Eh/P Ezra/F Artwork Loafers… (US 6.5) https://www.ebay.com/itm/820434610059
 • Kept Off Sale: Jimmy Choo Osaka Crystal Buckle Low-Top… (US 4) https://www.ebay.com/itm/820434610135
