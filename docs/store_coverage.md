@@ -13,7 +13,9 @@ Every read goes to data/scan_history.csv (changes only) even if the item is neve
 | Antonioli, Nugnes1920 | FEED | Dec 7 | collections/<c>/products.json; duty/shipping to verify |
 | Baseblu, Coltorti, Tessabit | FEED | Dec 7 | no compare_at on Baseblu |
 | Kith, Undefeated, Eleonora Bonucci | FEED | Dec 8 | compare_at present on Undefeated; mostly sportswear (thin margins) |
-| Italist | FEED | | skip Vendor::BGW |
+| Italist | FEED | Dec 8 | skip Vendor::BGW |
+| A Ma Maniere, Shoe Palace, Sneaker Politics, Extra Butter, Bodega, Slam Jam, Julian Fashion | FEED | Dec 8 | added to data/feeds.yaml |
+| LN-CC | no Shopify feed | Dec 8 | PAGE only |
 | Cettire | PAGE, slow | | block triggered by rapid loads Dec 7; 1 page per 10-15s only |
 | SSENSE, Mytheresa, Luisaviaroma | BLOCKED | | affiliate feed (Awin/Rakuten/CJ) is the legitimate route: needs Rafael's signup |
 | TODO (test feed/page next) | | | A Ma Maniere, Concepts, Extra Butter, Bodega, Slam Jam, Julian Fashion, Giglio, Vitkac, Sugar, Yoox, Century 21, Neiman Last Call, Foot Locker, Flight Club, Stadium Goods, Shoe Palace, Finish Line, Zappos/6pm, Shopbop, Revolve, FWRD, Brownsfashion, Level Shoes, Ounass, Harrods, Selfridges, Net-a-Porter, Mr Porter, Luisaviaroma, Orchard Mile, Gilt, Rue La La, Saks (not Off 5th), Bloomingdale's Outlet, Macy's, Bergdorf |

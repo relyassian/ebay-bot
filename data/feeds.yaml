@@ -9,3 +9,7 @@ stores:
   - {name: extrabutter, base: "https://www.extrabutterny.com", collections: [""]}
   - {name: bodega,     base: "https://www.bdgastore.com", collections: [""]}
   - {name: slamjam,    base: "https://www.slamjam.com/en_US", collections: [""]}
+  - {name: a-ma-maniere, base: "https://www.a-ma-maniere.com", collections: [""]}
+  - {name: shoepalace, base: "https://www.shoepalace.com", collections: [""]}
+  - {name: sneakerpolitics, base: "https://www.sneakerpolitics.com", collections: [""]}
+  - {name: italist,    base: "https://italist.com/us", collections: [""]}   # skip Vendor::BGW

@@ -16,7 +16,7 @@ def parse(products: list[dict], base: str, now: str) -> list[dict]:
     out = []
     for p in products:
         vs = p.get("variants") or []
-        if not vs:
+        if not vs or "Vendor::BGW" in str(p.get("tags", "")):     # Italist: skip BrandsGateway items (CLAUDE.md)
             continue
         prices = [float(v["price"]) for v in vs if v.get("price")]
         cmps = [float(v["compare_at_price"]) for v in vs if v.get("compare_at_price")]
