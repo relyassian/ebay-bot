@@ -1245,29 +1245,16 @@
     "status": "live"
   },
   "helmut-lang-cotton-blend-bomber-jacket-black-rack8633713": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "helmut-lang-logo-sweater-graphite-rack8613967": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "helmut-lang-wool-blend-bomber-jacket-green-melange-rack8670546": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "helmut-lang-zephir-oversize-fair-isle-wool-blend-crewneck-sw-rack8633716": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "isabel-marant-ewie-sporty-leather-sneakers-ochre-24pbk0061fa-b1e02s-ochre": {
     "item_id": "820434610024",
@@ -1432,16 +1419,10 @@
     "status": "waiting_limit"
   },
   "off-white-north-south-flight-crossbody-bag-black-rack8840767": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "off-white-north-south-slim-sling-bag-black-rack8840770": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "off-white-pixel-diagonal-skate-hoodie-black-white-rack8650904": {
     "status": "waiting_limit"
@@ -1462,10 +1443,7 @@
     "status": "waiting_limit"
   },
   "palm-angels-classic-track-jacket-navy-rack9356636": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "palm-angels-cotton-graphic-t-shirt-white-rack9304389": {
     "status": "waiting_limit"
@@ -1474,11 +1452,7 @@
     "status": "waiting_limit"
   },
   "palm-angels-full-zip-track-jacket-offwhite-rack9356635": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "palm-angels-graphic-t-shirt-ivory-black-rack9078455": {
     "status": "waiting_limit"
@@ -1487,11 +1461,7 @@
     "status": "waiting_limit"
   },
   "palm-angels-logo-track-jacket-black-white-rack9292193": {
-    "errors": [
-      "Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item specific Style\u00a0is missing., The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again., 3, Style]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "palm-angels-money-logo-graphic-t-shirt-ivory-black-rack9292192": {
     "status": "waiting_limit"
