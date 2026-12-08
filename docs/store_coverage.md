@@ -24,3 +24,12 @@ Read independent reviews (Trustpilot, Reddit) before the first order from any st
 ## eBay sold research (Terapeak, Rafael's Seller Hub, Dec 8)
 URL: https://www.ebay.com/sh/research?marketplace=EBAY-US&keywords=<q>&dayRange=90&tabName=SOLD ; read avg sold price, sell-through, total sellers.
 Results so far: Fendi Match sneakers avg $276 (mixed, 38 sellers); Fendi Collapse canvas: no sales in 90d; Givenchy Yard Court: no sales in 90d; Margiela Sprinter avg $294 (6 sellers, mostly women's): Antonioli prices ($525-640) do NOT clear the floor on these.
+
+## Feed run Dec 8 (GitHub Actions, public feeds)
+- Read OK: Julian Fashion 7,500+, Extra Butter 7,500+, Kith 1,325, Bodega 1,681, Undefeated 538 products (cap raised to 60 pages; size option now read by name). Antonioli returned 0 and Nugnes/Slam Jam returned non-JSON from the datacenter IP: not bypassed, those three go through Rafael's browser/Mac collector.
+- Screen (bot/screen.py -> data/feed_candidates.csv): 216 items with >=25% room between the eBay price needed for the floor and the store's compare-at price.
+## Terapeak sold checks on feed finds (new condition, last 90 days, Dec 8)
+- Rick Owens Scarpe sneakers (Kith $608, need eBay >= ~$830): avg sold $864 ($799-930), 2 sellers, 12.5% sell-through -> marginal pass (~$50-75 net), thin demand.
+- Maison Margiela Replica sneakers (Kith $495, need ~$700): avg sold $449 -> FAIL.
+- Loewe boots (Kith $600, need ~$820): avg sold $575 -> FAIL.
+- Pattern: store "50% off retail" does not mean eBay pays near retail; luxury sneakers/boots sell on eBay at 35-65% of retail. Julian Fashion's compare-at prices look inflated (women's, unverified): do not trust without sold comps.

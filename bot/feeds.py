@@ -12,6 +12,14 @@ FIELDS = ["handle", "vendor", "title", "type", "price", "compare_at", "discount"
 UA = "Mozilla/5.0 (compatible; price-reader/1.0)"
 
 
+def _size_key(p: dict) -> str:
+    """Which variant option holds the size (Julian lists colour first)."""
+    for i, o in enumerate(p.get("options") or [], 1):
+        if "size" in str(o.get("name", "")).lower():
+            return f"option{i}"
+    return "option1"
+
+
 def parse(products: list[dict], base: str, now: str) -> list[dict]:
     out = []
     for p in products:
@@ -25,12 +33,12 @@ def parse(products: list[dict], base: str, now: str) -> list[dict]:
         out.append({"handle": p["handle"], "vendor": p.get("vendor", ""), "title": p.get("title", ""), "type": p.get("product_type", ""),
                     "price": f"{price:.2f}", "compare_at": f"{cmp_:.2f}" if cmp_ else "",
                     "discount": f"{1 - price / cmp_:.2f}" if cmp_ > price else "",
-                    "sizes_in_stock": "|".join(str(v.get("option1")) for v in vs if v.get("available")),
+                    "sizes_in_stock": "|".join(str(v.get(_size_key(p))) for v in vs if v.get("available")),
                     "sizes_total": len(vs), "url": f"{base}/products/{p['handle']}", "checked_at": now})
     return out
 
 
-def scan_store(s: dict, fetch=None, sleep=2.0, max_pages=30) -> list[dict]:
+def scan_store(s: dict, fetch=None, sleep=2.0, max_pages=60) -> list[dict]:
     fetch = fetch or (lambda u: requests.get(u, headers={"User-Agent": UA}, timeout=30))
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     rows, seen = [], set()
