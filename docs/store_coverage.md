@@ -33,3 +33,6 @@ Results so far: Fendi Match sneakers avg $276 (mixed, 38 sellers); Fendi Collaps
 - Maison Margiela Replica sneakers (Kith $495, need ~$700): avg sold $449 -> FAIL.
 - Loewe boots (Kith $600, need ~$820): avg sold $575 -> FAIL.
 - Pattern: store "50% off retail" does not mean eBay pays near retail; luxury sneakers/boots sell on eBay at 35-65% of retail. Julian Fashion's compare-at prices look inflated (women's, unverified): do not trust without sold comps.
+
+## Dec 8 discovery run (bot/discover.py, 90 domains)
+25 public Shopify feeds readable; 64 not (blocked/non-Shopify), left alone. Added to data/feeds.yaml: packershoes, notre, feature, apb, dtlr, sneakersnstuff, oneblockdown, overkill, asphaltgold, stadiumgoods, doverstreet, baseblu, thedoublef, eleonorabonucci, rubaiyat, nakedcph, patta, nrml, blendsus, lapstone, rickowens-eu. Skipped: pinkcherry, universalstore, unionlosangeles (not relevant). Full list: data/discovered_feeds.csv.

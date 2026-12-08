@@ -13,3 +13,24 @@ stores:
   - {name: shoepalace, base: "https://www.shoepalace.com", collections: [""]}
   - {name: sneakerpolitics, base: "https://www.sneakerpolitics.com", collections: [""]}
   - {name: italist,    base: "https://italist.com/us", collections: [""]}   # skip Vendor::BGW
+  - {name: packershoes, base: "https://packershoes.com", collections: [""]}
+  - {name: notre, base: "https://www.notre-shop.com", collections: [""]}
+  - {name: feature, base: "https://feature.com", collections: [""]}
+  - {name: apb, base: "https://apbstore.com", collections: [""]}
+  - {name: dtlr, base: "https://www.dtlr.com", collections: [""]}
+  - {name: sneakersnstuff, base: "https://www.sneakersnstuff.com", collections: [""]}
+  - {name: oneblockdown, base: "https://www.oneblockdown.it", collections: [""]}
+  - {name: overkill, base: "https://www.overkillshop.com", collections: [""]}
+  - {name: asphaltgold, base: "https://asphaltgold.com", collections: [""]}
+  - {name: stadiumgoods, base: "https://www.stadiumgoods.com", collections: [""]}
+  - {name: doverstreet, base: "https://shop.doverstreetmarket.com", collections: [""]}
+  - {name: baseblu, base: "https://www.baseblu.com", collections: [""]}
+  - {name: thedoublef, base: "https://www.thedoublef.com", collections: [""]}
+  - {name: eleonorabonucci, base: "https://www.eleonorabonucci.com", collections: [""]}
+  - {name: rubaiyat, base: "https://www.rubaiyat.com", collections: [""]}
+  - {name: nakedcph, base: "https://www.nakedcph.com", collections: [""]}
+  - {name: patta, base: "https://www.patta.nl", collections: [""]}
+  - {name: nrml, base: "https://www.nrml.ca", collections: [""]}
+  - {name: blendsus, base: "https://www.blendsus.com", collections: [""]}
+  - {name: lapstone, base: "https://www.lapstoneandhammer.com", collections: [""]}
+  - {name: rickowens-eu, base: "https://www.rickowens.eu", collections: [""]}
