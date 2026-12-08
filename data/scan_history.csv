@@ -1631,3 +1631,16 @@ seen_at,item_id,size,source,cost,in_stock_sources,checked_at,change
 2026-12-08T06:00:53Z,820448384740,11,Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over $89) US 11,199.97,1,2026-12-07T11:10:00Z,new
 2026-12-08T06:00:53Z,820448384740,12,Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over $89) US 12,199.97,1,2026-12-07T11:10:00Z,new
 2026-12-08T06:00:53Z,820448384740,13,Nordstrom Rack product page read 2026-12-07 (sellable sizes in page data; free shipping over $89) US 13,199.97,1,2026-12-07T11:10:00Z,new
+2026-12-08T06:12:20Z,820312366345,M,no in-stock source found 2026-12-08,,0,2026-12-08T06:12:20Z,changed
+2026-12-08T06:12:20Z,820312366345,L,no in-stock source found 2026-12-08,,0,2026-12-08T06:12:20Z,changed
+2026-12-08T06:12:20Z,820312366345,XL,no in-stock source found 2026-12-08,,0,2026-12-08T06:12:20Z,changed
+2026-12-08T06:12:20Z,820312366372,S,END US apparel S (browser read 2026-11-09 11:52Z),253,1,2026-12-08T06:12:20Z,down
+2026-12-08T06:12:20Z,820312366372,M,no in-stock source found 2026-12-08,,0,2026-12-08T06:12:20Z,changed
+2026-12-08T06:12:20Z,820312366372,L,no in-stock source found 2026-12-08,,0,2026-12-08T06:12:20Z,changed
+2026-12-08T06:12:20Z,820416407540,28,no in-stock source found 2026-12-08,,0,2026-12-08T06:12:20Z,changed
+2026-12-08T06:12:20Z,820416407540,32,no in-stock source found 2026-12-08,,0,2026-12-08T06:12:20Z,changed
+2026-12-08T06:12:20Z,820416407649,M,END US apparel M,373,1,2026-12-08T06:12:20Z,down
+2026-12-08T06:12:20Z,820416407649,L,END US apparel L,373,1,2026-12-08T06:12:20Z,down
+2026-12-08T06:12:20Z,820416407649,XL,END US apparel XL,373,1,2026-12-08T06:12:20Z,down
+2026-12-08T06:12:20Z,820416495580,7.5,Cettire (EU 40.5 in stock; style CS2288A5355; per-size US price from page data 2026-12-02; duties included; +$25 shipping via config),366.53,1,2026-12-07T05:05:00Z,up
+2026-12-08T06:12:20Z,820416495580,11,Cettire (EU 44 in stock; style CS2288A5355; per-size US price from page data 2026-12-02; duties included; +$25 shipping via config),309.11,1,2026-12-07T05:05:00Z,down
