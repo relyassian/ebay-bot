@@ -4,8 +4,8 @@ stores:
   - {name: antonioli,  base: "https://www.antonioli.eu/en-us", collections: [shoes-man, clothing-man, bags-man]}
   - {name: nugnes1920, base: "https://www.nugnes1920.com/en-us", collections: [shoes-man, clothing-man, bags-man]}
   - {name: julian-fashion, base: "https://www.julian-fashion.com/en-us", collections: [""]}
-  - {name: kith,       base: "https://kith.com", collections: [mens-footwear]}
-  - {name: undefeated, base: "https://www.undefeated.com", collections: [footwear]}
+  - {name: kith,       base: "https://kith.com", collections: [""]}
+  - {name: undefeated, base: "https://www.undefeated.com", collections: [""]}
   - {name: extrabutter, base: "https://www.extrabutterny.com", collections: [""]}
   - {name: bodega,     base: "https://www.bdgastore.com", collections: [""]}
   - {name: slamjam,    base: "https://www.slamjam.com/en_US", collections: [""]}
