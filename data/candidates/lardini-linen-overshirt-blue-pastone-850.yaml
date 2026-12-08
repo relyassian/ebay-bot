@@ -1,0 +1,44 @@
+id: lardini-linen-overshirt-blue-pastone-850
+brand: Lardini
+model: Linen Overshirt
+colorway: Blue
+style_code: PASTONE 850
+category: jacket
+department: Men
+color: Blue
+size_system: IT
+retail_price: 1015.0
+price: 869.99
+discontinued_verified: false
+photos:
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PASTONE850-OVERSHIRTJACKETS-LARDINI-Uomo-20260212144949_0.jpg?v=1770907867
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PASTONE850-OVERSHIRTJACKETS-LARDINI-Uomo-20260212144949_1.jpg?v=1770907867
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PASTONE850-OVERSHIRTJACKETS-LARDINI-Uomo-20260212144950_2.jpg?v=1770907867
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PASTONE850-OVERSHIRTJACKETS-LARDINI-Uomo-20260212144950_3.jpg?v=1770907867
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PASTONE850-OVERSHIRTJACKETS-LARDINI-Uomo-20260211120156_6-L.jpg?v=1770907867
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PASTONE850-OVERSHIRTJACKETS-LARDINI-Uomo-20260212144950_7-L.jpg?v=1770907867
+included:
+- Item
+- Original tags
+handling_days: 3
+sizes:
+- us: S
+  native: S
+  cost: 456.0
+  source: Antonioli US (size S; style PASTONE 850; duties included; read from live
+    Shopify feed 2026-12-08)
+  url: https://antonioli.eu/en-us/products/man-lardini-clothing-jackets-pastone-850
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-08T14:00:00Z'
+- us: L
+  native: L
+  cost: 456.0
+  source: Antonioli US (size L; style PASTONE 850; duties included; read from live
+    Shopify feed 2026-12-08)
+  url: https://antonioli.eu/en-us/products/man-lardini-clothing-jackets-pastone-850
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-08T14:00:00Z'
+made_in: Italy
+material: 100% Linen

@@ -1,0 +1,44 @@
+id: gallery-dept-melrose-jeans-blue-btm008mdwi-32
+brand: Gallery Dept.
+model: Melrose Jeans
+colorway: Blue
+style_code: BTM008MDWI 32
+category: jeans
+department: Men
+color: Blue
+size_system: IT
+retail_price: 1050.0
+price: 899.99
+discontinued_verified: false
+photos:
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/BTM008MDWI32-BAGGY-GALLERYDEPT.-Uomo-20260402152656_0.jpg?v=1775147154
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/BTM008MDWI32-BAGGY-GALLERYDEPT.-Uomo-20260402152656_1.jpg?v=1775147154
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/BTM008MDWI32-BAGGY-GALLERYDEPT.-Uomo-20260402152656_2.jpg?v=1775147154
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/BTM008MDWI32-BAGGY-GALLERYDEPT.-Uomo-20260402152657_3.jpg?v=1775147154
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/BTM008MDWI32-BAGGY-GALLERYDEPT.-Uomo-20260402152657_4.jpg?v=1775147155
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/BTM008MDWI32-BAGGY-GALLERYDEPT.-Uomo-20260402152657_8-L.jpg?v=1775147154
+included:
+- Item
+- Original tags
+handling_days: 3
+sizes:
+- us: '30'
+  native: '30'
+  cost: 582.0
+  source: Antonioli US (size 30; style BTM008MDWI 32; duties included; read from live
+    Shopify feed 2026-12-08)
+  url: https://antonioli.eu/en-us/products/man-gallery-dept-clothing-jeans-btm008mdwi-32
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-08T14:00:00Z'
+- us: '32'
+  native: '32'
+  cost: 582.0
+  source: Antonioli US (size 32; style BTM008MDWI 32; duties included; read from live
+    Shopify feed 2026-12-08)
+  url: https://antonioli.eu/en-us/products/man-gallery-dept-clothing-jeans-btm008mdwi-32
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-08T14:00:00Z'
+made_in: United States
+material: 100% Cotton
