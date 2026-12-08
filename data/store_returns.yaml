@@ -13,3 +13,11 @@ stores:
   Italist:   {window_days: null, return_shipping_paid_by: null, status: to_verify}
   Mytheresa: {window_days: 30, return_shipping_paid_by: prepaid label per order (US terms not stated on page read), conditions: unworn, tags, boxes and dust bags, status: partly_verified 2026-12-03 (mytheresa.com int/en returns page, not the US page)}
   Jomashop:  {window_days: 30, return_shipping_paid_by: buyer (original shipping also deducted), restocking_fee: none under $7,000, offer_ebay_returns: only_if_margin_allows, status: verified 2026-12-03 (help.jomashop.com article 11923053295771)}
+  NordstromRack: {window_days: 40, counted_from: order date, return_shipping_paid_by: buyer ($9.95 deducted per prepaid label; free to a Nordstrom/Rack store), conditions: not used/worn, receipt, original packaging, tags; final-sale excluded, status: verified 2026-12-08 (read nordstromrack.com/customer-service/ship-return-policy; unclear whether rows labelled 'Nordstrom' in source_prices.csv are Rack or full-line nordstrom.com, which has different rules: check before relying)}
+
+# Dec 8 decision (Rafael): offer eBay returns only when a store window FOR SURE covers the buyer's window.
+# Rule: required store window = buyer window + transit budget (non-AG: 20 days; AG sneakers/loafers: 30 days, because the pair goes
+# store -> NJ -> authenticator -> buyer and back). Store clock counted from our order date (we order after the sale).
+# eBay's own metadata (data/return_options.json) offers ONLY 30 or 60 days for shoe categories (53120, 24087, 15709): no 14-day option.
+# So the smallest buyer window is 30 days = a store window of >= 50 days (non-AG) / >= 60 days (AG). No verified store qualifies today
+# (Nordstrom Rack 40, Jomashop 30, END 30, Mytheresa 30, GOAT credit-only). Returns stay OFF until one does.
