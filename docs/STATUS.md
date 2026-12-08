@@ -3,6 +3,12 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Daily listing run 2026-12-07 ~9:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
+- Same blocker: Firecrawl MCP credits out (confirmed by a test call at 02:13Z; resets 2026-12-08 04:35Z), no other route to store pages. 0 new candidates, 0 rows refreshed.
+- Health: no invalid drafts (notices.json: 5 limit errors + 1 "call quota spent" note, nothing to fix). eBay limit unchanged: $1,734.44 left of $470,000. stats.json Dec 7: 302 of 376 products live>0 (goal 500).
+- source_prices.csv 1,632 rows at 02:13Z: 402 under 12h, 892 at 12-36h, 338 over 36h (off sale). The Dec 6 Jomashop/GOAT/StockX rows have crossed 36h, so those sizes are going off sale until refreshed.
+- NEXT (4:13am ET run, after 04:35Z): refresh Jomashop keys first (productDetail via Firecrawl), then GOAT/StockX via Mac, then Rack candidates, then Neiman/Italist/Antonioli.
+
 ## Daily listing run 2026-12-07 ~7:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
 - Firecrawl still out of credits (resets 2026-12-08 04:35Z); WebFetch permission requests go unanswered in scheduled runs; shell cannot reach stores. 0 new candidates, 0 rows refreshed, no files changed except this note.
 - Health: eBay limit unchanged ($1,734.44 left of $470,000, only limit notices). stats.json Dec 7: 302 of 376 products live>0 (goal 500).
