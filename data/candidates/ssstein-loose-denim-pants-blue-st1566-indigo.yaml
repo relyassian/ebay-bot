@@ -25,20 +25,18 @@ sizes:
 - us: S
   native: S
   cost: 308.0
-  source: Antonioli US (size S; style ST1566 INDIGO; duties included; read from live
-    Shopify feed 2026-12-08)
+  source: Antonioli US (size S; style ST1566 INDIGO; duties included; read from live Shopify feed 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-ssstein-clothing-jeans-st1566-indigo
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-08T14:00:00Z'
+  checked_at: '2026-12-08T21:20:00Z'
 - us: L
   native: L
   cost: 308.0
-  source: Antonioli US (size L; style ST1566 INDIGO; duties included; read from live
-    Shopify feed 2026-12-08)
+  source: Antonioli US (size L; style ST1566 INDIGO; duties included; read from live Shopify feed 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-ssstein-clothing-jeans-st1566-indigo
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-08T14:00:00Z'
+  checked_at: '2026-12-08T21:20:00Z'
 made_in: Japan
 material: 100% Cotton

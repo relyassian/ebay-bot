@@ -1,0 +1,33 @@
+id: lardini-linen-cotton-silk-trousers-black-pavice-999
+brand: Lardini
+model: Linen Cotton Silk Trousers
+colorway: Black
+style_code: PAVICE 999
+category: pants
+department: Men
+color: Black
+size_system: IT
+retail_price: 525.0
+price: 449.99
+discontinued_verified: false
+photos:
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PAVICE999-TAILORED-LARDINI-Uomo-20260212144951_0.jpg?v=1770912699
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PAVICE999-TAILORED-LARDINI-Uomo-20260212144951_1.jpg?v=1770912699
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PAVICE999-TAILORED-LARDINI-Uomo-20260212144951_2.jpg?v=1770912699
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PAVICE999-TAILORED-LARDINI-Uomo-20260212144952_3.jpg?v=1770912699
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PAVICE999-TAILORED-LARDINI-Uomo-20260212144952_6-L.jpg?v=1770912699
+- https://cdn.shopify.com/s/files/1/0557/6743/3394/files/PAVICE999-TAILORED-LARDINI-Uomo-20260212144952_99.jpg?v=1770912699
+included:
+- Item
+- Original tags
+handling_days: 3
+sizes:
+- us: IT 52
+  native: '52'
+  cost: 236.0
+  source: Antonioli US (size 52; style PAVICE 999; duties included; read from live product page data 2026-12-08)
+  url: https://antonioli.eu/en-us/products/man-lardini-clothing-trousers-pavice-999
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-08T21:05:00Z'
+made_in: Italy

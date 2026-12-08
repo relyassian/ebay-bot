@@ -25,20 +25,18 @@ sizes:
 - us: IT 48
   native: '48'
   cost: 213.0
-  source: Antonioli US (size 48; style CNPALUK 999; duties included; read from live
-    Shopify feed 2026-12-08)
+  source: Antonioli US (size 48; style CNPALUK 999; duties included; read from live Shopify feed 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-lardini-clothing-trousers-cnpaluk-999
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-08T14:00:00Z'
+  checked_at: '2026-12-08T21:20:00Z'
 - us: IT 52
   native: '52'
   cost: 213.0
-  source: Antonioli US (size 52; style CNPALUK 999; duties included; read from live
-    Shopify feed 2026-12-08)
+  source: Antonioli US (size 52; style CNPALUK 999; duties included; read from live Shopify feed 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-lardini-clothing-trousers-cnpaluk-999
   overseas: false
   in_stock_sources: 1
-  checked_at: '2026-12-08T14:00:00Z'
+  checked_at: '2026-12-08T21:20:00Z'
 made_in: Italy
 material: 98% Viscose 2% Silk
