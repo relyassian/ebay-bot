@@ -1644,3 +1644,30 @@ seen_at,item_id,size,source,cost,in_stock_sources,checked_at,change
 2026-12-08T06:12:20Z,820416407649,XL,END US apparel XL,373,1,2026-12-08T06:12:20Z,down
 2026-12-08T06:12:20Z,820416495580,7.5,Cettire (EU 40.5 in stock; style CS2288A5355; per-size US price from page data 2026-12-02; duties included; +$25 shipping via config),366.53,1,2026-12-07T05:05:00Z,up
 2026-12-08T06:12:20Z,820416495580,11,Cettire (EU 44 in stock; style CS2288A5355; per-size US price from page data 2026-12-02; duties included; +$25 shipping via config),309.11,1,2026-12-07T05:05:00Z,down
+2026-12-08T06:14:50Z,355420832785,6,Farfetch (US 6 Wide; style 686084; duties included; browser read 2026-12-08 11:51Z),855.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,355420832785,7,Farfetch (US 7 Wide; style 686084; duties included; browser read 2026-12-08 11:51Z),855.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,355420832785,7.5,Farfetch (US 7.5 Wide; style 686084; duties included; browser read 2026-12-08 11:51Z),1032.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,355420832785,9.5,no in-stock source found 2026-12-08,,0,2026-12-08T06:14:50Z,changed
+2026-12-08T06:14:50Z,355420832785,10.5,no in-stock source found 2026-12-08,,0,2026-12-08T06:14:50Z,changed
+2026-12-08T06:14:50Z,355422763143,8.5,no in-stock source found 2026-12-08,,0,2026-12-08T06:14:50Z,changed
+2026-12-08T06:14:50Z,820253018257,11,Farfetch (EU 44; style WEBBYMOHW; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,270.00,1,2026-12-08T06:14:50Z,down
+2026-12-08T06:14:50Z,820253018386,12,Farfetch (IT 45; style MZUQHGA348CRJ89; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,1032.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253018496,8,Farfetch (EU 41; style CS2392A0218; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,787.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253018496,12,Farfetch (EU 45; style CS2392A0218; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,787.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253018812,7,Farfetch (FR 40; style BH00AYH1WF; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,723.00,1,2026-12-08T06:14:50Z,down
+2026-12-08T06:14:50Z,820253018812,8.5,Farfetch (FR 41.5; style BH00AYH1WF; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,723.00,1,2026-12-08T06:14:50Z,down
+2026-12-08T06:14:50Z,820253018812,9,Farfetch (FR 42; style BH00AYH1WF; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,723.00,1,2026-12-08T06:14:50Z,down
+2026-12-08T06:14:50Z,820253018812,9.5,no in-stock source found 2026-12-08,,0,2026-12-08T06:14:50Z,changed
+2026-12-08T06:14:50Z,820253018812,13,Farfetch (FR 46; style BH00AYH1WF; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,723.00,1,2026-12-08T06:14:50Z,down
+2026-12-08T06:14:50Z,820253018968,10,Farfetch (FR 43; style FUSKDK12BICOE25; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,990.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253018968,11,Farfetch (FR 44; style FUSKDK12BICOE25; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,990.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253019164,7,Farfetch (EU 40; style S57WS0515P7383; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,882.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253019164,8,Farfetch (EU 41; style S57WS0515P7383; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,833.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253019164,9,Farfetch (EU 42; style S57WS0515P7383; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,833.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820253019164,10,Farfetch (EU 43; style S57WS0515P7383; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,833.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820256466735,7,Farfetch (FR 40; style BH1047H1XA; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,1020.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820256466735,8,Farfetch (FR 41; style BH1047H1XA; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,709.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820256466735,10,Farfetch (FR 43; style BH1047H1XA; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,618.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820256466735,11,Farfetch (FR 44; style BH1047H1XA; duties included; size menu read in browser 2026-12-08); other stores not rechecked today,699.00,1,2026-12-08T06:14:50Z,up
+2026-12-08T06:14:50Z,820416495580,7.5,Cettire (EU 40.5 in stock; style CS2288A5355; per-size US price from page data 2026-12-02; duties included; +$25 shipping via config),366.53,1,2026-12-07T05:05:00Z,up
+2026-12-08T06:14:50Z,820416495580,11,Cettire (EU 44 in stock; style CS2288A5355; per-size US price from page data 2026-12-02; duties included; +$25 shipping via config),309.11,1,2026-12-07T05:05:00Z,down
