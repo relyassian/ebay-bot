@@ -3,6 +3,13 @@ _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
 
+## Daily listing run 2026-12-08 ~5:15-6:10am ET (scheduled, cloud, Firecrawl only)
+- HEALTH: daily-sync green (08:32Z), eBay limit unchanged: AmountLimitRemaining $1,734.44 of $470,000, so new candidates stay waiting_limit. stats.json Dec 7: 302 of 376 products live>0 (goal 500; Dec 8 stats not yet written).
+- FIXED 9 invalid drafts (missing Style, Error 21919303), pushed: Helmut Lang bomber x2 (`Bomber Jacket`), logo sweater (`Pullover`), Fair Isle sweater (`Crewneck`), Off-White flight crossbody (`Crossbody`) and sling bag (`Sling Bag`), Palm Angels track jackets x3 (`Track Jacket`). Values are guesses; a new notice will show if eBay rejects them. The "quota spent after 39 listings" note is just the 3am reset.
+- MONITOR: Firecrawl worked for ~96 Jomashop productDetail reads (oldest stamped first), then daily credits ran out (resets 2026-12-09 04:35Z). source_prices.csv: 146 sizes refreshed, 16 marked sold out, none got pricier. 16 Jomashop products NOT refreshed (credit error): bally-sussex-sonney, ferragamo-atlante-lace-up, ferragamo-gancini-slip-on, ferragamo-nima-knit x2 (021221-760916/760934), fendi-flow x2, ferragamo-cosma x3, ferragamo-hybrid-slip-ons-021271-772342, jimmy-choo-rome-f x2, bally-vrey, ferragamo-gancini-padded-ski-boots, roberto-cavalli ankle boots. GOAT (395 rows), Nordstrom Rack (234), Cettire (75), StockX (130) rows were not refreshed: GOAT/StockX need the Mac run, others need Firecrawl.
+- NEW CANDIDATES: 0 (credits spent on the refresh, nothing publishes anyway under the limit).
+- NEXT: after 04:35Z Dec 9: refresh the 16 Jomashop keys above and the rest of the Jomashop rows, then Rack/Cettire re-reads, then new lower-priced candidates.
+
 ## Daily listing run 2026-12-07 ~9:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
 - Same blocker: Firecrawl MCP credits out (confirmed by a test call at 02:13Z; resets 2026-12-08 04:35Z), no other route to store pages. 0 new candidates, 0 rows refreshed.
 - Health: no invalid drafts (notices.json: 5 limit errors + 1 "call quota spent" note, nothing to fix). eBay limit unchanged: $1,734.44 left of $470,000. stats.json Dec 7: 302 of 376 products live>0 (goal 500).
