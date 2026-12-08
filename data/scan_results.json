@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T20:30:15Z",
+ "checked": "2026-12-08T22:36:23Z",
  "items": {
   "off_hoodie_pixel": {
    "n": 4,
@@ -34,8 +34,8 @@
    "cheapest": 230.0,
    "p25": 230.0,
    "top": [
-    "NWT Off White Men's Black Arrows Smooth Leather Belt Size 36 100",
-    "NWT Off White Men's Black Arrows Smooth Leather Belt Mens Size 38 105"
+    "NWT Off White Men's Black Arrows Smooth Leather Belt Mens Size 38 105",
+    "NWT Off White Men's Black Arrows Smooth Leather Belt Size 36 100"
    ]
   },
   "off_belt_plaque": {
@@ -108,7 +108,7 @@
    ]
   },
   "pa_shorts": {
-   "n": 40,
+   "n": 41,
    "median": 129.11,
    "cheapest": 60.87,
    "p25": 128.84,
@@ -146,10 +146,10 @@
    "top": []
   },
   "canali_shirt": {
-   "n": 20,
-   "median": 194.98,
+   "n": 19,
+   "median": 202.96,
    "cheapest": 89.94,
-   "p25": 130.24,
+   "p25": 130.0,
    "top": [
     "Canali Impeccabile Dress Shirt Italy Mens 17.5 / 44 Gray White Cotton Striped XL",
     "NEW CANALI IMPECCABLE DRESS SHIRT size 42(16.5) 100% COTTON"
