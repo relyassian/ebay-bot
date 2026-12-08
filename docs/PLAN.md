@@ -51,3 +51,6 @@
 - Phase 1: 100 stores read automatically + 500 items live. Phase 2: 500 stores + 1,000 items live. Then raise again each week.
 - Status Dec 8: 59 feed stores, ~296 live listings. Blockers: eBay $470k listed-value cap (weekly Tuesday 11:17 ET limit request is scheduled), daily API quota (resets 3am ET).
 - Weekly routine: discover new store feeds (bot/discover.py + new domain batch), screen (bot/screen.py), Terapeak-check top men's candidates, request limit increase, report counts vs targets.
+
+## New channel idea (Rafael, Dec 8 02:27 ET): eBay Motors car parts store
+Not started. Shares the same eBay account and the same $470k listed-value cap, so the limit increase comes first. Needs: parts-compatibility (year/make/model) data, supplier with real stock feed, return policy (eBay Motors expects returns), niche pick. Research before any purchase or listing.
