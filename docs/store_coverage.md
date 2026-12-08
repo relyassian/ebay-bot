@@ -36,3 +36,6 @@ Results so far: Fendi Match sneakers avg $276 (mixed, 38 sellers); Fendi Collaps
 
 ## Dec 8 discovery run (bot/discover.py, 90 domains)
 25 public Shopify feeds readable; 64 not (blocked/non-Shopify), left alone. Added to data/feeds.yaml: packershoes, notre, feature, apb, dtlr, sneakersnstuff, oneblockdown, overkill, asphaltgold, stadiumgoods, doverstreet, baseblu, thedoublef, eleonorabonucci, rubaiyat, nakedcph, patta, nrml, blendsus, lapstone, rickowens-eu. Skipped: pinkcherry, universalstore, unionlosangeles (not relevant). Full list: data/discovered_feeds.csv.
+
+## Dec 8 discovery batch 2 (243 domains)
+44 readable, 198 not. Added 26 more feeds (skipped: brand's own sites, pre-owned resale sites like Fashionphile/Luxury Promise since new items only). Total feed stores now in data/feeds.yaml. Path past 100: affiliate feeds (Awin/Rakuten/CJ/Impact) need Rafael's signup; Mac collector for blocked stores; weekly eBay limit-increase request (Tuesdays 11:17 ET).
