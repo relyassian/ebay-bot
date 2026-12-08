@@ -2,6 +2,12 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Daily listing run 2026-12-08 ~9:10am ET (scheduled, cloud) - BLOCKED, NO RESEARCH
+- Firecrawl MCP credits out again (test call 14:15Z; resets 2026-12-09 04:35Z). Shell reaches jomashop.com but its GraphQL answers "Bot Protection Triggered" (not bypassed). WebFetch permission requests go unanswered in scheduled runs. 0 new candidates, 0 rows refreshed, no data files changed.
+- HEALTH: daily-sync last green 12:24Z. eBay limit unchanged: $1,734.44 left of $470,000 (69 limit notices, 5 "quota" notes; no invalid drafts to fix). stats.json Dec 7: 302 of 376 products live>0 (goal 500; Dec 8 not written yet).
+- source_prices.csv 1,612 rows at 14:14Z: 896 under 12h, 438 at 12-36h, 278 over 36h (off sale until refreshed). StockX (Dec 6), Rack (Dec 7), Cettire rows are the stale ones.
+- NEXT: Mac-browser run for StockX/Rack/Cettire rows; Firecrawl run after 04:35Z Dec 9 (4:13am ET run covers it).
+
 
 ## Daily research run 2026-12-08 ~6:40-8:30am ET (scheduled, Mac browser reachable)
 - Guard passed (newest row 05:17am ET). REFRESHED via the Mac built-in browser: Jomashop 121 stale products (productDetail per size; 284 sizes re-priced, 20 sold-out sizes dropped so the bot hides them; coupon BF45 still live, has_coupon=1 on most men's shoes; 53 sizes of products missing from the category list got x0.55 only where the previous row already carried the coupon, 48 got plain price) and GOAT 72 products / 401 rows (buy_bar_data; Gucci size = GOAT UK +0.5, D&G/Balenciaga/Bottega/McQueen EU-33, Ferragamo/Prada as listed; 20 sizes have no new ask; 52 prices moved vs Dec 6).
