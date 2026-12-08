@@ -71,3 +71,4 @@ Rafael may bring his own distributor; vet it against this before anything is bou
 - Returns gap to solve: eBay Motors parts expect a 30-day minimum buyer window with free return label; supplier windows are usually 30 days from invoice, so the buyer's clock outlasts ours. Need a supplier that accepts returns for the buyer's full window, or price the return cost in.
 - Aftermarket is fine if labelled "aftermarket/replacement"; counterfeit brand parts are banned by eBay (account block).
 - Rafael may bring his own distributor; vet it against the checklist above.
+- Dec 8 03:35 ET: parked the 10 highest-value zero-view/zero-watcher listings (about $17k) as a test: `sync.parked_items` in config.yaml. Check next run that eBay's refusals ("exceed the amount you can list") drop; remove ids to bring listings back.

@@ -106,6 +106,7 @@ sync:
   auto_raise_pct: 0.15        # Rafael, Oct 5: raises up to +15% happen automatically; bigger ones wouldn't sell → size stays off sale
   out_of_stock_grace_reads: 2   # Rafael, Dec 3: stores often hold several pairs; hide a size only after 2 different fresh sold-out reads
   allow_single_source: true   # Rafael, Oct 1: list/relist with just 1 store in stock; he accepts the cancellation risk
+  parked_items: [820204075517, 820205221528, 820434609850, 820434609206, 820434608247, 820434607954, 820434608380, 820434607909, 820434608948, 820434609560]  # Dec 8 test batch (Rafael: park, don't delete): zero views and zero watchers in 7 days; remove an id to bring it back
   ignore_items: [358573823614]  # AirPods Max — Rafael's own item
   single_source_items: [356084785661]  # Ferragamo cufflinks: only Cettire stocks them; Rafael OK'd (Sept 30)
   ignore_title_words: [AirPods]  # Rafael's personal electronics listings: never touched by the bot
