@@ -2,6 +2,11 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Daily listing run 2026-12-08 ~11:15am ET (scheduled, cloud) - BLOCKED, NO RESEARCH
+- Firecrawl credits still out (test call 16:14Z; resets 2026-12-09 04:35Z). WebFetch permission request unanswered (scheduled run). Apify web-fetch exists but advertises bot-protection bypass and costs money: not used (Rafael's rule: never bypass bot blocks).
+- HEALTH: daily-sync green 12:24Z. eBay limit unchanged $1,734.44 left of $470,000 (notices: 5 limit errors + 1 quota note; no invalid drafts). stats.json Dec 7: 302 of 376 products live>0 (goal 500).
+- 0 new candidates, 0 rows refreshed. NEXT: 4:13am ET Dec 9 run (after credits reset) or a Mac-browser run.
+
 ## Daily listing run 2026-12-08 ~9:10am ET (scheduled, cloud) - BLOCKED, NO RESEARCH
 - Firecrawl MCP credits out again (test call 14:15Z; resets 2026-12-09 04:35Z). Shell reaches jomashop.com but its GraphQL answers "Bot Protection Triggered" (not bypassed). WebFetch permission requests go unanswered in scheduled runs. 0 new candidates, 0 rows refreshed, no data files changed.
 - HEALTH: daily-sync last green 12:24Z. eBay limit unchanged: $1,734.44 left of $470,000 (69 limit notices, 5 "quota" notes; no invalid drafts to fix). stats.json Dec 7: 302 of 376 products live>0 (goal 500; Dec 8 not written yet).
