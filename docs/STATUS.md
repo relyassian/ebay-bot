@@ -1529,3 +1529,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Firecrawl credits are back (search worked 08:31Z).
 - Added 6 new-goods Shopify feeds to data/feeds.yaml (Balmain, AMI Paris, Bally, Moschino, Reebok, Stussy). Skipped Fashionphile, Hardly Ever Worn It, Madison Avenue Couture, LuxeDH (pre-owned: new-only rule). Widened data/discover_domains.txt by ~60 retailers; discover-feeds and feeds runs started 08:32Z, results not yet reviewed.
 - Next: review discovered_feeds.csv + feed_candidates.csv (drop artifacts: retail like 11500 = cents bug, women's, implausible retail), queue clean candidates, add working discovered stores to feeds.yaml, then refresh Jomashop/GOAT/StockX/Cettire rows via Firecrawl.
+
+## Afternoon monitor + listing push 2026-12-09 ~3:45pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
+- Firecrawl credits still out (test 20:4xZ; resets 2026-12-10 04:35Z). Jomashop product page returns 200 but prices/sizes load by JavaScript (no data in HTML); no bot protection bypassed. 0 new candidates, 0 rows refreshed.
+- Live: stats.json Dec 9 = 308 of 383 products live>0 (goal 500). drafts_state: 368 live, 181 waiting_limit, 35 invalid (24 missing Style/material, 11 EU/UK-only size: nothing fixable without store data), 4 blocked.
+- Stale: 149 of 365 sourced products have newest row >12h (71 GOAT read Dec 8, ~35 Nordstrom Rack Dec 7, rest StockX/Farfetch/Cettire/Antonioli/END). Newest row 12:21Z. No sizes flagged under $50 (no new reads).
+- NEXT: Dec 10 4:13am ET run after 04:35Z, or a Mac-browser run. Fix for repeated blank runs: add Firecrawl credits.
