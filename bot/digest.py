@@ -254,6 +254,10 @@ def summarize_needs(act: list[dict]) -> list[str]:
                    "Those listings keep their old price and stock until room opens. Fix: limit request goes in every Tuesday; I can also end low-profit listings to free room.")
     if quota:
         out.append("🟡 eBay's daily call limit was used up, so some updates were skipped. They run first after the 3am reset, nothing to do.")
+    refused = [n for n in rest if "refused the change" in n["text"]]
+    if refused:                                  # one line instead of one per listing
+        out.append(f"⚠️ eBay also refused {len(refused)} other listing changes (same cause when the limit is full; I retry each run).")
+    rest = [n for n in rest if n not in refused]
     for n in rest:
         t = n["text"]
         m = re.search(r"item specific (.+?) is missing", t)
@@ -276,31 +280,28 @@ def format_digest(now, sold, listings, live, watchers, dw, views, unanswered, he
         L.append(f"<b>💰 SOLD: {len(sold)} · ${total:,.0f}</b>")
         L += [f"   • {escape(r['title'][:38])} · US {r['size']} · ${float(r['sold_price']):,.0f}" for r in sold]
         L.append("")
-    L.append(f"Listings on eBay: {listings} ({live} with sizes for sale)")
-    L.append(f"👀 Watchers: {watchers} total")
-    L.append(f"   Yesterday: {d(dw) or 'n/a'} · Past week: {d(dw7) or 'n/a'}")
-    if views:
-        L.append(f"👁 Views: {sum(views[0].values()):,} yesterday · {sum(views[1].values()):,} past week")
-    L.append(f"Stores we check for prices: {stores}")
-    L.append(f"   Last store scan: {_ago(scan)}")
-    L.append(f"   Last price/stock check at stores: {_ago(prices)}")
-    try:
-        L.append(f"   Last eBay update sent: {datetime.fromisoformat((ROOT / 'data' / 'last_daily_run.txt').read_text().strip()):%b %-d}")
-    except Exception:
-        pass
-    if room:
-        L.append(f"📦 Room left to list: ${room[1]:,.0f} of eBay's $470k limit (about ${room[0]:,.0f} listed)")
-    L.append(f"Buyer messages waiting for you: {len(unanswered)}" + "".join(
-        f"\n   • {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:60])}" for m in unanswered[:5]))
-    L += ["", health]
     lines = summarize_needs(act)
-    L.append("")
     if lines:
-        L.append(f"<b>⚠️ Problems to look at ({len(lines)})</b>")
+        L.append(f"<b>⚠️ Needs attention ({len(lines)})</b>")
         L += [escape(x, quote=False) for x in lines[:6]]
         if len(lines) > 6:
             L.append(f"…and {len(lines) - 6} more")
     else:
-        L.append("✅ No problems, nothing for you to do")
+        L.append("✅ Nothing needs you")
+    if unanswered:
+        L.append(f"✉️ <b>Buyer messages waiting: {len(unanswered)}</b>" + "".join(
+            f"\n   • {escape(str(m.get('sender', '')))}: {escape(str(m.get('body', ''))[:60])}" for m in unanswered[:5]))
+    L += ["", "<b>Listings</b>", f"   {listings} on eBay · {live} with sizes for sale"]
+    if room:
+        L.append(f"   Room under eBay's $470k limit: ${room[1]:,.0f} (about ${room[0]:,.0f} listed)")
+    L += ["", "<b>Interest</b>", f"   👀 Watchers: {watchers} ({d(dw) or 'n/a'} yesterday, {d(dw7) or 'n/a'} week)"]
+    if views:
+        L.append(f"   👁 Views: {sum(views[0].values()):,} yesterday · {sum(views[1].values()):,} week")
+    L += ["", "<b>Bot</b>", f"   {stores} stores checked · last scan {_ago(scan)} · last price check {_ago(prices)}"]
+    try:
+        L.append(f"   Last eBay update: {datetime.fromisoformat((ROOT / 'data' / 'last_daily_run.txt').read_text().strip()):%b %-d}")
+    except Exception:
+        pass
+    L.append("   " + health)
     return "\n".join(L)
 
