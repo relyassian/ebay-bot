@@ -1485,3 +1485,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Ticket 261202-000087 (App Check, Trading API, "Call limit increase for Trading API: private seller tool for my own eBay store") was filed Dec 2 5:03pm ET. eBay Developer Support replied by email Dec 2 7:08pm ET: "We are checking your request." Status still In Progress on Dec 8, no decision yet.
 - The Dec 2 request quoted ~157 listings and a forecast of ~25,000 calls/day; today's numbers are ~296 live listings (goal 500) and the daily quota ran out before the 12:24Z and 22:35Z syncs finished. A follow-up note with current numbers can be added on the ticket ("Update this Question"); the text box did not show in the browser pane, so nothing was added yet.
 - Do NOT open a duplicate request. Next: check the ticket again Tuesday with the weekly limit request.
+
+## Dec 9 ~3:45am ET: expansion + chain fix
+- sale-alerts chain had stopped 00:51Z (phantom queued Dec 7 run blocked "next run" check); guard now ignores queued runs older than 2h (ca8df0e); chain restarted 08:28Z. Daily sync starts from the chain at the first block ending after 7:37am ET.
+- Firecrawl credits are back (search worked 08:31Z).
+- Added 6 new-goods Shopify feeds to data/feeds.yaml (Balmain, AMI Paris, Bally, Moschino, Reebok, Stussy). Skipped Fashionphile, Hardly Ever Worn It, Madison Avenue Couture, LuxeDH (pre-owned: new-only rule). Widened data/discover_domains.txt by ~60 retailers; discover-feeds and feeds runs started 08:32Z, results not yet reviewed.
+- Next: review discovered_feeds.csv + feed_candidates.csv (drop artifacts: retail like 11500 = cents bug, women's, implausible retail), queue clean candidates, add working discovered stores to feeds.yaml, then refresh Jomashop/GOAT/StockX/Cettire rows via Firecrawl.
