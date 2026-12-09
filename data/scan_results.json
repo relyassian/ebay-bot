@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T14:16:37Z",
+ "checked": "2026-12-09T16:15:57Z",
  "items": {
   "off_hoodie_pixel": {
    "n": 4,
@@ -62,8 +62,8 @@
    ]
   },
   "off_backpack": {
-   "n": 4,
-   "median": 57.49,
+   "n": 5,
+   "median": 69.99,
    "cheapest": 41.99,
    "p25": 45.0,
    "top": [

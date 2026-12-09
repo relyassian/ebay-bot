@@ -133,7 +133,7 @@ market 820428207225: ours None vs cheapest - (0 others) · Jimmy Choo Diamond X 
 market 820428207446: ours None vs cheapest - (0 others) · Jimmy Choo Rome/M Low Top Lace-Up Trainers White/S
 market 820428255117: ours 699.99 vs cheapest - (0 others) · Bally Odeon Oliver Leather Brogue Oxfords Black Me
 market 820428255228: ours None vs cheapest - (0 others) · Ferragamo Dinamic Lace-Up Derby Shoes Black Men's 
-market 820429838763: ours 649.99 vs cheapest - (0 others) · Balenciaga Anatomic Runner Sneakers Grey Mix Men's
+market 820429838763: ours 649.99 vs cheapest 876.0 (1 others) · Balenciaga Anatomic Runner Sneakers Grey Mix Men's
 market 820429838943: ours 799.99 vs cheapest - (0 others) · Balenciaga Anatomic Runner Sneakers White Men's Au
 market 820429839102: ours 169.99 vs cheapest - (0 others) · Bally Asaka Leather Low-Top Sneakers Marine Women'
 market 820429839404: ours None vs cheapest - (0 others) · Bally Bahati Calf Suede Sneakers Black Women's New
@@ -143,7 +143,7 @@ market 820429839969: ours 169.99 vs cheapest - (0 others) · Bally Marlys Leathe
 market 820429840119: ours 359.99 vs cheapest 233.12 (2 others) · Bally Nilder Leather Oxford Shoes Black Men's New
 market 820429840230: ours 519.99 vs cheapest - (0 others) · Burberry Creeper Leather Chelsea Boots Black Men's
 market 820429840398: ours 319.99 vs cheapest - (0 others) · Common Projects Bball Low Top Sneakers Burgundy Wo
-market 820429840539: ours 319.99 vs cheapest - (0 others) · Common Projects Original Achilles Low-Top Sneakers
+market 820429840539: ours 319.99 vs cheapest 225.0 (1 others) · Common Projects Original Achilles Low-Top Sneakers
 market 820429840634: ours 329.99 vs cheapest - (0 others) · Common Projects Tournament Canvas Low Top Sneakers
 market 820429840825: ours 219.99 vs cheapest - (0 others) · Common Projects Tournament Canvas Sneakers Black W
 market 820429841062: ours 249.99 vs cheapest 270.0 (1 others) · Common Projects Tournament Canvas Sneakers White W
@@ -282,7 +282,7 @@ market 820205329339: ours None vs cheapest 477.95 (2 others) · Gucci Ace GG Sup
 market 820205329431: ours 629.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Perforated Interlo
 market 820205329595: ours None vs cheapest 282.0 (17 others) · Gucci MAC80 Low Top Sneakers Off-White Leather Men
 market 820205329783: ours 699.99 vs cheapest - (0 others) · Gucci Tennis 1977 High Top Sneakers Beige/Ebony GG
-market 820205389034: ours 2459.99 vs cheapest 1443.9 (1 others) · Louis Vuitton LV Skate Low Top Sneakers Beige/Whit
+market 820205389034: ours 2399.99 vs cheapest 1443.9 (1 others) · Louis Vuitton LV Skate Low Top Sneakers Beige/Whit
 market 820440204158: ours 179.99 vs cheapest - (0 others) · Bally Bitti Nubuck Leather Sneakers Caillou Women'
 market 820440204243: ours 199.99 vs cheapest 35.91 (1 others) · Bally Davyn Low-Top Sneakers Dye Blue/Flor Women's
 market 820440204372: ours 239.99 vs cheapest - (0 others) · Bally Davyn Mesh Low-Top Sneakers Black/Garconne W
@@ -381,73 +381,122 @@ market 820457438787: ours None vs cheapest 169.99 (2 others) · Alexander McQuee
 market 820457439032: ours None vs cheapest - (0 others) · Balenciaga Comfy Loafers Black Men's Authentic New
 market 820457439345: ours None vs cheapest - (0 others) · Balenciaga Lady in Shades Oversized T-Shirt Black 
 market 820457439539: ours None vs cheapest - (0 others) · Bally Merry Leather High Top Sneakers Red/Black Me
-Price check: 379 listings compared, 45 priced more than 5% above another seller.
+market 820458005919: ours 329.99 vs cheapest - (0 others) · 44 Label Group CLASSIC ZIP HOODIE Black Men's New
+market 820458006017: ours 519.99 vs cheapest - (0 others) · Ferragamo Lulio Low Top Sneakers Blue Men's Authen
+market 820458006099: ours 599.99 vs cheapest - (0 others) · Ferragamo Nima Knit Sneakers Orange Men's Leather 
+Price check: 382 listings compared, 46 priced more than 5% above another seller.
+shipto 820458005919: opened to Worldwide
+shipto 820458006017: opened to Worldwide
+shipto 820458006099: opened to Worldwide
+title 820458006099: "Ferragamo Nima Knit Sneakers Orange Men's Leather Authentic New" -> "Ferragamo Nima Knit Sneakers Orange Leather Men's Authentic New"
 SYNC ERRORS:
-McQueen Oversized Mcqueen T-Shirt Black New (820457438787): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 698.31 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
+McQueen Oversized Mcqueen T-Shirt Black New (820457438787): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "You and your buyers can have confidence that this item will un)
+Balenciaga Comfy Loafers Black New (820457439032): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Balenciaga Lady in Shades Oversized T-Shirt… (820457439345): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "You and your buyers can have confidence that this item will un)
+Louis Vuitton LV Skate Low Top Sneakers… (820205389034): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Gucci Run Low Top Sneakers White Black Knit New (820207186802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Brunello Cucinelli Panelled Suede Low Top… (820253018386): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+D&G Portofino Lambskin Low Top Sneakers… (820253018496): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Givenchy Padded Nylon and Leather Trainer Low… (820253018812): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Lanvin Curb Cut-Out Lace-Up Low Top Sneakers… (820253018968): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Maison Margiela Sprinters Low Top Sneakers… (820253019164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Givenchy Gent Leather Derby Black New (820256466735): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
+Gucci Re-Web Low Top Sneakers White Leather New (820277098190): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Ferragamo Moccasin with Reversible Gancini Bit… (355420832785): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
+Burberry Bubble Lightweight EVA Sneakers Clay… (820414705234): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Burberry Bubble Sneakers Knight New (820414705282): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
+Gucci Tennis 1977 Low Top Sneakers Beige/Ebony… (355423513413): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
+Gucci Ragazzo Loafers Black Leather New (820416364275): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Gucci Ragazzo Loafers In Embossed GG Leather… (820416364405): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
+Rick Owens x Moncler Drawstring Jogger Dark… (820416407649): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Authenticity Guarantee', 'Funds from your sales may be unavail)
+Bally Bahati Calf Suede Sneakers Black Women's… (820429839404): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Kuba White Lambskin Sneakers Women's New (820429839833): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Roberto Cavalli Tiger Tooth Low-Top Sneakers… (820429843519): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Bally Asaka Leather Low-Top Sneakers Vino… (820429894073): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Athyna Calf Suede Sneakers Ink Women's New (820429894164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Bally Fridia Leather Low-Top Sneakers Blanc… (820429894768): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Mikki Leather Low-Top Sneakers… (820429894981): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Ferragamo Dennis Macrame Low-Top Sneakers Pink… (820429895934): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Rick Owens x Moncler Jumbo Short Sleeve T-Shirt… (820312366372): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Ryver Leather Low-Top Sneakers White/Red… (820440205137): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Autry Medalist Low Bicolor Sneakers White/Black… (820434917526): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Axel Arigato Dice-A Low-Top Sneakers… (820434918085): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Asha Leather High-Top Sneakers Black… (820434918546): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Bally Bitti Nubuck Leather Sneakers Blue Sky… (820434918772): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Fridia Leather Low-Top Sneakers Black… (820434918974): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Bally Glendy Leather Low-Top Sneakers Ink/Blue… (820434919120): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Bally Wiera White Leather Low-top Sneakers… (820434919258): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Asaka Leather Low-Top Sneakers Black… (820434858603): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Athyna Calf Suede Low-Top Sneakers… (820434858685): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Biara Woven Leather Low-Top Sneakers… (820434858782): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
+Stuart Weitzman Black Sondra Ankle Boots… (820434779164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Dean Fabric and Leather Sneakers Dusty… (820434607776): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Bally Delisa Black Leather Loafers Women's New (820434607845): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
+Burberry Bubble Lace-Up Sneakers Clay Women's… (820434609256): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", "This item is eligible for Authenticity Guarantee. This include)
 📋 Daily eBay check · Wed Dec 9
 
-What I did: put 34 listings back on sale; raised the price a little on 21 listings because the store got pricier; lowered the price 3% on 1 listing that hadn't sold in a week; kept 21 off sale until a 2nd store has them.
+What I did: raised the price a little on 5 listings because the store got pricier; lowered the price 3% on 1 listing that hadn't sold in a week; kept 21 off sale until a 2nd store has them.
 Nothing for you to do.
 
-⚠️ Couldn't update 1 listing(s); I'm looking into it:
-• McQueen Oversized Mcqueen T-Shirt Black New (820457438787): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the a
-{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxMDY3/z/PHsAAeSwFkJrGUlo/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBalenciaga Comfy Loafers Black New\nSizes: all 2 sizes · you'd make $102\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820457439032"}
-{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxMDY3/z/pSQAAeSwuplrGUlr/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBalenciaga Lady in Shades Oversized T-Shirt…\nSizes: all 2 sizes · you'd make $101\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820457439345"}
-{'photo': 'https://i.ebayimg.com/00/s/MTMzNFgxMDAw/z/VdYAAeSwSq1q1Sxd/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBrunello Cucinelli Panelled Suede Low Top…\nSizes: US 12 · you'd make $211\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820253018386"}
-{'photo': 'https://i.ebayimg.com/00/s/MTMzNFgxMDAw/z/1fsAAeSwioxq2vsz/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nGivenchy Padded Nylon and Leather Trainer Low…\nSizes: US 7, 8.5, 9, 13 · you'd make $307\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820253018812"}
-{'photo': 'https://i.ebayimg.com/00/s/MTMzNFgxMDAw/z/-OUAAeSwMVVq4hG1/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nMaison Margiela Sprinters Low Top Sneakers…\nSizes: US 10, 12 · you'd make $54–$224\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820253019164"}
+⚠️ Couldn't update 47 listing(s); I'm looking into it:
+• McQueen Oversized Mcqueen T-Shirt Black New (820457438787): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Balenciaga Comfy Loafers Black New (820457439032): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list.
+• Balenciaga Lady in Shades Oversized T-Shirt… (820457439345): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
+• Louis Vuitton LV Skate Low Top Sneakers… (820205389034): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can
+• Gucci Run Low Top Sneakers White Black Knit New (820207186802): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Brunello Cucinelli Panelled Suede Low Top… (820253018386): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you c
+• D&G Portofino Lambskin Low Top Sneakers… (820253018496): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can
+• Givenchy Padded Nylon and Leather Trainer Low… (820253018812): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Lanvin Curb Cut-Out Lace-Up Low Top Sneakers… (820253018968): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Maison Margiela Sprinters Low Top Sneakers… (820253019164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Givenchy Gent Leather Derby Black New (820256466735): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can li
+• Gucci Re-Web Low Top Sneakers White Leather New (820277098190): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Ferragamo Moccasin with Reversible Gancini Bit… (355420832785): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Burberry Bubble Lightweight EVA Sneakers Clay… (820414705234): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Burberry Bubble Sneakers Knight New (820414705282): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list
+• Gucci Tennis 1977 Low Top Sneakers Beige/Ebony… (355423513413): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Gucci Ragazzo Loafers Black Leather New (820416364275): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can 
+• Gucci Ragazzo Loafers In Embossed GG Leather… (820416364405): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Rick Owens x Moncler Drawstring Jogger Dark… (820416407649): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
+• Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
+• Bally Bahati Calf Suede Sneakers Black Women's… (820429839404): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Bally Kuba White Lambskin Sneakers Women's New (820429839833): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Roberto Cavalli Tiger Tooth Low-Top Sneakers… (820429843519): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Bally Asaka Leather Low-Top Sneakers Vino… (820429894073): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you c
+• Bally Athyna Calf Suede Sneakers Ink Women's New (820429894164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
+• Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Bally Fridia Leather Low-Top Sneakers Blanc… (820429894768): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
+• Bally Mikki Leather Low-Top Sneakers… (820429894981): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can li
+• Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can
+• Ferragamo Dennis Macrame Low-Top Sneakers Pink… (820429895934): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Rick Owens x Moncler Jumbo Short Sleeve T-Shirt… (820312366372): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
+• Bally Ryver Leather Low-Top Sneakers White/Red… (820440205137): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Autry Medalist Low Bicolor Sneakers White/Black… (820434917526): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
+• Axel Arigato Dice-A Low-Top Sneakers… (820434918085): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can li
+• Bally Asha Leather High-Top Sneakers Black… (820434918546): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Bally Bitti Nubuck Leather Sneakers Blue Sky… (820434918772): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Bally Fridia Leather Low-Top Sneakers Black… (820434918974): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
+• Bally Glendy Leather Low-Top Sneakers Ink/Blue… (820434919120): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
+• Bally Wiera White Leather Low-top Sneakers… (820434919258): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Bally Asaka Leather Low-Top Sneakers Black… (820434858603): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Bally Athyna Calf Suede Low-Top Sneakers… (820434858685): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you ca
+• Bally Biara Woven Leather Low-Top Sneakers… (820434858782): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you 
+• Stuart Weitzman Black Sondra Ankle Boots… (820434779164): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you ca
+• Bally Dean Fabric and Leather Sneakers Dusty… (820434607776): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
+• Bally Delisa Black Leather Loafers Women's New (820434607845): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+• Burberry Bubble Lace-Up Sneakers Clay Women's… (820434609256): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/aqMAAeSwdrhq1qXb/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Noel Driver Loafer Black Leather Driving…\nSizes: US 12.5 · now from $529.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820205221755"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/dsIAAeSwP1Rq1qWY/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nGucci Rhyton Interlocking G Star Leather Low…\nSizes: US 7 · now from $529.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820207186641"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/0BQAAeSwzvtq1qXr/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nFerragamo Cosma High Top Sneakers Black New\nSizes: all 2 sizes · now from $419.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820228649253"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/vcIAAeSwoupq1qXx/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nFerragamo Lunar Paneled Slip-On Sneakers Red New\nSizes: US 8, 9, 10, 11, 12 · now from $269.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820229263683"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/L18AAeSwJidq1qXw/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nFerragamo Nima Knit Low Top Sneakers Blue New\nSizes: US 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11.5 · now from $379.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820229263765"}
 Also changed:
-• Back On Sale: Givenchy Gent Leather Derby Black New (US 8, 10, 11) https://www.ebay.com/itm/820256466735
-• Back On Sale: Ferragamo Moccasin with Reversible Gancini Bit… (US 5.5, 8, 9) https://www.ebay.com/itm/355420832785
-• Back On Sale: Burberry Bubble Lightweight EVA Sneakers Clay… (all 2 sizes) https://www.ebay.com/itm/820414705234
-• Back On Sale: Burberry Bubble Sneakers Knight New (all 2 sizes) https://www.ebay.com/itm/820414705282
-• Back On Sale: Rick Owens x Moncler Drawstring Jogger Dark… (all 3 sizes) https://www.ebay.com/itm/820416407649
-• Back On Sale: Bally Bahati Calf Suede Sneakers Black Women's… (US 4.5) https://www.ebay.com/itm/820429839404
-• Back On Sale: Bally Kuba White Lambskin Sneakers Women's New (US 4.5, 5.5, 9.5) https://www.ebay.com/itm/820429839833
-• Back On Sale: Roberto Cavalli Tiger Tooth Low-Top Sneakers… (US 8) https://www.ebay.com/itm/820429843519
-• Back On Sale: Bally Athyna Calf Suede Sneakers Ink Women's New (US 4.5) https://www.ebay.com/itm/820429894164
-• Back On Sale: Bally Bahati Calf Suede Sneakers Black/Blush… (US 7.5) https://www.ebay.com/itm/820429894248
-• Back On Sale: Bally Mikki Leather Low-Top Sneakers… (US 5) https://www.ebay.com/itm/820429894981
-• Back On Sale: Bottega Orbit Technical Runner Sneakers… (US 9, 10) https://www.ebay.com/itm/820429895188
-• Back On Sale: Ferragamo Dennis Macrame Low-Top Sneakers Pink… (US 6) https://www.ebay.com/itm/820429895934
-• Back On Sale: Kenzo Dome Mixed Wool Low Top Sneakers Rose New (US 8, 8.5, 10) https://www.ebay.com/itm/820429896179
-• Back On Sale: Rick Owens x Moncler Jumbo Short Sleeve T-Shirt… (US S) https://www.ebay.com/itm/820312366372
-• Back On Sale: Bally Ryver Leather Low-Top Sneakers White/Red… (US 5.5) https://www.ebay.com/itm/820440205137
-• Back On Sale: Autry Medalist Low Bicolor Sneakers White/Black… (US 5) https://www.ebay.com/itm/820434917526
-• Back On Sale: Axel Arigato Dice-A Low-Top Sneakers… (US 5) https://www.ebay.com/itm/820434918085
-• Back On Sale: Bally Bitti Nubuck Leather Sneakers Blue Sky… (US 4.5, 5.5, 6.5, 9.5) https://www.ebay.com/itm/820434918772
-• Back On Sale: Bally Fridia Leather Low-Top Sneakers Black… (US 6) https://www.ebay.com/itm/820434918974
-• Back On Sale: Bally Glendy Leather Low-Top Sneakers Ink/Blue… (US 5.5) https://www.ebay.com/itm/820434919120
-• Back On Sale: Bally Wiera White Leather Low-top Sneakers… (US 5) https://www.ebay.com/itm/820434919258
-• Back On Sale: Bally Asaka Leather Low-Top Sneakers Black… (US 6) https://www.ebay.com/itm/820434858603
-• Back On Sale: Bally Athyna Calf Suede Low-Top Sneakers… (US 5, 5.5) https://www.ebay.com/itm/820434858685
-• Back On Sale: Bally Biara Woven Leather Low-Top Sneakers… (US 4.5) https://www.ebay.com/itm/820434858782
-• Back On Sale: Stuart Weitzman Black Sondra Ankle Boots… (US 4.5) https://www.ebay.com/itm/820434779164
-• Back On Sale: Bally Dean Fabric and Leather Sneakers Dusty… (US 6.5) https://www.ebay.com/itm/820434607776
-• Back On Sale: Bally Delisa Black Leather Loafers Women's New (all 2 sizes) https://www.ebay.com/itm/820434607845
-• Back On Sale: Burberry Bubble Lace-Up Sneakers Clay Women's… (US 8) https://www.ebay.com/itm/820434609256
-• Price Raised: Gucci Noel Driver Loafer Black Leather Driving… (US 12.5) https://www.ebay.com/itm/820205221755
-• Price Raised: Louis Vuitton LV Skate Low Top Sneakers… (US 6) https://www.ebay.com/itm/820205389034
-• Price Raised: Gucci Rhyton Interlocking G Star Leather Low… (US 7) https://www.ebay.com/itm/820207186641
-• Price Raised: Gucci Run Low Top Sneakers White Black Knit New (US 11.5) https://www.ebay.com/itm/820207186802
-• Price Raised: Ferragamo Cosma High Top Sneakers Black New (all 2 sizes) https://www.ebay.com/itm/820228649253
-• Price Raised: Ferragamo Lunar Paneled Slip-On Sneakers Red New (US 8, 9, 10, 11, 12) https://www.ebay.com/itm/820229263683
-• Price Raised: Ferragamo Nima Knit Low Top Sneakers Blue New (US 6, 6.5, 7, 7.5, 8, 8.5, 9, 9.5, 10, 10.5, 11.5) https://www.ebay.com/itm/820229263765
-• Price Raised: D&G Portofino Lambskin Low Top Sneakers… (US 8) https://www.ebay.com/itm/820253018496
-• Price Raised: Lanvin Curb Cut-Out Lace-Up Low Top Sneakers… (US 11) https://www.ebay.com/itm/820253018968
-• Price Raised: Maison Margiela Sprinters Low Top Sneakers… (US 8, 9) https://www.ebay.com/itm/820253019164
-• Price Raised: Gucci Re-Web Low Top Sneakers White Leather New (US 7.5) https://www.ebay.com/itm/820277098190
-• Price Raised: Ferragamo Moccasin with Reversible Gancini Bit… (US 6, 7) https://www.ebay.com/itm/355420832785
-• Price Raised: Gucci Tennis 1977 Low Top Sneakers Beige/Ebony… (US 11) https://www.ebay.com/itm/355423513413
-• Price Raised: Gucci Ragazzo Loafers Black Leather New (US 10.5) https://www.ebay.com/itm/820416364275
-• Price Raised: Gucci Ragazzo Loafers In Embossed GG Leather… (all 3 sizes) https://www.ebay.com/itm/820416364405
-• Price Raised: Gucci Ace Low Top Sneakers with Web Beige/Ebony… (US 5.5) https://www.ebay.com/itm/355429385763
-• Price Raised: Bally Asaka Leather Low-Top Sneakers Vino… (US 4.5, 6) https://www.ebay.com/itm/820429894073
-• Price Raised: Bally Fridia Leather Low-Top Sneakers Blanc… (US 4.5) https://www.ebay.com/itm/820429894768
-• Price Raised: Axel Arigato Dice-A Low-Top Sneakers… (US 6, 6.5) https://www.ebay.com/itm/820434918085
-• Price Raised: Bally Asha Leather High-Top Sneakers Black… (all 6 sizes) https://www.ebay.com/itm/820434918546
-• Price Raised: Bally Asaka Leather Low-Top Sneakers Black… (US 5) https://www.ebay.com/itm/820434858603
-• Price Lowered 3%: Ferragamo Black Cosma Low Top Sneakers Women's… (US 5.5) https://www.ebay.com/itm/820434609681
+• Price Lowered 3%: Common Projects Original Achilles Low-Top… (US 5) https://www.ebay.com/itm/820429840539
 • Kept Off Sale: Bally Merry Leather High Top Sneakers Red/Black… (US 8) https://www.ebay.com/itm/820457439539
 • Kept Off Sale: Gucci GG Screener Grey Navy Suede Low Top… (US 12.5) https://www.ebay.com/itm/820207186594
 • Kept Off Sale: Ferragamo Lunar Paneled Slip-On Sneakers Red New (US 7) https://www.ebay.com/itm/820229263683
