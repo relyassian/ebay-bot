@@ -2,6 +2,10 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Research run 2026-12-09 ~7am ET (scheduled, Mac browser reachable)
+- Part E done: 215 Jomashop product pages read per size via Mac browser (BF45 coupon still on: category plp has_coupon=1; cost = final x0.55 where flagged, plain where cp=0, e.g. Ferragamo Clayton). 419 size rows refreshed, 220 set to not-in-stock (11 newly sold out). 0 pages missing.
+- NOT done this run: GOAT, StockX, Nordstrom Rack, Cettire, Farfetch row refresh (about 950 rows stay at their Dec 7-8 reads; sizes stay live per Dec 8 staleness rule), Part B/D new candidates, Jomashop new-item rescan with eBay comps (needs the market workflow; 358 category items, ~140 untracked in-stock), other-store deep-discount check. Part C: Gmail empty, no codes.
+
 ## Daily listing run 2026-12-08 ~9:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
 - Firecrawl credits still out (test call 02:14Z Dec 9; resets 04:35Z). 0 new candidates, 0 rows refreshed; bot protection not bypassed.
 - HEALTH: daily-sync green (22:35Z Dec 8), eBay limit unchanged ($1,734.44 left of $470,000), notices.json only limit errors + 1 quota note, no invalid drafts. stats.json latest (Dec 7): 302 of 376 products live>0 (goal 500).
