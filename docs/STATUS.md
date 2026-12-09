@@ -2,6 +2,11 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Daily listing run 2026-12-09 ~3:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
+- Firecrawl credits still out (test call 20:14Z; resets 2026-12-10 04:35Z). WebSearch returns no store data (site:jomashop.com query returned unrelated stores). No bot protection bypassed. 0 new candidates, 0 rows refreshed, 0 drafts changed.
+- HEALTH: daily-sync green (16:15Z), sale-alerts chain running. Last stats.json: 308 of 383 products live>0 (goal 500). eBay limit still about USD 33 left per eBay errors.
+- NEXT: 4:13am ET Dec 10 run after 04:35Z (Jomashop keys first). Fix for repeated blank runs: add Firecrawl credits.
+
 ## Daily listing run 2026-12-09 ~1:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
 - Firecrawl credits still out (test call 18:14Z; resets 2026-12-10 04:35Z). No other route to store pages; bot protection not bypassed. 0 new candidates, 0 rows refreshed.
 - HEALTH: daily-sync green (16:15Z), sale-alerts chain running. stats.json (Dec 9): 308 of 383 products live>0 (goal 500). eBay limit: selling_limits.json still shows 1,734.44 (eBay's own errors say about USD 33 left).
