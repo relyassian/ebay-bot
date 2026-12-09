@@ -2,6 +2,12 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Daily listing run 2026-12-08 ~7:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
+- Firecrawl credits still out (test call 00:14Z Dec 9; resets 04:35Z). WebFetch works via WebSearch result links but jomashop pages return only the JavaScript wall (no prices/sizes); bot protection not bypassed. 0 new candidates, 0 rows refreshed.
+- HEALTH: daily-sync green (22:35Z Dec 8), eBay limit unchanged (about $1.7k left of $470k), no invalid drafts. stats.json latest 302 of 376 products live>0 (goal 500).
+- RISK: source_prices.csv 1,632 rows at 00:14Z Dec 9: 0 under 12h, 402 at 12-36h, 1,230 over 36h (sizes off sale until refreshed; Rafael accepted staleness in principle, but the 36h hide in bot/sync.py is not yet changed).
+- NEXT: 4:13am ET Dec 9 run after 04:35Z: Jomashop keys first, then GOAT/StockX/Rack/Cettire rows; or a Mac-browser run.
+
 ## Daily listing run 2026-12-08 ~5:15pm ET (scheduled, cloud) - BLOCKED, NO RESEARCH
 - Firecrawl credits still out (test call 22:14Z; resets 2026-12-09 04:35Z). WebFetch permission request unanswered again (scheduled run, no one to approve). Bot-protection bypass tools not used. 0 new candidates, 0 rows refreshed.
 - HEALTH: daily-sync green (20:29Z). eBay limit unchanged (about $1.7k left of $470k). notices.json: only limit errors. stats.json Dec 7: 302 of 376 products live>0 (goal 500).
