@@ -60,3 +60,9 @@ stores:
   - {name: aldenshop, base: "https://www.aldenshop.com", collections: [""]}
   - {name: cultgaia, base: "https://www.cultgaia.com", collections: [""]}
   - {name: shopwss, base: "https://www.shopwss.com", collections: [""]}
+  - {name: balmain, base: "https://www.balmain.com", collections: [""]}
+  - {name: amiparis, base: "https://www.amiparis.com", collections: [""]}
+  - {name: bally, base: "https://www.bally.com", collections: [""]}
+  - {name: moschino, base: "https://www.moschino.com", collections: [""]}
+  - {name: reebok, base: "https://www.reebok.com", collections: [""]}
+  - {name: stussy, base: "https://www.stussy.com", collections: [""]}
