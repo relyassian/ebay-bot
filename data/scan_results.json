@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08T22:36:23Z",
+ "checked": "2026-12-09T11:58:19Z",
  "items": {
   "off_hoodie_pixel": {
    "n": 4,
@@ -54,9 +54,9 @@
   },
   "off_bifold": {
    "n": 1,
-   "median": 134.99,
-   "cheapest": 134.99,
-   "p25": 134.99,
+   "median": 149.99,
+   "cheapest": 149.99,
+   "p25": 149.99,
    "top": [
     "Off-White\u2122 North/South Bifold Wallet Men's Black"
    ]
@@ -108,7 +108,7 @@
    ]
   },
   "pa_shorts": {
-   "n": 41,
+   "n": 38,
    "median": 129.11,
    "cheapest": 60.87,
    "p25": 128.84,
@@ -165,11 +165,11 @@
   "helmut_util": {
    "n": 6,
    "median": 171.0,
-   "cheapest": 133.0,
-   "p25": 142.09,
+   "cheapest": 121.98,
+   "p25": 133.0,
    "top": [
-    "New Helmut Lang Mens Utility Parka Jacket Ice Gray Cotton Nylon Twill Size M",
-    "Helmut Lang Mens Utility Parka Ice Grey Twill Cotton Nylon Jacket M. NWT $498"
+    "Helmut Lang Mens Utility Parka Ice Grey Twill Cotton Nylon Jacket M. NWT $498",
+    "New Helmut Lang Mens Utility Parka Jacket Ice Gray Cotton Nylon Twill Size M"
    ]
   },
   "ea_bomber": {
@@ -199,13 +199,13 @@
    ]
   },
   "gucci_avi": {
-   "n": 10,
-   "median": 313.51,
-   "cheapest": 159.0,
-   "p25": 263.6,
+   "n": 9,
+   "median": 334.6,
+   "cheapest": 229.0,
+   "p25": 287.0,
    "top": [
-    "Gucci GG1223S 002 60mm Aviator Sunglasses in Gold/Gray Lens",
-    "Gucci GG1676S 001 Silver Grey Aviator Sunglasses 60mm New Authentic"
+    "Gucci GG1676S 001 Silver Grey Aviator Sunglasses 60mm New Authentic",
+    "Gucci Sunglasses Men's Aviator GG1163S 004 Gold Havana 60mm Brown Lens NEW!"
    ]
   },
   "givenchy_beanie": {
