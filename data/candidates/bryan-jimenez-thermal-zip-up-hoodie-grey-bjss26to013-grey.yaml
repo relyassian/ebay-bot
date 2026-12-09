@@ -25,8 +25,7 @@ sizes:
 - us: S
   native: S
   cost: 280.0
-  source: Antonioli US (size S; style BJSS26TO013 GREY; duties included; per-product
-    .js read 2026-12-09)
+  source: Antonioli US (size S; style BJSS26TO013 GREY; duties included; per-product .js read 2026-12-09)
   url: https://antonioli.eu/en-us/products/man-bryan-jimenez-clothing-sweatshirts-bjss26to013-grey
   overseas: false
   in_stock_sources: 1
@@ -34,11 +33,12 @@ sizes:
 - us: L
   native: L
   cost: 280.0
-  source: Antonioli US (size L; style BJSS26TO013 GREY; duties included; per-product
-    .js read 2026-12-09)
+  source: Antonioli US (size L; style BJSS26TO013 GREY; duties included; per-product .js read 2026-12-09)
   url: https://antonioli.eu/en-us/products/man-bryan-jimenez-clothing-sweatshirts-bjss26to013-grey
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-09T12:21:30Z'
 made_in: United States
 material: 100% Polyester
+extra_specifics:
+  Style: Full Zip

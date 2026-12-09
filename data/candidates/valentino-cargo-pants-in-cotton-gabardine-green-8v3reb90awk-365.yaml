@@ -25,10 +25,11 @@ sizes:
 - us: IT 50
   native: '50'
   cost: 852.0
-  source: Antonioli US (size 50; style 8V3REB90AWK 365; duties included; read from live product page data
-    2026-12-08)
+  source: Antonioli US (size 50; style 8V3REB90AWK 365; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-valentino-clothing-trousers-8v3reb90awk-365
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-08T21:05:00Z'
 made_in: Italy
+extra_specifics:
+  Style: Cargo

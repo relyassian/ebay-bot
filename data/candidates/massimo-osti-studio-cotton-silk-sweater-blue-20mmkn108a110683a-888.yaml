@@ -24,8 +24,7 @@ sizes:
 - us: L
   native: L
   cost: 202.0
-  source: Antonioli US (size L; style 20MMKN108A110683A 888; duties included; per-product
-    .js read 2026-12-09)
+  source: Antonioli US (size L; style 20MMKN108A110683A 888; duties included; per-product .js read 2026-12-09)
   url: https://antonioli.eu/en-us/products/man-massimo-osti-studio-clothing-knitwear-20mmkn108a110683a-888
   overseas: false
   in_stock_sources: 1
@@ -33,11 +32,12 @@ sizes:
 - us: XL
   native: XL
   cost: 202.0
-  source: Antonioli US (size XL; style 20MMKN108A110683A 888; duties included; per-product
-    .js read 2026-12-09)
+  source: Antonioli US (size XL; style 20MMKN108A110683A 888; duties included; per-product .js read 2026-12-09)
   url: https://antonioli.eu/en-us/products/man-massimo-osti-studio-clothing-knitwear-20mmkn108a110683a-888
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-09T12:21:30Z'
 made_in: Italy
 material: 80% Cotton 20% Silk
+extra_specifics:
+  Style: Pullover

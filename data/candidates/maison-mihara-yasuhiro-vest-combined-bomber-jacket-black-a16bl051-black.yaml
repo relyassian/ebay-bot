@@ -25,10 +25,11 @@ sizes:
 - us: IT 48
   native: '48'
   cost: 616.0
-  source: Antonioli US (size 48; style A16BL051 BLACK; duties included; read from live product page data
-    2026-12-08)
+  source: Antonioli US (size 48; style A16BL051 BLACK; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-maison-mihara-yasuhiro-clothing-jackets-a16bl051-black
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-08T21:05:00Z'
 made_in: Japan
+extra_specifics:
+  Style: Bomber

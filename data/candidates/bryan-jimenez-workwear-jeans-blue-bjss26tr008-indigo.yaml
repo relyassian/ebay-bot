@@ -25,10 +25,11 @@ sizes:
 - us: '30'
   native: '30'
   cost: 520.0
-  source: Antonioli US (size 30; style BJSS26TR008 INDIGO; duties included; read from live product page
-    data 2026-12-08)
+  source: Antonioli US (size 30; style BJSS26TR008 INDIGO; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-bryan-jimenez-clothing-jeans-bjss26tr008-indigo
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-08T21:05:00Z'
 made_in: United States
+extra_specifics:
+  Inseam: Does not apply

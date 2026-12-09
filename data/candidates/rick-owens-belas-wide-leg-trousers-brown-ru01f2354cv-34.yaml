@@ -25,8 +25,7 @@ sizes:
 - us: IT 46
   native: '46'
   cost: 879.0
-  source: Antonioli US (size 46; style RU01F2354CV 34; duties included; read from live product page data
-    2026-12-08)
+  source: Antonioli US (size 46; style RU01F2354CV 34; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-rick-owens-clothing-trousers-ru01f2354cv-34
   overseas: false
   in_stock_sources: 1
@@ -34,8 +33,7 @@ sizes:
 - us: IT 50
   native: '50'
   cost: 879.0
-  source: Antonioli US (size 50; style RU01F2354CV 34; duties included; read from live product page data
-    2026-12-08)
+  source: Antonioli US (size 50; style RU01F2354CV 34; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-rick-owens-clothing-trousers-ru01f2354cv-34
   overseas: false
   in_stock_sources: 1
@@ -43,10 +41,11 @@ sizes:
 - us: IT 52
   native: '52'
   cost: 879.0
-  source: Antonioli US (size 52; style RU01F2354CV 34; duties included; read from live product page data
-    2026-12-08)
+  source: Antonioli US (size 52; style RU01F2354CV 34; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-rick-owens-clothing-trousers-ru01f2354cv-34
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-08T21:05:00Z'
 made_in: Italy
+extra_specifics:
+  Inseam: Does not apply

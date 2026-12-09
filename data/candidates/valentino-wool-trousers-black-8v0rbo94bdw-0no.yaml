@@ -25,10 +25,11 @@ sizes:
 - us: IT 46
   native: '46'
   cost: 695.0
-  source: Antonioli US (size 46; style 8V0RBO94BDW 0NO; duties included; read from live product page data
-    2026-12-08)
+  source: Antonioli US (size 46; style 8V0RBO94BDW 0NO; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-valentino-clothing-trousers-8v0rbo94bdw-0no
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-08T21:05:00Z'
 made_in: Italy
+extra_specifics:
+  Inseam: Does not apply

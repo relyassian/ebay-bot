@@ -25,10 +25,11 @@ sizes:
 - us: S
   native: S
   cost: 367.0
-  source: Antonioli US (size S; style HMMC67021AHC190 455; duties included; read from live product page
-    data 2026-12-08)
+  source: Antonioli US (size S; style HMMC67021AHC190 455; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-hed-mayner-clothing-jeans-hmmc67021ahc190-455
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-08T21:05:00Z'
 made_in: Italy
+extra_specifics:
+  Inseam: Does not apply

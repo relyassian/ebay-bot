@@ -25,10 +25,11 @@ sizes:
 - us: IT 48
   native: '48'
   cost: 360.0
-  source: Antonioli US (size 48; style 261MJP029P4 BEIGE; duties included; read from live product page
-    data 2026-12-08)
+  source: Antonioli US (size 48; style 261MJP029P4 BEIGE; duties included; read from live product page data 2026-12-08)
   url: https://antonioli.eu/en-us/products/man-song-for-the-mute-clothing-sweatshirts-261mjp029p4-beige
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-08T21:05:00Z'
 made_in: Australia
+extra_specifics:
+  Style: Pullover
