@@ -15,10 +15,10 @@ once,no,err,"HTTPSConnectionPool(host='once', port=44"
 at,no,err,"HTTPSConnectionPool(host='at', port=443)"
 /products.json,no,err,Invalid URL 'https:///products.json/prod
 www.concepts.shop,no,err,HTTPSConnectionPool(host='www.concepts.s
-www.cncpts.com,yes,200,"Stone Island Zip-Up Overshirt (Black) | Crocs,New Balance,Stone Island"
-www.deadstock.ca,yes,200,Nike Air Max Goadome Low SP Black / Blac | Nike
+www.cncpts.com,yes,200,"Maison Margiela Replica (Neutral/Olive) | Maison Margiela,Pleasures"
+www.deadstock.ca,yes,200,"Nike Air Max Goadome Low SP Black / Meta | Converse,Nike,Salt and Stone"
 www.ruvilla.com,yes,200,"Nike Caitlin 1 'Purple Venom' | Adidas,Nike"
-www.shoegallerymiami.com,yes,200,"Air Jordan 1 Low Men's Shoes Color: Blac | JORDAN,NIKE,Shoe Gallery Inc"
+www.shoegallerymiami.com,yes,200,MITCHELL & NESS NBA SPACE KNIT SWINGMAN  | Mitchell & Ness
 www.sneakerfreaker.com,no,404,
 www.hanon-shop.com,no,err,HTTPSConnectionPool(host='www.hanon-shop
 www.footdistrict.com,yes,200,"adidas Originals Handball Spezial Teens | SATISFY,adidas,by Parra"
@@ -28,13 +28,13 @@ www.tictail.com,no,200,
 www.rocketsneakers.com,no,403,
 www.sneakerjunkies.com,no,200,
 www.sneakerboxshop.com,no,err,"('Connection aborted.', RemoteDisconnect"
-www.addictmiami.com,yes,200,"adidas Y-3 Marble Nylon Windbreaker KS38 | UGG,adidas-Y3"
+www.addictmiami.com,yes,200,Marc Jacobs The Metallic 400 Bleecker Ru | Marc Jacobs
 www.ronniefieg.com,no,200,
-www.stussy.com,yes,200,DENIM TRUCKER JACKET | Radial
+www.stussy.com,yes,200,STOCK WATER SHORT | Radial
 www.supremenewyork.com,no,200,
 www.palaceskateboards.com,no,200,
 www.ssense.com,no,404,
-www.endclothing.com,yes,200,"Carhartt WIP x Nike Beanie | Carhartt WIP,adidas"
+www.endclothing.com,yes,200,"Air Jordan 11 Retro Sneaker | Air Jordan,Drôle de Monsieur,Samsøe Samsøe"
 www.hbx.com,no,404,
 www.mrporter.com,no,403,
 www.matchesfashion.com,no,200,
@@ -42,15 +42,15 @@ www.luisaviaroma.com,no,403,
 www.brownsfashion.com,yes,200,"Belted wrap midi dress | Bottega Veneta,Rick Owens,The Attico"
 www.tessabit.com,no,404,
 www.forzieri.com,yes,200,Cashmere Lined Navy Blue Italian Calf Le | Forzieri
-www.italist.com,yes,200,"Jimmy Choo Crystal-Embellished Satin Sti | Issey Miyake,Jimmy Choo"
+www.italist.com,yes,200,"On Running Cloud Sneaker — Multicolor | Dolce & Gabbana,Moncler,On Running"
 www.cettire.com,no,500,
-www.gebnegozionline.com,yes,200,GONNA KID MOHAIR | FENDI
+www.gebnegozionline.com,yes,200,"SANDY JACKET - BLACK LEATHER | ANINE BING,FENDI"
 www.stefaniamode.com,no,err,HTTPSConnectionPool(host='www.stefaniamo
 www.modes.com,yes,200,Unisex Silk Shirt | MODES GARMENTS
 www.coltorti.com,no,404,
 www.biffi.com,yes,200,"RUNNING MARATHON SNEAKERS | Golden Goose,Marc Jacobs,Tod's"
 www.antonia.it,yes,200,"Nike Jordan X Levi's T-Shirt 23 Nera | C'ERA,NIKE"
-www.eleonorabonucci.com,yes,200,"Leggings Moon | MM6 Maison Margiela,Marine Serre,Repetto"
+www.eleonorabonucci.com,yes,200,"Polo con Slogan | Drôle de Monsieur,Hereu"
 www.paolofiorillo.com,yes,200,"Msteccelso | MAX MARA STUDIO,MC2 SAINT BARTH"
 www.vittoriavirgilio.com,no,err,HTTPSConnectionPool(host='www.vittoriavi
 www.dantesboutique.com,no,404,
@@ -63,15 +63,15 @@ www.thecorner.com,no,404,
 www.lyst.com,no,404,
 www.shopstyle.com,no,err,HTTPSConnectionPool(host='www.shopstyle.
 www.rebag.com,no,404,
-www.fashionphile.com,yes,200,"Damier Ebene Neo Neverfull GM | Christian Dior,Louis Vuitton"
+www.fashionphile.com,yes,200,"Togo Birkin 30 Black | Gucci,Hermes,Miu Miu"
 www.therealreal.com,no,403,
 www.vestiairecollective.com,no,403,
 www.grailed.com,no,404,
 www.depop.com,no,403,
-www.hardlyeverwornit.com,yes,200,"Brown Calfskin Backpack | Brunello Cucinelli,Jacquemus"
-www.luxurypromise.com,yes,200,Fancy Shape Cognac Mismatch 2 DUBAIOPENI | Luxury Promise
-www.madisonavenuecouture.com,yes,200,"The Row Soft Margaux 10 Deep Brown Calfs | Goyard,Hermes,The Row"
-www.nugnes1920.com,yes,200,"Ophidia GG Supreme Fabric keychain | BOTTEGA VENETA,GUCCI,MIU MIU"
+www.hardlyeverwornit.com,yes,200,"Bordeaux Lamb Leather Platform Pumps | Amina Muaddi,Fendi,Saint Laurent"
+www.luxurypromise.com,yes,200,"BOMBER CAPE SILK LINING LACE FABRIC MCL0 | Chanel,Gucci,Maison Clad"
+www.madisonavenuecouture.com,yes,200,"Chanel Maxi ""Souplissimo"" Small Flap Bag | Chanel,Hermes"
+www.nugnes1920.com,yes,200,"Harriet wool coat with frogs | CHLOE',LOEWE,PHILIPPA 1970"
 www.gente-roma.com,no,err,HTTPSConnectionPool(host='www.gente-roma
 www.slowear.com,yes,200,Regular-fit stretch denim five-pocket tr | Incotex
 www.wolfandbadger.com,no,403,
@@ -89,26 +89,26 @@ www.bstnstore.com,no,err,HTTPSConnectionPool(host='www.bstnstore.
 www.14oz.com,yes,200,"Schott Cafe Racer Black Waxed | Moonstar,Schott NYC"
 www.sneakerstudio.com,no,403,
 www.sneakers76.com,no,404,
-www.basketrevolution.com,yes,200,The Grand Gourmet Hamper | Basket Revolution
+www.basketrevolution.com,yes,200,"Santa Is Coming: Christmas Hot Chocolate | Basket Revolution,Basket Revolution Gifts Ltd."
 www.footshop.eu,no,404,
 www.footshop.com,no,404,
 www.sizeer.com,no,404,
 www.sportisimo.com,no,403,
 www.zalando.co.uk,no,err,HTTPSConnectionPool(host='www.zalando.co
 www.aboutyou.com,no,200,
-www.bergzeit.de,no,err,"('Connection aborted.', RemoteDisconnect"
+www.bergzeit.de,no,404,
 www.snipes.com,no,403,
 www.fixshoes.com,no,err,HTTPSConnectionPool(host='www.fixshoes.c
 www.sidestep-shoes.com,no,err,HTTPSConnectionPool(host='www.sidestep-s
 www.suppastore.com,no,200,
 www.brandalley.com,no,200,
 www.lostandfound-store.com,no,err,HTTPSConnectionPool(host='www.lostandfou
-www.afew-store.com,yes,200,"Nike KOBE AD PROTRO | Nike,Timberland,adidas Originals"
+www.afew-store.com,yes,200,Asics GEL-QUANTUM 360 I AMP | Asics
 www.mdmshop.com,no,403,
 www.20fashion.com,no,err,HTTPSConnectionPool(host='www.20fashion.
 www.thebrokenarm.com,no,403,
-www.hanon.com,yes,200,Emerald & Diamond Band | Hannon
-www.kith.com,yes,200,OAO The Curve 2 - Brown / Navy | OAO
+www.hanon.com,yes,200,Marquise Cut Diamond Band | Hannon
+www.kith.com,yes,200,"Camper Kids Leather Ankle Boot - Rebound | Camper,PUMA"
 www.lcdthestore.com,no,err,HTTPSConnectionPool(host='www.lcdthestor
 www.elevenstore.com,no,err,HTTPSConnectionPool(host='www.elevenstor
 www.nordstromrack.com,no,404,
@@ -121,18 +121,18 @@ www.yoox.com,no,403,
 www.mrporter.com,no,403,
 www.net-a-porter.com,no,403,
 www.cesarebonaparte.com,no,err,HTTPSConnectionPool(host='www.cesarebona
-www.bluefly.com,yes,200,Joe's Jeans The Brixton Straight Jean | VPID-10007
+www.bluefly.com,yes,200,"David Beckham DB 1006/S Sunglasses | VPID-10070,VPID-10087"
 www.ruelala.com,no,403,
 www.hautelook.com,no,404,
-www.zulily.com,yes,200,"Canada Weather Gear Women's Polar Fleece | Canada Weather Gear,Tee Luv"
+www.zulily.com,yes,200,Funny Saying Crew Socks | Leo Rosi
 www.jomashop.com,no,404,
 www.jomashop.com,no,404,
 www.watchbox.com,no,404,
-www.luxedh.com,yes,200,"Gucci GG Canvas Bamboo Dialux Pop Tote | Gucci,Louis Vuitton,Prada"
+www.luxedh.com,yes,200,"Bottega Veneta Nappa Intrecciato Busines | Bottega Veneta,Dior,Prada"
 www.belk.com,no,403,
 www.dillards.com,no,200,
-www.lordandtaylor.com,yes,200,"Gucci Square-Frame Metal Optical Frames | Gucci,Jacquemus,Tadashi Shoji"
-www.stylight.com,no,403,
+www.lordandtaylor.com,yes,200,"SMALL VERTICAL TAUPE CALFSKIN WALLET | Isabel Marant,LOEWE,MARANT ETOILE"
+www.stylight.com,no,404,
 www.mytheresa.com,no,200,
 shop.ferragamo.com,no,403,
 www.gucci.com,no,err,HTTPSConnectionPool(host='www.gucci.com'
@@ -173,9 +173,9 @@ www.rickowens.eu,yes,200,MU02F3B04_M4281_999 | BEANIE | RICK OWENS
 www.rickowensonline.com,no,err,HTTPSConnectionPool(host='www.rickowenso
 www.raf-simons.com,no,404,
 www.vetements.com,no,404,
-www.1017alyx9sm.com,no,403,
+www.1017alyx9sm.com,no,err,HTTPSConnectionPool(host='www.1017alyx9s
 www.heron-preston.com,no,err,HTTPSConnectionPool(host='www.heron-pres
-www.kenzo.com,no,403,
+www.kenzo.com,no,404,
 www.lanvin.com,no,404,
 www.bally.com,yes,200,Woge Sneaker in Black Fabric | Bally Global
 www.berluti.com,no,404,
@@ -190,7 +190,7 @@ www.marni.com,no,403,
 www.msgm.it,no,404,
 www.dsquared2.com,no,404,
 www.philipp-plein.com,no,err,HTTPSConnectionPool(host='www.philipp-pl
-www.cultgaia.com,yes,200,ADALINE GOWN - CHIANTI | CULT GAIA
+www.cultgaia.com,yes,200,AZARIAH SHOULDER BAG - BLACK | CULT GAIA
 www.reiss.com,no,404,
 www.allsaints.com,no,404,
 www.ted-baker.com,no,err,HTTPSConnectionPool(host='www.ted-baker.
@@ -210,8 +210,8 @@ www.coach.com,no,403,
 www.katespade.com,no,403,
 www.tumi.com,no,307,
 www.kicksusa.com,no,403,
-www.sneakerpolitics.com,yes,200,Godspeed New York Fences L/S Tee - Grey  | Godspeed New York
-www.shopwss.com,yes,200,"Classic Clog - Mens | CROCS,NIKE,SKECHERS"
+www.sneakerpolitics.com,yes,200,"Levi's Sunrise Denim Trucker Jacket - Me | Levi Strauss & Co,Politics"
+www.shopwss.com,yes,200,"Rancher Flag - Mens | SKECHERS,WOLVERINE"
 www.cityblueshop.com,no,200,
 www.sneaker-villa.com,no,err,HTTPSConnectionPool(host='www.sneaker-vi
 www.premierstore.com,no,404,
@@ -221,12 +221,12 @@ www.asics.com,no,403,
 www.saucony.com,no,404,
 www.onitsukatiger.com,no,404,
 www.puma.com,no,200,
-www.reebok.com,yes,200,Reebok x G-Unit G6 Men's Shoes | Reebok
+www.reebok.com,yes,200,Women's Classic AZ Shoes | Reebok
 www.converse.com,no,403,
 www.vans.com,no,403,
 www.timberland.com,no,403,
 www.drmartens.com,no,404,
-www.clarksusa.com,no,403,
+www.clarksusa.com,no,404,
 www.ecco.com,no,404,
 www.geox.com,no,200,
 www.skechers.com,no,410,
@@ -241,3 +241,61 @@ www.sorel.com,no,404,
 www.thenorthface.com,no,403,
 www.patagonia.com,no,200,
 www.arcteryx.com,no,404,
+Dec,no,err,"HTTPSConnectionPool(host='dec', port=443"
+9,no,err,"HTTPSConnectionPool(host='9', port=443):"
+additions,no,err,"HTTPSConnectionPool(host='additions', po"
+www.aizel.com,no,err,HTTPSConnectionPool(host='www.aizel.com'
+www.bagheeraboutique.com,no,404,
+www.baneandsons.com,no,err,HTTPSConnectionPool(host='www.baneandson
+www.bloomingdales.com,no,403,
+www.bluemercury.com,yes,200,"Acne Control Prebiotic Gel Cleanser | Dune,Lune+Aster,PCA Skin"
+www.centrestore.com,no,200,
+www.century21stores.com,no,err,HTTPSConnectionPool(host='www.century21s
+www.cettire.com,no,500,
+www.coltortiboutique.com,no,404,
+www.concepts.com,no,err,HTTPSConnectionPool(host='www.concepts.c
+www.diesel.com,no,403,
+www.dresslikeyou.com,no,404,
+www.eastbay.com,no,200,
+www.elyseewalker.com,no,err,HTTPSConnectionPool(host='www.elyseewalk
+www.eqvvs.com,no,err,HTTPSConnectionPool(host='www.eqvvs.com'
+www.farfetch.com,no,403,
+www.farmrio.com,yes,200,"Off-White Country Table Buttoned Shirt | FARM RIO,FARM RIO ACTIVE"
+www.finishline.com,no,403,
+www.footaction.com,no,200,
+www.fwrd.com,no,err,"HTTPSConnectionPool(host='www.fwrd.com',"
+www.giglio.com,no,200,
+www.gilt.com,no,403,
+www.haven.shop,no,err,HTTPSConnectionPool(host='www.haven.shop
+www.hbx.com,no,404,
+www.jimmyjazz.com,no,err,HTTPSConnectionPool(host='www.jimmyjazz.
+www.kicksusa.com,no,403,
+www.kirnazabete.com,yes,200,Small Zebra Haircalf Joan Hobo Bag | KHAITE
+www.laceup.com,yes,200,Uni-Vest Zipper Front | LACEUP ATHLETICS
+www.livestock.ca,no,err,HTTPSConnectionPool(host='www.livestock.
+www.luisaviaroma.com,no,403,
+www.lyst.com,no,404,
+www.marcjacobs.com,no,404,
+www.maxfashion.com,no,200,
+www.moda.com,no,err,"HTTPSConnectionPool(host='www.moda.com',"
+www.mrporter.com,no,403,
+www.neimanmarcus.com,no,403,
+www.nordstrom.com,no,404,
+www.oki-ni.com,no,err,HTTPSConnectionPool(host='www.oki-ni.com
+www.revolve.com,no,err,HTTPSConnectionPool(host='www.revolve.co
+www.ronherman.com,no,404,
+www.rsvpgallery.com,no,200,
+www.saintalfred.com,no,404,
+www.saksfifthavenue.com,no,403,
+www.shoegazing.com,no,404,
+www.shoesurgeon.com,no,err,HTTPSConnectionPool(host='www.shoesurgeo
+www.shopbop.com,no,404,
+www.sneakerjunkies.com,no,200,
+www.sneakerworld.com,no,200,
+www.solestop.com,yes,200,New Balance Men Made in USA 992 Dusk Sho | NEW BALANCE
+www.stefaniamode.com,no,err,HTTPSConnectionPool(host='www.stefaniamo
+www.tessabit.com,no,404,
+www.trophyroom.com,no,err,HTTPSConnectionPool(host='www.trophyroom
+www.unionlosangeles.com,yes,200,"First String Chuck Taylor All Star (Ches | AFRICA AMERICA,Converse,Patta"
+www.versace.com,no,403,
+www.vitkac.com,no,404,
