@@ -47,5 +47,6 @@ jobs:
         if: ${{ always() }}
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          busy=$(gh run list -R "$GITHUB_REPOSITORY" -w sales.yml -s queued --json databaseId -q 'length')
+          since=$(date -u -d '2 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          busy=$(gh run list -R "$GITHUB_REPOSITORY" -w sales.yml -s queued --json databaseId,createdAt -q "[.[]|select(.createdAt>\"$since\")]|length")
           [ "${busy:-0}" = "0" ] && gh workflow run sales.yml -R "$GITHUB_REPOSITORY" || echo "next run already queued"
