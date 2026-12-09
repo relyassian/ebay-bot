@@ -713,5 +713,45 @@
   "kind": "problem",
   "text": "eBay call quota spent after 73 listings; the rest go first next run",
   "at": "2026-12-08T12:32:52+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "off-white-classic-leather-card-holder-black-rack8956222: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 33.32 more in t",
+  "at": "2026-12-09T08:29:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "off-white-north-south-bifold-wallet-black-rack8840774: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 33.32 more in tot",
+  "at": "2026-12-09T08:29:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "off-white-north-south-flight-crossbody-bag-black-rack8840767: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 33.32 more",
+  "at": "2026-12-09T08:29:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "off-white-pixel-diagonal-skate-long-sleeve-t-shirt-black-whi-rack8650896: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to US",
+  "at": "2026-12-09T08:29:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "off-white-vibe-arrow-skate-long-sleeve-t-shirt-black-aqua-gl-rack8650888: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to US",
+  "at": "2026-12-09T08:29:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "palm-angels-cotton-graphic-t-shirt-white-rack9304389: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 33.32 more in tota",
+  "at": "2026-12-09T08:29:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "palm-angels-graphic-t-shirt-ivory-black-rack9078455: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 33.32 more in total",
+  "at": "2026-12-09T08:29:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "tod-s-ideal-suede-chukka-boots-dark-brown-rack7914818: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 33.32 more in tot",
+  "at": "2026-12-09T08:29:30+00:00"
  }
 ]
