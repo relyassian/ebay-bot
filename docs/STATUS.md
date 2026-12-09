@@ -1474,3 +1474,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Stale (newest row >12h) live products: 42 = 30 Nordstrom Rack (read Dec 7), 5 with no cost rows (105h), 3 StockX (57h), 2 Cettire (40h), 2 StockX Gucci Screener/Ayrton (27h). Jomashop (207) and GOAT (67) rows are ~8h old and turn stale after ~00:30 UTC.
 - Blocked: Firecrawl out of credits until 2026-12-09 04:35 UTC; Nordstrom Rack returns a bot-check page to plain HTTP (not bypassed); WebFetch returns a stored copy dated Nov 27 (not usable as a live read). 0 rows refreshed, 0 prices read, no source_prices.csv change.
 - Needs a Mac-browser run (Rafael's Chrome): Nordstrom Rack, StockX, Cettire, then Jomashop/GOAT before they pass 12h.
+
+## Dec 8 ~7:45pm ET: eBay Application Growth Check status (read in Rafael's signed-in developer account)
+- Ticket 261202-000087 (App Check, Trading API, "Call limit increase for Trading API: private seller tool for my own eBay store") was filed Dec 2 5:03pm ET. eBay Developer Support replied by email Dec 2 7:08pm ET: "We are checking your request." Status still In Progress on Dec 8, no decision yet.
+- The Dec 2 request quoted ~157 listings and a forecast of ~25,000 calls/day; today's numbers are ~296 live listings (goal 500) and the daily quota ran out before the 12:24Z and 22:35Z syncs finished. A follow-up note with current numbers can be added on the ticket ("Update this Question"); the text box did not show in the browser pane, so nothing was added yet.
+- Do NOT open a duplicate request. Next: check the ticket again Tuesday with the weekly limit request.
