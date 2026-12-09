@@ -71,3 +71,5 @@ sizes:
 photo_note: 'Store product photos (Rafael Dec 2: any website OK; never another eBay seller; strip metadata/names
   before upload). retail_price unverified (Rack comparable value). Price is a first estimate without eBay
   comps; bot/market.py re-prices before listing. Style code is the store''s own product id (internal only).'
+extra_specifics:
+  Outer Shell Material: Polyester
