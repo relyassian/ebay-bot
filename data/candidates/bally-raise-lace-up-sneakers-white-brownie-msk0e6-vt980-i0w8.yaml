@@ -1,0 +1,45 @@
+id: bally-raise-lace-up-sneakers-white-brownie-msk0e6-vt980-i0w8
+brand: Bally
+model: Raise Lace-Up Sneakers
+colorway: White/Brownie
+style_code: MSK0E6 VT980 I0W8
+category: sneaker
+department: Men
+color: White/Brownie
+size_system: US
+retail_price: 490.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-raise-laceup-sneakers-msk0e6-vt980-i0w8_1.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-raise-laceup-sneakers-msk0e6-vt980-i0w8_6.jpg
+- https://cdn2.jomashop.com/media/catalog/product/b/a/bally-raise-laceup-sneakers-msk0e6-vt980-i0w8_2.jpg
+included:
+- Shoes
+- Original box
+upper_material: Leather
+price: 399.99
+photos_product_only: true
+sizes:
+- us: '9'
+  native: US 9
+  cost: 197.95
+  price: 399.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price x0.55 BF45 coupon, has_coupon=1; free shipping)
+  url: https://www.jomashop.com/bally-raise-lace-up-sneakers-msk0e6-vt980-i0w8.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T12:20:00Z'
+- us: '7'
+  native: US 7
+  cost: 197.95
+  price: 399.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price x0.55 BF45 coupon, has_coupon=1; free shipping)
+  url: https://www.jomashop.com/bally-raise-lace-up-sneakers-msk0e6-vt980-i0w8.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T12:20:00Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK; never
+  another eBay seller). eBay comps via market workflow 2026-12-10 (see data/scan_results.json);
+  bot/market.py re-prices before listing. eBay new comps n=1 (396). Thin comp: verify.'
