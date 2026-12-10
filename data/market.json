@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T12:55:33Z",
+ "checked": "2026-12-10T19:59:35Z",
  "items": {
   "820228649208": {
    "title": "Bottega Veneta Eliot Mid Top Sneakers Multi-Color Men's Authentic New",
@@ -136,8 +136,8 @@
   },
   "820253018496": {
    "title": "Dolce & Gabbana Portofino Lambskin Low Top Sneakers Off-White Men's New",
-   "ours_min": null,
-   "live_sizes": 0,
+   "ours_min": 999.99,
+   "live_sizes": 1,
    "n": 0,
    "cheapest": null,
    "median": null,
@@ -154,8 +154,8 @@
   },
   "820253018968": {
    "title": "Lanvin Curb Cut-Out Lace-Up Low Top Sneakers Pink Suede Men's Authentic New",
-   "ours_min": null,
-   "live_sizes": 0,
+   "ours_min": 1239.99,
+   "live_sizes": 1,
    "n": 0,
    "cheapest": null,
    "median": null,
@@ -250,7 +250,7 @@
    "cheapest": {
     "price": 490.0,
     "title": "$980 Brand New Gucci MAC80 Men's Sneaker Off White Black Sz G 11.5 US 12.5",
-    "url": "https://www.ebay.com/itm/227620280491?_skw=741656+AAB79+9151&hash=item34ff39d8ab:g:YgUAAeSwUlNpCrS7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l9%2BPt4jOVvl9vfXWfiYud2DB5TGxw%2BKnPm6yM7bEP8fcx8lts6U7xd6bSM0rzSMfvx8o%2BSXujGxzAxhM1ueIQxjBsgjp9Y7ukKP6dIuvjaqHgl9Rp2ndr584lJTSj88qc0kZrOe%2BmrLIOAHJB4iP1OwHb6poqe8SrgUz2Gnd337uPoplRDgubR5SMWRhivKHnPL1MAj2vHz8z96vJiOrnb8A9WB30sA2VbDmhZRVF9S38TAQ3SvysG6gyZHl2puF0v6vB9Z6rRhHc3VzFmETkZK0gHVL4Vd%2FqsUWHKDtZsDg%3D%3D",
+    "url": "https://www.ebay.com/itm/227620280491?_skw=741656+AAB79+9151&hash=item34ff39d8ab:g:YgUAAeSwUlNpCrS7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l9%2BPt4jOVvl9vfXWfiYud2DB5TGxw%2BKnPm6yM7bEP8fcx8lts6U7xd6bSM0rzSMfvx8o%2BSXujGxzAxhM1ueIQxjBsgjp9Y7ukKP6dIuvjaqHgl9Rp2ndr584lJTSj88qc0l5hQrA637v0325ejGZXWSgcSRZ3nBUqRoz4Tw9u5pu5egYlujdxmu0GzoxkJPw2BK48I%2FSEaZuwZfupJrEUGf%2FFDHSOxWnxEWwuIdBzYrQ6wXisRn4m5p99y1%2BdJr0ecuYqRDEY%2FcZ3AJs0%2BOldwc5OuU2%2FbMaBvBxdh2dihgw%3D%3D",
     "seller": "anyas_boutique"
    },
    "median": 525.0,
@@ -319,11 +319,11 @@
    "title": "Gucci Re-Web Low Top Sneakers White Leather Men's Authentic New",
    "ours_min": 989.99,
    "live_sizes": 5,
-   "n": 20,
+   "n": 21,
    "cheapest": {
     "price": 275.0,
     "title": "Men's Gucci Re-Web sneaker in white and red leather",
-    "url": "https://www.ebay.com/itm/377699423287?_skw=Gucci+Re-Web+Sneaker+White&hash=item57f0a3d437:g:KUQAAeSw5RdrEUkv&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lktAbhl1LIZx0vvOGevgRpiI8JVtP%2BhAT9tg20OxBfRs2liAEbPe7vj%2FMk2VL5vSMsSIQ6zjURjtLk65nAwW7QlGmmpONOFDtGEpDHuaYMP1pASW1wmTXGFDP8TI5oB8wsKei1FNvSnRq76FaWYpk1qclQgxCracOJ%2BKQIRHKMkUwrqDIyxU45YItsKpwN9YtWbRfnbH5XgO3Ub5JYwQ9AGOWApTmXNubOKtwc3OFAvNStGE%2Bn4YIG%2B3WZIa8Ma7P88VrrvGvoeEiSVdqqJhGTTM5Io6u4kPlVT7ywD4%2F23C5TNDG0hRfnoxjg9VUzxMM%3D",
+    "url": "https://www.ebay.com/itm/377699423287?_skw=Gucci+Re-Web+Sneaker+White&hash=item57f0a3d437:g:KUQAAeSw5RdrEUkv",
     "seller": "may911"
    },
    "median": 609.98,
@@ -335,16 +335,16 @@
      "seller": "may911"
     },
     {
+     "price": 311.99,
+     "title": "NWB Gucci White Pink Calfskin Re-Web Sneaker Sneakers Lace Up Flats 39.5 103868",
+     "url": "https://www.ebay.com/itm/820463005625?_skw=Gucci+Re-Web+Sneaker+White&hash=itembf0767efb9:g:-jQAAOSwPYhoF~CQ",
+     "seller": "scottsdaleclothing"
+    },
+    {
      "price": 399.99,
      "title": "Gucci Reweb Leather Sneakers White 786186 AADJ9 9097 - Size UK 5 US 6",
      "url": "https://www.ebay.com/itm/257445804582?_skw=786186+AADJ9+9097&hash=item3bf0f73a26:g:vfYAAeSwOKhp1BDu",
      "seller": "wintersindustrial"
-    },
-    {
-     "price": 492.0,
-     "title": "Size 10 - Gucci Re-Web Sneaker White Black W",
-     "url": "https://www.ebay.com/itm/307180606522?_skw=Gucci+Re-Web+Sneaker+White&hash=item478564143a:g:2-YAAeSweQVqqUZN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mL5cpFCkMvtQjUhmwYtdHIlYOyYJVn%2BNlEo4gA4MYLTg7ZH2CncrLOiWrE%2Bom2M7aUzkie4HQW0ie0g7FBKJGn%2FQuxkOSJkYxt5bOOKcocPrMhCS1Qp%2Bn7rssJz6M26QOMxN4NjeQGICtuKy%2FFlDzTbMscozhragIb2aNmfac8XltCfpiZq3%2F8CeGU4tOnuyXtcjEt0U4HvsPvDAcmz5G1aWKL%2BZ4HglS1D8yVhpDU0ir%2BO6oyvxaqqwvY79yN3aI42vBr%2F0%2BCfVx0SYw8g3Cj9ctljqmn58kg0WMo5fYM1LOmT2iFMqprsYm4cZYz0wc%3D",
-     "seller": "bigarni375"
     }
    ],
    "gap_pct": 260.0,
@@ -382,7 +382,7 @@
     {
      "price": 779.95,
      "title": "Gucci Screener GG Supreme - Dark Blue Red 763525-FACMI-8443 Available Now",
-     "url": "https://www.ebay.com/itm/128061508878?_skw=763525+FACMI+8443&hash=item1dd10f8d0e:g:xLsAAeSwwWpq~dGF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mGRTdhulrvr865ssuytGfxs26yaeARU96xpN2TFyGjxfYMjiZpLD156rT3pMBhmvYirnpuIA5PDxc2OrvC%2B5q2CVhh%2BVqkhWzHaCRg2dTO6xZbVeq0vk7jmDPMvjl0v5PLFbtU6UGLuSeN0EZyHPaUwhxRWv3eT4mUuYkrCZpAKutDmfz%2Bk50Go7TRF1q2VFKNnsQ9iVvEb9%2BLlAUJStdCLYrwu7xRvxdQb0gPUoYiL%2F32k04S%2F5DZ%2FfY0xLIMhi8YODaT0PjUirC1VbwPDurNB0X5G8SDkvwnmPyTpIoguA%3D%3D",
+     "url": "https://www.ebay.com/itm/128061508878?_skw=763525+FACMI+8443&hash=item1dd10f8d0e:g:xLsAAeSwwWpq~dGF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mGRTdhulrvr865ssuytGfxs26yaeARU96xpN2TFyGjxfYMjiZpLD156rT3pMBhmvYirnpuIA5PDxc2OrvC%2B5q2CVhh%2BVqkhWzHaCRg2dTO6xZbVeq0vk7jmDPMvjl0v5OPRop8SFnrfM6sosOxWoNUiDm%2B%2Bn1jgj3C%2FkHvKZe16IgLr6uIohyFwOlIE8yA1mVS4lmiMnY6SexPIYjybh6269sklkxCPeZCJl%2BWyGLN4qu3zy%2BpmqoRsJtvWL7pyRPbytb5H2f2YqWP943fi6IlXy3ESRsSH4Gk5TCj5ZmuPA%3D%3D",
      "seller": "mad-goods"
     }
    ],
@@ -426,7 +426,7 @@
     {
      "price": 514.0,
      "title": "NIB Gucci Half Horsebit Driver Loafers Size 8 US 8.5  Black Leather Shoes",
-     "url": "https://www.ebay.com/itm/278192491859?_skw=Gucci+Driver+Horsebit&hash=item40c5908d53:g:4s0AAeSwARVqWr5x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lFlPCX84gDm2CBVnIYKRkooC2snsLF4Vjoqi8B0BA5vkslaYdwNSQs008tRZ3Y1BUJlIm4kGYVjConQ2gq8KNPav%2F8dbdpUc5iroQNvMIZo44Sdz%2FYJJc3Gdv%2FyiUjkKTWQpJIgtNk3qqdcJU3vq3DVUNZkedqcXbxbCO%2FCUoDi3ghuUDZXQHJHjdtmInJqjpfAIwTLQZGtJoUoyyXek5IgSAwQUo4h%2FSRXjC72Y7p1XHvHODJXtnesm6SnoGHY%2FQ06ESdy0XMCQGrNPSARJN0N0M%2BGAt9C7LD5uRvLIW01Q%3D%3D",
+     "url": "https://www.ebay.com/itm/278192491859?_skw=Gucci+Driver+Horsebit&hash=item40c5908d53:g:4s0AAeSwARVqWr5x",
      "seller": "sevenril_luxe"
     }
    ],
@@ -437,15 +437,21 @@
    "title": "Gucci Driver Horsebit Green Suede Driving Shoes Men's Authentic New",
    "ours_min": 439.99,
    "live_sizes": 5,
-   "n": 17,
+   "n": 18,
    "cheapest": {
     "price": 340.49,
     "title": "Gucci Mens Suede Horsebit Driver Loafers Shoes Green 8 US (7.5 Gucci) 765859 NIB",
     "url": "https://www.ebay.com/itm/227416630864?_skw=Gucci+Driver+Horsebit&hash=item34f3166650:g:2UsAAeSwkvxqSVd7",
     "seller": "baysuperstoreus"
    },
-   "median": 427.0,
+   "median": 411.0,
    "others": [
+    {
+     "price": 345.0,
+     "title": "Authentic Gucci Green Suede Horsebit Driver Loafers Slip On Men's US 8",
+     "url": "https://www.ebay.com/itm/127948552615?_skw=Gucci+Driver+Horsebit&hash=item1dca53f9a7:g:SgcAAeSwvRxqQv9j",
+     "seller": "mammalovesluxury"
+    },
     {
      "price": 355.99,
      "title": "NEW GUCCI MEN'S GREEN SUEDE LEATHER HORSEBIT DRIVER MOCCASIN SHOES 7/US 7.5",
@@ -455,14 +461,8 @@
     {
      "price": 378.9,
      "title": "Gucci Men\u2019s Driver Loafers Moccasin GG Horsebit Vintage Green Suede UK 8 US 8.5",
-     "url": "https://www.ebay.com/itm/287680215675?_skw=Gucci+Driver+Horsebit&hash=item42fb13ba7b:g:3MoAAeSwSx9p7sZT",
+     "url": "https://www.ebay.com/itm/287680215675?_skw=Gucci+Driver+Horsebit&hash=item42fb13ba7b:g:3MoAAeSwSx9p7sZT&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7le90akggYU1ZoMEEoNzKTfDmM4JhcGcpGWXd%2BkusV1e%2BSUaBbStZQMwi%2F7XQFnzK0jCIa%2FmOsgGaktdHaz0X%2BBxzTYp8%2Ber6lgrOJ%2BJ4SVUC5Nsp%2BDXIu6FvmQAUeRjvheMml3yKg3yWu64%2FS%2By6N8NfBQ%2BlA8vjsrzeDOnyInuiJWjRB8WTSawuKFJm%2F5N%2B%2BVvjYaNlwsVVXC7HHzdSFeAvE7L%2FzZbP2cPvAoiDNgTiHYefnJf5s6eGlIOQwYKUxvABm0iUy4eedLtVBGkDvChT6rs%2BtKNh1suaMAiXhMjQ%3D%3D",
      "seller": "greatdealsa2c"
-    },
-    {
-     "price": 395.0,
-     "title": "Gucci Horsebit Moccasin Suede Driver Loafer Green Mens Sz 10 (US 10.5) Authentic",
-     "url": "https://www.ebay.com/itm/168323746888?_skw=765859+0PV00+3154&hash=item2730e08c48:g:kysAAeSw~F1p6B1W&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nmpOtYw2THg6BR4%2F7MqpJeIf4PKF7Yt%2FsiEhLFXt1b%2BV9KcD6zESV4CFbfYW8lrQe8%2Bohf8SHH90xEw3vdrLlj8d2SnlSQ41pThNTqhR%2BgLB9M4TswqIU9IxcSGrJ5fVXoykzycQ%2FbFPtifnPem9gYsZPPBpPoYZeVB88FPu0rbxhdr6ZG9LbYjDC%2Bi3od%2BBEJ1gmfMVtKuGrrLovMRbosV%2FdbZVR90rp4ceVLbHsyKCG919J96uokIaubRH7mvOk4uPzyeoPW1N7G%2B2%2FeHfvhfwdc%2F8Df490c54S8kfAdrw%3D%3D",
-     "seller": "visualeyezsales"
     }
    ],
    "gap_pct": 29.2,
@@ -472,7 +472,7 @@
    "title": "Gucci Horsebit Loafers Black Leather Men's Authentic New",
    "ours_min": 489.99,
    "live_sizes": 3,
-   "n": 28,
+   "n": 27,
    "cheapest": {
     "price": 310.0,
     "title": "Gucci Faeno Horsebit Logo Print Loafer Pink/Red/Black EU 40 US 9.5",
@@ -514,7 +514,7 @@
     "url": "https://www.ebay.com/itm/920211114410?_skw=Gucci+Tennis+1977+White&hash=itemd640db49aa:g:ymcAAeSwcNVrEI6k",
     "seller": "wi460172"
    },
-   "median": 488.98,
+   "median": 480.48,
    "others": [
     {
      "price": 447.0,
@@ -523,7 +523,7 @@
      "seller": "archangelauthentics"
     },
     {
-     "price": 530.95,
+     "price": 513.95,
      "title": "Gucci Gucci Tennis 1977 White Green Red 643485-17L10-9060 Available Now",
      "url": "https://www.ebay.com/itm/128024609730?_skw=643485+17L10+9060&hash=item1dcedc83c2:g:rggAAeSw5adq8Z-s",
      "seller": "mad-goods"
@@ -531,7 +531,7 @@
     {
      "price": 675.0,
      "title": "GUCCI White Mesh 'Gucci Tennis 1977' High-Top Sneakers Green Red Size 8.5",
-     "url": "https://www.ebay.com/itm/115557655295?_skw=Gucci+Tennis+1977+White&hash=item1ae7c5e2ff:g:-3UAAOSwHDFjQjMV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mmDPfAwZZbrsPebsUjFB%2Bm57urD4ISx%2FkygEbOrBHB2zFtVoZYzpB7f3kbm%2Fg9XVUYwm351--fc50k3BTPBaGJ2jKjfhP8JFh%2FNDSboOqKJH%2BSQxZhXUFMdlsxEq4ZAJ8HzsuvKuMZXPnp5NJ%2Bes522XciqwJSUHvZBpcLRgL02S0WgX5Vdd25pYRwZLFQgokXLNwCptO3ACzqRL7GGeTzb1x764oZCS3nTYxCGbC2jsxQ11mO96UnEtMYbRyp6taFMl%2FtgfxWCZ%2FwhsMNyolih%2BAtsRyNvox2g7XAbAPASY%2BbQxXF%2FB8ncB6pEe%2BgKFE%3D",
+     "url": "https://www.ebay.com/itm/115557655295?_skw=Gucci+Tennis+1977+White&hash=item1ae7c5e2ff:g:-3UAAOSwHDFjQjMV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mmDPfAwZZbrsPebsUjFB%2Bm57urD4ISx%2FkygEbOrBHB2zFtVoZYzpB7f3kbm%2Fg9XVUYwm351--fc50k3BTPBaGJ2jKjfhP8JFh%2FNDSboOqKJH%2BSQxZhXUFMdlsxEq4ZAJ8WZKxMv%2BRRBIZJDiNXYJsIQ7EtiZIC7buPx637AVs%2BhFvOeiV3Tc2ZPUK%2B2x4cgNQ%2F6q3cyeXzEVxD0HFc5whm4uSTxMGzICy47sjKHftkxFsm%2BB%2F21M4zhxarIoX725k02XtPLHQDHeTkUMqPDcKXbhNRhEFC2RhqujRIhmUEnh%2F0u8E6qCRLJvkXuh%2B4Zi4%3D",
      "seller": "excessluxury2"
     }
    ],
@@ -639,7 +639,7 @@
    "cheapest": {
     "price": 451.99,
     "title": "Ferragamo Men's Blue Grazioso Leather Gancini Ornament Moccasins",
-    "url": "https://www.ebay.com/itm/168793024998?_skw=020983+768040&hash=item274cd929e6:g:n0EAAeSwOTBq~gjG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k%2F5UsUei68JZw8mZ0wuxMAip8KhhUjIqcOw2P7Dppr30mhVh%2BnqDAE0V2qB%2B2rmmldqfFSYuapeX2MhdUJSAtIHplT9tcVx%2FVXN4pEjcmxpEUTWvEi%2FJSwOa%2Bj5H6HCDkgbjZ3MQL8sRma3P2epT8jQkFo%2B5VPNMvQY%2B5vpd0s1bWLOVAXUs1LERmvPK6gNGltygQaGesOLGjVhO%2BkO49%2FuwTnDVjMOdE7fo8Egv0L465Sq5VJf2GE8soJTZn%2BGt4jx8t4kh2Xv3zEUAzNq5HcMfN935CqWywdQ80cTS5DSQ%3D%3D",
+    "url": "https://www.ebay.com/itm/168793024998?_skw=020983+768040&hash=item274cd929e6:g:n0EAAeSwOTBq~gjG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k%2F5UsUei68JZw8mZ0wuxMAip8KhhUjIqcOw2P7Dppr30mhVh%2BnqDAE0V2qB%2B2rmmldqfFSYuapeX2MhdUJSAtIHplT9tcVx%2FVXN4pEjcmxpEUTWvEi%2FJSwOa%2Bj5H6HCDmysVrodZXFbElwtHDvVZT0MvvkUQ%2B%2BjArWOIfn7iMj0wvt2FrV7LBmewntt9D9Ld2jlHkOYAj25YaVLCuS00TwH%2F5%2B80Z90dvvihv1W0Q5jF9exr4uRCk43fAcekUIoT3YkbKC9rS6w%2FGi7LsyBgiJ48m7NgL3qOkBzM9GxsRBww%3D%3D",
     "seller": "leperfect"
    },
    "median": 451.99,
@@ -693,7 +693,7 @@
     {
      "price": 345.0,
      "title": "Ferragamo Detroit Black Low-Top   Sneakers Size 13 M AUTHENTIC ",
-     "url": "https://www.ebay.com/itm/226748790229?_skw=Ferragamo+Detroit+Low+Top+Sneakers+Black&hash=item34cb47f5d5:g:Mg0AAeSwFydrC29l&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7l%2FezgOMSrjpa209RAft9sOpNhbJW4ZdyddY5r2VqNggkVsnMX%2Bi%2BxmAFBRQ%2F4UNGcAs4jzVBz4tL%2FdiXAhmDST0odeS4YjG046FyPDPSelYJ19PmJqFrUoj%2BZHLuJUqx68B3zXITf%2FF5ivMDTytWlaPHj4n7IieX1fzNIldo8P2z8HiV3q0hkTjDQAntomYSVZaJQ0VlfU1F7zKyXz4AYWt8Q0AxwEQ597xFsyZBVqkB8ZYQzZtUKlNNp6XU9ZqQ7znwMGyzD%2FZCVnQE%2BTmRZkk5TAzlIaW7mU4ugRM97ldGyDa9v%2FhHm8YE3bIgJi3mqT1PoGCGnX5JS6KirqB3yx",
+     "url": "https://www.ebay.com/itm/226748790229?_skw=Ferragamo+Detroit+Low+Top+Sneakers+Black&hash=item34cb47f5d5:g:Mg0AAeSwFydrC29l&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7l%2FezgOMSrjpa209RAft9sOpNhbJW4ZdyddY5r2VqNggkVsnMX%2Bi%2BxmAFBRQ%2F4UNGcAs4jzVBz4tL%2FdiXAhmDST0odeS4YjG046FyPDPSelYJ19PmJqFrUoj%2BZHLuJUqx7uY9XH1EwrvYpt9vf6LvksXYfDR%2FxTy0ta0wT03V92xqcqApizweEng8MsuQX5Tcny7%2FDB2ZQog8AtzY3Df%2BDl30%2Bn0BH%2B%2BulyFEMTWkZxSZywVBRT0aLlZSwJZjZ3IcbfzDYt2Q6%2BoXkIWiwcg3QP0kGt8%2F9ClchrzRrnXiMRiakActCGtbRDSz7RwzNYi6XsZvXyzoWjIrvz6GgxwtIQ",
      "seller": "sabir2005"
     },
     {
@@ -746,7 +746,7 @@
    "cheapest": {
     "price": 231.2,
     "title": "Ferragamo Nima Knit Running Sneakers Red Men's US Size 8.5 New",
-    "url": "https://www.ebay.com/itm/960224489268?_skw=021285+760861&hash=itemdf91d6ef34:g:vSMAAeSww0JrDi76&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nY%2Bie2LCc4PkjrJw9EjEAHu01M4%2BzTyxw8xSQc2uF0RfoTmz15dzqpIodzn5PLYouo4OxDlUccy4wxN5lBsNRHyk6ItCvA6YgLoXQkvq63wE7%2B9yeTLko8MMjXu93Z4dYuP2iESHinjwcUZEEyefjNIFxlcGTz5BkQatO2vSZMt1mVqXzavDu%2F32VM%2BaXWRzjHMPjPdgr7T121G4jKU5rTtgO4C6QEA4yKG5jBKqlih0LajskCMzd%2BpzeQBYRTQYXMlyqmF792x5ot0dO4Zss1%2B4H3UeQoDvsSHbWqlHOgvA%3D%3D",
+    "url": "https://www.ebay.com/itm/960224489268?_skw=021285+760861&hash=itemdf91d6ef34:g:vSMAAeSww0JrDi76&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nY%2Bie2LCc4PkjrJw9EjEAHu01M4%2BzTyxw8xSQc2uF0RfoTmz15dzqpIodzn5PLYouo4OxDlUccy4wxN5lBsNRHyk6ItCvA6YgLoXQkvq63wE7%2B9yeTLko8MMjXu93Z4dasvnT421SCg%2BdBzdh7oxriu8bLfdVe3O0ZPpbgCt%2BQg4GncXhm498aXuUvY1Ben1H562D1CksPfXrWpn0wExVo9XT9Vj4%2BkfGu76bNpKvIzaHp35ki2f2R5t%2BXbj04ykqbNUeiPFFm53GKwMqUH3VaP36XthSxu3s4jkluN2%2FRGA%3D%3D",
     "seller": "chicago-designer-fashion-resale"
    },
    "median": 421.4,
@@ -766,7 +766,7 @@
     {
      "price": 606.6,
      "title": "Salvatore Ferragamo Nima Knit Running Sneakers Red Gancini Sole Mens Size 11 NWB",
-     "url": "https://www.ebay.com/itm/227611095026?_skw=Ferragamo+Nima+Knit+Running+Sneakers+Red&hash=item34feadaff2:g:quAAAeSwNk9q9bcW",
+     "url": "https://www.ebay.com/itm/227611095026?_skw=Ferragamo+Nima+Knit+Running+Sneakers+Red&hash=item34feadaff2:g:quAAAeSwNk9q9bcW&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lcU4SWzv8%2FUk7WqVgBAEs5YXFpPRfmpGdyuf4aNW9kCl6HD3RyrKEZus5aYwYEkfQulyhSUagudCmIUdYe6idEdd59jAkeTfrA2xK%2BT%2BTZvlqy34JwNEg3yV%2FXHG%2BRlcmd7lFMKL1dP9ona5pu6nOfa8plaDDlIINO%2BEqJLqefLgPZmF10JTRxJiDCUYvn5MZAwJwEl91DqWx15sSv0SAd546JZgn2VNtfzCkVyQf8qsGBB9yUkBFbSGGuTFvNaqGJeBCC10qSA5qf0apBeTGiSqJcWFpbtVmODoUfqjRiMTwDulDqi70SdwEd7IyMIQBivU2XEKIb1FmPP8T4z2DM",
      "seller": "dialtam1"
     }
    ],
@@ -822,7 +822,7 @@
    "cheapest": {
     "price": 159.99,
     "title": "Bally Men's Bredy Black Low-top Sneakers",
-    "url": "https://www.ebay.com/itm/168758551682?_skw=6222737&hash=item274acb2482:g:ccEAAeSwEslrGO5V&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0zOo%2FdbtLYr8Ha%2Bba%2F1QZ1oWLeMZlvxepDY7vwAl0e8%2FoHGzkGIVbnrFHOROFSmuYHum6XAuDTGV1gFWID2N0TVEorbND%2BV5hFqu4vWNm71WdY1Icjw0zx5YpVmroFT0NRe5ztOyr03pmPNYTBysETePxjpBP2bP8w4aGbLr%2BPe312qodd59Whdc%2B5sjmwTPX9Trk7wlCI%2FHs3z78UMl%2B11MNNTjoZoC2%2FPAJie%2BZuCAcha%2B8vs7kktySRbcGJ%2Bn%2FIjwd918SfoX%2BhErTxpObigl4GUv0tRCmRwsJ71cgMA%3D%3D",
+    "url": "https://www.ebay.com/itm/168758551682?_skw=6222737&hash=item274acb2482:g:ccEAAeSwEslrGO5V&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0zOo%2FdbtLYr8Ha%2Bba%2F1QZ1oWLeMZlvxepDY7vwAl0e8%2FoHGzkGIVbnrFHOROFSmuYHum6XAuDTGV1gFWID2N0TVEorbND%2BV5hFqu4vWNm71WdY1Icjw0zx5YpVmroFT1hb1kl5j6qQ3GaxA8SA%2B0HuxOx0bcZEJ4I0AysSuBrHs%2F3w6bssmQL%2BJafT1e13DuWN8zB5w7YnD3g8%2FwRtAb4U7wv9ZCW77jEoziTx4pKrQvHBU3Gn%2Frlr43Tlh--xmGyx5nQSxpro8QLyYK2NIoV8iLLBBiIXeY4EtEqmH39lw%3D%3D",
     "seller": "leperfect"
    },
    "median": 182.44,
@@ -875,7 +875,7 @@
    "cheapest": {
     "price": 232.99,
     "title": "Bally Men's Smake White Leather Low-top Sneakers, Brand Size 6 ( US Size 7 )",
-    "url": "https://www.ebay.com/itm/960235826558?_skw=Bally+Smake+White+Leather+Low-Top+Sneakers+White&hash=itemdf9283ed7e:g:NcoAAeSwxiprBKnU",
+    "url": "https://www.ebay.com/itm/960235826558?_skw=Bally+Smake+White+Leather+Low-Top+Sneakers+White&hash=itemdf9283ed7e:g:NcoAAeSwxiprBKnU&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7m2t37fpiBJ4ZR59O4HLTMsSWDsCdak%2FD243fJRWgtphLXM4z%2Bmxd3gjCaHgrz9mAPlKudW9Oc2nClSbbtstKy9eabrt9Cg1WnejsgxxHLo9q5reFapmKrllCtsdHzUhs%2Br1pswZhlxK%2BdIoUwjEfr%2FnL8r9GgFzWOuUEsq5HR%2F2JtCpmBXc2rHAr4%2BfEoD39flZb%2FhND95iNxWAMrS1yVqop1v1PJxHZR4Ei867LHc5gQ%2FT6CXCirqd9qeerMrKY1hwKkr4ESkQ3%2FMUzvjotuhbFptL2OlrVYnga4S%2BS68a9eDzAjBL0mY9RstDwYJKwWbt4%2FUrcuoCG9jkkhXugLN",
     "seller": "leperfect"
    },
    "median": 232.99,
@@ -898,7 +898,7 @@
    "cheapest": {
     "price": 490.99,
     "title": "Burberry Bubble Sneakers Knight",
-    "url": "https://www.ebay.com/itm/178547929849?_skw=8081600&hash=item29924932f9:g:hwAAAeSwyHZrFG4Y",
+    "url": "https://www.ebay.com/itm/178547929849?_skw=8081600&hash=item29924932f9:g:MrUAAeSwD-xrGvaS",
     "seller": "leperfect"
    },
    "median": 490.99,
@@ -1004,22 +1004,22 @@
    "n": 7,
    "cheapest": {
     "price": 425.0,
-    "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 10 D NEW",
-    "url": "https://www.ebay.com/itm/128210642430?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f325fe:g:TT8AAeSwBotq1NkL",
+    "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 9.5 D NEW",
+    "url": "https://www.ebay.com/itm/128210638681?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f31759:g:TT8AAeSwBotq1NkL",
     "seller": "the-authentic-edit"
    },
    "median": 425.0,
    "others": [
     {
      "price": 425.0,
-     "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 7.5 EE NEW",
-     "url": "https://www.ebay.com/itm/128210656973?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f35ecd:g:TT8AAeSwBotq1NkL",
+     "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 10 D NEW",
+     "url": "https://www.ebay.com/itm/128210642430?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f325fe:g:TT8AAeSwBotq1NkL",
      "seller": "the-authentic-edit"
     },
     {
      "price": 425.0,
-     "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 9.5 D NEW",
-     "url": "https://www.ebay.com/itm/128210638681?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f31759:g:TT8AAeSwBotq1NkL",
+     "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 7.5 EE NEW",
+     "url": "https://www.ebay.com/itm/128210656973?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f35ecd:g:TT8AAeSwBotq1NkL",
      "seller": "the-authentic-edit"
     },
     {
@@ -1038,7 +1038,7 @@
    "cheapest": {
     "price": 646.99,
     "title": "Ferragamo Men's Black Fergal Logo Debossed Loafers",
-    "url": "https://www.ebay.com/itm/178278088305?_skw=021723+766575&hash=item298233be71:g:J9UAAeSwiTtq~LCl&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lUM8tNpku4YPQzOEq5v7o%2F5z813MmhExHPfqhcxfR8Zca5MHTdxRmpFLlWRrnR0rR5z9Gdi3pZ1FlQRk2MlpwG%2BffNILpg76sQvNRp7t1mF2I4n9REa4FLdNuPfmNL%2B2pQTt78HooI8%2BbnKgQaPVoVPnrVzG0bckF3q86fyUmbh%2FXWGhZ%2BvbnsREKEs6okHQNxEfImnk02kBYbvOuDOeV53L5Aqp9qaG6c2vaYWe2rgF%2BOVGDN9vuS8ZlaMknJNNoHl8HUF9Hr9kHq96ZpqhwM%2F6KBlyPASNHgrZ36Xl%2FslQ%3D%3D",
+    "url": "https://www.ebay.com/itm/178278088305?_skw=021723+766575&hash=item298233be71:g:J9UAAeSwiTtq~LCl&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lUM8tNpku4YPQzOEq5v7o%2F5z813MmhExHPfqhcxfR8Zca5MHTdxRmpFLlWRrnR0rR5z9Gdi3pZ1FlQRk2MlpwG%2BffNILpg76sQvNRp7t1mF2I4n9REa4FLdNuPfmNL%2B2qK1x2QSfJ0VRbDEIO5hDdW%2BFsInyKFCm1ObZvJk2C9TH69Q%2BvPOKDLTiVP8gLe%2FhZRQU7ciRy0qrEJ4%2Fr7YLNKKVwVnDm4lQMEO4wF0uXoA%2Fm0WnTGJlUcSmZ1elfgfcM1kFlazu6hTBRVYjgSZuE1xmfo9JSnvjL11yPH0ykziQ%3D%3D",
     "seller": "leperfect"
    },
    "median": 646.99,
@@ -1057,32 +1057,32 @@
    "title": "Ferragamo Black Loafers Leather Men's Authentic New",
    "ours_min": 359.99,
    "live_sizes": 2,
-   "n": 65,
+   "n": 68,
    "cheapest": {
     "price": 228.0,
     "title": "$850 FERRAGAMO - Black Leather Loafers - 8 D",
     "url": "https://www.ebay.com/itm/267831661975?_skw=Ferragamo+Black+Loafers+Black&hash=item3e5c02d597:g:RZcAAeSw5-RrDvKG",
     "seller": "luxehanger_com"
    },
-   "median": 446.5,
+   "median": 443.0,
    "others": [
     {
-     "price": 305.0,
-     "title": "Salvatore Ferragamo Men's Black Leather Dress Loafers Slip-On Square Toe",
-     "url": "https://www.ebay.com/itm/860213768507?_skw=Ferragamo+Black+Loafers+Black&hash=itemc848bc713b:g:0ssAAeSw9nFrF1lN",
-     "seller": "shi-7153"
+     "price": 235.0,
+     "title": "Salvatore Ferragamo Men's US 9 Black Leather Slip-On Loafers Almond Toe Logo",
+     "url": "https://www.ebay.com/itm/820462989562?_skw=Ferragamo+Black+Loafers+Black&hash=itembf0767b0fa:g:oiIAAeSwbQJrGuh1",
+     "seller": "julie_sasa"
     },
     {
-     "price": 310.0,
-     "title": "BNIB Salvatore Ferragamo Asture Black Leather Loafers/Moccasins. MSRP: $660!",
-     "url": "https://www.ebay.com/itm/157691550179?_skw=Ferragamo+Black+Loafers+Black&hash=item24b72619e3:g:nY8AAeSwEltpljEK&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mZ7%2FOV5Cah4E4Wmt7rc%2BStd9dNkfF5hEIP9B621k%2F5EnsMYf%2Bf%2Fsa3l4WnvCR7sbXmj%2BovG1MhTh%2F7bBXOedXxBAYl8Cy6Fa4d2T3cNSLDwqbDjeFZ7kjj69m6c2F1g1%2FUoK7TtTb6%2Bsn7l6L%2F64sUx7FowA9Vqw0KIBZLOhrMmra6aEkwslu1LEksi%2BZycNkPVpHQuaQFh9vBZwAVeXwk%2Flwr55D7NKpSoOth6uAw1zuDvVxnRHFrpihu%2BCMr%2FP85Hqt39R7iZJx82od3teWlBcGKWd78sSu7Xl%2Bg3zufbN%2FyzX1wTd7MgO8uGG9w5mU%3D",
-     "seller": "jdbhoy"
+     "price": 245.0,
+     "title": "Salvatore Ferragamo Men\u2019s Black Patent Leather Loafers US 9 Box",
+     "url": "https://www.ebay.com/itm/820462967143?_skw=Ferragamo+Black+Loafers+Black&hash=itembf07675967:g:5E4AAeSwbRdrGuXN",
+     "seller": "julie_sasa"
     },
     {
-     "price": 329.0,
-     "title": "$849.00 !!  FERRAGAMO SUPERB BLACK LUXURYSILVER BITS LOAFERS SHOES SIZE 7 D",
-     "url": "https://www.ebay.com/itm/198845998310?_skw=Ferragamo+Black+Loafers+Black&hash=item2e4c2524e6:g:a~4AAOSw0jliyNJT",
-     "seller": "mhousenyc"
+     "price": 245.0,
+     "title": "Salvatore Ferragamo Men's 10 Black Patent Leather Logo Loafers New w/ Box",
+     "url": "https://www.ebay.com/itm/820462974016?_skw=Ferragamo+Black+Loafers+Black&hash=itembf07677440:g:63MAAeSwW-trGueB",
+     "seller": "julie_sasa"
     }
    ],
    "gap_pct": 57.9,
@@ -1137,7 +1137,7 @@
    "cheapest": {
     "price": 305.9,
     "title": "Ferragamo Fiorino Black Brushed Leather Oxford Red Sole Men's 021967 766220",
-    "url": "https://www.ebay.com/itm/960223460868?_skw=021967+766220&hash=itemdf91c73e04:g:~2YAAeSwl3JrAPmP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nCia41fZ6iVz61HCQ%2B1uvLMWaIkTI0hIIn2HAU1S9oUiOfF6DaiEFOwR4RTizq8MzWK9kL2xBhqhMYYchnpzD5WdtoJFP%2FStoQJXIPBrA0ZWZ3Sju9UnwcGWjIBeWS%2FEiYT%2BQYcX%2BFmfQqN7dDN%2FH09Z96cBSvQWZUigAAxqa45SwNq%2BO3lCqoVCtzmi2yGQqQ7xfn1UCALTPShwBwWScaGKeqxO%2BMdzZjLvP%2Bwo9Sy0DU1d8F4s7HsbmBRPIE7IxN3xsqkVLn0h453NAtI8UhCq%2B%2FGGcnFwwkiJ90YwZeEw%3D%3D",
+    "url": "https://www.ebay.com/itm/960223460868?_skw=021967+766220&hash=itemdf91c73e04:g:~2YAAeSwl3JrAPmP",
     "seller": "chicago-designer-fashion-resale"
    },
    "median": 305.9,
@@ -1220,7 +1220,7 @@
    "cheapest": {
     "price": 386.99,
     "title": "Ferragamo Red Grenoble Penny Driver",
-    "url": "https://www.ebay.com/itm/880040297487?_skw=021293+760842&hash=itemcce67d440f:g:rH4AAeSwXHhq~JSv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m1og6DeIz82urT8Tagj4enVHP%2B%2FNYgVdMxckVzz%2FOEOOn%2FJBGiParY5TC2wQjOM1VUpFFgjgOViBW4CnBUEtNWxIZU9%2F0NjceOKpEpy73vEgErdB5ISQHGvW%2Fz%2BQNm4GlNFk%2BwsW8YNPg3IrwH7vwt0a4idL2JGCqZe%2FiwAZeIPBD0IP%2FjjydIOWDurUPhz1sO96eodL%2BctZqi3%2FLke3SX7DwUk4elxGCaT6nuGhSRj3u2QDeGSP58eY77s1Qo%2Fpgpp5T25pexQfYlHk2CAgAauB3r4Yi3EtKfoTEoAR8vzQ%3D%3D",
+    "url": "https://www.ebay.com/itm/880040297487?_skw=021293+760842&hash=itemcce67d440f:g:rH4AAeSwXHhq~JSv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m1og6DeIz82urT8Tagj4enVHP%2B%2FNYgVdMxckVzz%2FOEOOn%2FJBGiParY5TC2wQjOM1VUpFFgjgOViBW4CnBUEtNWxIZU9%2F0NjceOKpEpy73vEgErdB5ISQHGvW%2Fz%2BQNm4GkS6epenuA6G2XgMkneD4BYTaol%2FGuelfuPfvz0rDv6h75awk9Bswp9%2FFJpTkpP0dp5VN7wvRuaFMVb9c%2FGtRQhtfWLuwH8UZiucKBJiu4ULL%2BlKe1LsWKv8Tm5LU35hnNnP0K9PxI6zJzEVlYDdKVXyCTMkq593qAPrywh96viuQ%3D%3D",
     "seller": "leperfect"
    },
    "median": 386.99,
@@ -1253,7 +1253,7 @@
     {
      "price": 233.12,
      "title": "Bally Black Nilder Leather Oxford Shoes, Brand Size 6.5 ( US Size 7.5 )",
-     "url": "https://www.ebay.com/itm/880110065896?_skw=Bally+Black+Leather+Oxford+Shoes+Black&hash=itemcceaa5d8e8:g:IDEAAeSwTl5rFGzN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mD%2BKC2q98W9l06QGMoQC59dQmToUow3cy%2BkpRypBy4VRrPhoAug1ayJ1h3T8nDsGt%2FuDrOkpudsg%2F5uDiRhT3rBFcIIFch2i0I4xgg%2FXCWLPa%2BMPH5%2BO9fmK2qeyykyXtTWqtnJOLcxOvhGPtz37aMYQO9nPVf34sCfypPfEENHvaTDJHrDbr3YZmsyk0s0DOwLoPXZh04vhX7%2Bx7mRAPfw1U1kudgdQNrDUR2DtU2rU%2BPdkQ%2B2tmqZqPnnL3TCzFuGsmG%2B5ltJ%2F5LKdXMxcKVElYBmClEVEYmrfFiNmd4PeZJJZckIBpAjEBtUqHPYf4%3D",
+     "url": "https://www.ebay.com/itm/880110065896?_skw=Bally+Black+Leather+Oxford+Shoes+Black&hash=itemcceaa5d8e8:g:IDEAAeSwTl5rFGzN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mD%2BKC2q98W9l06QGMoQC59dQmToUow3cy%2BkpRypBy4VRrPhoAug1ayJ1h3T8nDsGt%2FuDrOkpudsg%2F5uDiRhT3rBFcIIFch2i0I4xgg%2FXCWLPa%2BMPH5%2BO9fmK2qeyykyXvAm5Hy7ApZVMiPmT5%2FvJzLjSd1WIZO6VnBKfyPRpKpsgMCmUD4s1ocKKExYjwnRCiqCnOhdp9GzsCwrYgpiu3ailPhoDQyThIb%2F2iVABeaf%2FzOynW9AWxIM1MkrmhfyWI6r3O4eTlWrJM7mZ9ZrDiirT47MLQsFg7WMkDPXEwhkett%2Bab5mkBrXMiDQnPh1a0%3D",
      "seller": "leperfect"
     },
     {
@@ -1358,7 +1358,7 @@
     {
      "price": 599.0,
      "title": "GUCCI Men\u2019s GG  Tennis 1977 Sneaker  - Gucci Size 8 Beige/Ebony",
-     "url": "https://www.ebay.com/itm/256678086938?_skw=Gucci+Tennis+1977+Sneaker+Beige%2FEbony&hash=item3bc334c91a:g:pgEAAOSwyPhnmUHe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n87G3fkCFBB1jO9Bd2SgO8Di9rJICuoZ9ChPHG2Jj8hhTvHEMASo6H6v62CJL3MWoGfgSFz2DsHhoRhLgJC8P1zgR6tusE%2BpWAoVv2IUQhZoVmDNk2IjRihxHiYBNis0abylyflr0lNeNMFyRjnvTRgg7TU8PS845kf9xwU0EhmoATfRD6s6su%2BxHGfXTYVrWjxICTd6P7BrEGlIpPggGm9%2F2hzRWi3o4MsO2BgYpbq1aeWOVKoPJnXJR0zXoWigRdUza%2BtggPxqSbRzAF0uinXndkzv3ig0CjVM0NKhKDjfgheo3VT59uUSEtH1JQyyM%3D",
+     "url": "https://www.ebay.com/itm/256678086938?_skw=Gucci+Tennis+1977+Sneaker+Beige%2FEbony&hash=item3bc334c91a:g:pgEAAOSwyPhnmUHe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n87G3fkCFBB1jO9Bd2SgO8Di9rJICuoZ9ChPHG2Jj8hhTvHEMASo6H6v62CJL3MWoGfgSFz2DsHhoRhLgJC8P1zgR6tusE%2BpWAoVv2IUQhZoVmDNk2IjRihxHiYBNis0bqJRCymuWWFEgAwAMfvjpXN4D3H1XvL0QrDVvbT8KYTXiR5nBqdz4Q17s4dotMiuhn2iZXWTtXicR1zVyV5vUH%2FjlMSZcU4YJJNjYa0s0IgKhm0KIZ2u3oK%2FyyibNXex2hS6WSKGx%2BPKkyo1w0C65lkND3PXZCt39UXK%2Fija7z8JSS6%2BWIejObd9zkuK9sSd0%3D",
      "seller": "adaexotics"
     },
     {
@@ -1395,10 +1395,28 @@
    "title": "Gucci Driver With Horsebit Black Leather Driving Shoes Men's Authentic New",
    "ours_min": null,
    "live_sizes": 0,
-   "n": 0,
-   "cheapest": null,
-   "median": null,
-   "others": []
+   "n": 3,
+   "cheapest": {
+    "price": 380.0,
+    "title": "Gucci Mens Horsebit Driver Black",
+    "url": "https://www.ebay.com/itm/336087126320?_skw=Gucci+Driver+With+Horsebit+Black&hash=item4e405a9130:g:rlwAAeSwIQFoga1A",
+    "seller": "archangelauthentics"
+   },
+   "median": 499.99,
+   "others": [
+    {
+     "price": 499.99,
+     "title": "Gucci Driver Horsebit Loafer Men's Black 624698 1XH10 Size 8",
+     "url": "https://www.ebay.com/itm/286876633616?_skw=Gucci+Driver+With+Horsebit+Black&hash=item42cb2e0a10:g:eN4AAeSwVNZo7cmo",
+     "seller": "nikov28"
+    },
+    {
+     "price": 699.0,
+     "title": "New Box Gucci Driver Horsebit  Black Size US 7 Made in Italy 765859 1XH00 1000",
+     "url": "https://www.ebay.com/itm/188740154393?_skw=Gucci+Driver+With+Horsebit+Black&hash=item2bf1ca3419:g:gUkAAeSwE55qcV2o",
+     "seller": "dindinruzi"
+    }
+   ]
   },
   "820416364247": {
    "title": "Gucci Havel Leather Driver Loafers Black/Black Driving Shoes Men's Authentic New",
@@ -1417,7 +1435,7 @@
    "cheapest": {
     "price": 800.0,
     "title": "Gucci Ragazzo Horsebit Loafers Generation Gucci Demna Black Leather Men's NIB",
-    "url": "https://www.ebay.com/itm/960244385648?_skw=867507+AAGEH+1000&hash=itemdf93068770:g:7M4AAeSwLSdrCIc6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nw%2B12WHs0vWowM75i1vMp7PwSZAzFjCt7lqIbCc2WbtLAK1Gmm1NhGSPTr7lEgeaRAVr3iogZts7DYE1ZIOocfF81suzMEp3C4pGc6ztuZkN5U%2Be%2FUhX8mAeA2x9S1c3ezP%2FZB5AB6i7RkNbQhiPMGNxmfd1PoH%2BLO%2FgPTtnY%2FMom69%2BCKs90pl6i8Ap%2FnMHF8iZ2I60jYmrtn11OQ18s%2BE4%2FqTeGBavl5Qyz5Noo7a7WxKm1MxwMkDewkVAxWJEKDWr5rxrhp%2F314BfGgX9vaiU12IXdOkpQUB0%2FtxDTksQ%3D%3D",
+    "url": "https://www.ebay.com/itm/960244385648?_skw=867507+AAGEH+1000&hash=itemdf93068770:g:7M4AAeSwLSdrCIc6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nw%2B12WHs0vWowM75i1vMp7PwSZAzFjCt7lqIbCc2WbtLAK1Gmm1NhGSPTr7lEgeaRAVr3iogZts7DYE1ZIOocfF81suzMEp3C4pGc6ztuZkN5U%2Be%2FUhX8mAeA2x9S1c3fjRUr%2BPZZH2%2BrGgqa5fo70y3GkyL318f0O4plNgXN2lfIIcgr5t%2Bnshf%2BuVWh9D3zpZN8GnE8gX4Hkzc4ZO7KLfYQ435HYgzrtfYYpStHPJHGiZZYyPwnv8e1OsT2Jw%2F9MX2g7JDmORWHvsyatP9GVBQwnCO3z341aeL2Do%2F8ghQ%3D%3D",
     "seller": "chicago-designer-fashion-resale"
    },
    "median": 800.0,
@@ -1595,23 +1613,16 @@
    "title": "Gucci Ace GG Crystal Canvas Low Top Sneakers Black Leather Men's Authentic New",
    "ours_min": 769.99,
    "live_sizes": 1,
-   "n": 2,
+   "n": 1,
    "cheapest": {
-    "price": 445.0,
-    "title": "Gucci Ace Crystal Canvas Shoe in Black - 760775FACRF1163 Size UK7/US7.5",
-    "url": "https://www.ebay.com/itm/336807710654?_skw=760775+FACRF+1163&hash=item4e6b4dcfbe:g:eQ8AAeSwBeNqstAb&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kxoSqdNcKf4ALKoVZgExh3JZvjEeF1Uf9CoeOo0C6IJYj1pqWPaaFdtgMsn9eKDl6o86WZrKrNrNUd%2BgV57KrZWAFMzSSOU7baLnSTQ%2B54FBfsLH%2BmpEdLEvL1FYnYSRinrdRlHEFxKR2OEpmDCoFOO4lDU4opCfQPHGv2rILpTORLKuZ0Dp1r0peFew4BRZ87upcRwyehYLT1RrvTmH4oW7ylTRX1dQfWX%2BBE9g2X0QgYnfb8oVILW8DhyEdxEJToJUPZ39UPDdkdoJrf2ACGoEm%2BhovkbB7Rd5SxT9wtjg%3D%3D",
-    "seller": "jonas27pierre"
+    "price": 620.0,
+    "title": "Gucci Ace 'GG Crystal Canvas - Black' sneakers 760775 FACRF 1163 EU42 /US 8.5",
+    "url": "https://www.ebay.com/itm/227647929222?_skw=760775+FACRF+1163&hash=item3500dfbb86:g:xjIAAeSwzrdrE-Gi",
+    "seller": "charo786"
    },
-   "median": 532.5,
-   "others": [
-    {
-     "price": 620.0,
-     "title": "Gucci Ace 'GG Crystal Canvas - Black' sneakers 760775 FACRF 1163 EU42 /US 8.5",
-     "url": "https://www.ebay.com/itm/227647929222?_skw=760775+FACRF+1163&hash=item3500dfbb86:g:xjIAAeSwzrdrE-Gi",
-     "seller": "charo786"
-    }
-   ],
-   "gap_pct": 73.0,
+   "median": 620.0,
+   "others": [],
+   "gap_pct": 24.2,
    "flag": true
   },
   "355429385763": {
@@ -1758,17 +1769,10 @@
    "title": "Balenciaga Anatomic Runner Sneakers Grey Mix Men's Authentic New",
    "ours_min": 649.99,
    "live_sizes": 1,
-   "n": 1,
-   "cheapest": {
-    "price": 876.0,
-    "title": "Balenciaga Q:2 / Anatomic Runner Sneakers in Grey Mix BNWB 43",
-    "url": "https://www.ebay.com/itm/267738583682?_skw=Balenciaga+Anatomic+Runner+Sneakers+Grey&hash=item3e56769282:g:gM8AAeSwf79qZMKd",
-    "seller": "nothingfake37"
-   },
-   "median": 876.0,
-   "others": [],
-   "gap_pct": -25.8,
-   "flag": false
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
   },
   "820429838943": {
    "title": "Balenciaga Anatomic Runner Sneakers White Men's Authentic New",
@@ -1839,7 +1843,7 @@
    "cheapest": {
     "price": 233.12,
     "title": "Bally Black Nilder Leather Oxford Shoes, Brand Size 6.5 ( US Size 7.5 )",
-    "url": "https://www.ebay.com/itm/880110065896?_skw=602460+25899+F140&hash=itemcceaa5d8e8:g:IDEAAeSwTl5rFGzN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mD%2BKC2q98W9l06QGMoQC59dQmToUow3cy%2BkpRypBy4VRrPhoAug1ayJ1h3T8nDsGt%2FuDrOkpudsg%2F5uDiRhT3rBFcIIFch2i0I4xgg%2FXCWLPa%2BMPH5%2BO9fmK2qeyykyXvzrWnZ%2BdUpIMpIIMEKLJhM68a%2BAgra%2Bpa9ICfUQ%2Ffy7Fkf8eLDr5tV%2BvDT2dtkpzpkQkDPmIg%2FdXk1iUvdB10fyWyPqbgro3SV5SgkYEJ8AdhwC5eNXfBCcUV4l0zGNAbTL5nKv%2FeJY1sC89pUFzpj1Uu5X2RZXZ9oGibP%2B%2F9e3Q%3D%3D",
+    "url": "https://www.ebay.com/itm/880110065896?_skw=602460+25899+F140&hash=itemcceaa5d8e8:g:IDEAAeSwTl5rFGzN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mD%2BKC2q98W9l06QGMoQC59dQmToUow3cy%2BkpRypBy4VRrPhoAug1ayJ1h3T8nDsGt%2FuDrOkpudsg%2F5uDiRhT3rBFcIIFch2i0I4xgg%2FXCWLPa%2BMPH5%2BO9fmK2qeyykyXt2TGMH3e%2BGSCRinx%2FeU5z%2BoINTBVJx48z0MU1SG0iyu1grItoJHZpQ0we7i8TBfU1cGdP5cA5LZhoh7JS9vZQQpkUT1u9d3310uiARUm26e4cUhHgRxfSTRWKhMtKAfeOfrfc%2FL--U4j%2Bx2GOJx4hIUTFWvk39HDEdQ06h8iOh%2Bg%3D%3D",
     "seller": "leperfect"
    },
    "median": 275.01,
@@ -2378,7 +2382,7 @@
    "cheapest": {
     "price": 255.0,
     "title": "KENZO Pace Blue/Black/White Mesh Low Top Lace-Up Sneakers EU 42 US 8.5",
-    "url": "https://www.ebay.com/itm/206721729823?_skw=Kenzo+Pace+2.0+Low-Top+Sneakers+Black&hash=item302193451f:g:qNMAAeSwJ~RrA8Mg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lgJk2NxLNoAmKYT1rivBb1cqaAW4Vf%2FDWTv%2FJVC9BGkqQo40RCKJGz2jFLj%2BWswJD48jnXGf45qBNe8BvpKLCJ3wNQYLb57Tmp%2FA3%2Bx3fXPAGcqR6fps5pnpvNL%2FnZfSdjg24ReUOIj7wmUE1aCX%2BCfaF83WeoWC9nQ3B5JW0LJGeU%2BG8byhqrH8xxTDqyoLFYPJFQUIiDomhaJUQptIhojm1Acj6q5k5Lu8JYquHHE0egQOg3KFoXtwHyqW518V6%2BwRoaVhJVjuP%2BNUUAYXRY%2B%2F5PdCZvdUd3AjoqA1MjcjD0OPiiAQcm2eLJtL2Sg8I%3D",
+    "url": "https://www.ebay.com/itm/206721729823?_skw=Kenzo+Pace+2.0+Low-Top+Sneakers+Black&hash=item302193451f:g:qNMAAeSwJ~RrA8Mg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lgJk2NxLNoAmKYT1rivBb1cqaAW4Vf%2FDWTv%2FJVC9BGkqQo40RCKJGz2jFLj%2BWswJD48jnXGf45qBNe8BvpKLCJ3wNQYLb57Tmp%2FA3%2Bx3fXPAGcqR6fps5pnpvNL%2FnZfSdvZ32LoTBJB0U1F6kVETDojXGPNPi10SWa43J%2FlNmrihnS0HAYZHPmG8IHA5hz1A116ITzAIYcS%2F0I7TyPLaCOaUZzJa2ADycTnsDwt%2B8MxSWcYUFJMyUGjKha%2BOjWnk2HIbqiVvS3%2BWVe5Hbd7HUo20TepAJYko54giexPr6jvUneH4KUOgz41DL%2B2yNhRNY%3D",
     "seller": "ellas_boutique_90"
    },
    "median": 255.0,
@@ -2394,7 +2398,7 @@
    "cheapest": {
     "price": 230.99,
     "title": "Kenzo White Pace Low-Top Trainers",
-    "url": "https://www.ebay.com/itm/880065961225?_skw=FE55SN070F62+1&hash=itemcce804dd09:g:pcEAAeSwg75rGO~B&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mtnt8pWtNTk1%2FUI8PbTs5hR%2BTw6tMPmBYcJMCErw7TUpzG4X%2BeRVDr%2B6Ukw3BloB0Ktc2f%2Fp6Ko5dqBmaohIo5CPyAUBspkv58RR20eSRzkrYPuCfvkTd%2Ffs3HOdRFrfNCFKcPu5AxOrk0c2Lupa4QC3N8cS2jXo4f3kt7ZJtFnmu830pVZBYqFN8V29CcRtWOvh1Xd%2FuMsF7g4Hj51VDKqXVbEhuvVOvnaJZXY3r5SrAaaiJXch0sRODGCrfNfWNceei5MlzgihSgYabBmP3dlX8HJ08ESNLTRDbr014yMQ%3D%3D",
+    "url": "https://www.ebay.com/itm/880065961225?_skw=FE55SN070F62+1&hash=itemcce804dd09:g:pcEAAeSwg75rGO~B&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mtnt8pWtNTk1%2FUI8PbTs5hR%2BTw6tMPmBYcJMCErw7TUpzG4X%2BeRVDr%2B6Ukw3BloB0Ktc2f%2Fp6Ko5dqBmaohIo5CPyAUBspkv58RR20eSRzkrYPuCfvkTd%2Ffs3HOdRFrfPp7FrLZ48TScj8%2BdsJlCa8ehA2xoJobQp%2FiDRJOhzvtFF8YsMng27G%2FdRATacXGuErkk3BMAX%2BzLb0n1GxwsZlH0ezWQSNVGQjfco8pAkcimV3br9I9EmOqywXT0GiaDHrSY6%2FxUQjHtLlJV6EhmUUC6bO37ckKT0T43J1yqYxmA%3D%3D",
     "seller": "leperfect"
    },
    "median": 230.99,
@@ -2581,7 +2585,7 @@
    "cheapest": {
     "price": 235.9,
     "title": "Bally Glenda Leather Boots In Bone, Brand Size 36 ( US Size 5.5 )",
-    "url": "https://www.ebay.com/itm/168913880020?_skw=WB4501+VT005+U101&hash=item27540d43d4:g:Bd8AAeSwniFrGFE8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kX%2F7CyvdKnIJE4yqDVl8HzxhOnm7GvFdhJo2uUCnRs0hFU%2FRjtzo2HG63IHF7uC59DL2M2tQ2enrRhUV%2BKn0kexDgAgJqj%2BcNF5wQaYM53%2FqpGIVNtcBr%2BIp0bdtlJT8EVHevLWd%2FrVBhMeocto%2FS4jl8VmoAOUGgVfkXSOa1Pvq0ZAQW3UEdGsqmQIgWbtyyKQaXUuYxcFXTZcNLXQg%2F72b4p4Fi212lfK0KfOWrC17A5gFcaBTLhVtSa%2B7oVGvY%2BiOp4%2BM5o3dO%2Bmb5OPxLw704sXEuIt2WWWymKYPreaQ%3D%3D",
+    "url": "https://www.ebay.com/itm/168913880020?_skw=WB4501+VT005+U101&hash=item27540d43d4:g:Bd8AAeSwniFrGFE8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kX%2F7CyvdKnIJE4yqDVl8HzxhOnm7GvFdhJo2uUCnRs0hFU%2FRjtzo2HG63IHF7uC59DL2M2tQ2enrRhUV%2BKn0kexDgAgJqj%2BcNF5wQaYM53%2FqpGIVNtcBr%2BIp0bdtlJT8Fn6dsnvuTV%2BksdqJBg1fN1IVrDAY846S8VQqLsH%2Fn8zX4mzSyRKYuo0X2VzJC6mePKp%2BYImzcLT%2FiFI4HLJlQsizxzYIC114bVllhzxpkyjBoQ8dVb3GRf%2BC68%2FRAoFB2TLrd7gLmde2jXeXAL%2ByDdGSXxOnMztGfqUJDcAhwj5A%3D%3D",
     "seller": "leperfect"
    },
    "median": 235.9,
@@ -2731,7 +2735,7 @@
     {
      "price": 29.66,
      "title": "Samsung DE63-00532A Microwave Cover Mgt Modular3 Pp - - - - - - -",
-     "url": "https://www.ebay.com/itm/115870509441?_skw=6300532&hash=item1afa6ba981:g:xOsAAeSwATdp9dPz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mU7%2FXbOU8KxtM%2FIAfNusPNekiupOZuH4UF0mT4UCsTgFNZMvUvVkOpxseb1Uv2bIRw4BoPFmtUK%2BRzsZC4f%2BGKYIgSoSH2BkQtttz7YnleAyqcqdXn0aVKylAjzYynjaSse9Z3OdQB9ayWA%2B6l6I%2BDS6tOjZgcuL8S4ughdnjWzbvmfV1Mn%2FoTjrLhE1h%2F1a4Mn1riBylvc9A9ZELSDXQJRA2Lyy0E%2BWHVFkGV06K6FF%2BpbDwNUTwwd%2FFJs0kcQtsBI35yIfkvKjKUbxqhlGlO",
+     "url": "https://www.ebay.com/itm/115870509441?_skw=6300532&hash=item1afa6ba981:g:xOsAAeSwATdp9dPz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mU7%2FXbOU8KxtM%2FIAfNusPNekiupOZuH4UF0mT4UCsTgFNZMvUvVkOpxseb1Uv2bIRw4BoPFmtUK%2BRzsZC4f%2BGKYIgSoSH2BkQtttz7YnleAyqcqdXn0aVKylAjzYynjaTPXPuFQYOeCcPzaIOvP%2B6mrUHPjzGnQjmj%2BzllONw4cSlfvnaDfY95Uy%2ByChR6dETvB4X3quqBbobKCR2zY2x5LOW%2BjyDfvaMBZC6tVf9CrFHmArv2w6qkkEpt91tnjEiN%2Btord19i54nYbn2jZNE5",
      "seller": "factorypartz"
     }
    ]
@@ -2764,7 +2768,7 @@
   "820434609256": {
    "title": "Burberry Bubble Lace-Up Sneakers Clay Women's New",
    "ours_min": 449.99,
-   "live_sizes": 2,
+   "live_sizes": 3,
    "n": 0,
    "cheapest": null,
    "median": null,
@@ -2797,10 +2801,17 @@
    "title": "Burberry Check Knit Box Low Top Sneakers Lichen Check Men's Authentic New",
    "ours_min": 449.99,
    "live_sizes": 2,
-   "n": 0,
-   "cheapest": null,
-   "median": null,
-   "others": []
+   "n": 1,
+   "cheapest": {
+    "price": 9339.99,
+    "title": "$890 Men's Burberry Check Knit Box Low-Top Sneakers Lichen IP Check EU 44 11 US",
+    "url": "https://www.ebay.com/itm/335804860816?_skw=Burberry+Check+Knit+Box+Low-Top+Sneakers+Lichen&hash=item4e2f878990:g:WrMAAOSw4uBnqGlC",
+    "seller": "oxford15"
+   },
+   "median": 9339.99,
+   "others": [],
+   "gap_pct": -95.2,
+   "flag": false
   },
   "820434609413": {
    "title": "Burberry Check Knit Box Low-Top Sneakers Lichen Check Women's New",
@@ -2862,7 +2873,7 @@
    "cheapest": {
     "price": 355.0,
     "title": "Ferragamo Woman Black Cosma Low Top Sneakers 10.5 Authentic ",
-    "url": "https://www.ebay.com/itm/227638648143?_skw=030349+758274&hash=item3500521d4f:g:OboAAeSw45VrDKQx&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lrH3cky54f0ZeFpwVnJQQZTc1wUTfJSE9IJMWY3Owpu5Xe6tbFuAtAPyQjL5Qc6kCIGX4H3TFUUDOYSAaf1kb8uLGkSa5UMm6qYfAvoGt6t1D8W0M%2BACNFBr%2BClUEcN3TV1r1hF9oslhMxuyuWClhJFIbpo%2FGxlAodutzczBhs8n5NMdDWOwNFXqReWpErr4MgV51eOtg4O40u%2Bft1wczPcrDWvde91v1xMNJxe%2F9SXFoPX8vWsmG4jc%2BH%2FU948rUi2N%2BHFiSmLIMdG2ffsOXDCpuBToQEqpzL6Ief%2BaTiRA%3D%3D",
+    "url": "https://www.ebay.com/itm/227638648143?_skw=030349+758274&hash=item3500521d4f:g:OboAAeSw45VrDKQx&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lrH3cky54f0ZeFpwVnJQQZTc1wUTfJSE9IJMWY3Owpu5Xe6tbFuAtAPyQjL5Qc6kCIGX4H3TFUUDOYSAaf1kb8uLGkSa5UMm6qYfAvoGt6t1D8W0M%2BACNFBr%2BClUEcN3Q%2ByzfrbxOPl2FmQXcjK3wwlcvTmhx8roHmS2BNfSLCwHc6Gz5edashd%2BFax9mXa1NiaKXwIrPY2BSLI28SFAZyhCgvYA4Be2f6X1SLN8WB3d4D4ojzuliTg41%2BAWjJ880t9t%2BWk2NJ%2BDrlszpl9zg2vj7qR5ERFAE26VJjLtjTjA%3D%3D",
     "seller": "sabir2005"
    },
    "median": 371.0,
@@ -2870,7 +2881,7 @@
     {
      "price": 386.99,
      "title": "Ferragamo Black Cosma Low Top Sneakers",
-     "url": "https://www.ebay.com/itm/168753910342?_skw=030349+758274&hash=item274a845246:g:kLsAAeSwJEdq~LOd&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ncc83%2BxO2h7fSwZWkJPZ%2Bp5sIb8W348VnomdY9VLVcoEXZ4bK8JZU4DpsIYkYpWOg6r76CqvLlBHZuqfJB5PNFvjrBt0qNOysT6u2XOlFc1ZLxOKV81EYg0kSqGj%2BEK2egl7w8pNXB479%2BEfVDEzRo0PXfXYEBcvKldCWy%2Bk11n1mDSMN4dtWWB8xPAWGr9kAyAua2hhcbNwoy3Q8VGH7a2qVGHTUz457AhoXhPdOgimsVHwVKt1zulTG8RbT1MqEEv6xsNPx2nwvEJ64iqAOAIWIrbIiOCEb8o%2FsHD5XBLw%3D%3D",
+     "url": "https://www.ebay.com/itm/168753910342?_skw=030349+758274&hash=item274a845246:g:kLsAAeSwJEdq~LOd&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ncc83%2BxO2h7fSwZWkJPZ%2Bp5sIb8W348VnomdY9VLVcoEXZ4bK8JZU4DpsIYkYpWOg6r76CqvLlBHZuqfJB5PNFvjrBt0qNOysT6u2XOlFc1ZLxOKV81EYg0kSqGj%2BEK2e%2BIUKXMf8cLWCfqwvBXckvocfo5iAWKlOusdPckMA5hDUq1hW%2Brj6xxiXzvaabt5czCEzfNW1S1E9HQSpk0rEXK%2FVyfPUQ0dS51dB4j9V9kbJRbcUqEYzFoHp1PdSlvym%2Fsr%2BEjJpI3H2XSR5i%2B%2B0i%2BPg%2BJe6kbmcvDskm1dRLeg%3D%3D",
      "seller": "leperfect"
     }
    ],
@@ -2950,7 +2961,7 @@
    "cheapest": {
     "price": 232.18,
     "title": "Isabel Marant Ewie Sporty Leather Sneakers - Ochre, Brand Size 35 (US Size 5)",
-    "url": "https://www.ebay.com/itm/168818459011?_skw=24PBK0061FA-B1E02S-OCHRE&hash=item274e5d4183:g:znoAAeSwDKVq-Cuw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lqkS%2FyO5TxfZNKjnbvycL8cF5rmHKIzPvg1M0HCWFsYWZHB8X014TferBNd5oB4CWizMi%2B5h61GLPURag%2F1OM4q2ep%2FRl7qsSUc7t5ZRLx2PO2WPqKCdRYVReUCwNGiVGTeY3FoS6MrE%2FOdYpB5BWE9b3EyxCTTyCH81JVN5lCmkkDJPY0pJBet0yldRBf6%2BsrDj%2B5L7hqu8TtuKEK%2Btt2Rg1hOHGRP4pzw2bQSlDYRm5pMBXRyHkIQt82Gz7IFiIJZC7Ls%2F6%2FuTjlIg9BbijCfo%2Bq840ZxQvycKVdjxV%2BNIhgexdM58rK1cySbPJvRoE%3D",
+    "url": "https://www.ebay.com/itm/168818459011?_skw=24PBK0061FA-B1E02S-OCHRE&hash=item274e5d4183:g:znoAAeSwDKVq-Cuw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lqkS%2FyO5TxfZNKjnbvycL8cF5rmHKIzPvg1M0HCWFsYWZHB8X014TferBNd5oB4CWizMi%2B5h61GLPURag%2F1OM4q2ep%2FRl7qsSUc7t5ZRLx2PO2WPqKCdRYVReUCwNGiVEdZW%2Bpr9bxTNaSV0XEGWieIFy1lpuNG12biScAKkDHB7Y1JIZwNa%2F1V%2FgXE1xdfRLETC%2FGbU50g%2F63CI0kOzLIF3awEKPDDBDouOWCnEpT8ET%2FBtIt4lzufzywtOemUC0G3f1Wja%2Bb44bWHY0PLc7FDVS3ffXvS3D%2FmfTsdwOefSsGUhfj3%2BIJjPvQq0xc%2FTs%3D",
     "seller": "leperfect"
    },
    "median": 232.18,
@@ -3015,7 +3026,7 @@
   "820434610311": {
    "title": "Roberto Cavalli Low Top Leather Sneakers Black/White/Coral/Silver Men's New",
    "ours_min": 279.99,
-   "live_sizes": 2,
+   "live_sizes": 3,
    "n": 0,
    "cheapest": null,
    "median": null,
@@ -3083,7 +3094,7 @@
    "cheapest": {
     "price": 182.79,
     "title": "Stuart Weitzman Black Sondra Ankle Boots, Brand Size 35 ( US Size 4.5 )",
-    "url": "https://www.ebay.com/itm/960272114236?_skw=SONDRA+FLK&hash=itemdf94ada23c:g:dqQAAeSw0j5rEoFm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m3Y79tO7x9w1MgmMmxVh--CLbqo7lSGqPMZKhAXoP038adO117QYAgLZRQhtEI%2B471%2BE1n%2FXY06%2B995GcaJ1Tuji4GzN1GHqLQg6pNub71H4ELE1MGYKHFP4AkB5W30TvPUNsW8ghznS3it1Y9Sef6o%2BK9GEpSufPfKWV7pWIU2vDGyffpML0g%2FywNhVOhCsZbklBc01uf6BTnEWFX8SbQ%2B6sRLQXWTW5vE0fh6OWJB2EET6YJrIaMgPGUhS%2FTgaKKyJlZuSNFY4M140XgzWoHhFdKQFZBUAyw6tlemCtXtA%3D%3D",
+    "url": "https://www.ebay.com/itm/960272114236?_skw=SONDRA+FLK&hash=itemdf94ada23c:g:dqQAAeSw0j5rEoFm&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m3Y79tO7x9w1MgmMmxVh--CLbqo7lSGqPMZKhAXoP038adO117QYAgLZRQhtEI%2B471%2BE1n%2FXY06%2B995GcaJ1Tuji4GzN1GHqLQg6pNub71H4ELE1MGYKHFP4AkB5W30TuM%2FNyNreYoO%2BfuD1FBLGzclbFovKBrQxhC4IQKExGcyuW4uZxFt%2FZf7%2B2W8p2FWN85go1WRo1sNpUzLjDhVq6jLO5hmYtMfGN8ltM8dDwTTJbTQmnp9dOeNp%2FZ0oOGCKSqfA%2BQDn4oc3JsLxxg9ZeLbiRp7YUKL8uj%2B%2FOt0yXfiQ%3D%3D",
     "seller": "leperfect"
    },
    "median": 376.39,
@@ -3253,7 +3264,7 @@
    "cheapest": {
     "price": 565.0,
     "title": "Gucci Ace White Leather Low Top Sneakers Green Red Web Stripe 757892AACAG9055",
-    "url": "https://www.ebay.com/itm/336822278734?_skw=757892+AACAG+9055&hash=item4e6c2c1a4e:g:cy0AAeSw6HJqvmeG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lBfdYTiXpOrsnQdGwvDEqjpIv7vR23ZuKFq68U8CV%2B6s0on6bc2xX1lNOD9ZZYPUVs4F%2BrLkxc27BYjB0MOkjNW5Q7v%2FBEF7xOMXXRCoCxhcSoYcHWUG1GyY1MZ1A9JnG%2FnSgNuHGqHKAN5ToUkzj%2BaTaNtNnpmAHGOQuVNAtpzFm5h%2Bz5YVJztXOpYCphO7F2Bs8sSAqh7WQAUx5Hpq6cE%2BLb4%2BrT47Ed961jXGj5hmcvazVg5224QAhlI7y809l8ELhNC%2BQMNsuxx1b%2BINoRk%2FxkTFfRKHwjTc2a4RvGmg%3D%3D",
+    "url": "https://www.ebay.com/itm/336822278734?_skw=757892+AACAG+9055&hash=item4e6c2c1a4e:g:cy0AAeSw6HJqvmeG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lBfdYTiXpOrsnQdGwvDEqjpIv7vR23ZuKFq68U8CV%2B6s0on6bc2xX1lNOD9ZZYPUVs4F%2BrLkxc27BYjB0MOkjNW5Q7v%2FBEF7xOMXXRCoCxhcSoYcHWUG1GyY1MZ1A9JnHRMxyEQcuuDR7DzSWliwmIHFbG3TcVS5vpwgUP1WQsaEIMwOR%2BGVrzDqjAxJIiin6ipQi%2FdNzjdVQAHMpbUtbioVqPKNVYDscPubliGeXffAEgYPRtxiD7VmSLUp4GfzJEXkdpC2U9rLxpxPUHAnwl1rxSzChOudmnyiK1PwCoaA%3D%3D",
     "seller": "jonas27pierre"
    },
    "median": 632.5,
@@ -3319,23 +3330,16 @@
    "title": "Gucci Re-Web GG Canvas Low Top Sneakers White/Beige Men's Authentic New",
    "ours_min": 1309.99,
    "live_sizes": 1,
-   "n": 2,
+   "n": 1,
    "cheapest": {
-    "price": 599.0,
-    "title": "GUCCI Men's Re-Web White/Beige GG Canvas Sneaker Size 10.5 (US) NIB 816665",
-    "url": "https://www.ebay.com/itm/236883611686?_skw=Gucci+Re-Web+GG+Canvas+Sneaker+White%2FBeige&hash=item37275d1026:g:lfAAAeSwYkxqMzOV",
-    "seller": "stardust-exchange"
+    "price": 950.0,
+    "title": "Size 8.5 - Gucci Re-Web Sneaker GG Canvas - White Beige W",
+    "url": "https://www.ebay.com/itm/137538030163?_skw=Gucci+Re-Web+GG+Canvas+Sneaker+White%2FBeige&hash=item2005e7ca53:g:QH4AAeSw6wpqYAt5",
+    "seller": "pre_1367"
    },
-   "median": 774.5,
-   "others": [
-    {
-     "price": 950.0,
-     "title": "Size 8.5 - Gucci Re-Web Sneaker GG Canvas - White Beige W",
-     "url": "https://www.ebay.com/itm/137538030163?_skw=Gucci+Re-Web+GG+Canvas+Sneaker+White%2FBeige&hash=item2005e7ca53:g:QH4AAeSw6wpqYAt5",
-     "seller": "pre_1367"
-    }
-   ],
-   "gap_pct": 118.7,
+   "median": 950.0,
+   "others": [],
+   "gap_pct": 37.9,
    "flag": true
   },
   "820205221563": {
@@ -3372,7 +3376,7 @@
     {
      "price": 525.0,
      "title": "Gucci MAC80 Sneaker 'Off White Black' MEN",
-     "url": "https://www.ebay.com/itm/116711307101?_skw=Gucci+MAC80+Sneaker+Black%2FOff-White&hash=item1b2c89375d:g:DkoAAeSw95loiTxK&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n135Pp71pF0r6x44SlK2e97gZrmZ5LTmSLJBSw3OrL9aup0ppu8tlvuOLtINtpQFXfJqFGgKPA8X7RwhlJ24%2F%2B2YTKx4F65JtTfCGMOnovVpps9OB%2BSnYJy2XiTB1MsWgWPc0x5yr1by1VUAqm7yF9RqYnWFTj71TUz0hgxQ9ub%2B--6SR9BcrgZQuwc7j47sY1ai1IqJCWtsc3tjnborQuJQM5JQmRwLRGL6rry8yYLxhn6rPLYVFcx6LHzbs%2B4NzsrHo30P9jIPEIeROs7YQBbLlOznKRHBLk64CO8kfhfIARUFR%2B4btZQokzyouEs1g%3D",
+     "url": "https://www.ebay.com/itm/116711307101?_skw=Gucci+MAC80+Sneaker+Black%2FOff-White&hash=item1b2c89375d:g:DkoAAeSw95loiTxK&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n135Pp71pF0r6x44SlK2e97gZrmZ5LTmSLJBSw3OrL9aup0ppu8tlvuOLtINtpQFXfJqFGgKPA8X7RwhlJ24%2F%2B2YTKx4F65JtTfCGMOnovVpps9OB%2BSnYJy2XiTB1MsWh56bdPgwVYC7UEwlT2U2bpWbRVKlSIhpEhJrSF4Rct%2FrluKkatHtnc1NFwBkm7cqq9C6Dn6FhFWeQqZHszOKn99LjgtiWAk05LrufOgiyNzjpo%2BbcJgWldUXLiU9M3QbemGJDDs0KPWgcJQfYkshVaLegg5CBI3CZnBHQ9fNQ6PBY8YZo4nTTImCYF45J50rs%3D",
      "seller": "yanchuns123"
     },
     {
@@ -3425,7 +3429,7 @@
     {
      "price": 619.95,
      "title": "Gucci Gucci Ace GG Supreme Bees 548950-9N050-8465 Available Now",
-     "url": "https://www.ebay.com/itm/128203757156?_skw=548950+9N050+8465&hash=item1dd98a1664:g:7JEAAeSwKwFq~jxn&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nUvRnPgt639rOduUel0fjC5wMNHla3zNzC7WaomVIbjlw1LZ%2Bf9KM9dGjI5j5%2B16cAcDJw2oHCeZmaER3q6ISbS7YxG%2Bfnvup%2BWvpAIHP%2FSE8WvztWNRhVVPJkihtURrmT3zBdKCNyHgFJNX4tyaoQmcgvIasKTfAIlFLxVTrLFcktYG6%2FaFa6oPhHYhfbmhEjghl0iXhpKF1qmeVgUWwFI7PrsozMAWFxs3ihj5bP9aPsYQPRikDxOSok8QQw%2B0Evw9JV53i2ffgWbCIDvZl29OnQ%2B%2BvWhpXLjJ5BghYm5w%3D%3D",
+     "url": "https://www.ebay.com/itm/128203757156?_skw=548950+9N050+8465&hash=item1dd98a1664:g:7JEAAeSwKwFq~jxn&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nUvRnPgt639rOduUel0fjC5wMNHla3zNzC7WaomVIbjlw1LZ%2Bf9KM9dGjI5j5%2B16cAcDJw2oHCeZmaER3q6ISbS7YxG%2Bfnvup%2BWvpAIHP%2FSE8WvztWNRhVVPJkihtURrknB2uyohhVojPid6D%2B24jbOMtJT6CTJZRVGBsGqecIwssdYPi%2Buua04I6Fm0nszYiey1zSVLnrTOLyyDLZRYgPRmKRA8931seB9kmp6zsh2jwMbW2MUS72OuExX6AIZ14Zpom8KC9n0i%2F7SZ1Ov9WOYI%2FE%2FCk2WfSl9LMcpgHHEQ%3D%3D",
      "seller": "mad-goods"
     }
    ]
@@ -3447,7 +3451,7 @@
    "cheapest": {
     "price": 282.0,
     "title": "Gucci MAC80 Men's Off White White/Blue Leather Sneaker Interlocking G Distressed",
-    "url": "https://www.ebay.com/itm/820451256815?_skw=Gucci+MAC80+Sneaker+Off-White&hash=itembf06b4a9ef:g:krsAAeSwEuZrF2oe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nSPa8mSk7iTgkwZv8Xh1ZgxSaA4BN%2FcpVnOOob4ejQ9kDM4VaDvhena0FB0dWLQtJn2PAZosfx4rpBxCV9siEvkBS2DiuvyRCG4fyM3VCWQqFvychn2qeUE479rY4YsK6UIR4M9F80Mb6PJ4yoF7aXbzEx6YyTtf6uBBoc%2BjAjK7YZLbc0ZQfB9KF2HBy4670FBKcn68XVWtRhMulrdMG1R%2B2I%2BHlQ9zC4UpXNqafY2vgHgzXQLnCv7q6Tf0J9LldIq%2BB4MA4CFOmpltZNcEQYGSOWYbpUq7HIqFrMzF%2BEt0A%2FL9PddZ%2F22J1%2FpUNaFNw%3D",
+    "url": "https://www.ebay.com/itm/820451256815?_skw=Gucci+MAC80+Sneaker+Off-White&hash=itembf06b4a9ef:g:krsAAeSwEuZrF2oe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nSPa8mSk7iTgkwZv8Xh1ZgxSaA4BN%2FcpVnOOob4ejQ9kDM4VaDvhena0FB0dWLQtJn2PAZosfx4rpBxCV9siEvkBS2DiuvyRCG4fyM3VCWQqFvychn2qeUE479rY4YsK7vQA2HYtQd50cK4xm6zG15guI1XWxTwV7tG5YOse2om86mS0ATbkCVCWEUbi5Gtsai9ormcG5mcll9liUDKZG%2BIUoJrdywroVDM32ItexT3CAxbcUzXwPZZD7BhPf0SHtH07EJQBv2sC5Id1tz2dV22A0JiEYbFEp7cjZcaqo8Tg48a7cSFDnDrOXdh4NXpZk%3D",
     "seller": "ai_877485"
    },
    "median": 599.99,
@@ -3483,18 +3487,25 @@
   },
   "820205389034": {
    "title": "Louis Vuitton LV Skate Low Top Sneakers Beige/White Men's Authentic New",
-   "ours_min": 2399.99,
+   "ours_min": 2459.99,
    "live_sizes": 1,
-   "n": 1,
+   "n": 2,
    "cheapest": {
-    "price": 1443.9,
-    "title": "Louis Vuitton LV Skate Sneaker Beige White",
-    "url": "https://www.ebay.com/itm/267838861817?_skw=Louis+Vuitton+LV+Skate+Sneaker+Beige%2FWhite&hash=item3e5c70b1f9:g:t44AAeSw~0lq8hlS",
-    "seller": "originsnyc"
+    "price": 1400.0,
+    "title": "Louis Vuitton Skate Sneaker Beige White Sz. 9.5 *Authentic*",
+    "url": "https://www.ebay.com/itm/267668188580?_skw=Louis+Vuitton+LV+Skate+Sneaker+Beige%2FWhite&hash=item3e52446da4:g:higAAeSwXbZqA~Oj",
+    "seller": "kingtee09"
    },
-   "median": 1443.9,
-   "others": [],
-   "gap_pct": 66.2,
+   "median": 1421.95,
+   "others": [
+    {
+     "price": 1443.9,
+     "title": "Louis Vuitton LV Skate Sneaker Beige White",
+     "url": "https://www.ebay.com/itm/267838861817?_skw=Louis+Vuitton+LV+Skate+Sneaker+Beige%2FWhite&hash=item3e5c70b1f9:g:t44AAeSw~0lq8hlS",
+     "seller": "originsnyc"
+    }
+   ],
+   "gap_pct": 75.7,
    "flag": true
   },
   "820440204158": {
@@ -3607,7 +3618,7 @@
    "cheapest": {
     "price": 499.0,
     "title": "Balenciaga Runner Sneaker White Size 37 US 7. Brand New with Box and Dust Bag",
-    "url": "https://www.ebay.com/itm/406505509534?_skw=Balenciaga+Runner+Sneaker+White&hash=item5ea59dd29e:g:fZsAAeSwd4NpSDGN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mqWqAS4yTN0%2Bdom%2BLhEyUMjXGaJOiVrHB21BGDkwFGk0zgaqOpNuEdqRhuk3%2FpTyqK%2BZEaF%2FzglBHvEAuehAE1yrS8KnY4As7fRoRtK6Ww5HMyNbynmaI5NGGQEfojrGZ3yoICPT9P0pMYx2exMMaCCXL8wWUARn%2FLo%2BIlYtA951aVGlmzCuqBrXn9J1KSKzSLCYlrhDyHbuyFL8YDpupw190VDJVFIBRYo%2BV4ijQJC%2BWMedZwGakgo8RVXJMBifZ%2BqPVm4jj6eLoTURVdDOs%2B4UThoUsUTHnm1AprEOQgLhjU5J%2Fv2RcGYf5ReaZevj0%3D",
+    "url": "https://www.ebay.com/itm/406505509534?_skw=Balenciaga+Runner+Sneaker+White&hash=item5ea59dd29e:g:fZsAAeSwd4NpSDGN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mqWqAS4yTN0%2Bdom%2BLhEyUMjXGaJOiVrHB21BGDkwFGk0zgaqOpNuEdqRhuk3%2FpTyqK%2BZEaF%2FzglBHvEAuehAE1yrS8KnY4As7fRoRtK6Ww5HMyNbynmaI5NGGQEfojrGarKjz3EyZx6YdpmYXosrOTjy3Pq2aVsUDYXBfek1PsUl56GiVW8VFPpoPIgWSBVPVCB9zOEgbg3b%2BggvNzbboxEnyjboihx%2B%2BpyVGmmPIbm6FnaKP27KlSa7Uoku9ZDGvStDk6ho0TUhw7BlWZi9o9mdY5llUJaJaFvURT1PxDd%2Byt80624J2CludMmuO9rcM%3D",
     "seller": "thegangeriarchive"
    },
    "median": 1015.0,
@@ -3615,7 +3626,7 @@
     {
      "price": 700.0,
      "title": "Balenciaga Runner Sneaker- Blue/White/Grey",
-     "url": "https://www.ebay.com/itm/356959220403?_skw=Balenciaga+Runner+Sneaker+White&hash=item531c6d72b3:g:zr4AAOSw0AloMZjl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mrF6IZY8VDCHSMiskl0xrt4HmBo1sGbIeXb0grh%2BOwCvvtzughRhyxCX8N%2FHLf4TrfyUj0K0Umw%2FkC9gLPRb6WSVintpwgquFVRd639weqt89%2BaFwL5F7bjhx29HD5Mo7gDZ3yCurSvSas%2FTJhagAcvO5g%2BWm2OkUsvjC12wPDoTvIQ36OEkkzPWpmRkr8x24S9RR5WI%2F9zxi7yWoFjkR7isgIYTEYPKjpUwVcOoDSn%2FyjDN%2FDbycSex77QKJGv3HJS%2BCZg2TBNfcP4B2wPjVWXicBPjxBxtcL%2BH26GpvHAfsvzMk3Hn4Ios%2FullF%2F5i4%3D",
+     "url": "https://www.ebay.com/itm/356959220403?_skw=Balenciaga+Runner+Sneaker+White&hash=item531c6d72b3:g:zr4AAOSw0AloMZjl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mrF6IZY8VDCHSMiskl0xrt4HmBo1sGbIeXb0grh%2BOwCvvtzughRhyxCX8N%2FHLf4TrfyUj0K0Umw%2FkC9gLPRb6WSVintpwgquFVRd639weqt89%2BaFwL5F7bjhx29HD5Mo4DqJrqrZFyOxHGPzBl84JQj5KzKVCF8OaS8NcAnBfQCitJBM83ZYKL60TQ6JG2mklNsJXeujRyDw2DsQouxDwZorZS7sln2pE%2FuYN%2FQT6FKa4ZGg%2BClf%2BQNYJkdLpB0wJFnSG5jeSPYS91hyH8vEhKzQKNce4vYLU449TIJHxDJtu2Dgxkfnl2OEsEvdzHaTQ%3D",
      "seller": "raguru0"
     },
     {
@@ -3638,10 +3649,17 @@
    "title": "Gucci Ace GG Embossed White Leather Low Top Sneakers Men's Authentic New",
    "ours_min": 709.99,
    "live_sizes": 1,
-   "n": 0,
-   "cheapest": null,
-   "median": null,
-   "others": []
+   "n": 1,
+   "cheapest": {
+    "price": 465.0,
+    "title": "Gucci Ace Crocodile-Embossed Sneakers White Size 6UK (7US)",
+    "url": "https://www.ebay.com/itm/406750923716?_skw=Gucci+Ace+GG&hash=item5eb43e8bc4:g:MvwAAeSwSEFprw3g",
+    "seller": "gonz849294"
+   },
+   "median": 465.0,
+   "others": [],
+   "gap_pct": 52.7,
+   "flag": true
   },
   "820207186253": {
    "title": "Gucci Basket Black Red Demetra Low Top Sneakers Men's Authentic New",
@@ -3682,15 +3700,21 @@
    "title": "Gucci Basket Green Demetra Low Top Sneakers Men's Authentic New",
    "ours_min": 489.99,
    "live_sizes": 11,
-   "n": 35,
+   "n": 36,
    "cheapest": {
-    "price": 279.0,
-    "title": "Gucci Basket Low White Demetra Green 698785 2SHG0 9089 US 9 EU 42.5 Box 8.5",
-    "url": "https://www.ebay.com/itm/237170168279?_skw=Gucci+Basket+Green&hash=item37387191d7:g:2pEAAeSwBXNq74oj",
-    "seller": "jbs_kicks"
+    "price": 170.0,
+    "title": "Gucci Basket Men\u2019s High Top Lace-Up Demetra Sneakers Green Multi Size 13",
+    "url": "https://www.ebay.com/itm/377721848334?_skw=Gucci+Basket+Green&hash=item57f1fa020e:g:MBUAAeSwV1drGwJC&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lXQxdtMDmdMzOESEKsSk%2FFs51c5IRaUl81jwaxJLDkGBNCx0jnmC3wHcddx36olhbXH07I028iXgjQ7KazZRWe4RZYWSnIUF5aynOFci2oYIedlUCJxtbT13k5s%2FR90Q%2FKgTLjq3KblEguIS%2BMYz%2Bw8nLMussKenZ81eJapix2w5dig3df5ddfT5HAJc2Mofsn2hIC0gNw3R%2BV7eV6xSR1iv%2Bf8zSCyNzINeGbNtXDNmKbqxE4VysPdC%2Bxni2yL4OoM7fTczQKwtba4L0nCUb%2F3kV%2FagAbV8AmkLH%2FsoJXMg%3D%3D",
+    "seller": "khev_21"
    },
-   "median": 380.0,
+   "median": 372.5,
    "others": [
+    {
+     "price": 279.0,
+     "title": "Gucci Basket Low White Demetra Green 698785 2SHG0 9089 US 9 EU 42.5 Box 8.5",
+     "url": "https://www.ebay.com/itm/237170168279?_skw=Gucci+Basket+Green&hash=item37387191d7:g:2pEAAeSwBXNq74oj",
+     "seller": "jbs_kicks"
+    },
     {
      "price": 295.0,
      "title": "Gucci Demetra Basket Low Top Lace-Up Sneaker Green/White/Black Men's",
@@ -3702,15 +3726,9 @@
      "title": "GUCCI  Basket Demetra Distressed Men's White/Green Sneakers Size 13.5",
      "url": "https://www.ebay.com/itm/316901530702?_skw=Gucci+Basket+Green&hash=item49c8cd9c4e:g:jkgAAOSwURBoPfP-",
      "seller": "eliteoptical"
-    },
-    {
-     "price": 297.49,
-     "title": "GUCCI  Basket Demetra Distressed Men's White/Green Sneakers Size 13",
-     "url": "https://www.ebay.com/itm/316901529317?_skw=Gucci+Basket+Green&hash=item49c8cd96e5:g:jkgAAOSwURBoPfP-",
-     "seller": "eliteoptical"
     }
    ],
-   "gap_pct": 75.6,
+   "gap_pct": 188.2,
    "flag": true
   },
   "820207186315": {
@@ -3750,7 +3768,7 @@
     {
      "price": 600.0,
      "title": "Size 9 - Gucci Basket High Black Demetra Red",
-     "url": "https://www.ebay.com/itm/317143752260?_skw=Gucci+Basket+High+Black&hash=item49d73d9e44:g:~FsAAeSwLVNoPS8x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lWj%2FaV68GEe8SBzvr%2BSm%2BZ0I%2F%2BIDiYKae34sHCOpB%2BewQhADbQPS6BvOsXbOTFpFNyAsPrEwIpf5x2q7bWo0rgvQdPNDxQbFfz8hxSGZclJbl7hCNPCArCPtEVBenLgT0%2BNTqNda1QEKmrXQHLnPMNsSdw1Vs0ijeRjuqNAuIx8TOZqrbFNmku4pvUfVLXli7JmosuSQRoG2M1gAWCtv76wGtJwHnL2dVTWyq%2BOp9yDGXONkm8L574KBF8AhcbCh4q2KWZaACQoBrIwp1EO7CstlTGHUYS--7TKmyXeI8Hjw%3D%3D",
+     "url": "https://www.ebay.com/itm/317143752260?_skw=Gucci+Basket+High+Black&hash=item49d73d9e44:g:~FsAAeSwLVNoPS8x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lWj%2FaV68GEe8SBzvr%2BSm%2BZ0I%2F%2BIDiYKae34sHCOpB%2BewQhADbQPS6BvOsXbOTFpFNyAsPrEwIpf5x2q7bWo0rgvQdPNDxQbFfz8hxSGZclJbl7hCNPCArCPtEVBenLgT0ROl3z%2F4hgxVJAlL9uulIuUFyIkfiq%2FJ16%2FcyJAaF0pUdP54oh8GSQhb%2F3Y%2Fq7ZGkMwHjcLwNRaX8yUA4qQBZwBycssPE9lxJ38oA9h7sR2I2c8z23fs83lQ9FZ%2F2zwuNLwGwyZdy3la8Q1jKgkiKPDl1Pt5Fdxjk3FjNvDEWloA%3D%3D",
      "seller": "platinumtradingcards"
     }
    ],
@@ -3862,7 +3880,7 @@
    "cheapest": {
     "price": 299.99,
     "title": "GUCCI Basket Low White Demetra Red Low-Top Men's Sneakers 12UK 12.5US MSRP  $950",
-    "url": "https://www.ebay.com/itm/236706080039?_skw=Gucci+Basket+Low+White&hash=item371cc82527:g:ct4AAeSwM29pwEIx&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ksxVIFY6gAKZJpV0qZNjRFXRYc%2Ffzcist8%2BqYdWb%2Fq%2FyyQ%2FmjKjy%2BDlgxegtNApc8qQytV6Rm5Vrf%2FkNV7LqXl%2B61OV5PeBWvSXHewL5XNjEhA67nemDjnHGv%2BpJS%2FACx%2FxF6tfBm0FBfWCT0w2gqyCBzJZ1bvquCYLh7k%2FBOelu%2BG3Q6GM0HZtzLpYzhsMVYANDE0UPC34e5iO2gghTRgBKMCYWudLOAdMTCZU9i6yvUiKXjkL9Jp6FS3OkyZBD5MeyHZXs4N8HPZJ0IJhp6SXvptXtrQ%2F%2B2Rq5OgPuMARw%3D%3D",
+    "url": "https://www.ebay.com/itm/236706080039?_skw=Gucci+Basket+Low+White&hash=item371cc82527:g:ct4AAeSwM29pwEIx&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ksxVIFY6gAKZJpV0qZNjRFXRYc%2Ffzcist8%2BqYdWb%2Fq%2FyyQ%2FmjKjy%2BDlgxegtNApc8qQytV6Rm5Vrf%2FkNV7LqXl%2B61OV5PeBWvSXHewL5XNjEhA67nemDjnHGv%2BpJS%2FACz0A7tF6jCVyzE8PFebjttq6UCrScmj4u456knfcbO6OpVkuVM3eE25uLeERxBUySqBA5R1H9mEorXa9TOgssg3V%2FKhjsiTSQ77gpPSrO05Dj%2Bi3Mtp62MnBVgLEl9p%2B6Lp73Fjendgi74PvaOCbZdMjvkfHEF4Gdc9YChgST%2BQWA%3D%3D",
     "seller": "pit_10"
    },
    "median": 409.5,
@@ -3897,7 +3915,7 @@
    "cheapest": {
     "price": 375.0,
     "title": "GUCCI Mens Basket Low Red Black Demetra Sneaker 697882 Size UK 8, US 8.5 $850",
-    "url": "https://www.ebay.com/itm/127164204129?_skw=697882+2SH90+6662&hash=item1d9b93c461:g:pX0AAOSwZf1lKwzU",
+    "url": "https://www.ebay.com/itm/127164204129?_skw=Gucci+Basket+Red&hash=item1d9b93c461:g:pX0AAOSwZf1lKwzU",
     "seller": "almasy"
    },
    "median": 432.98,
@@ -3940,7 +3958,7 @@
     {
      "price": 750.0,
      "title": "Gucci D3915 Black Leather Green Interlocking G Horsebit Driver Shoes Size 11 G",
-     "url": "https://www.ebay.com/itm/307139761837?_skw=Gucci+Driver+Interlocking&hash=item4782f4d6ad:g:pLEAAOSw4rRnxcKL&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nefdnck1CSeorT0%2BmP49ue75xOlbvEd404ZjudfWMA7XxvCBFiheS8ZJbzCIPvCGDFilzzlfyyxFCtkRyF%2FUqTaLGU8DvpD%2B%2BYnOhr6UBDm6YihWpAaJOSkbL2jpsRsl9T2FxZlZ07lXGMyD5lEFPGHawPCqPBRtDUr1dcJM0v6QJvUqhds4NyLN3I3%2Bn5eWEfa4MQb%2Bkb7%2F%2BCKX5DAtPtsovSLQxaGNlG5lMw8SwuOGsi5pifHgHPyojMauZsut9sWuntih2RqasNWLcAP067rRfYCDa1DD8sp2E%2FZFVJevOMd9FJCBdYjGI3Tev%2FNoQ%3D",
+     "url": "https://www.ebay.com/itm/307139761837?_skw=Gucci+Driver+Interlocking&hash=item4782f4d6ad:g:pLEAAOSw4rRnxcKL&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nefdnck1CSeorT0%2BmP49ue75xOlbvEd404ZjudfWMA7XxvCBFiheS8ZJbzCIPvCGDFilzzlfyyxFCtkRyF%2FUqTaLGU8DvpD%2B%2BYnOhr6UBDm6YihWpAaJOSkbL2jpsRsl92iiZl0TeBWA4s62Z3hkI4YBKCEqY175Ak4z%2F7ElQVPvMyR0i04zh2fj2CTGUK2Jl3ruZ4S1l3yZ5SyDKUJGiRZn5VBca%2B6SH8FPw5acyT4C%2FfHQYHjBrKmlNZRLGo4Ad%2FMNneMLLAWWZHXlX2oz%2Bu%2FCMT%2BkwgfLpldeU1A1LYpgaXQeQGZNf8DXQ0FxhkxDQ%3D",
      "seller": "lamoda2016"
     }
    ],
@@ -3978,7 +3996,7 @@
     {
      "price": 525.0,
      "title": "Gucci MAC80 Sneaker White Blue",
-     "url": "https://www.ebay.com/itm/116729150007?_skw=749896+AAB79+9149&hash=item1b2d997a37:g:nrMAAeSw759omRUc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nVo3qrfacOLVmKXnOOCQUmlvWP%2Bdng77ragtHr7VjUswSGLdNv9h%2B9sAMBEjD1g6WTiac4Xx1lSaPp4dfNdaaDLfnwsUiZfoJZsGyveiDtA3AL8%2FMVPaHlzbVcjDJkdtGHeNvovyunfZo0FN7jrPIkCwIzIvGNbZ%2FfoayWzJRK1KZoDl2hzuRwsWJCMxcPSQ3Ce6eWL4rJ34KvYhiHete4CKoIHgC9rc0Q1TT638PQmJvHLUjFH6XEwTj4Zj%2ByqYITqrooFZ860%2Ft03iRYNuUxX7F--cKVYJ03U50Jgbl%2B%2Bg%3D%3D",
+     "url": "https://www.ebay.com/itm/116729150007?_skw=749896+AAB79+9149&hash=item1b2d997a37:g:nrMAAeSw759omRUc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nVo3qrfacOLVmKXnOOCQUmlvWP%2Bdng77ragtHr7VjUswSGLdNv9h%2B9sAMBEjD1g6WTiac4Xx1lSaPp4dfNdaaDLfnwsUiZfoJZsGyveiDtA3AL8%2FMVPaHlzbVcjDJkdtGZ9J0tblt0QVk110aL7NMDCuX56AXIJSD9paQ1YUwTnY3vdDGQipccLKXZZOeXvRsjcBtk8GGE0%2BNuTBTLrhigjzADcwAu6Ud62mZcJwU804Vypv14Q69jMztw5ayOZ9UJJZgEXmHf%2B7duCEsiGcBwP35irljW1DzjUY1w8vZE2w%3D%3D",
      "seller": "yanchuns123"
     },
     {
@@ -4032,7 +4050,7 @@
     {
      "price": 550.0,
      "title": "Size 8.5G Gucci Rhyton Epilogue White Green Red 643491 Sneaker",
-     "url": "https://www.ebay.com/itm/206330906033?_skw=Gucci+Rhyton+White&hash=item300a47c5b1:g:VhgAAeSwDe5qJpOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nsc%2BlJzuQRxtydvUz6RwCI2br696RbaDppJIG4juwgLBSiDPWO3YDQYY0pZjNK0FobwEITCjaIUmff7W9gm%2BvR56ABb%2BzKvU%2B9yc5kNOuBlqC5AVAOc2OuGwZv5tV1MfaGHg7955aMpFmj5zp1ze2vH01gYtuwYSCjOXh9kFN33M47U46Gz%2FeKxgzLH7XzMMiAvMsHbiorL9NKV2RauGhWkoNdEkmAhWyo5au%2BYDGIyF02K%2FZSq38%2Fl1d7jgx2ZwWIAsiAsWlNNqMhfG8rhKe7zSaJk7i4N%2BDSjLFdbh4cFQ%3D%3D",
+     "url": "https://www.ebay.com/itm/206330906033?_skw=Gucci+Rhyton+White&hash=item300a47c5b1:g:VhgAAeSwDe5qJpOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nsc%2BlJzuQRxtydvUz6RwCI2br696RbaDppJIG4juwgLBSiDPWO3YDQYY0pZjNK0FobwEITCjaIUmff7W9gm%2BvR56ABb%2BzKvU%2B9yc5kNOuBlqC5AVAOc2OuGwZv5tV1MfZjrQD5Ed%2FaNDx4ujTT5GlVlGaGed7Wm71oWUX%2BkewfR%2FerAzNqZRSdfiLfCnwIMzX93XXGjsmIjOMd%2FgVtnLZlwKH3e5EOxxR%2BFKicaJ0XtIrScfqcpwXhwgAUp8VL7kMZggq5tDCzcndxBQA5ut%2BDru1aNE%2Bu1CA7yuSxNKWOIA%3D%3D",
      "seller": "allrealstuf"
     }
    ],
@@ -4146,7 +4164,7 @@
    "cheapest": {
     "price": 280.0,
     "title": "Size 4.5 - Gucci Tennis 1977 Black Ivory",
-    "url": "https://www.ebay.com/itm/287782261598?_skw=606111+UN320+1291&hash=item430128d35e:g:8m4AAeSwW-xntnWk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kMII1AmhNUFK8JxcGOo3G85gX%2B7JUwm4eRcldAKuAiwSdx6%2Fyav9ojllUaFqp2Q8sOdRJ1LyD7hDgrID%2BQ%2B3KRAFigabYZ%2FRMjYCo8LcbJgLtsNbxc6OOU%2FX7whe63IiO1e%2Bix3%2BrrNms7H32eoC0V3Wk1Hoqkd0HPCUil2FQQw%2F04aqd1UhADQj8nkGaIL6AyZHVCO7PgiToGwAF%2BkV7%2FI4sBVY1Dh2rOmD9g3PjySEMdX60lK%2BKRDwaILoc9ib72zygUZDVttf4uV25jmkKUMekw1%2B64XOZYvq%2FfQsnoQw%3D%3D",
+    "url": "https://www.ebay.com/itm/287782261598?_skw=606111+UN320+1291&hash=item430128d35e:g:8m4AAeSwW-xntnWk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kMII1AmhNUFK8JxcGOo3G85gX%2B7JUwm4eRcldAKuAiwSdx6%2Fyav9ojllUaFqp2Q8sOdRJ1LyD7hDgrID%2BQ%2B3KRAFigabYZ%2FRMjYCo8LcbJgLtsNbxc6OOU%2FX7whe63IiM6I3vgkocK0WGKfz9TfscPpb7nF1khkhBqtgHoUoWeGKDZVD0nhHKxGIBIWZpvgliM%2FPL76NvRMx9imDdJXl%2BFTxC7M5Rjy3HHzPgwAer2OVaUnTrBzz%2FKhS4BF4WrYh%2FxubtFwe7IhPsleVUtzFZGgoJCTC%2Bfz7xACNoGckkKqQ%3D%3D",
     "seller": "teddyprice24"
    },
    "median": 389.5,
@@ -4772,7 +4790,7 @@
    "cheapest": {
     "price": 169.99,
     "title": "Alexander McQueen McQueen Logo T-Shirt White Black Oversized Men's M Italy NWT",
-    "url": "https://www.ebay.com/itm/407285144562?_skw=Alexander+McQueen+Oversized+Mcqueen+T-Shirt+Black&hash=item5ed4161bf2:g:sWYAAeSw8KxqzPAm&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lzMC0OZKRb5WtWCPjuwmrg34jrJ%2FhhqzW%2FtmGwJeBb%2B%2FLCtMUqG%2FgHRiCJVhI9wwYMXOu%2FgkS6xKqVF9dsSe25b7rclUMVHbFwgNsI6FidD6ygVt%2Fi%2BBut0LyrGcTbyoSAkAJ2WdpRVdAxunq9%2BqdT6VAe1mLFQeUmTLq1%2BFtVMBhdN3iBDmdBXhjw%2B%2FX7H9bQxDpHdXrbO7bXlgtX%2FpOu%2BQUr%2Fw2CZMCTvCXPAwpaHdkTNGmfFz3XRfYZqWmdmZZSTgWLrjO4dLAQPVuH%2BxIk%2FpNlrUSrQsmvXaTwj8M3T4NLrAjB6%2FhOOZzXWdnBkBTLWTTurh25XUnI9fW7aj0f",
+    "url": "https://www.ebay.com/itm/407285144562?_skw=Alexander+McQueen+Oversized+Mcqueen+T-Shirt+Black&hash=item5ed4161bf2:g:sWYAAeSw8KxqzPAm",
     "seller": "firegi_61"
    },
    "median": 301.99,
@@ -4843,24 +4861,36 @@
    "title": "Gucci Loafers with Interlocking G Brown Leather Men's Authentic New",
    "ours_min": 479.99,
    "live_sizes": 9,
-   "n": 2,
+   "n": 8,
    "cheapest": {
-    "price": 462.0,
-    "title": "GUCCI Interlocking G Horsebit Logo Supreme Loafer Brown Leather Mens UK 7.5 US 8",
-    "url": "https://www.ebay.com/itm/940111934189?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=itemdae309b2ed:g:6c0AAeSwc9FoDFPe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n45zmWxArm%2FJDy%2Frh4dt4y3yti6p9qgGQbXz%2BN3KLc9fJkcou4yZcX%2BnM5P5kYPy5dw1lpmf9LjpzpSjG5TPyLXbX5vXG%2BwjbWiCaahPLCifqSVv1KkeecmEsEf6PDKkQifX1FVN7jMaqna5IrwWXQl0lJQOprghLcGF%2FKGm8Kf53QD1s4gO34QLnhC7%2FlCsy2eF5e%2BY2kiiSKWYfbKKXeN8bsEUAdfbQuGEoqu%2BVM%2FLxW3mckzpjmIvUUxtd48YeLKniiUIBmdKjAbQAmwEsPbur%2F6Ce%2BF6Hezz79CN76WITBnjjCz5HtzHu6n9Otkt0%3D",
-    "seller": "greatdealsa2c"
+    "price": 399.5,
+    "title": "Gucci Loafer Interlocking G Slip-On Dress Shoes Brown Leather Size 10 US New",
+    "url": "https://www.ebay.com/itm/147672086691?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=item2261f138a3:g:44gAAOSwrTdnh~LS&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mRH82yy0AbKIJ5hM4kTsMu%2FmvXzUB00ZDcgMjIhtWI6V%2FPspCUyh%2B1hjKvEG%2BGbs59q8UETeLaXzP586E58W0CkNJsfaiizcS6PRVSapUeudTW2c9N5%2FAI3%2F4%2FRWi6ykpXh3d%2Fktpz8%2B8TABx%2FOlyvbSlph7asB8PI1yVYEGwF7wn4apziNqGSjjL4kcYnFZuwWNvZmBsdD4xDhe4iJhq4exegxuIi0L%2BuvTPr%2BJmtADPN%2BYWhdkJcwvqX473TG3T8EKPh8FchKK3SErp2vL70KLIlpOf61RMcWSPc9wWDGUCEWxzYIBuoF2nxPIgLsoA%3D",
+    "seller": "simoli_group"
    },
-   "median": 463.0,
+   "median": 507.0,
    "others": [
+    {
+     "price": 462.0,
+     "title": "GUCCI Interlocking G Horsebit Logo Supreme Loafer Brown Leather Mens UK 7.5 US 8",
+     "url": "https://www.ebay.com/itm/940111934189?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=itemdae309b2ed:g:6c0AAeSwc9FoDFPe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n45zmWxArm%2FJDy%2Frh4dt4y3yti6p9qgGQbXz%2BN3KLc9fJkcou4yZcX%2BnM5P5kYPy5dw1lpmf9LjpzpSjG5TPyLXbX5vXG%2BwjbWiCaahPLCifqSVv1KkeecmEsEf6PDKkQwcJFx2U%2B%2BK2erRydRm1gKX6goBbY7MoX2xPidr%2FXcBfbVb4BKvFtbFmaLQhI9uTN%2FZguN4F1GbngzeYGRqjKnJowVWIHp5pQf4qrvDQKsbth1ugL%2BA2Mjqa1NRbmmeAWlxnZcDK8mNAyebWpqgmT7yGFYqtOmqy9magB4RNVxu97cRR2p4FpgXm4%2BPs5SvTw%3D",
+     "seller": "greatdealsa2c"
+    },
     {
      "price": 464.0,
      "title": "GUCCI Interlocking G Horsebit Logo Supreme Loafer Brown Leather Mens UK 7 US 7.5",
-     "url": "https://www.ebay.com/itm/287747199117?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=item42ff11d08d:g:6c0AAeSwc9FoDFPe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kIu%2B1FVbCb%2BCjfG6SYSaiPQqOeCJP7D3A8ISwaaCp9%2BnsFwUmsJy6YO7nvz1poYylTlyyvxQuf76eHMcZlrHuCacJd%2FZ4Pxrf3olwdyF26znEmDfMek8y4m3GJh6p2pHaps9MH7%2BiG7RiLKlUBxz3Bu8Ao%2FeufMQfdkrIUq3aZjNJuqsn2XBanj0Z6l4Tj3nqdauMNzQC9vVrEF3bRKR%2F5XRptPDhifQfOERxo1lBAcPANcUVzdRLC0Kqcb06xVFbbwBsllcZZSARRbSrLBdPv0Pqyae7ngj8%2BjRRq%2FiiN17SS9hN4PDAsIWBl2R4FDC0%3D",
+     "url": "https://www.ebay.com/itm/287747199117?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=item42ff11d08d:g:6c0AAeSwc9FoDFPe",
      "seller": "greatdealsa2c"
+    },
+    {
+     "price": 500.0,
+     "title": "Authentic Men's Gucci Brown Leather Interlocking G Driving Loafer Moccasin New",
+     "url": "https://www.ebay.com/itm/397959315911?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=item5ca83941c7:g:8xEAAeSw0atou18X",
+     "seller": "msand1"
     }
    ],
-   "gap_pct": 3.9,
-   "flag": false
+   "gap_pct": 20.1,
+   "flag": true
   },
   "820223865172": {
    "title": "Gucci MAC80 Low Top Sneakers Blue Leather Men's Authentic New",
@@ -4884,7 +4914,7 @@
     {
      "price": 525.0,
      "title": "Gucci MAC80 Sneaker White Blue",
-     "url": "https://www.ebay.com/itm/116729150007?_skw=Gucci+MAC80+Sneaker+Blue&hash=item1b2d997a37:g:nrMAAeSw759omRUc&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nVo3qrfacOLVmKXnOOCQUmlvWP%2Bdng77ragtHr7VjUswSGLdNv9h%2B9sAMBEjD1g6WTiac4Xx1lSaPp4dfNdaaDLfnwsUiZfoJZsGyveiDtA3AL8%2FMVPaHlzbVcjDJkdtE1KJEqEcGScMYeeFqbY4Yq2Gg7rhvJ%2BRAEotPWSbM4fMbUAbwnVDKDqQPSi9YiZbtuLyhNuIIQhfduDyYPdrxNxiUSWNfV4BrUjps0XxDtqBudS03ClyHzENfvU6mAAJq5NUuGn2U2Qp9sYpLETL%2BdPeadkIbJsiqKmmXtZjZmAtnOs%2BipI49gGExGNA9T%2F%2BU%3D",
+     "url": "https://www.ebay.com/itm/116729150007?_skw=Gucci+MAC80+Sneaker+Blue&hash=item1b2d997a37:g:nrMAAeSw759omRUc&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nVo3qrfacOLVmKXnOOCQUmlvWP%2Bdng77ragtHr7VjUswSGLdNv9h%2B9sAMBEjD1g6WTiac4Xx1lSaPp4dfNdaaDLfnwsUiZfoJZsGyveiDtA3AL8%2FMVPaHlzbVcjDJkdtHImaJ8RDE17O%2Bg%2BOvgK6gaw2MxYYkNntLr2emIddCRJtjYkc6tuIeECnvYX3KgKjKRhjVHRd7nrBJcYHeFNcpsemIM2ORwr1mvpzXV28FF7%2BQH0Ajt22J48aRAxswlnPfL4ehHfXsIrPbdIrONsg3Dgpgnh1w%2BnBAzWfe%2BGCbKrRbhTpG9A1xuMFz3NpC%2BMCc%3D",
      "seller": "yanchuns123"
     },
     {
@@ -4896,6 +4926,83 @@
    ],
    "gap_pct": 33.3,
    "flag": true
+  },
+  "820461816487": {
+   "title": "Alexander McQueen Oversized Mcqueen T-Shirt White Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 169.99,
+    "title": "Alexander McQueen McQueen Logo T-Shirt White Black Oversized Men's M Italy NWT",
+    "url": "https://www.ebay.com/itm/407285144562?_skw=Alexander+McQueen+Oversized+Mcqueen+T-Shirt+White&hash=item5ed4161bf2:g:sWYAAeSw8KxqzPAm",
+    "seller": "firegi_61"
+   },
+   "median": 169.99,
+   "others": []
+  },
+  "820461816629": {
+   "title": "Alexander McQueen Sailor Cargo Trousers Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461816809": {
+   "title": "Ann Demeulemeester Carlos Diamond Stitch Sweater Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817021": {
+   "title": "Ann Demeulemeester Juikko Striped Satin Waistcoat Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817192": {
+   "title": "Ann Demeulemeester Kaare Classic Waistcoat Red Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817370": {
+   "title": "Ann Demeulemeester Levar Sweater Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817547": {
+   "title": "Ann Demeulemeester Natel Brushed Rib Cardigan Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461859902": {
+   "title": "Bally Raise Lace-Up Sneakers White/Brownie Men's Leather Authentic New",
+   "ours_min": 399.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
   }
  }
 }
