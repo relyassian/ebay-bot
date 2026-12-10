@@ -1,177 +1,114 @@
 [
  {
-  "key": "off_hoodie_pixel",
-  "brand": "Off-White",
-  "model": "Pixel Diagonal Skate Hoodie",
+  "key": "sl_lax_hi",
+  "brand": "Saint Laurent",
+  "model": "LAX High-Top Sneakers",
+  "colorway": "",
+  "style_code": "757317 00NI0 9041"
+ },
+ {
+  "key": "sl_lax_cb",
+  "brand": "Saint Laurent",
+  "model": "LAX Colour Block Mid-Top Sneakers",
+  "colorway": "",
+  "style_code": "757317 00NAG 9269"
+ },
+ {
+  "key": "sl_court_mid",
+  "brand": "Saint Laurent",
+  "model": "Court Classic SL/39 Mid-Top Sneakers",
+  "colorway": "",
+  "style_code": "775857 AABPQ 2462"
+ },
+ {
+  "key": "sl_gym",
+  "brand": "Saint Laurent",
+  "model": "Gym Sneakers",
+  "colorway": "",
+  "style_code": "820087 00N00 9030"
+ },
+ {
+  "key": "fer_fergal",
+  "brand": "Ferragamo",
+  "model": "Fergal Logo Debossed Loafers",
   "colorway": "Black",
-  "style_code": ""
+  "style_code": "021723 766575"
  },
  {
-  "key": "off_hoodie_bookish",
-  "brand": "Off-White",
-  "model": "Bookish Skate Graphic Sweatshirt",
+  "key": "fer_gancini_orn",
+  "brand": "Ferragamo",
+  "model": "Gancini Ornament Leather Loafers",
   "colorway": "",
-  "style_code": ""
+  "style_code": "023612 774050"
  },
  {
-  "key": "off_tee_brick",
-  "brand": "Off-White",
-  "model": "Brick Skate Long Sleeve T-Shirt",
+  "key": "fer_devis",
+  "brand": "Ferragamo",
+  "model": "Devis Chunky Leather Derby Shoes",
   "colorway": "",
-  "style_code": ""
+  "style_code": "022216 768459"
  },
  {
-  "key": "off_belt_arrows",
-  "brand": "Off-White",
-  "model": "Arrows Smooth Leather Belt",
-  "colorway": "Black",
-  "style_code": ""
- },
- {
-  "key": "off_belt_plaque",
-  "brand": "Off-White",
-  "model": "Logo Plaque Smooth Leather Belt",
-  "colorway": "Black",
-  "style_code": ""
- },
- {
-  "key": "off_card",
-  "brand": "Off-White",
-  "model": "Classic Leather Card Holder",
-  "colorway": "Black",
-  "style_code": ""
- },
- {
-  "key": "off_bifold",
-  "brand": "Off-White",
-  "model": "North/South Bifold Wallet",
-  "colorway": "Black",
-  "style_code": ""
- },
- {
-  "key": "off_backpack",
-  "brand": "Off-White",
-  "model": "Drawstring Backpack",
+  "key": "fer_detroit",
+  "brand": "Ferragamo",
+  "model": "Detroit Low-Top Sneakers",
   "colorway": "",
-  "style_code": ""
+  "style_code": "026533 773266"
  },
  {
-  "key": "off_sling",
-  "brand": "Off-White",
-  "model": "North/South Slim Sling Bag",
+  "key": "fer_nima_762764",
+  "brand": "Ferragamo",
+  "model": "Nima Knit Running Sneakers",
   "colorway": "",
-  "style_code": ""
+  "style_code": "021285 762764"
  },
  {
-  "key": "off_cross",
-  "brand": "Off-White",
-  "model": "Crossbody Messenger Bag",
+  "key": "fer_nima_760649",
+  "brand": "Ferragamo",
+  "model": "Nima Knit Running Sneakers",
   "colorway": "",
-  "style_code": ""
+  "style_code": "021285 760649"
  },
  {
-  "key": "pa_news",
-  "brand": "Palm Angels",
-  "model": "Newspaper Graphic Cotton T-Shirt",
+  "key": "bur_terrace",
+  "brand": "Burberry",
+  "model": "Terrace Leather Low-Top Sneakers",
   "colorway": "",
-  "style_code": ""
+  "style_code": "8095228"
  },
  {
-  "key": "pa_classic",
-  "brand": "Palm Angels",
-  "model": "Classic Logo Oversized T-Shirt",
+  "key": "bally_raise",
+  "brand": "Bally",
+  "model": "Raise Lace-Up Sneakers",
   "colorway": "",
-  "style_code": ""
+  "style_code": "MSK0E6 VT980 I0W8"
  },
  {
-  "key": "pa_shorts",
-  "brand": "Palm Angels",
-  "model": "Logo Shorts",
-  "colorway": "",
-  "style_code": ""
+  "key": "autry_wb46",
+  "brand": "Autry",
+  "model": "Medalist Low Bicolor Sneakers",
+  "colorway": "White/Chestnut",
+  "style_code": "AULMWB46"
  },
  {
-  "key": "pa_emb",
-  "brand": "Palm Angels",
-  "model": "Embroidered Graphic T-Shirt",
-  "colorway": "",
-  "style_code": ""
+  "key": "autry_ls21",
+  "brand": "Autry",
+  "model": "Medalist Low Sneakers",
+  "colorway": "White/Black",
+  "style_code": "AULMLS21"
  },
  {
-  "key": "pa_dome",
-  "brand": "Palm Angels",
-  "model": "Dome Leather Backpack",
+  "key": "cav_chunky",
+  "brand": "Roberto Cavalli",
+  "model": "Animal Print Chunky Sneakers",
   "colorway": "",
-  "style_code": ""
+  "style_code": "NNS008-AB101-D0270"
  },
  {
-  "key": "canali_sport",
-  "brand": "Canali",
-  "model": "Nuvola Wool Blend Sport Coat",
+  "key": "cav_zebra_loafer",
+  "brand": "Roberto Cavalli",
+  "model": "Zebra Print Leather Loafers",
   "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "canali_polo",
-  "brand": "Canali",
-  "model": "Ribbed Cotton Blend Polo Sweater",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "canali_shirt",
-  "brand": "Canali",
-  "model": "Cotton Dress Shirt",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "helmut_jacket",
-  "brand": "Helmut Lang",
-  "model": "Hooded Stretch Cotton Jacket",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "helmut_util",
-  "brand": "Helmut Lang",
-  "model": "Utility Jacket",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "ea_bomber",
-  "brand": "Emporio Armani",
-  "model": "Seersucker Bomber Jacket",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "mcm_stark",
-  "brand": "MCM",
-  "model": "Stark Logo Backpack",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "tf_52",
-  "brand": "Tom Ford",
-  "model": "52mm Round Sunglasses",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "gucci_avi",
-  "brand": "Gucci",
-  "model": "60mm Aviator Sunglasses",
-  "colorway": "",
-  "style_code": ""
- },
- {
-  "key": "givenchy_beanie",
-  "brand": "Givenchy",
-  "model": "Logo Wool Beanie",
-  "colorway": "",
-  "style_code": ""
+  "style_code": "ONS010-PR007-MT003"
  }
 ]
