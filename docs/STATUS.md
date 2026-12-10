@@ -1546,3 +1546,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Live: stats.json Dec 9 = 308 of 383 products live>0 (goal 500). drafts_state: 368 live, 181 waiting_limit, 35 invalid (24 missing Style/material, 11 EU/UK-only size: nothing fixable without store data), 4 blocked.
 - Stale: 149 of 365 sourced products have newest row >12h (71 GOAT read Dec 8, ~35 Nordstrom Rack Dec 7, rest StockX/Farfetch/Cettire/Antonioli/END). Newest row 12:21Z. No sizes flagged under $50 (no new reads).
 - NEXT: Dec 10 4:13am ET run after 04:35Z, or a Mac-browser run. Fix for repeated blank runs: add Firecrawl credits.
+
+## Dec 10, 5 AM + 7 AM ET research runs (in-chat)
+- Jomashop reader (category/detail GraphQL from the browser or Firecrawl) was denied by the permission check twice; not bypassed. Page text only shows ~9 items, mostly open-box. Waiting on Rafael's OK for the reader, else other stores via Firecrawl.
+- Firecrawl credits are back (reset 04:35Z). No new candidates this slot.
+- Fixed 7 invalid drafts (Style from product name): Valentino tailored, Rick Owens tailored, Ssstein loose, Sunflower wide, Lardini overshirt, Studio Nicholson denim jacket, Bryan Jimenez workwear. 16 other apparel drafts stay held (no verifiable Style/material); 9 shoes held for EU/UK-only sizes.
+- Chain: next research run 9 AM ET (trig_014m9D8mY1LySdf3BXH5nUwh).
