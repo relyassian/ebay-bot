@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T12:11:55Z",
+ "checked": "2026-12-10T12:41:33Z",
  "items": {
   "sl_lax_hi": {
    "n": 3,
@@ -31,12 +31,11 @@
    ]
   },
   "sl_gym": {
-   "n": 2,
-   "median": 552.5,
-   "cheapest": 455.0,
-   "p25": 455.0,
+   "n": 1,
+   "median": 649.99,
+   "cheapest": 649.99,
+   "p25": 649.99,
    "top": [
-    "Saint Laurent Gym Leather Low-Top Sneakers (Size EU 40, US 7)",
     "YSL Saint Laurent Low-Top Gym Sneakers in White and Gold $790! new in box"
    ]
   },
@@ -97,7 +96,7 @@
    ]
   },
   "bur_terrace": {
-   "n": 12,
+   "n": 10,
    "median": 372.99,
    "cheapest": 272.37,
    "p25": 299.99,
