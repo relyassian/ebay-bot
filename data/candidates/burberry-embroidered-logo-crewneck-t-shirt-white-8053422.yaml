@@ -1,0 +1,66 @@
+id: burberry-embroidered-logo-crewneck-t-shirt-white-8053422
+brand: Burberry
+model: Embroidered Logo Crewneck T-Shirt
+colorway: White
+style_code: '8053422'
+category: tshirt
+department: Men
+color: White
+size_system: US
+retail_price: 480.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/b/u/burberry-embroidered-logo-crewneck-tshirt-8053422_full-bleed.jpg
+included:
+- Item
+- Original tags
+handling_days: 3
+price: 269.99
+photos_product_only: true
+sizes:
+- us: XXS
+  native: XXS
+  cost: 73.95
+  price: 269.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/burberry-embroidered-logo-crewneck-t-shirt-8053422.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: XS
+  native: XS
+  cost: 73.95
+  price: 269.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/burberry-embroidered-logo-crewneck-t-shirt-8053422.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: S
+  native: S
+  cost: 73.95
+  price: 269.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/burberry-embroidered-logo-crewneck-t-shirt-8053422.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: XXL
+  native: XXL
+  cost: 73.95
+  price: 269.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/burberry-embroidered-logo-crewneck-t-shirt-8053422.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+material: 100% Cotton
+extra_specifics:
+  Neckline: Crew Neck
+  Sleeve Length: Short Sleeve
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'

@@ -1,0 +1,63 @@
+id: roberto-cavalli-flag-animalier-patchwork-t-shirt-white-ort61h-jd060-00051
+brand: Roberto Cavalli
+model: Flag Animalier Patchwork T-Shirt
+colorway: White
+style_code: ORT61H-JD060-00051
+category: tshirt
+department: Men
+color: White
+size_system: US
+retail_price: 450.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-flag-animalier-patchwork-tshirt-ort61hjd06000051.jpg
+included:
+- Item
+- Original tags
+handling_days: 3
+price: 249.99
+photos_product_only: true
+sizes:
+- us: XS
+  native: XS
+  cost: 78.95
+  price: 249.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-flag-animalier-patchwork-t-shirt-ort61hjd06000051.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: S
+  native: S
+  cost: 78.95
+  price: 249.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-flag-animalier-patchwork-t-shirt-ort61hjd06000051.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: M
+  native: M
+  cost: 78.95
+  price: 249.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-flag-animalier-patchwork-t-shirt-ort61hjd06000051.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: L
+  native: L
+  cost: 78.95
+  price: 249.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-flag-animalier-patchwork-t-shirt-ort61hjd06000051.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+material: Cotton
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'

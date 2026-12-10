@@ -1,0 +1,56 @@
+id: roberto-cavalli-bluette-animal-print-graphic-cotton-t-shirt-bluette-qrt61u-jd060-03030
+brand: Roberto Cavalli
+model: Bluette Animal Print Graphic Cotton T-Shirt
+colorway: Bluette
+style_code: QRT61U-JD060-03030
+category: tshirt
+department: Men
+color: Bluette
+size_system: US
+retail_price: 247.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/r/o/roberto-cavalli-bluette-animal-print-graphic-cotton-tshirt-qrt61ujd06003030.jpg
+included:
+- Item
+- Original tags
+handling_days: 3
+price: 179.99
+photos_product_only: true
+sizes:
+- us: S
+  native: S
+  cost: 26.4
+  price: 179.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-bluette-animal-print-graphic-cotton-t-shirt-qrt61ujd06003030.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: M
+  native: M
+  cost: 26.4
+  price: 179.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-bluette-animal-print-graphic-cotton-t-shirt-qrt61ujd06003030.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+- us: L
+  native: L
+  cost: 26.4
+  price: 179.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/roberto-cavalli-bluette-animal-print-graphic-cotton-t-shirt-qrt61ujd06003030.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:49:18Z'
+material: Cotton
+extra_specifics:
+  Neckline: Crew Neck
+  Sleeve Length: Short Sleeve
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'
