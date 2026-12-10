@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-10T19:43:52Z",
+ "checked": "2026-12-10T20:09:39Z",
  "items": {
   "sl_lax_hi": {
-   "n": 3,
-   "median": 795.0,
-   "cheapest": 776.99,
-   "p25": 776.99,
+   "n": 5,
+   "median": 776.99,
+   "cheapest": 349.99,
+   "p25": 349.99,
    "top": [
-    "Saint Laurent Lax High-Top Sneakers",
-    "Saint Laurent Paris LAX High-Top Sneakers in White / Dark Emerald Green BNWB 45"
+    "NIB Saint Laurent Lax White Yellow Green Leather High Top Sneakers 41 US 8 $1090",
+    "NIB Saint Laurent Lax White Distressed Leather High Top Sneakers 43 US 10 $1290"
    ]
   },
   "sl_lax_cb": {
@@ -96,7 +96,7 @@
    ]
   },
   "bur_terrace": {
-   "n": 12,
+   "n": 10,
    "median": 372.99,
    "cheapest": 272.37,
    "p25": 299.99,
