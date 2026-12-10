@@ -1570,3 +1570,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Next research slot 5 PM ET (trig_0178MDGNrCxHZEu7bUJA2w7n).
 
 - 3:05 PM ET: JOOR reply sent to support@joor.com (request #828445) from rafsselect with website/referral/brands/tenure answers; business registration document still owed by Rafael (follow-up reply).
+
+## Dec 10, 5 PM ET slot
+- JOOR REJECTED Raf's Select (request #828445, Dec 10 20:44Z): they do not accept retailers selling through eBay/Poshmark/resale sites and require an operating website. Can reapply later by replying once there is a real website and wholesale relationships. EIN/registration document is no longer needed for JOOR.
+- Griffati: confirm link still waiting on Rafael (bot check blocks me).
+- Research slot: no new candidates; supplier research not run this slot. Next: research 7 PM ET, inbox check Dec 11 10 AM ET.
