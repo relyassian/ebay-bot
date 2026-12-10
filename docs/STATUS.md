@@ -1568,3 +1568,5 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - No new candidates this slot (the 21 Jomashop ones were pushed earlier today). Remaining Jomashop work: clothing pages 13-55, belts, bags, wallets; Brunello Cucinelli shirts and Burberry/Bally belts need verified Material/Style first.
 - Rafael's eBay account verified: member since Apr 14, 2020 (profile About tab), 148 feedback, 100% positive, 51 sold. JOOR reply drafted, waiting for his go.
 - Next research slot 5 PM ET (trig_0178MDGNrCxHZEu7bUJA2w7n).
+
+- 3:05 PM ET: JOOR reply sent to support@joor.com (request #828445) from rafsselect with website/referral/brands/tenure answers; business registration document still owed by Rafael (follow-up reply).
