@@ -1,0 +1,51 @@
+id: autry-medalist-vintage-distressed-sneakers-cypress-cognac-avlmls03-leat-suede-cyprs-cognac
+brand: Autry
+model: Medalist Vintage Distressed Sneakers
+colorway: Cypress/Cognac
+style_code: AVLMLS03-LEAT/SUEDE CYPRS/COGNAC
+category: sneaker
+department: Men
+color: Cypress
+size_system: US
+retail_price: 305.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/a/u/autry-medalist-vintage-distressed-sneakers-avlmls03leatsuede-cyprscognac.jpg
+included:
+- Shoes
+- Original box
+price: 269.99
+photos_product_only: true
+sizes:
+- us: '6'
+  native: US 6
+  cost: 99.95
+  price: 269.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-medalist-vintage-distressed-sneakers-avlmls03-leat-suede-cyprs-cognac.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '7'
+  native: US 7
+  cost: 99.95
+  price: 269.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-medalist-vintage-distressed-sneakers-avlmls03-leat-suede-cyprs-cognac.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '8'
+  native: US 8
+  cost: 99.95
+  price: 269.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-medalist-vintage-distressed-sneakers-avlmls03-leat-suede-cyprs-cognac.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'

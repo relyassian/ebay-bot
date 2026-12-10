@@ -1,0 +1,81 @@
+id: comme-des-garcons-x-converse-chuck-taylor-sneakers-black-az-k129-051-black
+brand: Comme des Garcons
+model: x Converse Chuck Taylor Sneakers
+colorway: Black
+style_code: AZ-K129-051-BLACK
+category: sneaker
+department: Men
+color: Black
+size_system: US
+retail_price: 198.09
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/c/o/comme-des-garcons-x-converse-chuck-taylor-sneakers-azk129051black.jpg
+included:
+- Shoes
+- Original box
+price: 199.99
+photos_product_only: true
+sizes:
+- us: '6'
+  native: US 6
+  cost: 59.95
+  price: 199.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/comme-des-garcons-x-converse-chuck-taylor-sneakers-az-k129-051-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '6.5'
+  native: US 6.5
+  cost: 59.95
+  price: 199.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/comme-des-garcons-x-converse-chuck-taylor-sneakers-az-k129-051-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '7'
+  native: US 7
+  cost: 59.95
+  price: 199.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/comme-des-garcons-x-converse-chuck-taylor-sneakers-az-k129-051-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '9'
+  native: US 9
+  cost: 59.95
+  price: 199.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/comme-des-garcons-x-converse-chuck-taylor-sneakers-az-k129-051-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '9.5'
+  native: US 9.5
+  cost: 59.95
+  price: 199.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/comme-des-garcons-x-converse-chuck-taylor-sneakers-az-k129-051-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '10'
+  native: US 10
+  cost: 59.95
+  price: 199.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/comme-des-garcons-x-converse-chuck-taylor-sneakers-az-k129-051-black.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'

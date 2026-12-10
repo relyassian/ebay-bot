@@ -1,0 +1,61 @@
+id: kenzo-logo-embossed-splash-mules-khaki-ff55mu210e50-50
+brand: Kenzo
+model: Logo Embossed Splash Mules
+colorway: Khaki
+style_code: FF55MU210E50-50
+category: sneaker
+department: Men
+color: Khaki
+size_system: US
+retail_price: 265.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/k/e/kenzo-logo-embossed-splash-mules-ff55mu210e5050.jpg
+included:
+- Shoes
+- Original box
+price: 229.99
+photos_product_only: true
+sizes:
+- us: '6'
+  native: US 6
+  cost: 62.95
+  price: 229.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/kenzo-logo-embossed-splash-mules-ff55mu210e50-50.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '7'
+  native: US 7
+  cost: 62.95
+  price: 229.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/kenzo-logo-embossed-splash-mules-ff55mu210e50-50.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '8'
+  native: US 8
+  cost: 62.95
+  price: 229.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/kenzo-logo-embossed-splash-mules-ff55mu210e50-50.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '8.5'
+  native: US 8.5
+  cost: 62.95
+  price: 229.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/kenzo-logo-embossed-splash-mules-ff55mu210e50-50.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'

@@ -1,0 +1,91 @@
+id: autry-bicolor-medalist-leather-low-sneakers-white-mountain-aulmwb49-leat-leat-wht-mountain
+brand: Autry
+model: Bicolor Medalist Leather Low Sneakers
+colorway: White/Mountain
+style_code: AULMWB49-LEAT/LEAT WHT/MOUNTAIN
+category: sneaker
+department: Men
+color: White
+size_system: US
+retail_price: 265.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/a/u/autry-bicolor-medalist-leather-low-sneakers-aulmwb49leatleat-whtmountain.jpg
+included:
+- Shoes
+- Original box
+price: 219.99
+photos_product_only: true
+sizes:
+- us: '6'
+  native: US 6
+  cost: 48.95
+  price: 219.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-bicolor-medalist-leather-low-sneakers-aulmwb49-leat-leat-wht-mountain.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '7'
+  native: US 7
+  cost: 48.95
+  price: 219.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-bicolor-medalist-leather-low-sneakers-aulmwb49-leat-leat-wht-mountain.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '8'
+  native: US 8
+  cost: 48.95
+  price: 219.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-bicolor-medalist-leather-low-sneakers-aulmwb49-leat-leat-wht-mountain.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '9'
+  native: US 9
+  cost: 48.95
+  price: 219.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-bicolor-medalist-leather-low-sneakers-aulmwb49-leat-leat-wht-mountain.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '10'
+  native: US 10
+  cost: 48.95
+  price: 219.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-bicolor-medalist-leather-low-sneakers-aulmwb49-leat-leat-wht-mountain.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '11'
+  native: US 11
+  cost: 48.95
+  price: 219.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-bicolor-medalist-leather-low-sneakers-aulmwb49-leat-leat-wht-mountain.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '12'
+  native: US 12
+  cost: 48.95
+  price: 219.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-bicolor-medalist-leather-low-sneakers-aulmwb49-leat-leat-wht-mountain.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'

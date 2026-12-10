@@ -1,0 +1,51 @@
+id: autry-medalist-low-top-sneakers-white-red-aulmll21-leat-leat-wht-red
+brand: Autry
+model: Medalist Low-Top Sneakers
+colorway: White/Red
+style_code: AULMLL21-LEAT/LEAT WHT/RED
+category: sneaker
+department: Men
+color: White
+size_system: US
+retail_price: 185.0
+discontinued_verified: false
+photos:
+- https://cdn2.jomashop.com/media/catalog/product/a/u/autry-mens-red-medalist-lowtop-sneakers-aulmll21leatleat-whtred.jpg
+included:
+- Shoes
+- Original box
+price: 189.99
+photos_product_only: true
+sizes:
+- us: '6'
+  native: US 6
+  cost: 64.95
+  price: 189.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-mens-red-medalist-low-top-sneakers-aulmll21-leat-leat-wht-red.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '7'
+  native: US 7
+  cost: 64.95
+  price: 189.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-mens-red-medalist-low-top-sneakers-aulmll21-leat-leat-wht-red.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+- us: '8'
+  native: US 8
+  cost: 64.95
+  price: 189.99
+  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
+    price; BF45 coupon x0.55; free shipping)
+  url: https://www.jomashop.com/autry-mens-red-medalist-low-top-sneakers-aulmll21-leat-leat-wht-red.html
+  overseas: false
+  in_stock_sources: 1
+  checked_at: '2026-12-10T19:42:46Z'
+photo_note: 'Jomashop product photos (Rafael Dec 2: photos from any website OK). Price
+  is a first estimate without eBay comps; bot/market.py re-prices before listing.'
