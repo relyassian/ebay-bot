@@ -1,221 +1,148 @@
 {
- "checked": "2026-12-10T01:41:59Z",
+ "checked": "2026-12-10T11:57:00Z",
  "items": {
-  "off_hoodie_pixel": {
-   "n": 4,
-   "median": 274.99,
-   "cheapest": 241.99,
-   "p25": 274.99,
+  "sl_lax_hi": {
+   "n": 3,
+   "median": 795.0,
+   "cheapest": 776.99,
+   "p25": 776.99,
    "top": [
-    "NEW OFF-WHITE MEN'S PIXEL DIAGONAL SKATE BLACK HOODIE SIZE M",
-    "$975 Mens OFF-WHITE Pixel Diagonal Skate Pullover Hoodie White/Black Medium"
+    "Saint Laurent Lax High-Top Sneakers",
+    "Saint Laurent Paris LAX High-Top Sneakers in White / Dark Emerald Green BNWB 45"
    ]
   },
-  "off_hoodie_bookish": {
+  "sl_lax_cb": {
+   "n": 1,
+   "median": 776.99,
+   "cheapest": 776.99,
+   "p25": 776.99,
+   "top": [
+    "Saint Laurent Lax Colour-Block Mid-Top Sneakers"
+   ]
+  },
+  "sl_court_mid": {
+   "n": 3,
+   "median": 323.0,
+   "cheapest": 250.0,
+   "p25": 250.0,
+   "top": [
+    "Saint Laurent SL/39 Court Classic Mid-Top Sneakers in white canvas size 43+",
+    "Saint Laurent Court Classic SL/39 Mid-Top Sneakers Kiwi Green Men's US 7 New"
+   ]
+  },
+  "sl_gym": {
+   "n": 2,
+   "median": 552.5,
+   "cheapest": 455.0,
+   "p25": 455.0,
+   "top": [
+    "Saint Laurent Gym Leather Low-Top Sneakers (Size EU 40, US 7)",
+    "YSL Saint Laurent Low-Top Gym Sneakers in White and Gold $790! new in box"
+   ]
+  },
+  "fer_fergal": {
+   "n": 1,
+   "median": 646.99,
+   "cheapest": 646.99,
+   "p25": 646.99,
+   "top": [
+    "Ferragamo Men's Black Fergal Logo Debossed Loafers"
+   ]
+  },
+  "fer_gancini_orn": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "off_tee_brick": {
+  "fer_devis": {
    "n": 2,
-   "median": 186.97,
-   "cheapest": 150.0,
-   "p25": 150.0,
+   "median": 436.99,
+   "cheapest": 373.99,
+   "p25": 373.99,
    "top": [
-    "H14 Off-White Brick Skate LS Tee Black Long Sleeve Graphic Crewneck T-Shirt Sz M",
-    "Off-White Mens Large Light Stone Brick Skate Long Sleeve Graphic T-Shirt NWT \ud83d\udd25"
+    "Ferragamo Devis Chunky Leather Derby Shoes",
+    "$995 Mens Ferragamo \"Devis\" Chunky Leather Derby Dress Shoes Off-White 8.5 D"
    ]
   },
-  "off_belt_arrows": {
-   "n": 2,
-   "median": 230.0,
+  "fer_detroit": {
+   "n": 5,
+   "median": 345.0,
    "cheapest": 230.0,
-   "p25": 230.0,
+   "p25": 315.0,
    "top": [
-    "NWT Off White Men's Black Arrows Smooth Leather Belt Mens Size 38 105",
-    "NWT Off White Men's Black Arrows Smooth Leather Belt Size 36 100"
+    "Salvatore Ferragamo Men's Detroit Patent Leather Nylon Low Top Sneakers Size 6 ",
+    "Ferragamo Detroit Black Low-Top Fashion  Sneakers Size 12 M"
    ]
   },
-  "off_belt_plaque": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "fer_nima_762764": {
+   "n": 10,
+   "median": 490.5,
+   "cheapest": 231.2,
+   "p25": 308.32,
+   "top": [
+    "Ferragamo Nima Knit Running Sneakers Red Men's US Size 8.5 New",
+    "Ferragamo Nima Knit Running Sneakers Red Gancini Sole Men's 021285 760861 New"
+   ]
   },
-  "off_card": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "fer_nima_760649": {
+   "n": 10,
+   "median": 490.5,
+   "cheapest": 231.2,
+   "p25": 308.32,
+   "top": [
+    "Ferragamo Nima Knit Running Sneakers Red Men's US Size 8.5 New",
+    "Ferragamo Nima Knit Running Sneakers Red Gancini Sole Men's 021285 760861 New"
+   ]
   },
-  "off_bifold": {
+  "bur_terrace": {
+   "n": 12,
+   "median": 372.99,
+   "cheapest": 272.37,
+   "p25": 299.99,
+   "top": [
+    "Burberry Terrace Leather Low-Top Sneakers",
+    "Burberry Men's Terrace Leather Low Top Sneakers Loch 12 US / 45 EU $790"
+   ]
+  },
+  "bally_raise": {
    "n": 1,
-   "median": 149.99,
-   "cheapest": 149.99,
-   "p25": 149.99,
+   "median": 396.0,
+   "cheapest": 396.0,
+   "p25": 396.0,
    "top": [
-    "Off-White\u2122 North/South Bifold Wallet Men's Black"
+    "Bally Raise Lace-Up Sneakers"
    ]
   },
-  "off_backpack": {
-   "n": 5,
-   "median": 69.99,
-   "cheapest": 41.99,
-   "p25": 45.0,
-   "top": [
-    "Canvas Drawstring Backpack with Coin pouch, Large Money Dollar Sign Off-white ",
-    "Vanessa Williams Off-White Backpack Gold Hardware Drawstring Snap w/ Dust Bag"
-   ]
+  "autry_wb46": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
   },
-  "off_sling": {
+  "autry_ls21": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "cav_chunky": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "cav_zebra_loafer": {
    "n": 1,
-   "median": 281.99,
-   "cheapest": 281.99,
-   "p25": 281.99,
+   "median": 243.99,
+   "cheapest": 243.99,
+   "p25": 243.99,
    "top": [
-    "Off-White\u2122 North/South Slim Sling Bag Men's Black"
-   ]
-  },
-  "off_cross": {
-   "n": 6,
-   "median": 283.94,
-   "cheapest": 175.0,
-   "p25": 215.0,
-   "top": [
-    "S17 NEW Off-White Black Crossbody Messenger Bag Adjustable Strap ",
-    "Off-White Men\u2019s Crossbody Messenger Bag Zip Adjustable Strap"
-   ]
-  },
-  "pa_news": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "pa_classic": {
-   "n": 4,
-   "median": 213.94,
-   "cheapest": 136.99,
-   "p25": 137.87,
-   "top": [
-    "NWT Palm Angels Oversized Black Classic Logo Over T-Shirt 100% Cotton Size L",
-    "NWT Palm Angels Oversized Black Classic Logo Over T-Shirt 100% Cotton Size L"
-   ]
-  },
-  "pa_shorts": {
-   "n": 39,
-   "median": 129.11,
-   "cheapest": 60.87,
-   "p25": 128.84,
-   "top": [
-    "Palm Angels Men\u2019s Blue Athletic Activewear Shorts Logo Stripe Drawstring Size L",
-    "Palm Angels Men's Black Drawstring Shorts Pockets Logo Regular Size M NWT"
-   ]
-  },
-  "pa_emb": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "pa_dome": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "canali_sport": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "canali_polo": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "canali_shirt": {
-   "n": 19,
-   "median": 202.96,
-   "cheapest": 89.94,
-   "p25": 130.0,
-   "top": [
-    "Canali Impeccabile Dress Shirt Italy Mens 17.5 / 44 Gray White Cotton Striped XL",
-    "NEW CANALI IMPECCABLE DRESS SHIRT size 42(16.5) 100% COTTON"
-   ]
-  },
-  "helmut_jacket": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "helmut_util": {
-   "n": 6,
-   "median": 171.0,
-   "cheapest": 121.98,
-   "p25": 133.0,
-   "top": [
-    "Helmut Lang Mens Utility Parka Ice Grey Twill Cotton Nylon Jacket M. NWT $498",
-    "New Helmut Lang Mens Utility Parka Jacket Ice Gray Cotton Nylon Twill Size M"
-   ]
-  },
-  "ea_bomber": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "mcm_stark": {
-   "n": 5,
-   "median": 745.0,
-   "cheapest": 499.99,
-   "p25": 600.0,
-   "top": [
-    "MCM Stark Visetos Logo Black Backpack Zip Stud small-meduim (E16003787)",
-    "MCM Stark Backpack Black Leather Logo Print Zipper Adjustable Strap Men's"
-   ]
-  },
-  "tf_52": {
-   "n": 1,
-   "median": 220.0,
-   "cheapest": 220.0,
-   "p25": 220.0,
-   "top": [
-    "Tom Ford FT TF0574 52P Round Havana/Blue Gradient 52mm Sunglasses Authentic"
-   ]
-  },
-  "gucci_avi": {
-   "n": 9,
-   "median": 334.6,
-   "cheapest": 229.0,
-   "p25": 287.0,
-   "top": [
-    "Gucci GG1676S 001 Silver Grey Aviator Sunglasses 60mm New Authentic",
-    "Gucci Sunglasses Men's Aviator GG1163S 004 Gold Havana 60mm Brown Lens NEW!"
-   ]
-  },
-  "givenchy_beanie": {
-   "n": 15,
-   "median": 240.0,
-   "cheapest": 116.51,
-   "p25": 187.5,
-   "top": [
-    "Givenchy Mens Yellow Logo Wool Beanie Hat One Size",
-    "Givenchy Unisex Houndstooth Logo Wool Blend Beanie Black Red"
+    "Roberto Cavalli Zebra-Print Leather Loafers"
    ]
   }
  }
