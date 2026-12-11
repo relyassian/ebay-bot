@@ -203,5 +203,10 @@
   "kind": "problem",
   "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
   "at": "2026-12-10T20:35:05+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "eBay call quota spent after 29 listings; the rest go first next run",
+  "at": "2026-12-11T00:19:34+00:00"
  }
 ]
