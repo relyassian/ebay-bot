@@ -1,10 +1,4969 @@
 {
- "checked": "2026-12-11T04:41:52Z",
+ "checked": "2026-12-11T12:10:09Z",
  "items": {
+  "820228649208": {
+   "title": "Bottega Veneta Eliot Mid Top Sneakers Multi-Color Men's Authentic New",
+   "ours_min": 884.99,
+   "live_sizes": 5,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820228649230": {
+   "title": "Ferragamo Cassini Low Top Sneakers Blue Men's Authentic New",
+   "ours_min": 939.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820228649253": {
+   "title": "Ferragamo Cosma High Top Sneakers Black Men's Authentic New",
+   "ours_min": 419.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820228649857": {
+   "title": "Prada Monolith Brushed Leather Loafers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820229263569": {
+   "title": "Ferragamo Lunar Paneled Slip-On Sneakers Medium Brown Men's Authentic New",
+   "ours_min": 573.74,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820229263683": {
+   "title": "Ferragamo Lunar Paneled Slip-On Sneakers Red Men's Authentic New",
+   "ours_min": 269.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820229263765": {
+   "title": "Ferragamo Nima Knit Low Top Sneakers Blue Men's Authentic New",
+   "ours_min": 379.99,
+   "live_sizes": 11,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820229263903": {
+   "title": "Gucci Horsebit Driver Loafer with Web Brown Leather Driving Shoes Men's New",
+   "ours_min": 729.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 565.0,
+    "title": "Gucci Horsebit Leather Casual Loafer Gommino 624698 1XH10 2160 Men's Brown",
+    "url": "https://www.ebay.com/itm/267653657246?_skw=624698+1XH10+2160&hash=item3e5166b29e:g:a34AAeSwfqVp8WVV",
+    "seller": "optomchic"
+   },
+   "median": 565.0,
+   "others": [],
+   "gap_pct": 29.2,
+   "flag": true
+  },
+  "820229265137": {
+   "title": "Alexander McQueen Contrast Sole Leather Penny Loafers Black/White Men's New",
+   "ours_min": 909.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820253018067": {
+   "title": "Bally Leather Loafers Blue Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 3,
+   "cheapest": {
+    "price": 194.9,
+    "title": "Bally Waltec Men's 6198385 Navy Blue Leather Loafer MSRP $620",
+    "url": "https://www.ebay.com/itm/256420426898?_skw=Bally+Leather+Loafer+Blue&hash=item3bb3d93492:g:9dkAAeSwshtn9YQN",
+    "seller": "authenticdeals"
+   },
+   "median": 249.99,
+   "others": [
+    {
+     "price": 249.99,
+     "title": "Bally Man Shoes, Loafer, Sneakers, ,\ufffcRaise Sneaker in Navy Blue Nubuck Leather",
+     "url": "https://www.ebay.com/itm/226968082013?_skw=Bally+Leather+Loafer+Blue&hash=item34d85a165d:g:h4IAAeSwuJpowf2k",
+     "seller": "tp0109"
+    },
+    {
+     "price": 366.98,
+     "title": "Bally Karlos Men's Italy Blue Loafer Leather Driver Moccasins  Shoes Size US 12",
+     "url": "https://www.ebay.com/itm/257574193278?_skw=Bally+Leather+Loafer+Blue&hash=item3bf89e487e:g:wFEAAOSwIdJlij5p",
+     "seller": "landysh61"
+    }
+   ]
+  },
+  "820253018257": {
+   "title": "Bally Logo-Plaque Leather Loafers Grey Men's Authentic New",
+   "ours_min": 489.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820253018386": {
+   "title": "Brunello Cucinelli Panelled Suede Low Top Sneakers Beige Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820253018496": {
+   "title": "Dolce & Gabbana Portofino Lambskin Low Top Sneakers Off-White Men's New",
+   "ours_min": 999.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820253018812": {
+   "title": "Givenchy Padded Nylon and Leather Trainer Low Top Sneakers Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820253018968": {
+   "title": "Lanvin Curb Cut-Out Lace-Up Low Top Sneakers Pink Suede Men's Authentic New",
+   "ours_min": 1239.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820253019164": {
+   "title": "Maison Margiela Sprinters Low Top Sneakers Black Leather Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820256466735": {
+   "title": "Givenchy Gent Leather Derby Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820259478300": {
+   "title": "Maison Margiela Sprinters Low Top Sneakers White/Grey Mesh Men's Authentic New",
+   "ours_min": 829.99,
+   "live_sizes": 5,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820395041791": {
+   "title": "Burberry Terrace Leather Low Top Sneakers Loch Men's Authentic New",
+   "ours_min": 349.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820395124454": {
+   "title": "Burberry Terrace Leather Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 409.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820395124651": {
+   "title": "Burberry Terrace Leather Low Top Sneakers White Men's Authentic New",
+   "ours_min": 409.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820277097048": {
+   "title": "Gucci Horsebit Loafers Ivory Merino Wool Men's Authentic New",
+   "ours_min": 1119.99,
+   "live_sizes": 7,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820277097224": {
+   "title": "Gucci MAC80 Low Top Sneakers Dune Leather Men's Authentic New",
+   "ours_min": 969.99,
+   "live_sizes": 9,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820277097445": {
+   "title": "Gucci MAC80 High Top Sneakers Black/Off-White Leather Men's Authentic New",
+   "ours_min": 909.99,
+   "live_sizes": 12,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820277097634": {
+   "title": "Gucci MAC80 Low Top Sneakers Off-White/Black Leather Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 3,
+   "n": 4,
+   "cheapest": {
+    "price": 490.0,
+    "title": "$980 Brand New Gucci MAC80 Men's Sneaker Off White Black Sz G 11.5 US 12.5",
+    "url": "https://www.ebay.com/itm/227620280491?_skw=741656+AAB79+9151&hash=item34ff39d8ab:g:YgUAAeSwUlNpCrS7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l9%2BPt4jOVvl9vfXWfiYud2DB5TGxw%2BKnPm6yM7bEP8fcx8lts6U7xd6bSM0rzSMfvx8o%2BSXujGxzAxhM1ueIQxjBsgjp9Y7ukKP6dIuvjaqHgl9Rp2ndr584lJTSj88qfs5adNsy3dQhCX%2FVYctcX7rS3yFMxmOv27H0Fwxjm4UheujEJ5QEeKb1YxsxnhrN11al1QKOU6%2FhtFgo9N49%2FU0xMbA7Joo7nEMGKMQX3mc5WaspsaMNiKKyzJqlf%2F1aSu1NUv9q%2FLBRPSLRO4f3yNSg4Al9YmA0OURfhlA8JTVA%3D%3D",
+    "seller": "anyas_boutique"
+   },
+   "median": 525.0,
+   "others": [
+    {
+     "price": 525.0,
+     "title": "Gucci MAC80 Sneaker 'Off White Black' MEN",
+     "url": "https://www.ebay.com/itm/116711304299?_skw=Gucci+MAC80+Sneaker+Off-White%2FBlack&hash=item1b2c892c6b:g:AJQAAeSw-D5oiTsF",
+     "seller": "yanchuns123"
+    },
+    {
+     "price": 525.0,
+     "title": "Gucci MAC80 Sneaker 'Off White Black' MEN",
+     "url": "https://www.ebay.com/itm/116711307101?_skw=Gucci+MAC80+Sneaker+Off-White%2FBlack&hash=item1b2c89375d:g:DkoAAeSw95loiTxK",
+     "seller": "yanchuns123"
+    },
+    {
+     "price": 579.0,
+     "title": "Gucci Mac80 Sneaker Off White Black Size 40.5",
+     "url": "https://www.ebay.com/itm/127952291952?_skw=Gucci+MAC80+Sneaker+Off-White%2FBlack&hash=item1dca8d0870:g:VR0AAeSwx0Vps2y0",
+     "seller": "mkcb2971"
+    }
+   ],
+   "gap_pct": 42.9,
+   "flag": true
+  },
+  "820277097802": {
+   "title": "Gucci MAC80 Low Top Sneakers Off-White/Green Leather Men's Authentic New",
+   "ours_min": 889.99,
+   "live_sizes": 9,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820277097979": {
+   "title": "Gucci Re-Web Low Top Sneakers Black Leather Men's Authentic New",
+   "ours_min": 889.99,
+   "live_sizes": 7,
+   "n": 3,
+   "cheapest": {
+    "price": 279.0,
+    "title": "Men's Gucci Re-Web sneaker in white and black leather",
+    "url": "https://www.ebay.com/itm/377699509883?_skw=Gucci+Re-Web+Sneaker+Black&hash=item57f0a5267b:g:R88AAeSwZSRrEU~Q",
+    "seller": "may911"
+   },
+   "median": 492.0,
+   "others": [
+    {
+     "price": 492.0,
+     "title": "Size 10 - Gucci Re-Web Sneaker White Black W",
+     "url": "https://www.ebay.com/itm/307180606522?_skw=Gucci+Re-Web+Sneaker+Black&hash=item478564143a:g:2-YAAeSweQVqqUZN",
+     "seller": "bigarni375"
+    },
+    {
+     "price": 609.98,
+     "title": "NEW AUTHENTIC GUCCI RE-WEB SNEAKER \"WHITE BLACK\" GUCCI 39.5 (US 9.5, UK 6.5)",
+     "url": "https://www.ebay.com/itm/336622434270?_skw=Gucci+Re-Web+Sneaker+Black&hash=item4e6042b7de:g:AZ0AAeSwE8pqIz8B",
+     "seller": "romm3030"
+    }
+   ],
+   "gap_pct": 219.0,
+   "flag": true
+  },
+  "820277098190": {
+   "title": "Gucci Re-Web Low Top Sneakers White Leather Men's Authentic New",
+   "ours_min": 989.99,
+   "live_sizes": 5,
+   "n": 21,
+   "cheapest": {
+    "price": 275.0,
+    "title": "Men's Gucci Re-Web sneaker in white and red leather",
+    "url": "https://www.ebay.com/itm/377699423287?_skw=Gucci+Re-Web+Sneaker+White&hash=item57f0a3d437:g:KUQAAeSw5RdrEUkv",
+    "seller": "may911"
+   },
+   "median": 609.98,
+   "others": [
+    {
+     "price": 279.0,
+     "title": "Men's Gucci Re-Web sneaker in white and black leather",
+     "url": "https://www.ebay.com/itm/377699509883?_skw=Gucci+Re-Web+Sneaker+White&hash=item57f0a5267b:g:R88AAeSwZSRrEU~Q",
+     "seller": "may911"
+    },
+    {
+     "price": 311.99,
+     "title": "NWB Gucci White Pink Calfskin Re-Web Sneaker Sneakers Lace Up Flats 39.5 103868",
+     "url": "https://www.ebay.com/itm/820463005625?_skw=Gucci+Re-Web+Sneaker+White&hash=itembf0767efb9:g:-jQAAOSwPYhoF~CQ",
+     "seller": "scottsdaleclothing"
+    },
+    {
+     "price": 399.99,
+     "title": "Gucci Reweb Leather Sneakers White 786186 AADJ9 9097 - Size UK 5 US 6",
+     "url": "https://www.ebay.com/itm/257445804582?_skw=786186+AADJ9+9097&hash=item3bf0f73a26:g:vfYAAeSwOKhp1BDu",
+     "seller": "wintersindustrial"
+    }
+   ],
+   "gap_pct": 260.0,
+   "flag": true
+  },
+  "820277098381": {
+   "title": "Gucci Run Low Top Sneakers Light Grey/Brown Suede Men's Authentic New",
+   "ours_min": 729.99,
+   "live_sizes": 10,
+   "n": 1,
+   "cheapest": {
+    "price": 750.0,
+    "title": "Men's Brand New Gucci Run Sneaker 'Light Grey Brown'[749785 AAB62 1441] US 10+",
+    "url": "https://www.ebay.com/itm/266854198606?_skw=749785+AAB62+1441&hash=item3e21bfed4e:g:YDEAAOSwMFxmZ483",
+    "seller": "kicks_4_you"
+   },
+   "median": 750.0,
+   "others": [],
+   "gap_pct": -2.7,
+   "flag": false
+  },
+  "820277098563": {
+   "title": "Gucci Screener GG Supreme Low Top Sneakers Dark Blue/Red Men's Authentic New",
+   "ours_min": 819.99,
+   "live_sizes": 6,
+   "n": 2,
+   "cheapest": {
+    "price": 605.95,
+    "title": "Gucci Screener 'GG Supreme - Dark Blue Red' 763525-FACMI-8443 Men Size",
+    "url": "https://www.ebay.com/itm/206726975688?_skw=763525+FACMI+8443&hash=item3021e350c8:g:1twAAeSwwyNrBwOl&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lqc54KMnfcKnOC%2BxdftcLqs%2Bn4OcuClO%2BEur11Zg8SM%2FMefwdeM7Wn%2BfwsYd2AXfsnoQ5kVEZYeoJVbKnm7i3RwDG1hlixE3JPNU42phpgcXUdlWYLgpLMshr8zXAMVphpPxn19g7XwrxymUqfPUSnlQvHtsno6cyOZz%2F8ohauQbZAiTPL%2FZ2vyEpQ7lVg33yY%2FB2sHO4QoBuejEY69ZuLlp7WJbo3XypRsEDazP9TuCVnNDrpnuLwYcf2YJnILjTG1KIC4C%2FRyvZotDAJ7wphNU5A%2FPHhtsWyV2356SuAyA%3D%3D",
+    "seller": "swaxbox"
+   },
+   "median": 692.95,
+   "others": [
+    {
+     "price": 779.95,
+     "title": "Gucci Screener GG Supreme - Dark Blue Red 763525-FACMI-8443 Available Now",
+     "url": "https://www.ebay.com/itm/128061508878?_skw=763525+FACMI+8443&hash=item1dd10f8d0e:g:xLsAAeSwwWpq~dGF",
+     "seller": "mad-goods"
+    }
+   ],
+   "gap_pct": 35.3,
+   "flag": true
+  },
+  "820281910101": {
+   "title": "Gucci Cordovan Lux Lace-Up Shoe Black Men's New",
+   "ours_min": 1399.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820281910201": {
+   "title": "Gucci Driver Horsebit Black Leather Driving Shoes Men's Authentic New",
+   "ours_min": 609.99,
+   "live_sizes": 6,
+   "n": 10,
+   "cheapest": {
+    "price": 380.0,
+    "title": "Gucci Mens Horsebit Driver Black",
+    "url": "https://www.ebay.com/itm/336087126320?_skw=Gucci+Driver+Horsebit&hash=item4e405a9130:g:rlwAAeSwIQFoga1A",
+    "seller": "archangelauthentics"
+   },
+   "median": 572.0,
+   "others": [
+    {
+     "price": 499.0,
+     "title": "Gucci Men's Black Horsebit Loafers Moccasin Driver Leather size 9G 9.5 US",
+     "url": "https://www.ebay.com/itm/188634725182?_skw=Gucci+Driver+Horsebit&hash=item2beb817b3e:g:pCoAAeSwgUdqVQRk",
+     "seller": "9_lives"
+    },
+    {
+     "price": 499.99,
+     "title": "Gucci Driver Horsebit Loafer Men's Black 624698 1XH10 Size 8",
+     "url": "https://www.ebay.com/itm/286876633616?_skw=Gucci+Driver+Horsebit&hash=item42cb2e0a10:g:eN4AAeSwVNZo7cmo",
+     "seller": "nikov28"
+    },
+    {
+     "price": 514.0,
+     "title": "NIB Gucci Half Horsebit Driver Loafers Size 8 US 8.5  Black Leather Shoes",
+     "url": "https://www.ebay.com/itm/278192491859?_skw=Gucci+Driver+Horsebit&hash=item40c5908d53:g:4s0AAeSwARVqWr5x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lFlPCX84gDm2CBVnIYKRkooC2snsLF4Vjoqi8B0BA5vkslaYdwNSQs008tRZ3Y1BUJlIm4kGYVjConQ2gq8KNPav%2F8dbdpUc5iroQNvMIZo44Sdz%2FYJJc3Gdv%2FyiUjkKRkE%2FUdDUviltFuPwiPUy15vOmSq0OvCwXkIax2%2FVTBBmppbuHS77f4%2BdpIigCFCENs2bRzMKz0r7e%2FRr0NqFmEu%2BUsQy6rlVu1fH8y7o0Yz7ohp0wnk%2FkN63FQRD9CClBdzJG8BgCUezoqV2A%2Bs%2F90%2FqFytieLia9FK5nemcTgCg%3D%3D",
+     "seller": "sevenril_luxe"
+    }
+   ],
+   "gap_pct": 60.5,
+   "flag": true
+  },
+  "820281910306": {
+   "title": "Gucci Driver Horsebit Green Suede Driving Shoes Men's Authentic New",
+   "ours_min": 439.99,
+   "live_sizes": 5,
+   "n": 18,
+   "cheapest": {
+    "price": 340.49,
+    "title": "Gucci Mens Suede Horsebit Driver Loafers Shoes Green 8 US (7.5 Gucci) 765859 NIB",
+    "url": "https://www.ebay.com/itm/227416630864?_skw=Gucci+Driver+Horsebit&hash=item34f3166650:g:2UsAAeSwkvxqSVd7",
+    "seller": "baysuperstoreus"
+   },
+   "median": 411.0,
+   "others": [
+    {
+     "price": 345.0,
+     "title": "Authentic Gucci Green Suede Horsebit Driver Loafers Slip On Men's US 8",
+     "url": "https://www.ebay.com/itm/127948552615?_skw=Gucci+Driver+Horsebit&hash=item1dca53f9a7:g:SgcAAeSwvRxqQv9j",
+     "seller": "mammalovesluxury"
+    },
+    {
+     "price": 355.99,
+     "title": "NEW GUCCI MEN'S GREEN SUEDE LEATHER HORSEBIT DRIVER MOCCASIN SHOES 7/US 7.5",
+     "url": "https://www.ebay.com/itm/366694242007?_skw=Gucci+Driver+Horsebit&hash=item5560ae16d7:g:DREAAeSw~i1quEhk",
+     "seller": "prime-moda"
+    },
+    {
+     "price": 378.9,
+     "title": "Gucci Men\u2019s Driver Loafers Moccasin GG Horsebit Vintage Green Suede UK 8 US 8.5",
+     "url": "https://www.ebay.com/itm/287680215675?_skw=Gucci+Driver+Horsebit&hash=item42fb13ba7b:g:3MoAAeSwSx9p7sZT",
+     "seller": "greatdealsa2c"
+    }
+   ],
+   "gap_pct": 29.2,
+   "flag": true
+  },
+  "820281910460": {
+   "title": "Gucci Horsebit Loafers Black Leather Men's Authentic New",
+   "ours_min": 489.99,
+   "live_sizes": 3,
+   "n": 27,
+   "cheapest": {
+    "price": 310.0,
+    "title": "Gucci Faeno Horsebit Logo Print Loafer Pink/Red/Black EU 40 US 9.5",
+    "url": "https://www.ebay.com/itm/168902896413?_skw=Gucci+Horsebit+Loafer+Black&hash=item275365ab1d:g:nQ4AAeSwEV5rEaw0",
+    "seller": "daraashley24"
+   },
+   "median": 600.0,
+   "others": [
+    {
+     "price": 434.99,
+     "title": "Gucci Black Leather Horsebit Loafer Shoes With Web Uk Size 5 545277 New With Box",
+     "url": "https://www.ebay.com/itm/227641672848?_skw=Gucci+Horsebit+Loafer+Black&hash=item3500804490:g:ScIAAeSwsYFrDwdw",
+     "seller": "luxurycorner2022"
+    },
+    {
+     "price": 447.99,
+     "title": "Gucci Brixton Horsebit Loafer Black Leather 429062",
+     "url": "https://www.ebay.com/itm/168887371755?_skw=Gucci+Horsebit+Loafer+Black&hash=item275278c7eb:g:dbIAAeSw289rB6Er",
+     "seller": "sneakerbinge"
+    },
+    {
+     "price": 450.0,
+     "title": "Gucci Horsebit Loafer Black 776660 - Mens Size 8 New with Box",
+     "url": "https://www.ebay.com/itm/287787804503?_skw=Gucci+Horsebit+Loafer+Black&hash=item43017d6757:g:oQkAAeSwuplrGHEz",
+     "seller": "plrbcoach"
+    }
+   ],
+   "gap_pct": 58.1,
+   "flag": true
+  },
+  "820281910571": {
+   "title": "Gucci Tennis 1977 White Green Red Leather Low Top Sneakers Men's Authentic New",
+   "ours_min": 539.99,
+   "live_sizes": 5,
+   "n": 4,
+   "cheapest": {
+    "price": 400.0,
+    "title": "Gucci Tennis 1977 Men\u2019s Low Top Leather Sneakers White/Green/Red Size 15",
+    "url": "https://www.ebay.com/itm/920211114410?_skw=Gucci+Tennis+1977+White&hash=itemd640db49aa:g:ymcAAeSwcNVrEI6k",
+    "seller": "wi460172"
+   },
+   "median": 480.48,
+   "others": [
+    {
+     "price": 447.0,
+     "title": "Gucci Tennis 1977 Leather Low White Green Red",
+     "url": "https://www.ebay.com/itm/335806711723?_skw=643485+17L10+9060&hash=item4e2fa3c7ab:g:XI8AAOSwKKBno4XF",
+     "seller": "archangelauthentics"
+    },
+    {
+     "price": 513.95,
+     "title": "Gucci Gucci Tennis 1977 White Green Red 643485-17L10-9060 Available Now",
+     "url": "https://www.ebay.com/itm/128024609730?_skw=643485+17L10+9060&hash=item1dcedc83c2:g:rggAAeSw5adq8Z-s",
+     "seller": "mad-goods"
+    },
+    {
+     "price": 675.0,
+     "title": "GUCCI White Mesh 'Gucci Tennis 1977' High-Top Sneakers Green Red Size 8.5",
+     "url": "https://www.ebay.com/itm/115557655295?_skw=Gucci+Tennis+1977+White&hash=item1ae7c5e2ff:g:-3UAAOSwHDFjQjMV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mmDPfAwZZbrsPebsUjFB%2Bm57urD4ISx%2FkygEbOrBHB2zFtVoZYzpB7f3kbm%2Fg9XVUYwm351--fc50k3BTPBaGJ2jKjfhP8JFh%2FNDSboOqKJH%2BSQxZhXUFMdlsxEq4ZAJ8ojnuqU8qoDddMr5KErTfXfhZqAPjMaRHY9NNn1XjtHidQWPjWUpUP1RJdxuQM4hfKdaZpDQhIGhlOMXYjfG11IyiuF82PtLuvkCKaLBSr5tuUJK5xXsHB32wFZLcG2i2bR5zZu4VQLIX%2FBjmbYVqCDdblz4Qag0Rln%2FO3OD3nmz4pCQYRuVy816pNJO%2F2cGs%3D",
+     "seller": "excessluxury2"
+    }
+   ],
+   "gap_pct": 35.0,
+   "flag": true
+  },
+  "355066429434": {
+   "title": "Salvatore Ferragamo Grandioso Moccasin with Gancini Ornament Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355066509978": {
+   "title": "Salvatore Ferragamo Rolo Moccasin with Reversible Gancini Bit Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355066574768": {
+   "title": "Salvatore Ferragamo Moccasin with Gancini Ornament Brown Loafers Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355420832785": {
+   "title": "Salvatore Ferragamo Moccasin with Reversible Gancini Bit Black Wide EE Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355420948879": {
+   "title": "Salvatore Ferragamo Moccasin with Painted Gancini Bit Black Loafers Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355420967506": {
+   "title": "Gucci Horsebit Loafers with Web Black Leather Made in Italy Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 434.99,
+    "title": "Gucci Black Leather Horsebit Loafer Shoes With Web Uk Size 5 545277 New With Box",
+    "url": "https://www.ebay.com/itm/227641672848?_skw=Gucci+Horsebit+Loafer+with+Web+Black&hash=item3500804490:g:ScIAAeSwsYFrDwdw",
+    "seller": "luxurycorner2022"
+   },
+   "median": 434.99,
+   "others": []
+  },
+  "355422678861": {
+   "title": "Dolce & Gabbana Portofino Vintage Sneakers Black Coated Jacquard Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355422689102": {
+   "title": "Dolce & Gabbana Saint Tropez Sneakers Black Calfskin Leather Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355422702908": {
+   "title": "Dolce & Gabbana New Roma Sneakers Black Calfskin Nappa Leather Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414642197": {
+   "title": "Ferragamo Blue Leather Gancini Ornament Moccasins Loafers Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 451.99,
+    "title": "Ferragamo Men's Blue Grazioso Leather Gancini Ornament Moccasins",
+    "url": "https://www.ebay.com/itm/168793024998?_skw=020983+768040&hash=item274cd929e6:g:n0EAAeSwOTBq~gjG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k%2F5UsUei68JZw8mZ0wuxMAip8KhhUjIqcOw2P7Dppr30mhVh%2BnqDAE0V2qB%2B2rmmldqfFSYuapeX2MhdUJSAtIHplT9tcVx%2FVXN4pEjcmxpEUTWvEi%2FJSwOa%2Bj5H6HCDnjkay89V60lBzWp%2FHcIBQchYzjqzwrEsh5054CDtYEmn93W4J8ftK6TS9W%2Fycr2znpTv80B75lTCIdbwbt%2FNQ4ZPXz%2FW8VNIkLP8KyJbPHpBzbAx3%2FdtueDr0tvl2TtOl1yN0XLjQfqqgbmL3qHIqtjO0Lt6hYFD9w8cyciAu6eQ%3D%3D",
+    "seller": "leperfect"
+   },
+   "median": 451.99,
+   "others": []
+  },
+  "820414642405": {
+   "title": "Ferragamo Blue Lunar Hybrid Sneakers Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 208.5,
+    "title": "Ferragamo Lunar Hybrid Slip-On Sneakers Blue Men's US 7 New in Box 021271 766300",
+    "url": "https://www.ebay.com/itm/960226769008?_skw=021271+766300&hash=itemdf91f9b870:g:lAIAAeSwjPZrAffo",
+    "seller": "chicago-designer-fashion-resale"
+   },
+   "median": 208.5,
+   "others": []
+  },
+  "820414642620": {
+   "title": "Ferragamo Cassina Slip On Sneakers Light Yellow Men's Authentic New",
+   "ours_min": 329.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414642767": {
+   "title": "Ferragamo Demi Leather Summer Loafers Black Men's Authentic New",
+   "ours_min": 479.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414642913": {
+   "title": "Ferragamo Detroit Low Top Sneakers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 3,
+   "cheapest": {
+    "price": 315.0,
+    "title": "Ferragamo Detroit Black Low-Top Fashion  Sneakers Size 12 M",
+    "url": "https://www.ebay.com/itm/226748785353?_skw=Ferragamo+Detroit+Low+Top+Sneakers+Black&hash=item34cb47e2c9:g:dOEAAeSwV9RoIoQ4",
+    "seller": "sabir2005"
+   },
+   "median": 345.0,
+   "others": [
+    {
+     "price": 345.0,
+     "title": "Ferragamo Detroit Black Low-Top   Sneakers Size 13 M AUTHENTIC ",
+     "url": "https://www.ebay.com/itm/226748790229?_skw=Ferragamo+Detroit+Low+Top+Sneakers+Black&hash=item34cb47f5d5:g:Mg0AAeSwFydrC29l&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7l%2FezgOMSrjpa209RAft9sOpNhbJW4ZdyddY5r2VqNggkVsnMX%2Bi%2BxmAFBRQ%2F4UNGcAs4jzVBz4tL%2FdiXAhmDST0odeS4YjG046FyPDPSelYJ19PmJqFrUoj%2BZHLuJUqx7i0eSbubMZQsvksTssUsRtY7YDOUUima7xbT7wqK4ff2k79vCkl91Hq50bjadmxd%2Fb2xlMVIzB1xNP7ImvjxoKPv8wklfgHEBcavxgDbuKRIL%2BH1l9124BEG%2F0yjtvTbmIXHvHvQXRZSpVzEQLaVgBCSsASgNaJyJ3fGufEN7zCyqvHk%2Bpgu%2FYW8w%2F0xB6%2B5lfCbU5KLBXOHQKIBMH1sJR",
+     "seller": "sabir2005"
+    },
+    {
+     "price": 399.0,
+     "title": "Ferragamo Detroit Black Low-Top Fashion  Sneakers Size 13 M & 12M",
+     "url": "https://www.ebay.com/itm/840192382329?_skw=Ferragamo+Detroit+Low+Top+Sneakers+Black&hash=itemc39f5e5579:g:KCoAAeSwhERo4Akw",
+     "seller": "saib415"
+    }
+   ]
+  },
+  "820414643023": {
+   "title": "Ferragamo Dimitri Metal Tip Leather Loafers Black Men's Authentic New",
+   "ours_min": 589.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414643164": {
+   "title": "Ferragamo Fidele Wide Toe Leather Loafers Black Men's Authentic New",
+   "ours_min": 369.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 399.99,
+    "title": "$1250 Mens Ferragamo \"Fidele\" Wide Toe Leather Loafers Black 6.5 M",
+    "url": "https://www.ebay.com/itm/800969249195?_skw=Ferragamo+Fidele+Wide+Toe+Leather+Loafers+Black&hash=itemba7d7cd1ab:g:hBAAAeSwLf5rCCXt",
+    "seller": "dseefllc"
+   },
+   "median": 399.99,
+   "others": [],
+   "gap_pct": -7.5,
+   "flag": false
+  },
+  "820414643320": {
+   "title": "Ferragamo Lunar Hybrid Sneakers Black Men's Authentic New",
+   "ours_min": 299.99,
+   "live_sizes": 5,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414643548": {
+   "title": "Ferragamo Nima Knit Running Sneakers Red Men's Authentic New",
+   "ours_min": 229.99,
+   "live_sizes": 7,
+   "n": 4,
+   "cheapest": {
+    "price": 236.2,
+    "title": "Ferragamo Nima Knit Running Sneakers Red Gancini Sole Men's 021285 760861 New",
+    "url": "https://www.ebay.com/itm/960244271099?_skw=021285+760861&hash=itemdf9304c7fb:g:PCAAAeSw5gNrDjoU",
+    "seller": "chicago-designer-fashion-resale"
+   },
+   "median": 451.8,
+   "others": [
+    {
+     "price": 297.0,
+     "title": "Ferragamo Nima Knit Running Sneakers Red Men's US Size 8.5 New",
+     "url": "https://www.ebay.com/itm/960224489268?_skw=021285+760861&hash=itemdf91d6ef34:g:vSMAAeSww0JrDi76&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nY%2Bie2LCc4PkjrJw9EjEAHu01M4%2BzTyxw8xSQc2uF0RfoTmz15dzqpIodzn5PLYouo4OxDlUccy4wxN5lBsNRHyk6ItCvA6YgLoXQkvq63wE7%2B9yeTLko8MMjXu93Z4db18I1Hf9Vfq0isAlYGhF6SlFhA2c%2B6lRdsWHg3eZAs%2FnMQ7JgxZi7tkuBmDijkSsfdZ3ydUlH0%2B%2FuDoqpfVRLZBFgsH%2BcFckY2yOXq3Bk29I7SFSADQNnQ2JAXk0IVKATQiJ97pG7yLRcAt33DZbj1hv8Pvp85IK%2B6jbni2uttkQ%3D%3D",
+     "seller": "chicago-designer-fashion-resale"
+    },
+    {
+     "price": 606.6,
+     "title": "Salvatore Ferragamo Nima Knit Running Sneakers Red Gancini Sole Mens Sz 6.5 NWB",
+     "url": "https://www.ebay.com/itm/227614135210?_skw=Ferragamo+Nima+Knit+Running+Sneakers+Red&hash=item34fedc13aa:g:erIAAeSwtUBq-Hgw",
+     "seller": "dialtam1"
+    },
+    {
+     "price": 606.6,
+     "title": "Salvatore Ferragamo Nima Knit Running Sneakers Red Gancini Sole Mens Size 11 NWB",
+     "url": "https://www.ebay.com/itm/227611095026?_skw=Ferragamo+Nima+Knit+Running+Sneakers+Red&hash=item34feadaff2:g:quAAAeSwNk9q9bcW",
+     "seller": "dialtam1"
+    }
+   ],
+   "gap_pct": -2.6,
+   "flag": false
+  },
+  "820414643790": {
+   "title": "Ferragamo Patent Leather Monk Strap Loafers Black Men's Authentic New",
+   "ours_min": 469.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 499.99,
+    "title": "$1350 Mens Ferragamo \"Diamond\" Patent Leather Monk Strap Loafers Black/Blue 11 M",
+    "url": "https://www.ebay.com/itm/801011618421?_skw=Ferragamo+Patent+Leather+Monk+Strap+Loafers+Black&hash=itemba80035275:g:~NIAAeSwgHtrFa5q",
+    "seller": "dseefllc"
+   },
+   "median": 499.99,
+   "others": [],
+   "gap_pct": -6.0,
+   "flag": false
+  },
+  "820414644077": {
+   "title": "Ferragamo Patent Leather Monk Strap Loafers Black Men's Authentic New",
+   "ours_min": 469.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 499.99,
+    "title": "$1350 Mens Ferragamo \"Diamond\" Patent Leather Monk Strap Loafers Black/Blue 11 M",
+    "url": "https://www.ebay.com/itm/801011618421?_skw=Ferragamo+Patent+Leather+Monk+Strap+Loafers+Black&hash=itemba80035275:g:~NIAAeSwgHtrFa5q",
+    "seller": "dseefllc"
+   },
+   "median": 499.99,
+   "others": [],
+   "gap_pct": -6.0,
+   "flag": false
+  },
+  "820414644351": {
+   "title": "Ferragamo Rubber Deatiled Leather Loafers Black Men's Authentic New",
+   "ours_min": 479.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414704829": {
+   "title": "Bally Bredy Black Low Top Sneakers Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 2,
+   "cheapest": {
+    "price": 159.99,
+    "title": "Bally Men's Bredy Black Low-top Sneakers",
+    "url": "https://www.ebay.com/itm/168758551682?_skw=6222737&hash=item274acb2482:g:ccEAAeSwEslrGO5V&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k0zOo%2FdbtLYr8Ha%2Bba%2F1QZ1oWLeMZlvxepDY7vwAl0e8%2FoHGzkGIVbnrFHOROFSmuYHum6XAuDTGV1gFWID2N0TVEorbND%2BV5hFqu4vWNm71WdY1Icjw0zx5YpVmroFT38QMtLTElH4oy0FZmkZwq87vKrq4KKxrFZlIFdpjpqa84zLTnwBfq6sYK014b2zYukGZvc%2Fij0fAHXMffZRiDwVVF5%2BwmkR0vwDG197yLh2MlP5MLwVi2zV9d%2FIc3aX00B6Jd91qYTow2ThphEgS%2BlQDlKc08joQtgmfG05y75iA%3D%3D",
+    "seller": "leperfect"
+   },
+   "median": 182.44,
+   "others": [
+    {
+     "price": 204.9,
+     "title": "Bally Bredy 6222737 Men's Black Deer Leather Sneakers MSRP $450",
+     "url": "https://www.ebay.com/itm/256438274173?_skw=6222737&hash=item3bb4e9887d:g:2B0AAOSwS1Jl6g3Y",
+     "seller": "authenticdeals"
+    }
+   ]
+  },
+  "820414704898": {
+   "title": "Bally Heimberg Heckie Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 179.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414704966": {
+   "title": "Bally Karl Low Top Leather Sneakers White Men's Authentic New",
+   "ours_min": 229.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414705077": {
+   "title": "Bally Kuba-T Leather Trainers Black Low Top Sneakers Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 18.15,
+    "title": "M20-1.50 Serrated Wheel Stud - 21.00mm fits 90-96 Chevy C70 Kodiak 6226045",
+    "url": "https://www.ebay.com/itm/147703375103?_skw=6226045&hash=item2263cea4ff:g:U70AAeSwJmNrC8FS",
+    "seller": "koskowskiautoparts"
+   },
+   "median": 18.15,
+   "others": []
+  },
+  "820414705154": {
+   "title": "Bally Smake White Leather Low Top Sneakers Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 232.99,
+    "title": "Bally Men's Smake White Leather Low-top Sneakers, Brand Size 6 ( US Size 7 )",
+    "url": "https://www.ebay.com/itm/960235826558?_skw=Bally+Smake+White+Leather+Low-Top+Sneakers+White&hash=itemdf9283ed7e:g:NcoAAeSwxiprBKnU&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7m2t37fpiBJ4ZR59O4HLTMsSWDsCdak%2FD243fJRWgtphLXM4z%2Bmxd3gjCaHgrz9mAPlKudW9Oc2nClSbbtstKy9eabrt9Cg1WnejsgxxHLo9q5reFapmKrllCtsdHzUhs%2FI9exWfJYGSx56Tvl6x0WKUhB59U7wrvlqhknM4MMjEcdyWqoZ3t7jHe43EbqUjCxyvvKz924T06TMcDoLSTvt%2F73QZdvDGPIFzbOz9%2FZosdrXttaZLtuW89he%2BAv2QQwCFntv%2BPb6k%2BPql8Fx2y5ONyUaBUSa8kwqXBitA9j%2FZ%2BT9EVynPihYCVAbZ%2FEre29%2BroYrFtogky6sMZyPhZlj",
+    "seller": "leperfect"
+   },
+   "median": 232.99,
+   "others": []
+  },
+  "820414705234": {
+   "title": "Burberry Bubble Lightweight EVA Sneakers Clay Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414705282": {
+   "title": "Burberry Bubble Sneakers Knight Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 490.99,
+    "title": "Burberry Bubble Sneakers Knight",
+    "url": "https://www.ebay.com/itm/178547929849?_skw=8081600&hash=item29924932f9:g:klsAAeSwJBtrG56M",
+    "seller": "leperfect"
+   },
+   "median": 490.99,
+   "others": []
+  },
+  "820414705363": {
+   "title": "Burberry Slip-on EVA Bubble Sneakers Kelp Men's Authentic New",
+   "ours_min": 339.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414705446": {
+   "title": "Jimmy Choo Diamond X Strap Crystal Embellishment Trainers Silver/Crystal New",
+   "ours_min": 1019.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414705549": {
+   "title": "Jimmy Choo Marti Reverse Velvet Suede Loafers Black Men's Authentic New",
+   "ours_min": 319.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414705623": {
+   "title": "Jimmy Choo Marti Reverse Velvet Suede Loafers Prussian Men's Authentic New",
+   "ours_min": 319.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414705696": {
+   "title": "Jimmy Choo Ultraviolet Mix Cosmos Low Top Trainers Sneakers Men's Authentic New",
+   "ours_min": 319.99,
+   "live_sizes": 3,
+   "n": 1,
+   "cheapest": {
+    "price": 344.99,
+    "title": "Jimmy Choo Men's Ultraviolet Mix Cosmos/M Low-Top Trainers",
+    "url": "https://www.ebay.com/itm/178516909687?_skw=Jimmy+Choo+Ultraviolet+Mix+Cosmos+Low-Top+Trainers+Ultraviolet&hash=item29906fde77:g:uH8AAeSw50dq~LDs",
+    "seller": "leperfect"
+   },
+   "median": 344.99,
+   "others": [],
+   "gap_pct": -7.2,
+   "flag": false
+  },
+  "355422763143": {
+   "title": "Dolce & Gabbana Saint Tropez Sneakers White Calfskin Leather Men's Authentic New",
+   "ours_min": 1059.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414781179": {
+   "title": "Ferragamo Logo-Patch Panelled Sneakers Red Men's Authentic New",
+   "ours_min": 299.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414805537": {
+   "title": "Bally Plume Pebbled Leather Derby Shoes Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414805787": {
+   "title": "Ferragamo Benford Gancini Bit Loafers Black Leather Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 702.5,
+    "title": "NWT Salvatore Ferragamo Benford Gancini Black Leather Bit Loafers Men 8.5 EEE",
+    "url": "https://www.ebay.com/itm/287254234351?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Black&hash=item42e1afc4ef:g:0TgAAeSwEllpzH6V",
+    "seller": "makefootweargreatagain"
+   },
+   "median": 702.5,
+   "others": []
+  },
+  "820414805985": {
+   "title": "Ferragamo Benford Gancini Bit Loafers Brown Leather Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 8,
+   "cheapest": {
+    "price": 425.0,
+    "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 10 D NEW",
+    "url": "https://www.ebay.com/itm/128210642430?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f325fe:g:TT8AAeSwBotq1NkL",
+    "seller": "the-authentic-edit"
+   },
+   "median": 425.0,
+   "others": [
+    {
+     "price": 425.0,
+     "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 9.5 D NEW",
+     "url": "https://www.ebay.com/itm/128210638681?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f31759:g:TT8AAeSwBotq1NkL",
+     "seller": "the-authentic-edit"
+    },
+    {
+     "price": 425.0,
+     "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 7.5 EE NEW",
+     "url": "https://www.ebay.com/itm/128210656973?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f35ecd:g:TT8AAeSwBotq1NkL",
+     "seller": "the-authentic-edit"
+    },
+    {
+     "price": 425.0,
+     "title": "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 10 EE NEW",
+     "url": "https://www.ebay.com/itm/128210768734?_skw=Ferragamo+Benford+Gancini+Bit+Loafers+Brown&hash=item1dd9f5135e:g:TT8AAeSwBotq1NkL",
+     "seller": "the-authentic-edit"
+    }
+   ]
+  },
+  "820414806270": {
+   "title": "Ferragamo Black Fergal Logo Debossed Loafers Leather Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 646.99,
+    "title": "Ferragamo Men's Black Fergal Logo Debossed Loafers",
+    "url": "https://www.ebay.com/itm/178278088305?_skw=021723+766575&hash=item298233be71:g:J9UAAeSwiTtq~LCl&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lUM8tNpku4YPQzOEq5v7o%2F5z813MmhExHPfqhcxfR8Zca5MHTdxRmpFLlWRrnR0rR5z9Gdi3pZ1FlQRk2MlpwG%2BffNILpg76sQvNRp7t1mF2I4n9REa4FLdNuPfmNL%2B2reWLhis3QM1BJhAy41VXBNczn2Ruo0cBFNllxz5Hl21JiXECWnsKzEoFsvSJLudveSeTfYL53e3eI5xuAbtUu%2BCyQlyck7a8aZFgfM%2B6nu%2F3UF9Y%2BCTNDHjQiGWWTCWQFpzo2blPHZI57FSj%2BFlWQTiywVF1UaNqFOhldxK7qZUA%3D%3D",
+    "seller": "leperfect"
+   },
+   "median": 646.99,
+   "others": []
+  },
+  "820414806568": {
+   "title": "Ferragamo Black Gorin Lace Up Gancini Derby Shoe Leather Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414806772": {
+   "title": "Ferragamo Black Loafers Leather Men's Authentic New",
+   "ours_min": 359.99,
+   "live_sizes": 2,
+   "n": 68,
+   "cheapest": {
+    "price": 228.0,
+    "title": "$850 FERRAGAMO - Black Leather Loafers - 8 D",
+    "url": "https://www.ebay.com/itm/267831661975?_skw=Ferragamo+Black+Loafers+Black&hash=item3e5c02d597:g:RZcAAeSw5-RrDvKG",
+    "seller": "luxehanger_com"
+   },
+   "median": 438.5,
+   "others": [
+    {
+     "price": 235.0,
+     "title": "Salvatore Ferragamo Men's US 9 Black Leather Slip-On Loafers Almond Toe Logo",
+     "url": "https://www.ebay.com/itm/820462989562?_skw=Ferragamo+Black+Loafers+Black&hash=itembf0767b0fa:g:oiIAAeSwbQJrGuh1",
+     "seller": "julie_sasa"
+    },
+    {
+     "price": 235.0,
+     "title": "Salvatore Ferragamo Men\u2019s Black Leather Slip-On Loafers Rubber Sole Size 6",
+     "url": "https://www.ebay.com/itm/860153232531?_skw=Ferragamo+Black+Loafers+Black&hash=itemc84520bc93:g:f4sAAeSwQXxq~Nj6&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kCVgMABQUnzjIALCVHKX2pto95DHyJYGLbsooKKLt06rDdmdkVBPRWTM9hYLn9IxM1yDpOoL5451i07BjNMf53Tzf%2FnIlAwoxrNg1d0OhU5R0DWOpNjTiddzh3B7MG%2B11Pn6xG%2FePOBVH3bV3MlGaIhsN2di%2BfBF11Ldt0s8srmrkI0f%2BaK7E78OGyTguR2N8YAGroncSxSr0JNNEkGaaYllK3WHTDMAwV1Oy%2B0cpxCq13GZMCZGyUrlWMwCHMV3kq6RiCYGvUP8EoE7kzmXCGXl5QNshDKm1oMgPbvvZPmmlfeDYCLIf1AkrF2V8nkbU%3D",
+     "seller": "cartorr7349"
+    },
+    {
+     "price": 245.0,
+     "title": "Salvatore Ferragamo Men's 10 Black Patent Leather Logo Loafers New w/ Box",
+     "url": "https://www.ebay.com/itm/820462974016?_skw=Ferragamo+Black+Loafers+Black&hash=itembf07677440:g:63MAAeSwW-trGueB",
+     "seller": "julie_sasa"
+    }
+   ],
+   "gap_pct": 57.9,
+   "flag": true
+  },
+  "820414807021": {
+   "title": "Ferragamo Debros Gancini Ornament Loafers Black Leather Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414807223": {
+   "title": "Ferragamo Derby With Squared Toe Black Men's New",
+   "ours_min": 409.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414807492": {
+   "title": "Ferragamo Devis Chunky Leather Derby Shoes White Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 499.99,
+    "title": "$995 Mens Ferragamo \"Devis\" Chunky Leather Derby Dress Shoes Off-White 8.5 D",
+    "url": "https://www.ebay.com/itm/800903074865?_skw=Ferragamo+Devis+Chunky+Leather+Derby+Shoes+White&hash=itemba798b1431:g:gDcAAeSwhENq9D8g",
+    "seller": "dseefllc"
+   },
+   "median": 499.99,
+   "others": []
+  },
+  "820414807694": {
+   "title": "Ferragamo Festo Wing Tip Leather Oxfords Black Men's New",
+   "ours_min": 329.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414807988": {
+   "title": "Ferragamo Fiorino Leather Oxford Shoes Black Men's New",
+   "ours_min": 369.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 305.9,
+    "title": "Ferragamo Fiorino Black Brushed Leather Oxford Red Sole Men's 021967 766220",
+    "url": "https://www.ebay.com/itm/960223460868?_skw=021967+766220&hash=itemdf91c73e04:g:~2YAAeSwl3JrAPmP&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nCia41fZ6iVz61HCQ%2B1uvLMWaIkTI0hIIn2HAU1S9oUiOfF6DaiEFOwR4RTizq8MzWK9kL2xBhqhMYYchnpzD5WdtoJFP%2FStoQJXIPBrA0ZWZ3Sju9UnwcGWjIBeWS%2FEjafEnQFWeskMHvFk%2BUEY5jU2x0xK8XHGDWukvu3n4jpVp2H9sNMV4cgDzWSeSpeivCxS7R8%2Bq6HG%2FW54Eg1pzezRbUwHszi7R6wpDO%2Fyf5zv30fZnuiIdjj0o3AHpqp3OYEp%2FWtAbyy75CprEtYWS257d6ijdbOLt9XNQM3ZV0PA%3D%3D",
+    "seller": "chicago-designer-fashion-resale"
+   },
+   "median": 305.9,
+   "others": [],
+   "gap_pct": 21.0,
+   "flag": true
+  },
+  "820414808262": {
+   "title": "Ferragamo Forest Side Buckle Leather Loafers Black Men's Authentic New",
+   "ours_min": 429.99,
+   "live_sizes": 1,
+   "n": 2,
+   "cheapest": {
+    "price": 414.99,
+    "title": "$1450 Mens Ferragamo \"Forest\" Side Buckle Leather Loafers Black 9 E",
+    "url": "https://www.ebay.com/itm/800717906419?_skw=Ferragamo+Forest+Side+Buckle+Leather+Loafers+Black&hash=itemba6e81a1f3:g:kKYAAeSwrI1qt4-H",
+    "seller": "dseefllc"
+   },
+   "median": 414.99,
+   "others": [
+    {
+     "price": 414.99,
+     "title": "$1450 Mens Ferragamo \"Forest\" Side Buckle Leather Loafers Black 10 E",
+     "url": "https://www.ebay.com/itm/800680063123?_skw=Ferragamo+Forest+Side+Buckle+Leather+Loafers+Black&hash=itemba6c403093:g:D8wAAeSwA8FqrROz",
+     "seller": "dseefllc"
+    }
+   ],
+   "gap_pct": 3.6,
+   "flag": false
+  },
+  "820414808497": {
+   "title": "Ferragamo Gancini Plaque Round Toe Loafers Green Suede Men's Authentic New",
+   "ours_min": 479.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820414808742": {
+   "title": "Ferragamo Open Toe Loafers Black Leather Men's Authentic New",
+   "ours_min": 459.99,
+   "live_sizes": 6,
+   "n": 4,
+   "cheapest": {
+    "price": 480.0,
+    "title": "New! Salvatore Ferragamo 'Dyaso' Open Toe Loafers Black Mens 7.5 M MSRP $1090",
+    "url": "https://www.ebay.com/itm/147666264185?_skw=Ferragamo+Open+Toe+Loafers+Black&hash=item2261986079:g:44AAAeSwwpVq6z~P",
+    "seller": "onlythebestbrands"
+   },
+   "median": 599.99,
+   "others": [
+    {
+     "price": 599.99,
+     "title": "$1090 Mens Ferragamo \"Dyaso\" Glossy Leather Open Toe Loafers Black 9",
+     "url": "https://www.ebay.com/itm/920187174850?_skw=Ferragamo+Open+Toe+Loafers+Black&hash=itemd63f6dffc2:g:l6wAAeSwvUVrCCDK",
+     "seller": "dseefllc"
+    },
+    {
+     "price": 599.99,
+     "title": "$1090 Mens Ferragamo \"Dyaso\" Glossy Leather Open Toe Loafers Black 8",
+     "url": "https://www.ebay.com/itm/920187152872?_skw=Ferragamo+Open+Toe+Loafers+Black&hash=itemd63f6da9e8:g:gn0AAeSwleRrCB-e",
+     "seller": "dseefllc"
+    },
+    {
+     "price": 599.99,
+     "title": "$1090 Mens Ferragamo \"Dyaso\" Glossy Leather Open Toe Loafers Black 11",
+     "url": "https://www.ebay.com/itm/920144159369?_skw=Ferragamo+Open+Toe+Loafers+Black&hash=itemd63cdda289:g:fB8AAeSwPJpq-QtR",
+     "seller": "dseefllc"
+    }
+   ],
+   "gap_pct": -4.2,
+   "flag": false
+  },
+  "820414808966": {
+   "title": "Ferragamo Red Grenoble Penny Driver Suede Driving Shoes Men's Authentic New",
+   "ours_min": 289.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 386.99,
+    "title": "Ferragamo Red Grenoble Penny Driver",
+    "url": "https://www.ebay.com/itm/880040297487?_skw=021293+760842&hash=itemcce67d440f:g:rH4AAeSwXHhq~JSv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m1og6DeIz82urT8Tagj4enVHP%2B%2FNYgVdMxckVzz%2FOEOOn%2FJBGiParY5TC2wQjOM1VUpFFgjgOViBW4CnBUEtNWxIZU9%2F0NjceOKpEpy73vEgErdB5ISQHGvW%2Fz%2BQNm4Gl%2FXpNFhjDRP2%2BSF9SPnepO14iSI0CnyytJrLqXH1fMAbWxhOllGcfmVu2NQUDgbC%2Frqxg%2Fc7lPb6T1wZnGDvZ8Dqk9KX2qJLF2jWjghZ1p%2Fa8rS%2FwaULrHL3qrwXu0J7Tkxn5xgIgHNB9GG0K8eKxS82N%2FUHU2dAvTQCbzysNDXQ%3D%3D",
+    "seller": "leperfect"
+   },
+   "median": 386.99,
+   "others": [],
+   "gap_pct": -25.1,
+   "flag": false
+  },
+  "820414809204": {
+   "title": "Ferragamo White Florida Gancini Ornament Moccasin Leather Loafers Men's New",
+   "ours_min": 559.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415024835": {
+   "title": "Bally Black Leather Oxford Shoes Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 13,
+   "cheapest": {
+    "price": 232.6,
+    "title": "Bally Brighton Men's Black Nappa Leather Oxford Shoes 9 EEE Made Italy w/ Box",
+    "url": "https://www.ebay.com/itm/117426073056?_skw=Bally+Black+Leather+Oxford+Shoes+Black&hash=item1b5723ade0:g:GCMAAeSwcktqsuAX",
+    "seller": "margaux55"
+   },
+   "median": 416.9,
+   "others": [
+    {
+     "price": 233.12,
+     "title": "Bally Black Nilder Leather Oxford Shoes, Brand Size 6.5 ( US Size 7.5 )",
+     "url": "https://www.ebay.com/itm/880110065896?_skw=Bally+Black+Leather+Oxford+Shoes+Black&hash=itemcceaa5d8e8:g:IDEAAeSwTl5rFGzN",
+     "seller": "leperfect"
+    },
+    {
+     "price": 274.9,
+     "title": "Bally Brooking 6234036 Men's Black Plain Leather Oxford Shoes MSRP $700",
+     "url": "https://www.ebay.com/itm/257565340578?_skw=Bally+Black+Leather+Oxford+Shoes+Black&hash=item3bf81733a2:g:LiwAAeSwc~JntJun",
+     "seller": "authenticdeals"
+    },
+    {
+     "price": 304.9,
+     "title": "Bally Brooking 6236520 Men's Black Cow Plain Leather Oxford Shoes MSRP $700",
+     "url": "https://www.ebay.com/itm/256653158493?_skw=Bally+Black+Leather+Oxford+Shoes+Black&hash=item3bc1b8685d:g:VtEAAOSwLMlm8xok",
+     "seller": "authenticdeals"
+    }
+   ]
+  },
+  "820415024931": {
+   "title": "Bally Black Parrel-Mid Suede High Top Sneakers Black/Ambra Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415025006": {
+   "title": "Bally Demmy-T Outline Low Top Sneakers Heritagered/White/Mand Suede Men's New",
+   "ours_min": 279.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415025031": {
+   "title": "Bally Grained Leather Perthy Loafers Black/Black-Bone Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415025056": {
+   "title": "Bally Gylon San Fernando Suede Loafers Deserto Men's Authentic New",
+   "ours_min": 309.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415025082": {
+   "title": "Bally Gylon San Fernando Suede Loafers Marine Men's Authentic New",
+   "ours_min": 269.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415025115": {
+   "title": "Jimmy Choo Finnion Monkstrap In Sage Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415043820": {
+   "title": "Bally Santa Ana Suede Low Top Sneakers Deserto Men's Authentic New",
+   "ours_min": 269.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820415043890": {
+   "title": "Bally Santa Ana Suede Low Top Sneakers Vanana Men's Authentic New",
+   "ours_min": 229.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355423513413": {
+   "title": "Gucci Tennis 1977 Low Top Sneakers Beige/Ebony GG Canvas Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 7,
+   "n": 4,
+   "cheapest": {
+    "price": 524.99,
+    "title": "NEW GUCCI MEN\u2019S BEIGE EBONY GG TENNIS 1977 SNEAKER SHOES 8/US 8.5",
+    "url": "https://www.ebay.com/itm/355804076888?_skw=Gucci+Tennis+1977+Sneaker+Beige%2FEbony&hash=item52d7935b58:g:luIAAeSw5kpoNIOD",
+    "seller": "current-styles"
+   },
+   "median": 599.5,
+   "others": [
+    {
+     "price": 599.0,
+     "title": "GUCCI Men\u2019s GG  Tennis 1977 Sneaker  - Gucci Size 8 Beige/Ebony",
+     "url": "https://www.ebay.com/itm/256678086938?_skw=Gucci+Tennis+1977+Sneaker+Beige%2FEbony&hash=item3bc334c91a:g:pgEAAOSwyPhnmUHe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n87G3fkCFBB1jO9Bd2SgO8Di9rJICuoZ9ChPHG2Jj8hhTvHEMASo6H6v62CJL3MWoGfgSFz2DsHhoRhLgJC8P1zgR6tusE%2BpWAoVv2IUQhZoVmDNk2IjRihxHiYBNis0YApey9Ef7U6pT76lRgGihLMhy3PmfHD%2Bbo8SzXeLitjPdGl0PYgwdcsdyNOIDPjWI4CTnvk1aFvWuPOgCLRxM8u9OLnkrqffFOp7U%2BKyjVwbdpjag6QcrU3BMgxukXaJFrvhqjWzlElW8O6iww4Qom9kVvpRuxTrEcFGEYOTIJ925hQeD7es97mCrGkViaiLA%3D",
+     "seller": "adaexotics"
+    },
+    {
+     "price": 599.99,
+     "title": "New Gucci Tennis 1977 GG Canvas Low Top Sneaker Beige/Ebony 606111 Size 11 Mens",
+     "url": "https://www.ebay.com/itm/278391095043?_skw=Gucci+Tennis+1977+Sneaker+Beige%2FEbony&hash=item40d166ff03:g:vtYAAeSwmuBqryQe",
+     "seller": "chennyeats"
+    },
+    {
+     "price": 775.0,
+     "title": "Gucci GG Supreme 1977 Tennis Canvas Sneaker Beige/Ebony-White Sz 7G / 7.5US",
+     "url": "https://www.ebay.com/itm/267501146725?_skw=Gucci+Tennis+1977+Sneaker+Beige%2FEbony&hash=item3e484f9265:g:ZOsAAeSwxZxpMdqE",
+     "seller": "impulse2010shopper"
+    }
+   ],
+   "gap_pct": 33.3,
+   "flag": true
+  },
+  "820416364159": {
+   "title": "Ferragamo Gancini Driver Moccasin Rust Driving Shoes Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 364.25,
+    "title": "Ferragamo Gancini Driver Moccasins Rust Men's US 6 D 035153 756286 New in Box",
+    "url": "https://www.ebay.com/itm/960244317754?_skw=035153+756286&hash=itemdf93057e3a:g:h8AAAeSwpo1rCHuF",
+    "seller": "chicago-designer-fashion-resale"
+   },
+   "median": 364.25,
+   "others": []
+  },
+  "820416364224": {
+   "title": "Gucci Driver With Horsebit Black Leather Driving Shoes Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820416364247": {
+   "title": "Gucci Havel Leather Driver Loafers Black/Black Driving Shoes Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820416364275": {
+   "title": "Gucci Ragazzo Loafers Black Leather Men's Authentic New",
+   "ours_min": 679.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 800.0,
+    "title": "Gucci Ragazzo Horsebit Loafers Generation Gucci Demna Black Leather Men's NIB",
+    "url": "https://www.ebay.com/itm/960244385648?_skw=867507+AAGEH+1000&hash=itemdf93068770:g:7M4AAeSwLSdrCIc6&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nw%2B12WHs0vWowM75i1vMp7PwSZAzFjCt7lqIbCc2WbtLAK1Gmm1NhGSPTr7lEgeaRAVr3iogZts7DYE1ZIOocfF81suzMEp3C4pGc6ztuZkN5U%2Be%2FUhX8mAeA2x9S1c3cBBn7CesW%2BKj1uFKkiFUs5p6Xar%2FdMbx9q5SMhWW3Gz85WcRu1PMXu0yIOA2arhS%2B7iZ8sODHGds8%2FXRI7R6RDMU148OS%2FMqgtZvzTK18FL5waULwSiiayTXcqkOJEV7wp1ZrB3znTzZugrvuff%2BTD2f9s%2Fp%2F195hmISV5WDCTMw%3D%3D",
+    "seller": "chicago-designer-fashion-resale"
+   },
+   "median": 800.0,
+   "others": [],
+   "gap_pct": -15.0,
+   "flag": false
+  },
+  "820416364405": {
+   "title": "Gucci Ragazzo Loafers In Embossed GG Leather Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820416364446": {
+   "title": "Jimmy Choo Eric Haze Foxley Artwork Printed Loafers White/Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820416364478": {
+   "title": "Roberto Cavalli Leopard Print Loafers Black/Gold Men's Authentic New",
+   "ours_min": 169.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820416364508": {
+   "title": "Roberto Cavalli Studded RC Crest Driving Loafers Blue Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820416407540": {
+   "title": "Rick Owens DRKSHDW Double Cargo Jeans Washed Indigo Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 705.0,
+    "title": "New Rick Owens Drkshdw Double Cargo Washed Indigo Jeans Size 36 ",
+    "url": "https://www.ebay.com/itm/257886856560?_skw=Rick+Owens+DRKSHDW+Double+Cargo+Jeans+Washed&hash=item3c0b412570:g:yMQAAeSwHA5rFGIz",
+    "seller": "jpmej10"
+   },
+   "median": 705.0,
+   "others": []
+  },
+  "820416407649": {
+   "title": "Rick Owens x Moncler Drawstring Jogger Dark Dust Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820416495580": {
+   "title": "Dolce & Gabbana DG Logo Lace-Up Low Top Sneakers Black/Silver Men's New",
+   "ours_min": 469.99,
+   "live_sizes": 10,
+   "n": 1,
+   "cheapest": {
+    "price": 544.95,
+    "title": "Dolce & Gabbana DG Cushion Sneaker White Red US 11M EU44 CS2288 A5355 89926",
+    "url": "https://www.ebay.com/itm/198838098850?_skw=CS2288A5355&hash=item2e4bac9ba2:g:UxEAAeSwPk9rDwbg",
+    "seller": "soldsupply"
+   },
+   "median": 544.95,
+   "others": [],
+   "gap_pct": -13.8,
+   "flag": false
+  },
+  "820416529511": {
+   "title": "Golden Goose Soul Star Low Top Sneakers Anthracite/White Men's Authentic New",
+   "ours_min": 499.99,
+   "live_sizes": 8,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355426430327": {
+   "title": "Dolce & Gabbana New Roma Sneakers White Calfskin Nappa Leather Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355426469262": {
+   "title": "Gucci Ace GG Supreme Low Top Sneakers Black/Grey Leather Men's Authentic New",
+   "ours_min": 779.99,
+   "live_sizes": 12,
+   "n": 2,
+   "cheapest": {
+    "price": 530.0,
+    "title": "Gucci Ace GG Supreme Black Senakers 429445 96G50 1130 EU 42/8.5 US",
+    "url": "https://www.ebay.com/itm/227647945910?_skw=429445+96G50+1130&hash=item3500dffcb6:g:IjgAAeSwAQ5rE-WY",
+    "seller": "charo786"
+   },
+   "median": 775.0,
+   "others": [
+    {
+     "price": 1019.99,
+     "title": "2021 Gucci Ace GG Supreme 'Black Grey' - 429445 96G50 1130 - NIB w/Saks Receipt",
+     "url": "https://www.ebay.com/itm/147705747441?_skw=429445+96G50+1130&hash=item2263f2d7f1:g:udwAAeSw~5ZrDeHx",
+     "seller": "solememorabilia"
+    }
+   ],
+   "gap_pct": 47.2,
+   "flag": true
+  },
+  "355428047951": {
+   "title": "Gucci Ace Embroidered Bee Low Top Sneakers White Leather Men's Authentic New",
+   "ours_min": 759.99,
+   "live_sizes": 10,
+   "n": 1,
+   "cheapest": {
+    "price": 286.0,
+    "title": "Classic Gucci Ace 'White Embroidered Bee Sneaker' Men's Web",
+    "url": "https://www.ebay.com/itm/227598983724?_skw=Gucci+Ace+Embroidered+Bee+Sneaker+White&hash=item34fdf4e22c:g:T1kAAeSwjE1q7D2E",
+    "seller": "xia6713"
+   },
+   "median": 286.0,
+   "others": [],
+   "gap_pct": 165.7,
+   "flag": true
+  },
+  "355428079713": {
+   "title": "Gucci Ace Embroidered Bee Low Top Sneakers Black Leather Men's Authentic New",
+   "ours_min": 739.99,
+   "live_sizes": 5,
+   "n": 1,
+   "cheapest": {
+    "price": 673.9,
+    "title": "Gucci Ace Sneaker Low Embroidered Bee Logo Black Red Multi",
+    "url": "https://www.ebay.com/itm/267839828514?_skw=Gucci+Ace+Embroidered+Bee+Sneaker+Black&hash=item3e5c7f7222:g:Vj8AAeSwOexq81HR",
+    "seller": "originsnyc"
+   },
+   "median": 673.9,
+   "others": [],
+   "gap_pct": 9.8,
+   "flag": true
+  },
+  "355429309757": {
+   "title": "Gucci Ace GG Crystal Canvas Low Top Sneakers Blue Leather Men's Authentic New",
+   "ours_min": 959.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355429340181": {
+   "title": "Gucci Ace GG Crystal Canvas Low Top Sneakers Green Leather Men's Authentic New",
+   "ours_min": 879.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "355429355271": {
+   "title": "Gucci Ace GG Crystal Canvas Low Top Sneakers Black Leather Men's Authentic New",
+   "ours_min": 769.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 620.0,
+    "title": "Gucci Ace 'GG Crystal Canvas - Black' sneakers 760775 FACRF 1163 EU42 /US 8.5",
+    "url": "https://www.ebay.com/itm/227647929222?_skw=760775+FACRF+1163&hash=item3500dfbb86:g:xjIAAeSwzrdrE-Gi",
+    "seller": "charo786"
+   },
+   "median": 620.0,
+   "others": [],
+   "gap_pct": 24.2,
+   "flag": true
+  },
+  "355429385763": {
+   "title": "Gucci Ace Low Top Sneakers with Web Beige/Ebony GG Supreme Men's Authentic New",
+   "ours_min": 979.99,
+   "live_sizes": 11,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428186619": {
+   "title": "Balenciaga Circuit Ultra Lightweight Sneakers Silver Mesh Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428186674": {
+   "title": "Ferragamo Clayton Low-Cut Sneakers White Suede Men's Authentic New",
+   "ours_min": 649.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428186695": {
+   "title": "Ferragamo Cosimo Gancini Ornament Loafers Black Calfskin Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428186729": {
+   "title": "Ferragamo Fiorello Gancini Ornament Moccasins Dark Brown Men's Authentic New",
+   "ours_min": 799.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428186766": {
+   "title": "Ferragamo Grazioso Suede Driving Loafers Red Shoes Men's Authentic New",
+   "ours_min": 599.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428186854": {
+   "title": "Ferragamo Nima Knit Low Top Sneakers Silver/Grey Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428206795": {
+   "title": "Burberry Checkered Box Sneakers Primrose IP Check Men's Authentic New",
+   "ours_min": 449.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428206927": {
+   "title": "Ferragamo Cassina Gancini Low Top Sneakers Black Calfskin Men's Authentic New",
+   "ours_min": 449.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428207039": {
+   "title": "Ferragamo Gancini Ornament Ankle Boots Black Men's New",
+   "ours_min": 549.99,
+   "live_sizes": 5,
+   "n": 2,
+   "cheapest": {
+    "price": 649.99,
+    "title": "$1650 Mens Salvatore Ferragamo Gancini Ornament Leather Ankle Boots Black US 8.5",
+    "url": "https://www.ebay.com/itm/800923008730?_skw=Ferragamo+Gancini+Ornament+Ankle+Boots+Black&hash=itemba7abb3eda:g:B0EAAeSwHERq-m1W",
+    "seller": "dseefllc"
+   },
+   "median": 649.99,
+   "others": [
+    {
+     "price": 649.99,
+     "title": "$1650 Mens Salvatore Ferragamo Gancini Ornament Leather Ankle Boots Black US 6.5",
+     "url": "https://www.ebay.com/itm/920187142867?_skw=Ferragamo+Gancini+Ornament+Ankle+Boots+Black&hash=itemd63f6d82d3:g:3NoAAeSwr31rCB9N",
+     "seller": "dseefllc"
+    }
+   ],
+   "gap_pct": -15.4,
+   "flag": false
+  },
+  "820428207225": {
+   "title": "Jimmy Choo Diamond X Strap/M Low Top Trainers X Black Mix Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428207446": {
+   "title": "Jimmy Choo Rome/M Low Top Lace-Up Trainers White/Smoky Blue Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428255117": {
+   "title": "Bally Odeon Oliver Leather Brogue Oxfords Black Men's New",
+   "ours_min": 699.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820428255228": {
+   "title": "Ferragamo Dinamic Lace-Up Derby Shoes Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429838763": {
+   "title": "Balenciaga Anatomic Runner Sneakers Grey Mix Men's Authentic New",
+   "ours_min": 649.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 876.0,
+    "title": "Balenciaga Q:2 / Anatomic Runner Sneakers in Grey Mix BNWB 43",
+    "url": "https://www.ebay.com/itm/267738583682?_skw=Balenciaga+Anatomic+Runner+Sneakers+Grey&hash=item3e56769282:g:gM8AAeSwf79qZMKd",
+    "seller": "nothingfake37"
+   },
+   "median": 876.0,
+   "others": [],
+   "gap_pct": -25.8,
+   "flag": false
+  },
+  "820429838943": {
+   "title": "Balenciaga Anatomic Runner Sneakers White Men's Authentic New",
+   "ours_min": 799.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429839102": {
+   "title": "Bally Asaka Leather Low-Top Sneakers Marine Women's New",
+   "ours_min": 169.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429839404": {
+   "title": "Bally Bahati Calf Suede Sneakers Black Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429839637": {
+   "title": "Bally Darsyl Leather Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429839833": {
+   "title": "Bally Kuba White Lambskin Sneakers Women's New",
+   "ours_min": 189.99,
+   "live_sizes": 3,
+   "n": 1,
+   "cheapest": {
+    "price": 256.99,
+    "title": "Bally Kuba White Lambskin Sneakers",
+    "url": "https://www.ebay.com/itm/168913879956?_skw=6228586&hash=item27540d4394:g:PQoAAeSwkWRrG1eb",
+    "seller": "leperfect"
+   },
+   "median": 256.99,
+   "others": [],
+   "gap_pct": -26.1,
+   "flag": false
+  },
+  "820429839969": {
+   "title": "Bally Marlys Leather Low-Top Sneakers Poudre Women's New",
+   "ours_min": 169.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429840119": {
+   "title": "Bally Nilder Leather Oxford Shoes Black Men's New",
+   "ours_min": 359.99,
+   "live_sizes": 1,
+   "n": 2,
+   "cheapest": {
+    "price": 233.12,
+    "title": "Bally Black Nilder Leather Oxford Shoes, Brand Size 6.5 ( US Size 7.5 )",
+    "url": "https://www.ebay.com/itm/880110065896?_skw=602460+25899+F140&hash=itemcceaa5d8e8:g:IDEAAeSwTl5rFGzN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mD%2BKC2q98W9l06QGMoQC59dQmToUow3cy%2BkpRypBy4VRrPhoAug1ayJ1h3T8nDsGt%2FuDrOkpudsg%2F5uDiRhT3rBFcIIFch2i0I4xgg%2FXCWLPa%2BMPH5%2BO9fmK2qeyykyXt8K8lEv8%2Fncp2roxWk1Ynh1whNqOwxVXWLeD8u7rcuH4mfA9ORhEbaFtdPesijXC3NEYB%2Frr%2FbgmdVrGn5WqIfhY174R3tkjnGKthB01nIPSL6BmmPOpTsa1bqcAXBTXivTWkEBhmuSrCxmksYtZMLtLanvZis4IQ8IqYxqgWwXA%3D%3D",
+    "seller": "leperfect"
+   },
+   "median": 275.01,
+   "others": [
+    {
+     "price": 316.9,
+     "title": "Bally Nilder 6239817 Black Calf Leather Oxford Shoes Size 6 MSRP $730",
+     "url": "https://www.ebay.com/itm/256741468178?_skw=Bally+Nilder+Leather+Oxford+Shoes+Black&hash=item3bc6fbe812:g:8vwAAeSwodJpen-e",
+     "seller": "authenticdeals"
+    }
+   ],
+   "gap_pct": 54.4,
+   "flag": true
+  },
+  "820429840230": {
+   "title": "Burberry Creeper Leather Chelsea Boots Black Men's New",
+   "ours_min": 519.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429840398": {
+   "title": "Common Projects Bball Low Top Sneakers Burgundy Women's New",
+   "ours_min": 319.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429840539": {
+   "title": "Common Projects Original Achilles Low-Top Sneakers Black Women's New",
+   "ours_min": 219.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 225.0,
+    "title": "Common Projects Men's Black Original Achilles Leather Low-Top Sneakers Size 38",
+    "url": "https://www.ebay.com/itm/377648997747?_skw=Common+Projects+Original+Achilles+Low-Top+Sneakers+Black&hash=item57eda26573:g:fugAAeSwePFq-kus",
+    "seller": "salselegantjewels"
+   },
+   "median": 225.0,
+   "others": [],
+   "gap_pct": -2.2,
+   "flag": false
+  },
+  "820429840634": {
+   "title": "Common Projects Tournament Canvas Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 329.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429840825": {
+   "title": "Common Projects Tournament Canvas Sneakers Black Women's New",
+   "ours_min": 219.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429841062": {
+   "title": "Common Projects Tournament Canvas Sneakers White Women's New",
+   "ours_min": 249.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 270.0,
+    "title": "Common Projects Off White Tournament Leather Canvas Sneakers",
+    "url": "https://www.ebay.com/itm/204720617504?_skw=Common+Projects+Tournament+Canvas+Sneakers+White&hash=item2faa4cb820:g:6KYAAOSwTlhmCcQh",
+    "seller": "fashion_raid"
+   },
+   "median": 270.0,
+   "others": [],
+   "gap_pct": -7.4,
+   "flag": false
+  },
+  "820429841219": {
+   "title": "Common Projects Tournament Low-Top Leather Sneakers Black/White Women's New",
+   "ours_min": 269.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429841325": {
+   "title": "Common Projects Track 90 Low-Top Sneakers Clay Women's New",
+   "ours_min": 309.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429841406": {
+   "title": "Common Projects Track Low-Top Sneakers Sky Blue Women's New",
+   "ours_min": 289.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429841464": {
+   "title": "Common Projects Track SS24 Low Top Sneakers Green Suede Men's Authentic New",
+   "ours_min": 299.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429841524": {
+   "title": "Ferragamo Cosma High-Top Sneakers White Women's New",
+   "ours_min": 349.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 499.99,
+    "title": "$1090 Mens Salvatore Ferragamo \"Cosma\" High-Top Sneakers White/Multi 8.5 D",
+    "url": "https://www.ebay.com/itm/800946230626?_skw=Ferragamo+Cosma+High-Top+Sneakers+White&hash=itemba7c1d9562:g:2cwAAeSwI91rAWnN",
+    "seller": "dseefllc"
+   },
+   "median": 499.99,
+   "others": [],
+   "gap_pct": -30.0,
+   "flag": false
+  },
+  "820429841620": {
+   "title": "Ferragamo Dania Gancini Low-Top Sneakers White Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429841683": {
+   "title": "Ferragamo Debossed Logo Lace-Up Sneakers Green Women's New",
+   "ours_min": 489.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429841762": {
+   "title": "Ferragamo Fede Leather Combat Boots Yellow Men's New",
+   "ours_min": 329.99,
+   "live_sizes": 4,
+   "n": 2,
+   "cheapest": {
+    "price": 359.99,
+    "title": "$1450 Mens Salvatore Ferragamo \"Fede\" Leather Combat Boots Yellow US 8",
+    "url": "https://www.ebay.com/itm/398284618899?_skw=Ferragamo+Fede+Leather+Combat+Boots+Yellow&hash=item5cbb9cfc93:g:B2EAAeSwXRhqfvb9",
+    "seller": "dseefllc"
+   },
+   "median": 359.99,
+   "others": [
+    {
+     "price": 359.99,
+     "title": "$1450 Mens Salvatore Ferragamo \"Fede\" Leather Combat Boots Yellow US 10",
+     "url": "https://www.ebay.com/itm/398206917165?_skw=Ferragamo+Fede+Leather+Combat+Boots+Yellow&hash=item5cb6fb5a2d:g:PTkAAeSwfwRqYfhG",
+     "seller": "dseefllc"
+    }
+   ],
+   "gap_pct": -8.3,
+   "flag": false
+  },
+  "820429841982": {
+   "title": "Ferragamo Leather Ankle Boots with Contrast Insert Black Men's New",
+   "ours_min": 839.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842125": {
+   "title": "Ferragamo Low-Top Logo-Print Sneakers Blue Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842239": {
+   "title": "Ferragamo Lunar Hybrid Slip-On Sneakers Black Women's New",
+   "ours_min": 229.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842309": {
+   "title": "Ferragamo Lunar Hybrid Slip-On Sneakers Red Women's New",
+   "ours_min": 329.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842412": {
+   "title": "Jimmy Choo Florent/F Mix Leather Sneakers White Women's New",
+   "ours_min": 399.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842560": {
+   "title": "Lanvin Curb Metallic Leather Sneakers Silver Women's New",
+   "ours_min": 419.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842636": {
+   "title": "Lanvin DDB0 Leather Low-Top Sneakers White/Blue Women's New",
+   "ours_min": 329.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842761": {
+   "title": "Roberto Cavalli Chunky Lace-Up Sneakers White/Silver/Green Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429842987": {
+   "title": "Roberto Cavalli Embellished Platform Sneakers White Women's New",
+   "ours_min": 299.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429843200": {
+   "title": "Roberto Cavalli Low Top Leather Sneakers Black/White/Blue Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 210.0,
+    "title": "Roberto Cavalli Men's Low Top Lace-Up Leather Sneakers White/Black/Blue US 10",
+    "url": "https://www.ebay.com/itm/377580202636?_skw=Roberto+Cavalli+Low-Top+Leather+Sneakers+Black%2FWhite%2FBlue&hash=item57e988aa8c:g:rZsAAeSw0VBq1P3w",
+    "seller": "rud-3417"
+   },
+   "median": 210.0,
+   "others": []
+  },
+  "820429843362": {
+   "title": "Roberto Cavalli Tiger Stripe High-Top Sneakers Black/Tan Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429843519": {
+   "title": "Roberto Cavalli Tiger Tooth Low-Top Sneakers Multi Gold Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429843630": {
+   "title": "Roberto Cavalli Zebra Detail High Top Sneakers Black/Red Men's Authentic New",
+   "ours_min": 249.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429894073": {
+   "title": "Bally Asaka Leather Low-Top Sneakers Vino Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 12,
+   "cheapest": {
+    "price": 54.0,
+    "title": "Caltric 6230561 Starter Clutch Gear Idler For Polaris RZR 570 2013-2022",
+    "url": "https://www.ebay.com/itm/276438350507?_skw=6230561&hash=item405d027aab:g:pTQAAeSwEiRn8~jp",
+    "seller": "caltric"
+   },
+   "median": 87.29,
+   "others": [
+    {
+     "price": 54.0,
+     "title": "Celox 6230561 Starter Clutch Gear Idler For Polaris RZR 570 2013-2021",
+     "url": "https://www.ebay.com/itm/287201547153?_skw=6230561&hash=item42de8bd391:g:pTQAAeSwEiRn8~jp",
+     "seller": "celox"
+    },
+    {
+     "price": 80.35,
+     "title": "Caltric 6230561 Starter Clutch Gear Idler For Polaris RZR 570 2013-2022",
+     "url": "https://www.ebay.com/itm/307266616275?_skw=6230561&hash=item478a847bd3:g:pX4AAeSwbehq63VB",
+     "seller": "themix-shop"
+    },
+    {
+     "price": 81.0,
+     "title": "6230561 Starter Clutch Gear Idler For Polaris RZR 570 2013-2021",
+     "url": "https://www.ebay.com/itm/206259208579?_skw=6230561&hash=item300601c183:g:VigAAeSwM~Rp~OU-",
+     "seller": "voltx_motors"
+    }
+   ]
+  },
+  "820429894164": {
+   "title": "Bally Athyna Calf Suede Sneakers Ink Women's New",
+   "ours_min": 239.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429894248": {
+   "title": "Bally Bahati Calf Suede Sneakers Black/Blush Women's New",
+   "ours_min": 269.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429894341": {
+   "title": "Bally Bienne Bise Leather Trainers Black Women's New",
+   "ours_min": 249.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429894509": {
+   "title": "Bally Comiss Calf Embossed High-Top Sneakers Black Women's New",
+   "ours_min": 249.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429894639": {
+   "title": "Bally Faster Knit Slip-On Sneakers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429894768": {
+   "title": "Bally Fridia Leather Low-Top Sneakers Blanc Women's New",
+   "ours_min": 169.99,
+   "live_sizes": 1,
+   "n": 4,
+   "cheapest": {
+    "price": 24.95,
+    "title": "LEGO 6222893 Star Wars Darth Vader Pod",
+    "url": "https://www.ebay.com/itm/156589952918?_skw=6222893&hash=item24757d0f96:g:D0IAAOSwa45nY3fv",
+    "seller": "minbricks"
+   },
+   "median": 29.99,
+   "others": [
+    {
+     "price": 24.99,
+     "title": "LEGO 6222893 Star Wars Darth Vader Pod retired anniversary set",
+     "url": "https://www.ebay.com/itm/267827084454?_skw=6222893&hash=item3e5bbcfca6:g:hSkAAeSwBElq4yFE",
+     "seller": "pegasusm2010"
+    },
+    {
+     "price": 35.0,
+     "title": "LEGO Star Wars Darth Vader Pod PN 6222893 - New",
+     "url": "https://www.ebay.com/itm/234592503460?_skw=6222893&hash=item369ecd86a4:g:J34AAOSwYABirJSa",
+     "seller": "mercerscollectibles"
+    },
+    {
+     "price": 36.0,
+     "title": "LEGO Star Wars Darth Vader Pod PN 6222893 - New",
+     "url": "https://www.ebay.com/itm/225132923557?_skw=6222893&hash=item346af7caa5:g:txQAAOSwaJli9n8v",
+     "seller": "holdepalme-0"
+    }
+   ],
+   "gap_pct": 581.3,
+   "flag": true
+  },
+  "820429894877": {
+   "title": "Bally Maily Calf Hair Low-Top Sneakers Bianco/Cuero/Cuero Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429894981": {
+   "title": "Bally Mikki Leather Low-Top Sneakers White/Heritage Red Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429895111": {
+   "title": "Bally Rebby Leather Low Top Sneakers White/Bally Red Men's Authentic New",
+   "ours_min": 359.99,
+   "live_sizes": 4,
+   "n": 2,
+   "cheapest": {
+    "price": 387.95,
+    "title": "Bally Rebby White/Red Striped Leather Low-Top Sneakers, Men\u2019s 10 US (43 EU)",
+    "url": "https://www.ebay.com/itm/267398196771?_skw=Bally+Rebby+Leather+Low-Top+Sneakers+White%2FBally&hash=item3e422cae23:g:qlEAAeSwu31owRHo",
+    "seller": "primarysaver"
+   },
+   "median": 387.95,
+   "others": [
+    {
+     "price": 387.95,
+     "title": "Bally Rebby White/Red Striped Leather Low-Top Sneakers, Men\u2019s 9 US (42 EU)",
+     "url": "https://www.ebay.com/itm/267437652504?_skw=Bally+Rebby+Leather+Low-Top+Sneakers+White%2FBally&hash=item3e4486ba18:g:-wkAAeSwEZho7y3Z",
+     "seller": "primarysaver"
+    }
+   ],
+   "gap_pct": -7.2,
+   "flag": false
+  },
+  "820429895188": {
+   "title": "Bottega Veneta Orbit Technical Runner Sneakers Cruise-Mist Men's Authentic New",
+   "ours_min": 1099.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429895325": {
+   "title": "Burberry Check Nylon Knitted Box Sneakers Bright Navy Ip Chk Men's Authentic New",
+   "ours_min": 339.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 310.64,
+    "title": "8088827 Pipe for Volvo",
+    "url": "https://www.ebay.com/itm/307100305977?_skw=8088827&hash=item47809aca39:g:BecAAeSws5prAQzp",
+    "seller": "finditparts"
+   },
+   "median": 310.64,
+   "others": [],
+   "gap_pct": 9.4,
+   "flag": true
+  },
+  "820429895485": {
+   "title": "Common Projects Track Premium Sneakers Coffee Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429895657": {
+   "title": "Ferragamo Cosma High Top Panelled Sneakers Black Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429895796": {
+   "title": "Ferragamo Dahlia Metallic Platform Sneakers Grey Women's New",
+   "ours_min": 719.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429895934": {
+   "title": "Ferragamo Dennis Macrame Low-Top Sneakers Pink Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429896055": {
+   "title": "Ferragamo Storm Leather Low Top Sneakers Dark Brilliant Green Men's New",
+   "ours_min": 449.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429896179": {
+   "title": "Kenzo Dome Mixed Wool Low Top Sneakers Rose Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429896283": {
+   "title": "Kenzo Pace 2.0 Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 229.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 255.0,
+    "title": "KENZO Pace Blue/Black/White Mesh Low Top Lace-Up Sneakers EU 42 US 8.5",
+    "url": "https://www.ebay.com/itm/206721729823?_skw=Kenzo+Pace+2.0+Low-Top+Sneakers+Black&hash=item302193451f:g:qNMAAeSwJ~RrA8Mg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lgJk2NxLNoAmKYT1rivBb1cqaAW4Vf%2FDWTv%2FJVC9BGkqQo40RCKJGz2jFLj%2BWswJD48jnXGf45qBNe8BvpKLCJ3wNQYLb57Tmp%2FA3%2Bx3fXPAGcqR6fps5pnpvNL%2FnZfScQDsW05ovSfLfdTiQWT7lr%2BP6aUv9OJtCUnu2uWRWTXWwhYYJpyS%2FeuQrFgO7OfulIsaGfirJ56ZVMkEYRszY%2FliJZQ9nOCe%2BxwKAWVIN3K9GYPkQFgKWyy9XxNb%2BkX9mSDjTkNrul%2B0pQWQKS8fHgHTKpg1ZXe86OgBA2p5BqsxiXHTZn7uBhYqCn6xsmEcY%3D",
+    "seller": "ellas_boutique_90"
+   },
+   "median": 255.0,
+   "others": [],
+   "gap_pct": -9.8,
+   "flag": false
+  },
+  "820429896454": {
+   "title": "Kenzo Pace Low Top Trainers White Sneakers Men's Authentic New",
+   "ours_min": 209.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 230.99,
+    "title": "Kenzo White Pace Low-Top Trainers",
+    "url": "https://www.ebay.com/itm/880065961225?_skw=FE55SN070F62+1&hash=itemcce804dd09:g:pcEAAeSwg75rGO~B&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mtnt8pWtNTk1%2FUI8PbTs5hR%2BTw6tMPmBYcJMCErw7TUpzG4X%2BeRVDr%2B6Ukw3BloB0Ktc2f%2Fp6Ko5dqBmaohIo5CPyAUBspkv58RR20eSRzkrYPuCfvkTd%2Ffs3HOdRFrfOKkOO79P2bse1lDYlKGYsoX7Dw5w0YtC225IJKd6cq%2BRZEL4dSJcR6t6lR7etgSJKbXhAl4Hrz3PgGRRv4G7I7lLpYx6BKyZ4hh2p55uaLAqexLrflVqjNBK3BMnvxwzWks504zThdfEaxvXuTafdZPRaZtsF2ZVJ7g92RcM0P%2Fw%3D%3D",
+    "seller": "leperfect"
+   },
+   "median": 230.99,
+   "others": [],
+   "gap_pct": -9.1,
+   "flag": false
+  },
+  "820429896561": {
+   "title": "Roberto Cavalli The Tiger Tooth High Top Sneakers White Women's New",
+   "ours_min": 339.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429933919": {
+   "title": "Jimmy Choo Diamond X Strap/F Leather Trainers White/Crystal Women's New",
+   "ours_min": 439.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934053": {
+   "title": "Jimmy Choo Eh/P Florent Low-Top Trainers White/Blue Women's New",
+   "ours_min": 349.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934200": {
+   "title": "Jimmy Choo Rome/F Leather Low-Top Sneakers White/Fuchsia Women's New",
+   "ours_min": 299.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934346": {
+   "title": "Jimmy Choo Rome/F Leather Low-Top Trainers White/Smoky Blue Women's New",
+   "ours_min": 299.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934527": {
+   "title": "Roberto Cavalli Animal-Print Low-Top Sneakers Ivory/Black/Gold Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934652": {
+   "title": "Roberto Cavalli Firenze Python Flame Sneakers White/Red/Black Women's New",
+   "ours_min": 249.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934797": {
+   "title": "Roberto Cavalli Jaguar Print Mirror Snake Sneakers Jaguar Print/White/Black",
+   "ours_min": 209.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934873": {
+   "title": "Roberto Cavalli Logo-Print High-Top Sneakers White/Aqua/Gold Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429934962": {
+   "title": "Roberto Cavalli Low Top Sneakers with Contrast Detail White/Black Men's New",
+   "ours_min": 249.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820429935039": {
+   "title": "Roberto Cavalli Zebra Print Panelled Sneakers Multicolor/Pink/Gold Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820312366345": {
+   "title": "Rhude Split Petrol Logo Long Sleeve T-Shirt Vintage White/Red/Blue Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820312366372": {
+   "title": "Rick Owens x Moncler Jumbo Short Sleeve T-Shirt Dark Dust Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434607682": {
+   "title": "Bally Daily Emblem Suede Leather Loafers Deserto Women's New",
+   "ours_min": 349.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434607725": {
+   "title": "Bally Dalyla Cashmere and Leather Sneakers Dark Mineral /Black Women's New",
+   "ours_min": 329.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434607776": {
+   "title": "Bally Dean Fabric and Leather Sneakers Dusty White/Peachy Women's New",
+   "ours_min": 359.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434607845": {
+   "title": "Bally Delisa Black Leather Loafers Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434607909": {
+   "title": "Bally Giuli Leather Zipped Ankle Boots Bone Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434607954": {
+   "title": "Bally Giuli Leather Zipped Ankle Boots Sage Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608038": {
+   "title": "Bally Glenda Leather Boots In Bone Women's New",
+   "ours_min": 209.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 235.9,
+    "title": "Bally Glenda Leather Boots In Bone, Brand Size 36 ( US Size 5.5 )",
+    "url": "https://www.ebay.com/itm/168913880020?_skw=WB4501+VT005+U101&hash=item27540d43d4:g:Bd8AAeSwniFrGFE8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kX%2F7CyvdKnIJE4yqDVl8HzxhOnm7GvFdhJo2uUCnRs0hFU%2FRjtzo2HG63IHF7uC59DL2M2tQ2enrRhUV%2BKn0kexDgAgJqj%2BcNF5wQaYM53%2FqpGIVNtcBr%2BIp0bdtlJT8HLuahytVtfxpBietBiFN6v%2Bkk3dxMNCjqT7tOv1PU7492Ogx%2FHBqWu1paCEE7GVXVhaxHIz4emFo%2Fq0xu4wFSuVvlCB4sAUNVMUVN9oaGjMiZDZPesLc8HLiGSCfLpQ79fTCi4SbqfS7NRMZoc1FU5YcJcL0%2BLunBiO%2BIFEpLqeQ%3D%3D",
+    "seller": "leperfect"
+   },
+   "median": 235.9,
+   "others": [],
+   "gap_pct": -11.0,
+   "flag": false
+  },
+  "820434608104": {
+   "title": "Bally Janelle Buckle Leather Loafers Black Women's New",
+   "ours_min": 349.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608190": {
+   "title": "Bally Leory-P Snakeskin-Effect Sneakers Snakeskin Print Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608247": {
+   "title": "Bally Lyder Leopart Print Low Top Sneakers Multi deserto Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608331": {
+   "title": "Bally Lyder Leopart Print Low-Top Sneakers Multideserto Women's New",
+   "ours_min": 399.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608380": {
+   "title": "Bally Lyder Zebra Print Hair Calf Sneakers White/Black Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608448": {
+   "title": "Bally Lyder Zebra Print Hair Calf Sneakers White/Black Men's Authentic New",
+   "ours_min": 379.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608517": {
+   "title": "Bally Melany Leather Low-Top Sneakers White/Yellow Gold Women's New",
+   "ours_min": 359.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608551": {
+   "title": "Bally Myron Monogram Leather Sneakers Multicuero/Midnight Women's New",
+   "ours_min": 359.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608612": {
+   "title": "Bally Palmy Leather Low-Top Sneakers Taffy Women's New",
+   "ours_min": 379.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608685": {
+   "title": "Bally Parrel Suede Low-Top Sneakers Orchid/Ambra Women's New",
+   "ours_min": 329.99,
+   "live_sizes": 5,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608768": {
+   "title": "Bally Perthy Leather Penny Loafers Black Men's Authentic New",
+   "ours_min": 499.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608864": {
+   "title": "Bally Raise Royalty Leather Sneakers White Women's New",
+   "ours_min": 379.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434608948": {
+   "title": "Bally Santa Ana Lyder Suede Sneakers Deserto Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609029": {
+   "title": "Bally Sussex Sonney Low-Top Sneakers Orchid/White/New Rhu Women's New",
+   "ours_min": 349.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609083": {
+   "title": "Bally Weldy Low-Top Leather Sneakers White/Lipstick Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 2,
+   "cheapest": {
+    "price": 17.7,
+    "title": "DE63-00532A Samsung Cover Mgt OEM DE63-00532A",
+    "url": "https://www.ebay.com/itm/156233448756?_skw=6300532&hash=item24603d3d34:g:oHEAAeSwC8tpFMDf",
+    "seller": "mrchgoparts"
+   },
+   "median": 23.68,
+   "others": [
+    {
+     "price": 29.66,
+     "title": "Samsung DE63-00532A Microwave Cover Mgt Modular3 Pp - - - - - - -",
+     "url": "https://www.ebay.com/itm/115870509441?_skw=6300532&hash=item1afa6ba981:g:xOsAAeSwATdp9dPz&amdata=enc%3AAQALAAAA4Of5zIIojhOf%2BkQK%2Bxzjn7mU7%2FXbOU8KxtM%2FIAfNusPNekiupOZuH4UF0mT4UCsTgFNZMvUvVkOpxseb1Uv2bIRw4BoPFmtUK%2BRzsZC4f%2BGKYIgSoSH2BkQtttz7YnleAyqcqdXn0aVKylAjzYynjaTfomf8g4%2B3uEgEy0qwlk8hQ4%2FNr6Izhg82Ocyx1yWHMYDE%2FtJhdUDPLxjmYyWCIjUrMyYUqwUClYUIqU1huPYbvAqWeiig1UEkQhWJCID93PiL989V4aFKE4hZ3oVWvkuqIiFsgROBUV7WAQ4tIpCl",
+     "seller": "factorypartz"
+    }
+   ]
+  },
+  "820434609150": {
+   "title": "Bally Wiggles Calf Suede Sneakers Dusty White Women's New",
+   "ours_min": 309.99,
+   "live_sizes": 3,
+   "n": 1,
+   "cheapest": {
+    "price": 332.9,
+    "title": "Bally Wiggles 6303321 Men's Dusty White Calf Suede High Top Sneakers MSRP $770",
+    "url": "https://www.ebay.com/itm/256815014844?_skw=Bally+Wiggles+Calf+Suede+Sneakers+Dusty&hash=item3bcb5e23bc:g:4E0AAeSww6BnrRHR",
+    "seller": "authenticdeals"
+   },
+   "median": 332.9,
+   "others": [],
+   "gap_pct": -6.9,
+   "flag": false
+  },
+  "820434609206": {
+   "title": "Burberry Box Checked Leather Sneakers Salt Check Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609256": {
+   "title": "Burberry Bubble Lace-Up Sneakers Clay Women's New",
+   "ours_min": 449.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609305": {
+   "title": "Burberry Check Knit Box Low Top Sneakers Black Check Men's Authentic New",
+   "ours_min": 299.99,
+   "live_sizes": 1,
+   "n": 2,
+   "cheapest": {
+    "price": 154.02,
+    "title": "8083477 Cover for John Deere",
+    "url": "https://www.ebay.com/itm/117481039971?_skw=8083477&hash=item1b5a6a6863:g:zR4AAeSwDptq2jnR",
+    "seller": "finditparts"
+   },
+   "median": 339.51,
+   "others": [
+    {
+     "price": 525.0,
+     "title": "Burberry Box Knit Black Check Low Top Sneakers Size 39",
+     "url": "https://www.ebay.com/itm/127105132669?_skw=Burberry+Check+Knit+Box+Low-Top+Sneakers+Black&hash=item1d980e687d:g:KDQAAeSw9RtoIDcA",
+     "seller": "vintage.and.luxe.llc"
+    }
+   ],
+   "gap_pct": 94.8,
+   "flag": true
+  },
+  "820434609360": {
+   "title": "Burberry Check Knit Box Low Top Sneakers Lichen Check Men's Authentic New",
+   "ours_min": 449.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 9339.99,
+    "title": "$890 Men's Burberry Check Knit Box Low-Top Sneakers Lichen IP Check EU 44 11 US",
+    "url": "https://www.ebay.com/itm/335804860816?_skw=Burberry+Check+Knit+Box+Low-Top+Sneakers+Lichen&hash=item4e2f878990:g:WrMAAOSw4uBnqGlC",
+    "seller": "oxford15"
+   },
+   "median": 9339.99,
+   "others": [],
+   "gap_pct": -95.2,
+   "flag": false
+  },
+  "820434609413": {
+   "title": "Burberry Check Knit Box Low-Top Sneakers Lichen Check Women's New",
+   "ours_min": 449.99,
+   "live_sizes": 4,
+   "n": 1,
+   "cheapest": {
+    "price": 9339.99,
+    "title": "$890 Men's Burberry Check Knit Box Low-Top Sneakers Lichen IP Check EU 44 11 US",
+    "url": "https://www.ebay.com/itm/335804860816?_skw=Burberry+Check+Knit+Box+Low-Top+Sneakers+Lichen&hash=item4e2f878990:g:WrMAAOSw4uBnqGlC",
+    "seller": "oxford15"
+   },
+   "median": 9339.99,
+   "others": [],
+   "gap_pct": -95.2,
+   "flag": false
+  },
+  "820434609480": {
+   "title": "Burberry Stock Leather EKD Logo Low Top Sneakers White Men's Authentic New",
+   "ours_min": 449.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609560": {
+   "title": "Burberry Terrace Check Low-Top Sneakers Breeze Check Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609603": {
+   "title": "Ferragamo Atlante 2 Hybrid Combat Boots Black Women's New",
+   "ours_min": 709.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609634": {
+   "title": "Ferragamo Atlante 2 Hybrid Combat Boots Black Men's New",
+   "ours_min": 699.99,
+   "live_sizes": 8,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609681": {
+   "title": "Ferragamo Black Cosma Low Top Sneakers Women's New",
+   "ours_min": 329.99,
+   "live_sizes": 6,
+   "n": 2,
+   "cheapest": {
+    "price": 355.0,
+    "title": "Ferragamo Woman Black Cosma Low Top Sneakers 10.5 Authentic ",
+    "url": "https://www.ebay.com/itm/227638648143?_skw=030349+758274&hash=item3500521d4f:g:OboAAeSw45VrDKQx&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lrH3cky54f0ZeFpwVnJQQZTc1wUTfJSE9IJMWY3Owpu5Xe6tbFuAtAPyQjL5Qc6kCIGX4H3TFUUDOYSAaf1kb8uLGkSa5UMm6qYfAvoGt6t1D8W0M%2BACNFBr%2BClUEcN3Qr2bofVfEBPT%2BRepgiMIjYQYN8BKQJG2CqQqNaSvWakeZzmCnhkvcXgHg5vQF10JVbSDNEXVATDpNb%2ByrgaxrJ%2F7nd5TBnOKX%2FywgKGLEkqi0%2FQzEqIR66UsGbiDA6yJmjynrGlKaQpzGLLPoCqfSs2gLjeWcseI%2BViXM2%2BCaouw%3D%3D",
+    "seller": "sabir2005"
+   },
+   "median": 371.0,
+   "others": [
+    {
+     "price": 386.99,
+     "title": "Ferragamo Black Cosma Low Top Sneakers",
+     "url": "https://www.ebay.com/itm/168753910342?_skw=030349+758274&hash=item274a845246:g:kLsAAeSwJEdq~LOd&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ncc83%2BxO2h7fSwZWkJPZ%2Bp5sIb8W348VnomdY9VLVcoEXZ4bK8JZU4DpsIYkYpWOg6r76CqvLlBHZuqfJB5PNFvjrBt0qNOysT6u2XOlFc1ZLxOKV81EYg0kSqGj%2BEK2emQX3lvy3P2KQP3F6klHu5DXxbnwDkpSv9T2fXWwSrzZ2z%2FvdsoJyC9DOOAQrTcSuMFGTq8%2FfWtT59SRB70f993pX32xNm2gpDcD6b9vzrN5gZTyIPCfaLS1OUPMZ1Ofi8rqBM5ZalXFHdFP1C8%2BUErXI%2F1HGSzjQ9WZ5oMyxfZw%3D%3D",
+     "seller": "leperfect"
+    }
+   ],
+   "gap_pct": -7.0,
+   "flag": false
+  },
+  "820434609718": {
+   "title": "Ferragamo Detroit Patent Leather Trim Sneakers Black Women's New",
+   "ours_min": 419.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609791": {
+   "title": "Ferragamo Fede Leather Combat Boots Black Men's New",
+   "ours_min": 569.99,
+   "live_sizes": 5,
+   "n": 3,
+   "cheapest": {
+    "price": 599.99,
+    "title": "$1450 Mens Salvatore Ferragamo \"Fede\" Leather Combat Boots Black 10",
+    "url": "https://www.ebay.com/itm/920124480960?_skw=Ferragamo+Fede+Leather+Combat+Boots+Black&hash=itemd63bb15dc0:g:DX0AAeSw~75q8pu4",
+    "seller": "dseefllc"
+   },
+   "median": 599.99,
+   "others": [
+    {
+     "price": 599.99,
+     "title": "$1450 Mens Salvatore Ferragamo \"Fede\" Leather Combat Boots Black 11",
+     "url": "https://www.ebay.com/itm/920124249836?_skw=Ferragamo+Fede+Leather+Combat+Boots+Black&hash=itemd63badd6ec:g:OaEAAeSw~21q8okw",
+     "seller": "dseefllc"
+    },
+    {
+     "price": 662.0,
+     "title": "New! Salvatore Ferragamo 'Fede' Combat Boots Black Leather Mens 9.5 M MSRP $1450",
+     "url": "https://www.ebay.com/itm/147666273774?_skw=Ferragamo+Fede+Leather+Combat+Boots+Black&hash=item22619885ee:g:3-sAAeSw9aVq60JJ",
+     "seller": "onlythebestbrands"
+    }
+   ],
+   "gap_pct": -5.0,
+   "flag": false
+  },
+  "820434609850": {
+   "title": "Ferragamo Garda Low-Top Sneaker With Logo Lilac Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609909": {
+   "title": "Ferragamo Nima Knit Gancini Low-Top Sneakers Red Women's New",
+   "ours_min": 499.99,
+   "live_sizes": 8,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434609968": {
+   "title": "Ferragamo Patent Leather Trim Low Top Sneakers Green Men's Authentic New",
+   "ours_min": 439.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610024": {
+   "title": "Isabel Marant Ewie Sporty Leather Sneakers Ochre Women's New",
+   "ours_min": 209.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 232.18,
+    "title": "Isabel Marant Ewie Sporty Leather Sneakers - Ochre, Brand Size 35 (US Size 5)",
+    "url": "https://www.ebay.com/itm/168818459011?_skw=24PBK0061FA-B1E02S-OCHRE&hash=item274e5d4183:g:znoAAeSwDKVq-Cuw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lqkS%2FyO5TxfZNKjnbvycL8cF5rmHKIzPvg1M0HCWFsYWZHB8X014TferBNd5oB4CWizMi%2B5h61GLPURag%2F1OM4q2ep%2FRl7qsSUc7t5ZRLx2PO2WPqKCdRYVReUCwNGiVF8B1BZt5LGeTI9SwDEFL0cDiVks1yF882XJbUjW5DXghvADZN7%2BkMBxKl9lqv1g%2FSkLiQCGkaA5HrWxbI%2F8PhIeAbunDtkSK7VC3c2WPFwxbjvIXnckyVEwAqIdRZmnmYrBZiTmJM5jvkrIuzXlNwO%2BmkxCUicjDxG5BaNwd0t%2FK6UtSngHw1Kwde4iGqjggM%3D",
+    "seller": "leperfect"
+   },
+   "median": 232.18,
+   "others": [],
+   "gap_pct": -9.6,
+   "flag": false
+  },
+  "820434610059": {
+   "title": "Jimmy Choo Eh/P Ezra/F Artwork Loafers Black/White Women's New",
+   "ours_min": 469.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610108": {
+   "title": "Jimmy Choo Osaka Crystal Buckle Low-Top Sneakers Black/White/Crystal Women's New",
+   "ours_min": 439.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610135": {
+   "title": "Jimmy Choo Osaka Crystal Buckle Low-Top Sneakers White/Silver/Crystal Women's",
+   "ours_min": 449.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610162": {
+   "title": "Joshua Sanders Ladies Red Sneakers Sock All Strass Women's New",
+   "ours_min": 249.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610201": {
+   "title": "Roberto Cavalli Animal Print Sneakers Leopard Print Women's New",
+   "ours_min": 319.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610254": {
+   "title": "Roberto Cavalli Embroidered RC Logo Driving Loafers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610311": {
+   "title": "Roberto Cavalli Low Top Leather Sneakers Black/White/Coral/Silver Men's New",
+   "ours_min": 279.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610352": {
+   "title": "Roberto Cavalli Low-Top Zebra Accent Sneakers White/Black Women's New",
+   "ours_min": 339.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434610474": {
+   "title": "Stella McCartney S-Wave 1 Panelled Sneakers White/Natural Women's New",
+   "ours_min": 369.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434778987": {
+   "title": "Bally Emme 55 Leather Ankle Boots Silver Women's New",
+   "ours_min": 399.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434779038": {
+   "title": "Bally Gioele Leather and Recycled Polyester Boots Multiblack/Black Women's New",
+   "ours_min": 469.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434779071": {
+   "title": "Burberry Rubber Marsh Slip-On Ankle Boots Manilla Women's New",
+   "ours_min": 349.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434779127": {
+   "title": "Roberto Cavalli Hair-on-Calf Chelsea Ankle Boots Natural Women's New",
+   "ours_min": 569.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434779164": {
+   "title": "Stuart Weitzman Black Sondra Ankle Boots Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 2,
+   "cheapest": {
+    "price": 182.79,
+    "title": "Stuart Weitzman Black Sondra Ankle Boots, Brand Size 35 ( US Size 4.5 )",
+    "url": "https://www.ebay.com/itm/960272114236?_skw=SONDRA+FLK&hash=itemdf94ada23c:g:dqQAAeSw0j5rEoFm",
+    "seller": "leperfect"
+   },
+   "median": 376.39,
+   "others": [
+    {
+     "price": 570.0,
+     "title": "Stuart Weitzman Sondra Black Suede Pearl Buckle Combat Boots Lug Sole Ankle Boot",
+     "url": "https://www.ebay.com/itm/267826830456?_skw=Stuart+Weitzman+Black+Sondra+Ankle+Boots+Black&hash=item3e5bb91c78:g:sfoAAeSwQE9q4q~r",
+     "seller": "marinella6419"
+    }
+   ]
+  },
+  "820434858603": {
+   "title": "Bally Asaka Leather Low-Top Sneakers Black Women's New",
+   "ours_min": 219.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434858685": {
+   "title": "Bally Athyna Calf Suede Low-Top Sneakers Ghiaccio Women's New",
+   "ours_min": 219.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434858782": {
+   "title": "Bally Biara Woven Leather Low-Top Sneakers Corda Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434917331": {
+   "title": "Autry Medalist Leather Low Top Sneakers White/Syrah Men's Authentic New",
+   "ours_min": 159.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434917526": {
+   "title": "Autry Medalist Low Bicolor Sneakers White/Black Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434917817": {
+   "title": "Axel Arigato Court Sneakers White/Pink Women's New",
+   "ours_min": 169.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434918085": {
+   "title": "Axel Arigato Dice-A Low-Top Sneakers White/Beige Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434918302": {
+   "title": "Axel Arigato Dice-A Low Top Sneakers White/Off White Leather Men's Authentic New",
+   "ours_min": 299.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434918546": {
+   "title": "Bally Asha Leather High-Top Sneakers Black Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 3,
+   "cheapest": {
+    "price": 29.62,
+    "title": "New Winchester Fixed Blade Fixed Blade Knife WN6220065W",
+    "url": "https://www.ebay.com/itm/177418219548?_skw=6220065&hash=item294ef3301c:g:qMoAAOSwhyFnWQeU",
+    "seller": "ultimate_cave"
+   },
+   "median": 29.87,
+   "others": [
+    {
+     "price": 29.87,
+     "title": "New Winchester Fixed Blade 6220065W",
+     "url": "https://www.ebay.com/itm/800038394719?_skw=6220065&hash=itemba46011b5f:g:vq4AAOSwCdBnN9Le",
+     "seller": "knifeguy78"
+    },
+    {
+     "price": 31.48,
+     "title": "Winchester Fixed Blade 6220065W 3.75\" Stainless Black Nylon Knife",
+     "url": "https://www.ebay.com/itm/158132509084?_skw=6220065&hash=item24d16e999c:g:v30AAeSw7RNqaljT",
+     "seller": "bladesandbeyondus"
+    }
+   ]
+  },
+  "820434918772": {
+   "title": "Bally Bitti Nubuck Leather Sneakers Blue Sky Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434918974": {
+   "title": "Bally Fridia Leather Low-Top Sneakers Black Women's New",
+   "ours_min": 319.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434919120": {
+   "title": "Bally Glendy Leather Low-Top Sneakers Ink/Blue Navy Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820434919258": {
+   "title": "Bally Wiera White Leather Low-top Sneakers Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 239.9,
+    "title": "Bally Wiera White Leather Low-top Sneakers, Brand Size 35.5 ( US Size 5 )",
+    "url": "https://www.ebay.com/itm/880190290649?_skw=6221378&hash=itemccef6dfad9:g:uz0AAeSwG1lrGFFO",
+    "seller": "leperfect"
+   },
+   "median": 239.9,
+   "others": []
+  },
+  "820204075354": {
+   "title": "Gucci Ace Low Top Sneakers with Web Black/Navy/Red Men's Authentic New",
+   "ours_min": 769.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820204075398": {
+   "title": "Gucci Ace Low Top Sneakers with Web White/Green/Red Men's Authentic New",
+   "ours_min": 1019.99,
+   "live_sizes": 1,
+   "n": 2,
+   "cheapest": {
+    "price": 565.0,
+    "title": "Gucci Ace White Leather Low Top Sneakers Green Red Web Stripe 757892AACAG9055",
+    "url": "https://www.ebay.com/itm/336822278734?_skw=757892+AACAG+9055&hash=item4e6c2c1a4e:g:cy0AAeSw6HJqvmeG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lBfdYTiXpOrsnQdGwvDEqjpIv7vR23ZuKFq68U8CV%2B6s0on6bc2xX1lNOD9ZZYPUVs4F%2BrLkxc27BYjB0MOkjNW5Q7v%2FBEF7xOMXXRCoCxhcSoYcHWUG1GyY1MZ1A9JnH1raINjJR4u7fn7B6M5lvwx3AksHVIKAkG8XSRbM6KrpFgcHYimjgMBAhGETUDtQAg1Yj3WCpLQMz1DV%2FGPlK--TBLCwTacgI4f5uyJoiGTIuXCo10KVIFA%2FTxO0XoMUiv1LisVYENXXKX4PkYveNTZfVhjhbV8lqVaMxUPPN7Gg%3D%3D",
+    "seller": "jonas27pierre"
+   },
+   "median": 632.5,
+   "others": [
+    {
+     "price": 700.0,
+     "title": "Gucci Ace 'White Green Red' 757892 AACAG 9055 Men's White ",
+     "url": "https://www.ebay.com/itm/146809772830?_skw=757892+AACAG+9055&hash=item222e8b5b1e:g:77gAAeSwnPpot7Ph",
+     "seller": "us2014_gumru"
+    }
+   ],
+   "gap_pct": 80.5,
+   "flag": true
+  },
+  "820204075433": {
+   "title": "Gucci x adidas Gazelle GG Monogram Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 739.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820204075474": {
+   "title": "Gucci x adidas Gazelle Suede Low Top Sneakers Light Blue Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820204075592": {
+   "title": "Gucci Horsebit Driver Loafer Black Leather Driving Shoes Men's Authentic New",
+   "ours_min": 629.99,
+   "live_sizes": 4,
+   "n": 3,
+   "cheapest": {
+    "price": 499.99,
+    "title": "Gucci Driver Horsebit Loafer Men's Black 624698 1XH10 Size 8",
+    "url": "https://www.ebay.com/itm/286876633616?_skw=Gucci+Horsebit+Driver+Loafer+Black&hash=item42cb2e0a10:g:eN4AAeSwVNZo7cmo",
+    "seller": "nikov28"
+   },
+   "median": 545.0,
+   "others": [
+    {
+     "price": 545.0,
+     "title": "\ud83c\udd95\ufe0fGUCCI QUENTIN Horsebit Black Leather DRIVER LOAFER Men's Shoes 9 US-9.5",
+     "url": "https://www.ebay.com/itm/176499951685?_skw=Gucci+Horsebit+Driver+Loafer+Black&hash=item2918378845:g:Gb4AAOSwrY1mqnBS",
+     "seller": "sheros2010"
+    },
+    {
+     "price": 659.0,
+     "title": "Gucci Hebron Horsebit Mens Driver Loafer Shoes Black Leather UK 9.5 US 10",
+     "url": "https://www.ebay.com/itm/128076626463?_skw=Gucci+Horsebit+Driver+Loafer+Black&hash=item1dd1f63a1f:g:024AAeSwr9Jqpg9i",
+     "seller": "mkcb2971"
+    }
+   ],
+   "gap_pct": 26.0,
+   "flag": true
+  },
+  "820204075633": {
+   "title": "Gucci Re-Web GG Canvas Low Top Sneakers White/Beige Men's Authentic New",
+   "ours_min": 1309.99,
+   "live_sizes": 1,
+   "n": 2,
+   "cheapest": {
+    "price": 599.0,
+    "title": "GUCCI Men's Re-Web White/Beige GG Canvas Sneaker Size 10.5 (US) NIB 816665",
+    "url": "https://www.ebay.com/itm/236883611686?_skw=Gucci+Re-Web+GG+Canvas+Sneaker+White%2FBeige&hash=item37275d1026:g:lfAAAeSwYkxqMzOV",
+    "seller": "stardust-exchange"
+   },
+   "median": 774.5,
+   "others": [
+    {
+     "price": 950.0,
+     "title": "Size 8.5 - Gucci Re-Web Sneaker GG Canvas - White Beige W",
+     "url": "https://www.ebay.com/itm/137538030163?_skw=Gucci+Re-Web+GG+Canvas+Sneaker+White%2FBeige&hash=item2005e7ca53:g:QH4AAeSw6wpqYAt5",
+     "seller": "pre_1367"
+    }
+   ],
+   "gap_pct": 118.7,
+   "flag": true
+  },
+  "820205221563": {
+   "title": "Gucci Interlocking G Driver Moccasin Washed Indigo Driving Shoes Men's New",
+   "ours_min": 589.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820205221628": {
+   "title": "Gucci Interlocking G Loafers with Web Black/Green/Red Leather Men's New",
+   "ours_min": 959.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820205221669": {
+   "title": "Gucci MAC80 Low Top Sneakers Black/Off-White Leather Men's Authentic New",
+   "ours_min": 559.99,
+   "live_sizes": 3,
+   "n": 2,
+   "cheapest": {
+    "price": 525.0,
+    "title": "Gucci MAC80 Sneaker 'Off White Black' MEN",
+    "url": "https://www.ebay.com/itm/116711304299?_skw=Gucci+MAC80+Sneaker+Black%2FOff-White&hash=item1b2c892c6b:g:AJQAAeSw-D5oiTsF",
+    "seller": "yanchuns123"
+   },
+   "median": 525.0,
+   "others": [
+    {
+     "price": 525.0,
+     "title": "Gucci MAC80 Sneaker 'Off White Black' MEN",
+     "url": "https://www.ebay.com/itm/116711307101?_skw=Gucci+MAC80+Sneaker+Black%2FOff-White&hash=item1b2c89375d:g:DkoAAeSw95loiTxK",
+     "seller": "yanchuns123"
+    }
+   ],
+   "gap_pct": 6.7,
+   "flag": true
+  },
+  "820205221755": {
+   "title": "Gucci Noel Driver Loafer Black Leather Driving Shoes Men's Authentic New",
+   "ours_min": 529.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820205221855": {
+   "title": "Gucci Re-Web GG Canvas Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 1359.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820205329339": {
+   "title": "Gucci Ace GG Supreme Bees Low Top Sneakers Beige/Ebony Canvas Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 2,
+   "cheapest": {
+    "price": 477.95,
+    "title": "Gucci Gucci Ace GG Supreme Bees 548950-9N050-8465 Men Size",
+    "url": "https://www.ebay.com/itm/206705858509?_skw=548950+9N050+8465&hash=item3020a117cd:g:BFgAAeSwyuJq-zk8",
+    "seller": "swaxbox"
+   },
+   "median": 548.95,
+   "others": [
+    {
+     "price": 619.95,
+     "title": "Gucci Gucci Ace GG Supreme Bees 548950-9N050-8465 Available Now",
+     "url": "https://www.ebay.com/itm/128203757156?_skw=548950+9N050+8465&hash=item1dd98a1664:g:7JEAAeSwKwFq~jxn&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nUvRnPgt639rOduUel0fjC5wMNHla3zNzC7WaomVIbjlw1LZ%2Bf9KM9dGjI5j5%2B16cAcDJw2oHCeZmaER3q6ISbS7YxG%2Bfnvup%2BWvpAIHP%2FSE8WvztWNRhVVPJkihtURrlHoKFv8qITwzhX2Z7Qs8SfRXTIRn9g3jHmrq5DBK7b1txfPnbTJnNMZBGCouyeFw4gp5JA8t3GsSLTe3EfTvpifnAiqV4oNi%2F78Ji3wTMGPsTi5gGevt7InbD5IgSTqxtqVI0asMTX85GgkHAq%2Bhf646ty4kJr%2FEl%2FOq4YeGH76w%3D%3D",
+     "seller": "mad-goods"
+    }
+   ]
+  },
+  "820205329431": {
+   "title": "Gucci Ace Low Top Sneakers with Perforated Interlocking G White Men's New",
+   "ours_min": 629.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820205329595": {
+   "title": "Gucci MAC80 Low Top Sneakers Off-White Leather Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 17,
+   "cheapest": {
+    "price": 282.0,
+    "title": "Gucci MAC80 Men's Off White Yellow Leather Sneaker Interlocking G Distressed",
+    "url": "https://www.ebay.com/itm/820451263711?_skw=Gucci+MAC80+Sneaker+Off-White&hash=itembf06b4c4df:g:O2sAAeSw4flrF2qO",
+    "seller": "ai_877485"
+   },
+   "median": 599.99,
+   "others": [
+    {
+     "price": 282.0,
+     "title": "Gucci MAC80 Men's Off White White/Blue Leather Sneaker Interlocking G Distressed",
+     "url": "https://www.ebay.com/itm/820451256815?_skw=Gucci+MAC80+Sneaker+Off-White&hash=itembf06b4a9ef:g:krsAAeSwEuZrF2oe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nSPa8mSk7iTgkwZv8Xh1ZgxSaA4BN%2FcpVnOOob4ejQ9kDM4VaDvhena0FB0dWLQtJn2PAZosfx4rpBxCV9siEvkBS2DiuvyRCG4fyM3VCWQqFvychn2qeUE479rY4YsK4Llcn1egp1bfsBkodzcaaroArdMfOGGbsaoCfl3z96n8zewj6xOWfeunXWGF8Gwg9Alp7gpfQwvlRTYRg4tKdDKYAReQcFVXylqkR9DmTV2xhDORolaolU4iQ4EtzEutLLs2c8KVeBy3LrzhDbuKwaovnyEYXG%2B7g4FsLVN5HuN%2FwItHmpL98J%2BW9TitvTvRQ%3D",
+     "seller": "ai_877485"
+    },
+    {
+     "price": 450.0,
+     "title": "Authentic Gucci MAC80 Off-White/Blue Mens Sneaker/Trainers US11.5 EU45 UK11",
+     "url": "https://www.ebay.com/itm/137475285844?_skw=Gucci+MAC80+Sneaker+Off-White&hash=item20022a6354:g:1U4AAeSw9zVqRopw",
+     "seller": "vluxstyle"
+    },
+    {
+     "price": 490.0,
+     "title": "$980 Brand New Gucci MAC80 Men's Sneaker Off White Black Sz G 11.5 US 12.5",
+     "url": "https://www.ebay.com/itm/227620280491?_skw=Gucci+MAC80+Sneaker+Off-White&hash=item34ff39d8ab:g:YgUAAeSwUlNpCrS7&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l9%2BPt4jOVvl9vfXWfiYud2DB5TGxw%2BKnPm6yM7bEP8fcx8lts6U7xd6bSM0rzSMfvx8o%2BSXujGxzAxhM1ueIQxjBsgjp9Y7ukKP6dIuvjaqHgl9Rp2ndr584lJTSj88qc%2FHg9OqWT7dsQvaUAp473hXLxwyLlDUUlpn8fkmtKGYP5cTkyJ2uMQhr1SXV1jdeid4yRcDY%2BaZc9%2F0fqpqIQrrhHGis9J2RuH%2FP0Yi39Doz6s7GsQfNLtgMZ67fNpnjMhtkoaH3oQN5n2rRWWxIcRRUNqTaMWr%2FiqCfoyYrFoLxNzE6XifBOIwDggEa6zjHk%3D",
+     "seller": "anyas_boutique"
+    }
+   ]
+  },
+  "820205329783": {
+   "title": "Gucci Tennis 1977 High Top Sneakers Beige/Ebony GG Canvas Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820205389034": {
+   "title": "Louis Vuitton LV Skate Low Top Sneakers Beige/White Men's Authentic New",
+   "ours_min": 2459.99,
+   "live_sizes": 1,
+   "n": 2,
+   "cheapest": {
+    "price": 1400.0,
+    "title": "Louis Vuitton Skate Sneaker Beige White Sz. 9.5 *Authentic*",
+    "url": "https://www.ebay.com/itm/267668188580?_skw=Louis+Vuitton+LV+Skate+Sneaker+Beige%2FWhite&hash=item3e52446da4:g:higAAeSwXbZqA~Oj",
+    "seller": "kingtee09"
+   },
+   "median": 1421.95,
+   "others": [
+    {
+     "price": 1443.9,
+     "title": "Louis Vuitton LV Skate Sneaker Beige White",
+     "url": "https://www.ebay.com/itm/267838861817?_skw=Louis+Vuitton+LV+Skate+Sneaker+Beige%2FWhite&hash=item3e5c70b1f9:g:t44AAeSw~0lq8hlS",
+     "seller": "originsnyc"
+    }
+   ],
+   "gap_pct": 75.7,
+   "flag": true
+  },
+  "820440204158": {
+   "title": "Bally Bitti Nubuck Leather Sneakers Caillou Women's New",
+   "ours_min": 179.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820440204243": {
+   "title": "Bally Davyn Low-Top Sneakers Dye Blue/Flor Women's New",
+   "ours_min": 199.99,
+   "live_sizes": 3,
+   "n": 1,
+   "cheapest": {
+    "price": 35.91,
+    "title": "Fits 2014 Harley Davidson XL883N Iron 883 Sintered Metal Brake Pad 6300541",
+    "url": "https://www.ebay.com/itm/156961658171?_skw=6300541&hash=item248ba4d53b:g:0cAAAOSwHkdjSrIH",
+    "seller": "rad_powersports"
+   },
+   "median": 35.91,
+   "others": [],
+   "gap_pct": 456.9,
+   "flag": true
+  },
+  "820440204372": {
+   "title": "Bally Davyn Mesh Low-Top Sneakers Black/Garconne Women's New",
+   "ours_min": 239.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820440204520": {
+   "title": "Bally Ginny Chunky Chelsea Boots Silver/Black Women's New",
+   "ours_min": 429.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820440204663": {
+   "title": "Bally Katy Patent Leather Long Boots Orchid/Bone Women's New",
+   "ours_min": 679.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820440204786": {
+   "title": "Bally Kuba-M Leather Low Top Sneakers White Men's Authentic New",
+   "ours_min": 309.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820440204886": {
+   "title": "Bally Mardy Monogram Quilted Leather Sneakers White Women's New",
+   "ours_min": 299.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820440204994": {
+   "title": "Bally Vita-parcours Lamb Leather Low Top Sneakers White Men's Authentic New",
+   "ours_min": 369.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820440205137": {
+   "title": "Bally Ryver Leather Low-Top Sneakers White/Red Fire Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820207186160": {
+   "title": "Balenciaga Runner Low Top Sneakers Black Matte Mesh Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 749.0,
+    "title": "Balenciaga Runner Sneakers In Matte Black - Men's Size US 13 (772774W3RBT1000)",
+    "url": "https://www.ebay.com/itm/267707270247?_skw=772774+W3RBT+1000&hash=item3e5498c467:g:NtwAAeSwQMRqOnWL",
+    "seller": "jdm_bryian"
+   },
+   "median": 749.0,
+   "others": []
+  },
+  "820207186196": {
+   "title": "Balenciaga Runner Low Top Sneakers White Mesh Men's Authentic New",
+   "ours_min": 1139.99,
+   "live_sizes": 1,
+   "n": 9,
+   "cheapest": {
+    "price": 499.0,
+    "title": "Balenciaga Runner Sneaker White Size 37 US 7. Brand New with Box and Dust Bag",
+    "url": "https://www.ebay.com/itm/406505509534?_skw=Balenciaga+Runner+Sneaker+White&hash=item5ea59dd29e:g:fZsAAeSwd4NpSDGN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mqWqAS4yTN0%2Bdom%2BLhEyUMjXGaJOiVrHB21BGDkwFGk0zgaqOpNuEdqRhuk3%2FpTyqK%2BZEaF%2FzglBHvEAuehAE1yrS8KnY4As7fRoRtK6Ww5HMyNbynmaI5NGGQEfojrGb%2F5elP9yFvGk39YHLnDizh61X1d01cdpJbJiXGo0ag3VkUYFrxklPK1F76maqRaT3l0wboAnCF9vC%2FfW6KpVB%2F2XpFgzGdCKwLRjmWZNbSZm7RJfQ4ZGr1rB8Z6B%2BsO%2FFwgeJAn5h58YyyKQhgKEOKmBY7DR1B7NxwwTvLoTRPE7ttV4cR0GsdaUeF7ELWCDE%3D",
+    "seller": "thegangeriarchive"
+   },
+   "median": 1015.0,
+   "others": [
+    {
+     "price": 700.0,
+     "title": "Balenciaga Runner Sneaker- Blue/White/Grey",
+     "url": "https://www.ebay.com/itm/356959220403?_skw=Balenciaga+Runner+Sneaker+White&hash=item531c6d72b3:g:zr4AAOSw0AloMZjl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mrF6IZY8VDCHSMiskl0xrt4HmBo1sGbIeXb0grh%2BOwCvvtzughRhyxCX8N%2FHLf4TrfyUj0K0Umw%2FkC9gLPRb6WSVintpwgquFVRd639weqt89%2BaFwL5F7bjhx29HD5Mo5453ZZSQzlQqtN%2Bpk1yL%2BRmNCfRY20qbkVh4k0ZBdf08arqGkLUJ7y3l7N9Aj%2BHDaG%2Fzgmkzg2%2BLv1GPvMoUsD3V08DOxcpSEU5FYOWV%2FROkN52FsrBUSlmZ7xamueWmauksyLGCkiYXUOuRdf33FylBflQzP5oEScocXnhkEamVGKYpz0NlaERRNbTn%2Fi7WM%3D",
+     "seller": "raguru0"
+    },
+    {
+     "price": 893.9,
+     "title": "Balenciaga Runner Sneaker Gradient White Multi",
+     "url": "https://www.ebay.com/itm/267838856645?_skw=Balenciaga+Runner+Sneaker+White&hash=item3e5c709dc5:g:UnUAAeSwQIBq8hfi",
+     "seller": "originsnyc"
+    },
+    {
+     "price": 987.0,
+     "title": "Balenciaga Runner Sneaker in White / Beige / Grey / Blue BNWB 41",
+     "url": "https://www.ebay.com/itm/267707073516?_skw=Balenciaga+Runner+Sneaker+White&hash=item3e5495c3ec:g:38QAAeSwFARqOjEe",
+     "seller": "nothingfake37"
+    }
+   ],
+   "gap_pct": 128.5,
+   "flag": true
+  },
+  "820207186222": {
+   "title": "Gucci Ace GG Embossed White Leather Low Top Sneakers Men's Authentic New",
+   "ours_min": 709.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 465.0,
+    "title": "Gucci Ace Crocodile-Embossed Sneakers White Size 6UK (7US)",
+    "url": "https://www.ebay.com/itm/406750923716?_skw=Gucci+Ace+GG&hash=item5eb43e8bc4:g:MvwAAeSwSEFprw3g",
+    "seller": "gonz849294"
+   },
+   "median": 465.0,
+   "others": [],
+   "gap_pct": 52.7,
+   "flag": true
+  },
+  "820207186253": {
+   "title": "Gucci Basket Black Red Demetra Low Top Sneakers Men's Authentic New",
+   "ours_min": 629.99,
+   "live_sizes": 1,
+   "n": 11,
+   "cheapest": {
+    "price": 375.0,
+    "title": "GUCCI Mens Basket Low Red Black Demetra Sneaker 697882 Size UK 8, US 8.5 $850",
+    "url": "https://www.ebay.com/itm/127164204129?_skw=Gucci+Basket+Black&hash=item1d9b93c461:g:pX0AAOSwZf1lKwzU",
+    "seller": "almasy"
+   },
+   "median": 475.0,
+   "others": [
+    {
+     "price": 399.0,
+     "title": "Gucci Men's Red Basket Low White Demetra Black Sneakers Size 12G 12.5 US",
+     "url": "https://www.ebay.com/itm/188644375494?_skw=Gucci+Basket+Black&hash=item2bec14bbc6:g:qTYAAOSwEZ9nY1en",
+     "seller": "9_lives"
+    },
+    {
+     "price": 409.98,
+     "title": "NEW AUTHENTIC GUCCI  BASKET LOW \"RED BLACK DEMETRA\" MENS GUCCI 13  ( US 13.5 )",
+     "url": "https://www.ebay.com/itm/335764467819?_skw=Gucci+Basket+Black&hash=item4e2d1f306b:g:MZUAAOSwg7ZngJ8P",
+     "seller": "romm3030"
+    },
+    {
+     "price": 432.98,
+     "title": "GUCCI Low Top BASKET Sneakers Demetra MENS UK 9.5 US 10 Red Black $950 100% Auth",
+     "url": "https://www.ebay.com/itm/386313572728?_skw=Gucci+Basket+Black&hash=item59f2155178:g:zFsAAOSwkydlYY4f",
+     "seller": "oks101"
+    }
+   ],
+   "gap_pct": 68.0,
+   "flag": true
+  },
+  "820207186287": {
+   "title": "Gucci Basket Green Demetra Low Top Sneakers Men's Authentic New",
+   "ours_min": 489.99,
+   "live_sizes": 11,
+   "n": 36,
+   "cheapest": {
+    "price": 170.0,
+    "title": "Gucci Basket Men\u2019s High Top Lace-Up Demetra Sneakers Green Multi Size 13",
+    "url": "https://www.ebay.com/itm/377721848334?_skw=Gucci+Basket+Green&hash=item57f1fa020e:g:MBUAAeSwV1drGwJC&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lXQxdtMDmdMzOESEKsSk%2FFs51c5IRaUl81jwaxJLDkGBNCx0jnmC3wHcddx36olhbXH07I028iXgjQ7KazZRWe4RZYWSnIUF5aynOFci2oYIedlUCJxtbT13k5s%2FR90Q%2BFPAwbjCFD3dOZ2%2Bfhyz84CtQzCznXki33a0PGg4GJmgMxiJ%2BtcwA8PBKRSb6aaSSsXR%2BCHB%2FSZHW3yZ0%2BxSti9VdE%2BtaZUDZeaS%2FHfPlcwwygHpbjHpnaXHiqkpkALaAVyuclO%2Fm3c1kzYSW7Y5mNMFtIEWq8Z4VAiYAfCwaVxg%3D%3D",
+    "seller": "khev_21"
+   },
+   "median": 372.5,
+   "others": [
+    {
+     "price": 279.0,
+     "title": "Gucci Basket Low White Demetra Green 698785 2SHG0 9089 US 9 EU 42.5 Box 8.5",
+     "url": "https://www.ebay.com/itm/237170168279?_skw=Gucci+Basket+Green&hash=item37387191d7:g:2pEAAeSwBXNq74oj",
+     "seller": "jbs_kicks"
+    },
+    {
+     "price": 295.0,
+     "title": "Gucci Demetra Basket Low Top Lace-Up Sneaker Green/White/Black Men's",
+     "url": "https://www.ebay.com/itm/117375633984?_skw=Gucci+Basket+Green&hash=item1b54220a40:g:wZcAAeSwv9NqjLIA",
+     "seller": "minesh*2009"
+    },
+    {
+     "price": 297.49,
+     "title": "GUCCI  Basket Demetra Distressed Men's White/Green Sneakers Size 13.5",
+     "url": "https://www.ebay.com/itm/316901530702?_skw=Gucci+Basket+Green&hash=item49c8cd9c4e:g:jkgAAOSwURBoPfP-",
+     "seller": "eliteoptical"
+    }
+   ],
+   "gap_pct": 188.2,
+   "flag": true
+  },
+  "820207186315": {
+   "title": "Gucci Basket Grey Yellow Blue Demetra Low Top Sneakers Men's Authentic New",
+   "ours_min": 779.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820207186346": {
+   "title": "Gucci Basket High Black Demetra High Top Sneakers Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 4,
+   "n": 5,
+   "cheapest": {
+    "price": 350.0,
+    "title": "NEW AUTHENTIC GUCCI  BASKET HIGH TOP \"BLACK DEMETRA\" MENS Size 7 SNEAKERS NIB",
+    "url": "https://www.ebay.com/itm/145484179944?_skw=Gucci+Basket+High+Black&hash=item21df8869e8:g:YAQAAOSw8GZlcJ9m",
+    "seller": "shopsavy1"
+   },
+   "median": 509.98,
+   "others": [
+    {
+     "price": 499.99,
+     "title": "NEW AUTHENTIC GUCCI  BASKET HIGH \"BLACK DEMETRA\" MENS GUCCI 7 (US 7.5)",
+     "url": "https://www.ebay.com/itm/314892914948?_skw=Gucci+Basket+High+Black&hash=item4951149104:g:580AAOSwdMJlLer2",
+     "seller": "jyox3528"
+    },
+    {
+     "price": 509.98,
+     "title": "NEW AUTHENTIC GUCCI  BASKET HIGH \"BLACK DEMETRA\" MENS GUCCI 6.5 (US 7)",
+     "url": "https://www.ebay.com/itm/314973606392?_skw=Gucci+Basket+High+Black&hash=item4955e3d1f8:g:664AAOSw4UNlDfgt",
+     "seller": "romm3030"
+    },
+    {
+     "price": 600.0,
+     "title": "Size 9 - Gucci Basket High Black Demetra Red",
+     "url": "https://www.ebay.com/itm/317143752260?_skw=Gucci+Basket+High+Black&hash=item49d73d9e44:g:~FsAAeSwLVNoPS8x&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lWj%2FaV68GEe8SBzvr%2BSm%2BZ0I%2F%2BIDiYKae34sHCOpB%2BewQhADbQPS6BvOsXbOTFpFNyAsPrEwIpf5x2q7bWo0rgvQdPNDxQbFfz8hxSGZclJbl7hCNPCArCPtEVBenLgT1kUv1%2FCJCpf1epS8kuEGa3d8CL33LEGlYy5BELrT%2B3TFb2GgtBOGpxu2kPP85NFvEgoTxzuci2xiWYN3ekasYo7dQowite%2FsE34CTVnIGDOkLUk4LrVWeybqmno7e8n7tWxWaOwNZ2LQ8wFpgnYfZ35tgGNiUQYujwG5AwfdRGgA%3D%3D",
+     "seller": "platinumtradingcards"
+    }
+   ],
+   "gap_pct": 100.0,
+   "flag": true
+  },
+  "820207186379": {
+   "title": "Gucci Basket High Green Demetra High Top Sneakers Men's Authentic New",
+   "ours_min": 539.99,
+   "live_sizes": 3,
+   "n": 7,
+   "cheapest": {
+    "price": 349.0,
+    "title": "Gucci Sneakers Demetra Basket High Green and White Mens..size Gucci 10.5. 11 US",
+    "url": "https://www.ebay.com/itm/325897499526?_skw=Gucci+Basket+High+Green&hash=item4be1013386:g:zswAAOSw96xlXqiF",
+    "seller": "loopjuice69"
+   },
+   "median": 410.0,
+   "others": [
+    {
+     "price": 365.0,
+     "title": "BRAND NEW Gucci Basket High Green Demetra Sneaker 661301 2SH90 3760 Size G 7",
+     "url": "https://www.ebay.com/itm/327315369002?_skw=661301+2SH90+3760&hash=item4c35842c2a:g:d5UAAOSwexlne4Sl",
+     "seller": "northern.shining.star"
+    },
+    {
+     "price": 365.0,
+     "title": "BRAND NEW Gucci Basket High Green Demetra Sneaker 661301 2SH90 3760 Size G 6",
+     "url": "https://www.ebay.com/itm/327315370890?_skw=661301+2SH90+3760&hash=item4c3584338a:g:tE0AAeSw6xpqg6ru",
+     "seller": "northern.shining.star"
+    },
+    {
+     "price": 410.0,
+     "title": "Gucci Basket High Top Sneaker Demetra GG White/Green/Red EU 36 US 6",
+     "url": "https://www.ebay.com/itm/407309536368?_skw=Gucci+Basket+High+Green&hash=item5ed58a4c70:g:1FMAAeSwCFNq2k~B",
+     "seller": "alelimon20"
+    }
+   ],
+   "gap_pct": 54.7,
+   "flag": true
+  },
+  "820207186442": {
+   "title": "Gucci Basket High White Demetra Red High Top Sneakers Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 3,
+   "cheapest": {
+    "price": 410.0,
+    "title": "Gucci Basket High Top Sneaker Demetra GG White/Green/Red EU 36 US 6",
+    "url": "https://www.ebay.com/itm/407309536368?_skw=Gucci+Basket+High+White&hash=item5ed58a4c70:g:1FMAAeSwCFNq2k~B",
+    "seller": "alelimon20"
+   },
+   "median": 800.0,
+   "others": [
+    {
+     "price": 800.0,
+     "title": "Gucci Men\u2019s Basket High Top Sneakers White/Red Demetra Size 10",
+     "url": "https://www.ebay.com/itm/366415682512?_skw=Gucci+Basket+High+White&hash=item5550139bd0:g:xMQAAeSwrclqCkZw",
+     "seller": "rev22_16_judah"
+    },
+    {
+     "price": 1200.0,
+     "title": "Gucci Basket High White Demetra Red Men\u2019s High Top Logo Sneakers (Size 11)",
+     "url": "https://www.ebay.com/itm/407076138402?_skw=Gucci+Basket+High+White&hash=item5ec7a0eda2:g:Zq8AAeSwDn9p1WJA",
+     "seller": "bodegasnorlax"
+    }
+   ]
+  },
+  "820207186465": {
+   "title": "Gucci Basket Low White Demetra Green Low Top Sneakers Men's Authentic New",
+   "ours_min": 449.99,
+   "live_sizes": 7,
+   "n": 12,
+   "cheapest": {
+    "price": 279.0,
+    "title": "Gucci Basket Low White Demetra Green 698785 2SHG0 9089 US 9 EU 42.5 Box 8.5",
+    "url": "https://www.ebay.com/itm/237170168279?_skw=698785+2SHG0+9089&hash=item37387191d7:g:2pEAAeSwBXNq74oj",
+    "seller": "jbs_kicks"
+   },
+   "median": 404.49,
+   "others": [
+    {
+     "price": 295.0,
+     "title": "Gucci Demetra Basket Low Top Lace-Up Sneaker Green/White/Black Men's",
+     "url": "https://www.ebay.com/itm/117375633984?_skw=Gucci+Basket+Low+White&hash=item1b54220a40:g:wZcAAeSwv9NqjLIA",
+     "seller": "minesh*2009"
+    },
+    {
+     "price": 325.0,
+     "title": "Gucci Basket Low White Demetra Green 698785 2SHG0 9089 US 9 EU 42.5 Box 8.5",
+     "url": "https://www.ebay.com/itm/168838564281?_skw=698785+2SHG0+9089&hash=item274f9009b9:g:Z6YAAeSw14tq60UR",
+     "seller": "its_eric_cartman"
+    },
+    {
+     "price": 365.0,
+     "title": "12 NEW $950 GUCCI Mens White Green GG Demetra Basket Distressed Low-Top SNEAKERS",
+     "url": "https://www.ebay.com/itm/116843917801?_skw=Gucci+Basket+Low+White&hash=item1b3470b1e9:g:4fgAAeSw1S1o-~lQ",
+     "seller": "coutureforall"
+    }
+   ],
+   "gap_pct": 61.3,
+   "flag": true
+  },
+  "820207186489": {
+   "title": "Gucci Basket Low White Demetra Red Low Top Sneakers Men's Authentic New",
+   "ours_min": 489.99,
+   "live_sizes": 12,
+   "n": 6,
+   "cheapest": {
+    "price": 299.99,
+    "title": "GUCCI Basket Low White Demetra Red Low-Top Men's Sneakers 12UK 12.5US MSRP  $950",
+    "url": "https://www.ebay.com/itm/236706080039?_skw=Gucci+Basket+Low+White&hash=item371cc82527:g:ct4AAeSwM29pwEIx&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ksxVIFY6gAKZJpV0qZNjRFXRYc%2Ffzcist8%2BqYdWb%2Fq%2FyyQ%2FmjKjy%2BDlgxegtNApc8qQytV6Rm5Vrf%2FkNV7LqXl%2B61OV5PeBWvSXHewL5XNjEhA67nemDjnHGv%2BpJS%2FACw%2BcVye6%2BZDwmdFVjo4pDTqZ1uojOZ9IGj%2B3Nmz9tRRKiI4aGBlc42HWyAfrdgh1VB29cuNyQabnwmlvRNcnfkNUzL4tRn88m5Kq1Qs2E8OW5RkkmsPY7DaCp%2FOFDJixXy%2BAviAtkG%2FUPK7sXvYc0dluK%2FY4z42URxB6Xe9hvXxYw%3D%3D",
+    "seller": "pit_10"
+   },
+   "median": 409.5,
+   "others": [
+    {
+     "price": 350.0,
+     "title": "\ud83c\udd95\ufe0fGUCCI Basket Low White Demetra Red Low-Top Men's Sneakers 12 US-12.5",
+     "url": "https://www.ebay.com/itm/178377072352?_skw=Gucci+Basket+Low+White&hash=item29881a1ee0:g:ZisAAOSwTJ9oGMBk",
+     "seller": "sheros2010"
+    },
+    {
+     "price": 399.0,
+     "title": "Gucci Men's Red Basket Low White Demetra Black Sneakers Size 12G 12.5 US",
+     "url": "https://www.ebay.com/itm/188644375494?_skw=Gucci+Basket+Low+White&hash=item2bec14bbc6:g:qTYAAOSwEZ9nY1en",
+     "seller": "9_lives"
+    },
+    {
+     "price": 420.0,
+     "title": "New $1195 Gucci Men Demetra Basket Low Top Sneakers White/Red 9 US/8.5 UK",
+     "url": "https://www.ebay.com/itm/135034188724?_skw=Gucci+Basket+Low+White&hash=item1f70aa33b4:g:1P8AAOSwJGBmKumh",
+     "seller": "fashiongalleryla"
+    }
+   ],
+   "gap_pct": 63.3,
+   "flag": true
+  },
+  "820207186525": {
+   "title": "Gucci Basket Red Black Demetra Low Top Sneakers Men's Authentic New",
+   "ours_min": 499.99,
+   "live_sizes": 6,
+   "n": 8,
+   "cheapest": {
+    "price": 375.0,
+    "title": "GUCCI Mens Basket Low Red Black Demetra Sneaker 697882 Size UK 8, US 8.5 $850",
+    "url": "https://www.ebay.com/itm/127164204129?_skw=Gucci+Basket+Red&hash=item1d9b93c461:g:pX0AAOSwZf1lKwzU",
+    "seller": "almasy"
+   },
+   "median": 432.98,
+   "others": [
+    {
+     "price": 399.0,
+     "title": "Gucci Men's Red Basket Low White Demetra Black Sneakers Size 12G 12.5 US",
+     "url": "https://www.ebay.com/itm/188644375494?_skw=Gucci+Basket+Red&hash=item2bec14bbc6:g:qTYAAOSwEZ9nY1en",
+     "seller": "9_lives"
+    },
+    {
+     "price": 409.98,
+     "title": "NEW AUTHENTIC GUCCI  BASKET LOW \"RED BLACK DEMETRA\" MENS GUCCI 13  ( US 13.5 )",
+     "url": "https://www.ebay.com/itm/335764467819?_skw=Gucci+Basket+Red&hash=item4e2d1f306b:g:MZUAAOSwg7ZngJ8P",
+     "seller": "romm3030"
+    },
+    {
+     "price": 432.98,
+     "title": "GUCCI Low Top BASKET Sneakers Demetra MENS UK 9.5 US 10 Red Black $950 100% Auth",
+     "url": "https://www.ebay.com/itm/386313572728?_skw=Gucci+Basket+Red&hash=item59f2155178:g:zFsAAOSwkydlYY4f",
+     "seller": "oks101"
+    }
+   ],
+   "gap_pct": 33.3,
+   "flag": true
+  },
+  "820207186550": {
+   "title": "Gucci Driver Interlocking G Green Leather Driving Shoes Men's Authentic New",
+   "ours_min": 559.99,
+   "live_sizes": 4,
+   "n": 2,
+   "cheapest": {
+    "price": 468.99,
+    "title": "GUCCI INTERLOCKING G LOGO Green  Leather Men's DRIVER Loafer Shoes 8.5",
+    "url": "https://www.ebay.com/itm/196401932984?_skw=Gucci+Driver+Interlocking&hash=item2dba77aab8:g:QRcAAOSwwuVmSXX3",
+    "seller": "vxuo8135"
+   },
+   "median": 609.5,
+   "others": [
+    {
+     "price": 750.0,
+     "title": "Gucci D3915 Black Leather Green Interlocking G Horsebit Driver Shoes Size 11 G",
+     "url": "https://www.ebay.com/itm/307139761837?_skw=Gucci+Driver+Interlocking&hash=item4782f4d6ad:g:pLEAAOSw4rRnxcKL&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nefdnck1CSeorT0%2BmP49ue75xOlbvEd404ZjudfWMA7XxvCBFiheS8ZJbzCIPvCGDFilzzlfyyxFCtkRyF%2FUqTaLGU8DvpD%2B%2BYnOhr6UBDm6YihWpAaJOSkbL2jpsRsl%2FqwxApjUnoUnghySDzQMj49zhKyUk5lS7D9zbcfyaDK8%2FjggrGVHxZp1BgFPRiFQeueRwmnuvc8mfV3C%2BGZW4iQYMV6g8Hn5ysezakh7NGyvOctVVJTJxMR1fNQ%2FhGQW06mbj%2Bs%2BlcNvYoilvm7l3yn63vk9ZbC11v1d07itoCgeqsYHx9hTgh3SpM0M1MibQ%3D",
+     "seller": "lamoda2016"
+    }
+   ],
+   "gap_pct": 19.4,
+   "flag": true
+  },
+  "820207186594": {
+   "title": "Gucci GG Screener Grey Navy Suede Low Top Sneakers Men's Authentic New",
+   "ours_min": 939.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820207186615": {
+   "title": "Gucci MAC80 Low Top Sneakers White Blue Leather Men's Authentic New",
+   "ours_min": 559.99,
+   "live_sizes": 3,
+   "n": 8,
+   "cheapest": {
+    "price": 450.0,
+    "title": "Authentic Gucci MAC80 Off-White/Blue Mens Sneaker/Trainers US11.5 EU45 UK11",
+    "url": "https://www.ebay.com/itm/137475285844?_skw=Gucci+MAC80+Sneaker+White&hash=item20022a6354:g:1U4AAeSw9zVqRopw",
+    "seller": "vluxstyle"
+   },
+   "median": 649.0,
+   "others": [
+    {
+     "price": 464.98,
+     "title": "NIB Gucci Mac80 Leather Sneaker Blue White Size UK9.5 US10 Authentic",
+     "url": "https://www.ebay.com/itm/405851070426?_skw=Gucci+MAC80+Sneaker+White&hash=item5e7e9bdfda:g:TeMAAeSwQWtpXwsz",
+     "seller": "a.m.studio"
+    },
+    {
+     "price": 525.0,
+     "title": "Gucci MAC80 Sneaker White Blue",
+     "url": "https://www.ebay.com/itm/116729150007?_skw=749896+AAB79+9149&hash=item1b2d997a37:g:nrMAAeSw759omRUc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nVo3qrfacOLVmKXnOOCQUmlvWP%2Bdng77ragtHr7VjUswSGLdNv9h%2B9sAMBEjD1g6WTiac4Xx1lSaPp4dfNdaaDLfnwsUiZfoJZsGyveiDtA3AL8%2FMVPaHlzbVcjDJkdtFFcRYGZT%2FKhCHNrb15TXWrEosZHiXdMpy0VDUZYLjwiysGgo52kA%2FlrW9YkJ7hWMuFM2kSX5PddRdFCk71%2F97%2Bon5XbQH0HhJJnWPXTIwNbOj080mUinAUKuDH%2BG%2FYuiwpwF1HtGtmS57a%2BlaO7%2FnDTEKSFYoe0%2B8Jnr9YH16S%2BA%3D%3D",
+     "seller": "yanchuns123"
+    },
+    {
+     "price": 649.0,
+     "title": "GUCCI MEN'S MAC80 SNEAKER. SIZE USA 8 / GUCCI 7.5. OFF WHITE & BLUE LEATHER. NEW",
+     "url": "https://www.ebay.com/itm/267682793419?_skw=749896+AAB79+9149&hash=item3e532347cb:g:7MwAAOSwHxhkz4lZ",
+     "seller": "vadik3355"
+    }
+   ],
+   "gap_pct": 24.4,
+   "flag": true
+  },
+  "820207186641": {
+   "title": "Gucci Rhyton Interlocking G Star Leather Low Top Sneakers Men's Authentic New",
+   "ours_min": 529.99,
+   "live_sizes": 1,
+   "n": 1,
+   "cheapest": {
+    "price": 675.0,
+    "title": "Gucci Rhyton Interlocking G Star, Size 8+, 692935-DRW00-9522, Cream, NEW",
+    "url": "https://www.ebay.com/itm/335174845541?_skw=692935+DRW00+9522&hash=item4e09fa4465:g:d58AAOSwtR1lg2-T",
+    "seller": "prasertduang"
+   },
+   "median": 675.0,
+   "others": [],
+   "gap_pct": -21.5,
+   "flag": false
+  },
+  "820207186667": {
+   "title": "Gucci Rhyton Maxi GG Supreme Black Khaki Beige Low Top Sneakers Men's New",
+   "ours_min": 789.99,
+   "live_sizes": 7,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820207186704": {
+   "title": "Gucci Rhyton White Red Green Reflective Mesh Low Top Sneakers Men's New",
+   "ours_min": 649.99,
+   "live_sizes": 2,
+   "n": 2,
+   "cheapest": {
+    "price": 500.0,
+    "title": "Gucci Rhyton Epilogue White/Green/Red Size Sz7",
+    "url": "https://www.ebay.com/itm/126202439003?_skw=Gucci+Rhyton+White&hash=item1d6240655b:g:xBMAAOSwyTBlX8mK",
+    "seller": "liliya38"
+   },
+   "median": 525.0,
+   "others": [
+    {
+     "price": 550.0,
+     "title": "Size 8.5G Gucci Rhyton Epilogue White Green Red 643491 Sneaker",
+     "url": "https://www.ebay.com/itm/206330906033?_skw=Gucci+Rhyton+White&hash=item300a47c5b1:g:VhgAAeSwDe5qJpOs&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nsc%2BlJzuQRxtydvUz6RwCI2br696RbaDppJIG4juwgLBSiDPWO3YDQYY0pZjNK0FobwEITCjaIUmff7W9gm%2BvR56ABb%2BzKvU%2B9yc5kNOuBlqC5AVAOc2OuGwZv5tV1MfbQdFdp4vDFom9YPS4IJPrTSpSmVVcds4EmPdQZUpVKrUlA7ov17ghN8rI0P7GUuKEBP2ZVPBlGkyILCd45QbgqR89qjnZ2BRLLzabRg3zZXXlrMacv1RnK%2BTwf2d%2FH2QyH4OOKqojlnGG8nxEKyE%2BBz4fueNhaNeH6RIPPNo3ixg%3D%3D",
+     "seller": "allrealstuf"
+    }
+   ],
+   "gap_pct": 30.0,
+   "flag": true
+  },
+  "820207186744": {
+   "title": "Gucci Run Low Top Sneakers Beige Ebony Monogram Leather Men's Authentic New",
+   "ours_min": 709.99,
+   "live_sizes": 4,
+   "n": 1,
+   "cheapest": {
+    "price": 595.0,
+    "title": "GUCCI Men's Run Monogram Sneakers Size 10 (US) NIB 721116  AABEB 9742",
+    "url": "https://www.ebay.com/itm/236875926643?_skw=721116+AABEB+9742&hash=item3726e7cc73:g:A0MAAeSwuPFqLel5",
+    "seller": "stardust-exchange"
+   },
+   "median": 595.0,
+   "others": [],
+   "gap_pct": 19.3,
+   "flag": true
+  },
+  "820207186774": {
+   "title": "Gucci Run Low Top Sneakers Black Knit Men's Authentic New",
+   "ours_min": 609.99,
+   "live_sizes": 3,
+   "n": 9,
+   "cheapest": {
+    "price": 275.0,
+    "title": "Gucci Run Sneaker Black Yellow Technical Mesh 680938 Men's Size GG 13 US 13.5",
+    "url": "https://www.ebay.com/itm/327278231949?_skw=Gucci+Run+Sneaker+Black&hash=item4c334d818d:g:EV0AAeSwrBNqZSxm",
+    "seller": "notablenotions"
+   },
+   "median": 524.0,
+   "others": [
+    {
+     "price": 349.0,
+     "title": "Gucci Men\u2019s Sneaker GG Run Knit White/ Gray/ Black UK 12 US 12.5 - NEW in box",
+     "url": "https://www.ebay.com/itm/940031131912?_skw=Gucci+Run+Sneaker+Black&hash=itemdade38c108:g:j~EAAOSw-~Znz0F4",
+     "seller": "greatdealsa2c"
+    },
+    {
+     "price": 499.0,
+     "title": "Gucci Run Low-Top Sneaker 'Black Yellow' Men's 680938-USM10 8480 Authentic New",
+     "url": "https://www.ebay.com/itm/116772848565?_skw=Gucci+Run+Sneaker+Black&hash=item1b303443b5:g:Z2AAAOSwMVdnnpLg",
+     "seller": "vibestreamshop"
+    },
+    {
+     "price": 513.99,
+     "title": "Gucci Run Knit Sneaker Men's Black 6",
+     "url": "https://www.ebay.com/itm/366827210985?_skw=Gucci+Run+Sneaker+Black&hash=item55689b08e9:g:eVYAAeSwW8xrAWJJ",
+     "seller": "presto_shopping"
+    }
+   ],
+   "gap_pct": 121.8,
+   "flag": true
+  },
+  "820207186802": {
+   "title": "Gucci Run Low Top Sneakers White Black Knit Men's Authentic New",
+   "ours_min": 489.99,
+   "live_sizes": 6,
+   "n": 2,
+   "cheapest": {
+    "price": 349.0,
+    "title": "Gucci Men\u2019s Sneaker GG Run Knit White/ Gray/ Black UK 12 US 12.5 - NEW in box",
+    "url": "https://www.ebay.com/itm/940031131912?_skw=Gucci+Run+Sneaker+White&hash=itemdade38c108:g:j~EAAOSw-~Znz0F4",
+    "seller": "greatdealsa2c"
+   },
+   "median": 486.5,
+   "others": [
+    {
+     "price": 624.0,
+     "title": "NIB Gucci Run Knit Sneaker EU 41.5 US 11.5  Black White Interlocking G",
+     "url": "https://www.ebay.com/itm/278233188310?_skw=Gucci+Run+Sneaker+White&hash=item40c7fd87d6:g:DnsAAeSwFJVqbDXQ",
+     "seller": "sevenril_luxe"
+    }
+   ],
+   "gap_pct": 40.4,
+   "flag": true
+  },
   "820207186833": {
    "title": "Gucci Run Low Top Sneakers White Suede Men's Authentic New",
    "ours_min": 809.99,
    "live_sizes": 9,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820207186853": {
+   "title": "Gucci Screener GG Supreme Black Grey Leather Low Top Sneakers Men's New",
+   "ours_min": 789.99,
+   "live_sizes": 4,
+   "n": 1,
+   "cheapest": {
+    "price": 725.0,
+    "title": "Gucci Screener GG Supreme Black/Grey Low Top Sneakers 763525-FACMI-8444 9.5",
+    "url": "https://www.ebay.com/itm/800983511417?_skw=763525+FACMI+8444&hash=itemba7e567179:g:mtEAAeSwaO5rDO~0",
+    "seller": "sfgtruefan_8"
+   },
+   "median": 725.0,
+   "others": [],
+   "gap_pct": 9.0,
+   "flag": true
+  },
+  "820207186878": {
+   "title": "Gucci Tennis 1977 Black Ivory Canvas Low Top Sneakers Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 1,
+   "n": 2,
+   "cheapest": {
+    "price": 280.0,
+    "title": "Size 4.5 - Gucci Tennis 1977 Black Ivory",
+    "url": "https://www.ebay.com/itm/287782261598?_skw=606111+UN320+1291&hash=item430128d35e:g:8m4AAeSwW-xntnWk&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kMII1AmhNUFK8JxcGOo3G85gX%2B7JUwm4eRcldAKuAiwSdx6%2Fyav9ojllUaFqp2Q8sOdRJ1LyD7hDgrID%2BQ%2B3KRAFigabYZ%2FRMjYCo8LcbJgLtsNbxc6OOU%2FX7whe63IiMMqqCBKZOY8zRKdX3sdeDUKzXmz2DFGTEc1KLO7ubXONv1QMN0JnKlDQK%2BAQzqMg8G70yidHCMHXB9TLHBNrlLLMgxSwoENg1rUG4nV6U%2FMubJEFl1gFwuQoB%2BA5qGHDk3HdC4ls5UAy8JCOqCvuTMeZxJTcj0qOjS63pRJ9AuPw%3D%3D",
+    "seller": "teddyprice24"
+   },
+   "median": 389.5,
+   "others": [
+    {
+     "price": 499.0,
+     "title": "Gucci Tennis 1977 Black Ivory Supreme Men's Sneakers Size 14G",
+     "url": "https://www.ebay.com/itm/366516010445?_skw=Gucci+Tennis+1977+Black&hash=item55560e7dcd:g:dscAAeSwH3JqRWMx",
+     "seller": "desertshoes"
+    }
+   ],
+   "gap_pct": 150.0,
+   "flag": true
+  },
+  "820207186919": {
+   "title": "Gucci Tennis 1977 Blue Ivory Canvas Low Top Sneakers Men's Authentic New",
+   "ours_min": 599.99,
+   "live_sizes": 1,
+   "n": 6,
+   "cheapest": {
+    "price": 283.0,
+    "title": "Gucci Tennis 1977 'Blue Ivory Denim' | Men's",
+    "url": "https://www.ebay.com/itm/407425787464?_skw=Gucci+Tennis+1977+Blue&hash=item5edc782648:g:038AAeSwno1rG2M3",
+    "seller": "zxc623"
+   },
+   "median": 535.45,
+   "others": [
+    {
+     "price": 390.0,
+     "title": "GUCCI Tennis 1977 men\u2019s low-top canvas sneakers Blue/Ivory UK 13 US 13.5 $790",
+     "url": "https://www.ebay.com/itm/227462363011?_skw=Gucci+Tennis+1977+Blue&hash=item34f5d03783:g:0RUAAeSwPGtqcnlL",
+     "seller": "alwaysshop4less"
+    },
+    {
+     "price": 515.95,
+     "title": "Gucci Gucci Tennis 1977 Blue Ivory 606111-2KQ10-4463 Available Now",
+     "url": "https://www.ebay.com/itm/128031018712?_skw=606111+2KQ10+4463&hash=item1dcf3e4ed8:g:aeQAAeSw95NqwQh1",
+     "seller": "mad-goods"
+    },
+    {
+     "price": 554.95,
+     "title": "Gucci Tennis 1977 'Blue Ivory' 606111-2KQ10-4463 Men Size",
+     "url": "https://www.ebay.com/itm/206726891295?_skw=606111+2KQ10+4463&hash=item3021e2071f:g:Wj4AAeSwWftrBvgG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l%2BMI6nG5icJCFIjKsdKs3t351hgWDeTNhceLkhYSkt4f%2FEWduZrIjno%2Ftt7B0Lt9GlEkriInKW%2Fvwwk66XJ1aatGOF%2BgTxVhSqK7MZ5gQs4MY0grwO2BDltKgl1zVaQj0SS%2BvUeq5%2BpW2y4SZK%2BeApnGD8Jra2fp8mjLtC0kMjxNN4ANaRoEs3osY5B8hXr%2FN%2F1WqOhht%2F2bzAFr0Mtx1vH0brJjVCQtsTORhevQPQAVyz2qMoKOg4ZiNopwWF3Ck%2FixQC5okbrpihHkekjTbdsXgwQvMl45fT3KMbc6oQVQ%3D%3D",
+     "seller": "swaxbox"
+    }
+   ],
+   "gap_pct": 112.0,
+   "flag": true
+  },
+  "820207186962": {
+   "title": "Gucci Tennis 1977 Low GG Monogram Ebony Beige Low Top Sneakers Men's New",
+   "ours_min": 899.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444328475": {
+   "title": "Bally Black Leather Plume Moccasin Men's Authentic New",
+   "ours_min": 749.99,
+   "live_sizes": 5,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444328634": {
+   "title": "Bally Demmy-T Low Top Sneakers White/Tide Men's Authentic New",
+   "ours_min": 499.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444328776": {
+   "title": "Bally Grained Leather Perthy Loafers Black Men's Authentic New",
+   "ours_min": 499.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444328889": {
+   "title": "Bally Pathy Suede Plume Moccasin Ebony Men's Authentic New",
+   "ours_min": 599.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329030": {
+   "title": "Bally Payler Leather Driving Shoes Black Men's Authentic New",
+   "ours_min": 559.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329133": {
+   "title": "Bally Rebby Leather Low Top Sneakers Marine/Bally Red Men's Authentic New",
+   "ours_min": 539.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329253": {
+   "title": "Bally Shennon Leather Low-Top Sneakers Black Women's New",
+   "ours_min": 379.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329361": {
+   "title": "Bally Sussex Sonney Low-Top Sneakers Sole/White/New Rhu Women's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329462": {
+   "title": "Bally Vrey Leather Low-Top Sneakers White Women's New",
+   "ours_min": 219.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329562": {
+   "title": "Fendi Flow FF Jacquard Slip-On Sneakers Black/Anthracite Men's Authentic New",
+   "ours_min": 1049.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329664": {
+   "title": "Fendi Flow Technical Fabric Sneakers Maya/Giallino Women's New",
+   "ours_min": 1329.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329834": {
+   "title": "Ferragamo Atlante Lace-Up Hybrid Shoes Red Men's New",
+   "ours_min": 749.99,
+   "live_sizes": 7,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444329959": {
+   "title": "Ferragamo Cosma Gancini Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 589.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444330092": {
+   "title": "Ferragamo Cosma Gancini Sock Sneakers Black Men's Authentic New",
+   "ours_min": 619.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444330201": {
+   "title": "Ferragamo Gancini Padded Ski Boots Black Men's New",
+   "ours_min": 509.99,
+   "live_sizes": 2,
+   "n": 1,
+   "cheapest": {
+    "price": 499.99,
+    "title": "$1090 Mens Salvatore Ferragamo \"Deode\" Gancini Padded Ski Boots Black 11 D",
+    "url": "https://www.ebay.com/itm/800898428979?_skw=Ferragamo+Gancini+Padded+Ski+Boots+Black&hash=itemba79443033:g:U-oAAeSwHD5q8opI",
+    "seller": "dseefllc"
+   },
+   "median": 499.99,
+   "others": [],
+   "gap_pct": 2.0,
+   "flag": false
+  },
+  "820444330324": {
+   "title": "Ferragamo Gancini Slip-On Sneakers Blue Leather Men's Authentic New",
+   "ours_min": 599.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444330453": {
+   "title": "Ferragamo Hybrid Slip-Ons Brown Men's New",
+   "ours_min": 599.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444330553": {
+   "title": "Ferragamo Cosma Gancini Slip-On Sneakers Black Leather Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444330667": {
+   "title": "Ferragamo Nima Knit Gancini Low Top Sneakers Purple Men's Authentic New",
+   "ours_min": 699.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444330803": {
+   "title": "Ferragamo Nima Knit Gancini Low Top Sneakers White Men's Authentic New",
+   "ours_min": 559.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444330891": {
+   "title": "Jimmy Choo Rome/F Leather Low-Top Sneakers V Wisteria/White Women's New",
+   "ours_min": 379.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444331029": {
+   "title": "Jimmy Choo Rome/F Womens Rome Low Top Sneakers V Amber Orange Women's New",
+   "ours_min": 469.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820444331185": {
+   "title": "Roberto Cavalli Leather Buckled Ankle Boots Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820447747640": {
+   "title": "Ferragamo Mark Leather Derby Shoes Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448320784": {
+   "title": "Bruno Magli Domenico Leather Low Top Sneakers Black/Black Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448320832": {
+   "title": "Bruno Magli Domenico Leather Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 11,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448320889": {
+   "title": "Bruno Magli Domenico Leather Low Top Sneakers White/White Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 12,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448320941": {
+   "title": "Bruno Magli Magnifico Leather Low Top Sneakers Beige Suede Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 12,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448320987": {
+   "title": "Bruno Magli Magnifico Leather Low Top Sneakers Black/Black Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 12,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321028": {
+   "title": "Bruno Magli Magnifico Leather Low Top Sneakers Black Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 12,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321068": {
+   "title": "Bruno Magli Magnifico Leather Low Top Sneakers Cognac Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 10,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321102": {
+   "title": "Bruno Magli Magnifico Leather Low Top Sneakers Tobacco Suede Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 12,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321133": {
+   "title": "Bruno Magli Magnifico Leather Low Top Sneakers White/White Men's Authentic New",
+   "ours_min": 199.99,
+   "live_sizes": 10,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321160": {
+   "title": "Bruno Magli Magnifico Slip-On Leather Loafers Black/Black Men's Authentic New",
+   "ours_min": 219.99,
+   "live_sizes": 10,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321184": {
+   "title": "Bruno Magli Ricci Leather Oxfords Cognac Men's New",
+   "ours_min": 219.99,
+   "live_sizes": 3,
+   "n": 1,
+   "cheapest": {
+    "price": 245.0,
+    "title": "MEN'S OXFORDS  Bruno Magli Ricci Leather Oxford - COGNAC/ BROWN",
+    "url": "https://www.ebay.com/itm/406971816311?_skw=Bruno+Magli+Ricci+Leather+Oxfords+Cognac&var=677171716074&hash=item5ec1691977:g:Dk0AAeSw1rpqIH5t",
+    "seller": "grooveinfi_0"
+   },
+   "median": 245.0,
+   "others": [],
+   "gap_pct": -10.2,
+   "flag": false
+  },
+  "820448321223": {
+   "title": "Canali Easy On Suede and Leather Low Top Sneakers White Men's Authentic New",
+   "ours_min": 279.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321287": {
+   "title": "Ferragamo Cassio High Top Leather Sneakers Black/Cream Sole Men's Authentic New",
+   "ours_min": 549.99,
+   "live_sizes": 3,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321320": {
+   "title": "Ferragamo Cassio High Top Leather Sneakers White/Cream Sole Men's Authentic New",
+   "ours_min": 549.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321359": {
+   "title": "Ferragamo Fulvio Leather Ankle Boots Black Men's New",
+   "ours_min": 799.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321400": {
+   "title": "Ferragamo Lunar Paneled Slip-On Sneakers Blue Men's Authentic New",
+   "ours_min": 429.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321436": {
+   "title": "Ferragamo Lunar Paneled Slip-On Sneakers Red Men's Authentic New",
+   "ours_min": 429.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321486": {
+   "title": "Ferragamo Nima Knit Gancini Sneakers Red Men's Authentic New",
+   "ours_min": 529.99,
+   "live_sizes": 6,
+   "n": 2,
+   "cheapest": {
+    "price": 606.6,
+    "title": "Salvatore Ferragamo Nima Knit Running Sneakers Red Gancini Sole Mens Sz 6.5 NWB",
+    "url": "https://www.ebay.com/itm/227614135210?_skw=Ferragamo+Nima+Knit+Gancini+Sneakers+Red&hash=item34fedc13aa:g:erIAAeSwtUBq-Hgw",
+    "seller": "dialtam1"
+   },
+   "median": 606.6,
+   "others": [
+    {
+     "price": 606.6,
+     "title": "Salvatore Ferragamo Nima Knit Running Sneakers Red Gancini Sole Mens Size 11 NWB",
+     "url": "https://www.ebay.com/itm/227611095026?_skw=Ferragamo+Nima+Knit+Gancini+Sneakers+Red&hash=item34feadaff2:g:quAAAeSwNk9q9bcW",
+     "seller": "dialtam1"
+    }
+   ],
+   "gap_pct": -12.6,
+   "flag": false
+  },
+  "820448321515": {
+   "title": "Givenchy TK-360 Knit Sneakers Off White Men's Authentic New",
+   "ours_min": 619.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321559": {
+   "title": "Off-White Arrow Vulc Canvas High Top Sneakers Black/White Men's Authentic New",
+   "ours_min": 349.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321599": {
+   "title": "Off-White Arrow Vulc Canvas High Top Sneakers White/Black Men's Authentic New",
+   "ours_min": 349.99,
+   "live_sizes": 4,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321640": {
+   "title": "Roberto Cavalli Bit Leather Loafers Black Men's Authentic New",
+   "ours_min": 269.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321669": {
+   "title": "Roberto Cavalli Broome Leather Chelsea Boots Black Men's New",
+   "ours_min": 329.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321700": {
+   "title": "Roberto Cavalli Broome Leather Chelsea Boots Cuoio Men's New",
+   "ours_min": 329.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321743": {
+   "title": "Roberto Cavalli Broome Leather Combat Boots Black Men's New",
+   "ours_min": 319.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321778": {
+   "title": "Roberto Cavalli Broome Leather Combat Boots Dark Brown Men's New",
+   "ours_min": 319.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321821": {
+   "title": "Roberto Cavalli Class Logo Low Top Sneakers Black/White Men's Authentic New",
+   "ours_min": 239.99,
+   "live_sizes": 7,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321864": {
+   "title": "Roberto Cavalli Class Logo Low Top Sneakers White/Black Men's Authentic New",
+   "ours_min": 239.99,
+   "live_sizes": 6,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321910": {
+   "title": "Roberto Cavalli Crip Bit Leather Loafers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448321971": {
+   "title": "Roberto Cavalli Crip Leather Chelsea Boots Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448322003": {
+   "title": "Roberto Cavalli Knit and Leather Low Top Sneakers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448322025": {
+   "title": "Roberto Cavalli Knit and Leather Low Top Sneakers White/Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448322061": {
+   "title": "Roberto Cavalli Lug Sole Leather Loafers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448384641": {
+   "title": "Stuart Weitzman Arden Chelsea Boots Black Men's New",
+   "ours_min": 339.99,
+   "live_sizes": 8,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820448384740": {
+   "title": "Stuart Weitzman Arden Chelsea Boots Tan/Black Men's New",
+   "ours_min": 339.99,
+   "live_sizes": 11,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820457438787": {
+   "title": "Alexander McQueen Oversized Mcqueen T-Shirt Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 2,
+   "cheapest": {
+    "price": 169.99,
+    "title": "Alexander McQueen McQueen Logo T-Shirt White Black Oversized Men's M Italy NWT",
+    "url": "https://www.ebay.com/itm/407285144562?_skw=Alexander+McQueen+Oversized+Mcqueen+T-Shirt+Black&hash=item5ed4161bf2:g:sWYAAeSw8KxqzPAm",
+    "seller": "firegi_61"
+   },
+   "median": 301.99,
+   "others": [
+    {
+     "price": 433.99,
+     "title": "NEW ALEXANDER MCQUEEN BLACK PATTERNED BUTTON DOWN SHIRT 16/XL OVERSIZED FIT",
+     "url": "https://www.ebay.com/itm/236791629681?_skw=Alexander+McQueen+Oversized+Mcqueen+T-Shirt+Black&hash=item3721e18771:g:sbgAAeSwSx9p9OIk",
+     "seller": "current-styles"
+    }
+   ]
+  },
+  "820457439032": {
+   "title": "Balenciaga Comfy Loafers Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820457439345": {
+   "title": "Balenciaga Lady in Shades Oversized T-Shirt Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820457439539": {
+   "title": "Bally Merry Leather High Top Sneakers Red/Black Men's Authentic New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820458005919": {
+   "title": "44 Label Group CLASSIC ZIP HOODIE Black Men's New",
+   "ours_min": 329.99,
+   "live_sizes": 2,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820458006017": {
+   "title": "Ferragamo Lulio Low Top Sneakers Blue Men's Authentic New",
+   "ours_min": 519.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820458006099": {
+   "title": "Ferragamo Nima Knit Sneakers Orange Leather Men's Authentic New",
+   "ours_min": 599.99,
+   "live_sizes": 1,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820223864929": {
+   "title": "Gucci Loafers with Interlocking G Brown Leather Men's Authentic New",
+   "ours_min": 479.99,
+   "live_sizes": 9,
+   "n": 2,
+   "cheapest": {
+    "price": 462.0,
+    "title": "GUCCI Interlocking G Horsebit Logo Supreme Loafer Brown Leather Mens UK 7.5 US 8",
+    "url": "https://www.ebay.com/itm/940111934189?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=itemdae309b2ed:g:6c0AAeSwc9FoDFPe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n45zmWxArm%2FJDy%2Frh4dt4y3yti6p9qgGQbXz%2BN3KLc9fJkcou4yZcX%2BnM5P5kYPy5dw1lpmf9LjpzpSjG5TPyLXbX5vXG%2BwjbWiCaahPLCifqSVv1KkeecmEsEf6PDKkQCsIgG%2FnW78NRpZIPQyRjn6igBfr4kIflDVrsubFCmyjs5bPl6gEc8RQo%2Ba31sPEl6x5Y3a6j70smjztAL3c3wOgNXxxZ9Bah4224PgheCLr%2BP2GoEo8HZfo0xPMpbT26kPFLdWKr5mklVrfYwUHL%2Fro%2FQjdALqG2%2FXGxIQHHZxiKKlvpPmybKmR%2F4vI%2Bqmzc%3D",
+    "seller": "greatdealsa2c"
+   },
+   "median": 463.0,
+   "others": [
+    {
+     "price": 464.0,
+     "title": "GUCCI Interlocking G Horsebit Logo Supreme Loafer Brown Leather Mens UK 7 US 7.5",
+     "url": "https://www.ebay.com/itm/287747199117?_skw=Gucci+Loafer+with+Interlocking+G+Brown&hash=item42ff11d08d:g:6c0AAeSwc9FoDFPe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kIu%2B1FVbCb%2BCjfG6SYSaiPQqOeCJP7D3A8ISwaaCp9%2BnsFwUmsJy6YO7nvz1poYylTlyyvxQuf76eHMcZlrHuCacJd%2FZ4Pxrf3olwdyF26znEmDfMek8y4m3GJh6p2pHaEw4fL%2BqEw3CNTiyHoLPkxBro9sdzaNRd8xLjrBZe6UBFSXe5dFhblmCo4uTqMJ5chWxIV%2FEXG%2BkZLBHtLIBCzyOD2BwktX9%2BdClhOtnNdrvlMXh5X2KR5DlPT%2B9SJSn1L7GHEthnRwAtRAxUxAy22Ct3tPR9qvlOPuLa6Nvfs6DrqoUWHTcUEGSqL0ayQvtk%3D",
+     "seller": "greatdealsa2c"
+    }
+   ],
+   "gap_pct": 3.9,
+   "flag": false
+  },
+  "820223865172": {
+   "title": "Gucci MAC80 Low Top Sneakers Blue Leather Men's Authentic New",
+   "ours_min": 599.99,
+   "live_sizes": 9,
+   "n": 8,
+   "cheapest": {
+    "price": 450.0,
+    "title": "Authentic Gucci MAC80 Off-White/Blue Mens Sneaker/Trainers US11.5 EU45 UK11",
+    "url": "https://www.ebay.com/itm/137475285844?_skw=Gucci+MAC80+Sneaker+Blue&hash=item20022a6354:g:1U4AAeSw9zVqRopw",
+    "seller": "vluxstyle"
+   },
+   "median": 649.0,
+   "others": [
+    {
+     "price": 464.98,
+     "title": "NIB Gucci Mac80 Leather Sneaker Blue White Size UK9.5 US10 Authentic",
+     "url": "https://www.ebay.com/itm/405851070426?_skw=Gucci+MAC80+Sneaker+Blue&hash=item5e7e9bdfda:g:TeMAAeSwQWtpXwsz",
+     "seller": "a.m.studio"
+    },
+    {
+     "price": 525.0,
+     "title": "Gucci MAC80 Sneaker White Blue",
+     "url": "https://www.ebay.com/itm/116729150007?_skw=Gucci+MAC80+Sneaker+Blue&hash=item1b2d997a37:g:nrMAAeSw759omRUc",
+     "seller": "yanchuns123"
+    },
+    {
+     "price": 649.0,
+     "title": "GUCCI MEN'S MAC80 SNEAKER. SIZE USA 8 / GUCCI 7.5. OFF WHITE & BLUE LEATHER. NEW",
+     "url": "https://www.ebay.com/itm/267682793419?_skw=Gucci+MAC80+Sneaker+Blue&hash=item3e532347cb:g:7MwAAOSwHxhkz4lZ",
+     "seller": "vadik3355"
+    }
+   ],
+   "gap_pct": 33.3,
+   "flag": true
+  },
+  "820461816487": {
+   "title": "Alexander McQueen Oversized Mcqueen T-Shirt White Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 1,
+   "cheapest": {
+    "price": 169.99,
+    "title": "Alexander McQueen McQueen Logo T-Shirt White Black Oversized Men's M Italy NWT",
+    "url": "https://www.ebay.com/itm/407285144562?_skw=Alexander+McQueen+Oversized+Mcqueen+T-Shirt+White&hash=item5ed4161bf2:g:sWYAAeSw8KxqzPAm",
+    "seller": "firegi_61"
+   },
+   "median": 169.99,
+   "others": []
+  },
+  "820461816629": {
+   "title": "Alexander McQueen Sailor Cargo Trousers Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461816809": {
+   "title": "Ann Demeulemeester Carlos Diamond Stitch Sweater Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817021": {
+   "title": "Ann Demeulemeester Juikko Striped Satin Waistcoat Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817192": {
+   "title": "Ann Demeulemeester Kaare Classic Waistcoat Red Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817370": {
+   "title": "Ann Demeulemeester Levar Sweater Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461817547": {
+   "title": "Ann Demeulemeester Natel Brushed Rib Cardigan Black Men's New",
+   "ours_min": null,
+   "live_sizes": 0,
+   "n": 0,
+   "cheapest": null,
+   "median": null,
+   "others": []
+  },
+  "820461859902": {
+   "title": "Bally Raise Lace-Up Sneakers White/Brownie Leather Men's Authentic New",
+   "ours_min": 399.99,
+   "live_sizes": 2,
    "n": 0,
    "cheapest": null,
    "median": null,

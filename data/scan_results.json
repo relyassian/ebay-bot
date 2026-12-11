@@ -1,148 +1,261 @@
 {
- "checked": "2026-12-11T04:40:28Z",
+ "checked": "2026-12-11T11:54:29Z",
  "items": {
-  "sl_lax_hi": {
-   "n": 3,
-   "median": 795.0,
-   "cheapest": 776.99,
-   "p25": 776.99,
+  "bally-charlex": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-brown-029392": {
+   "n": 81,
+   "median": 476.5,
+   "cheapest": 349.99,
+   "p25": 446.5,
    "top": [
-    "Saint Laurent Lax High-Top Sneakers",
-    "Saint Laurent Paris LAX High-Top Sneakers in White / Dark Emerald Green BNWB 45"
+    "NIB FERRAGAMO FIORELLO BROWN SUEDE LEATHER GANCINI BIT LOGO LOAFERS 8 M $995",
+    "NEW Ferragamo Grazioso Gancini Bit Calf BROWN Leather Loafers Drivers Sz 9.5 EE"
    ]
   },
-  "sl_lax_cb": {
+  "fer-driver-035153": {
    "n": 1,
-   "median": 776.99,
-   "cheapest": 776.99,
-   "p25": 776.99,
+   "median": 364.25,
+   "cheapest": 364.25,
+   "p25": 364.25,
    "top": [
-    "Saint Laurent Lax Colour-Block Mid-Top Sneakers"
+    "Ferragamo Gancini Driver Moccasins Rust Men's US 6 D 035153 756286 New in Box"
    ]
   },
-  "sl_court_mid": {
-   "n": 3,
-   "median": 323.0,
-   "cheapest": 250.0,
+  "fer-formia-219727": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-formia-021972": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "bally-perthy-i9s1": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-calipso-028999": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-funes-021668": {
+   "n": 1,
+   "median": 719.98,
+   "cheapest": 719.98,
+   "p25": 719.98,
+   "top": [
+    "New Salvatore Ferragamo Funes Men Black Leather Penny Loafers Moccasin 12 $895"
+   ]
+  },
+  "fer-derby-021954": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "bur-boulder-8096981": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "bally-sweeny": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-grazioso-768040": {
+   "n": 1,
+   "median": 451.99,
+   "cheapest": 451.99,
+   "p25": 451.99,
+   "top": [
+    "Ferragamo Men's Blue Grazioso Leather Gancini Ornament Moccasins"
+   ]
+  },
+  "fer-benford-02b151": {
+   "n": 8,
+   "median": 425.0,
+   "cheapest": 425.0,
+   "p25": 425.0,
+   "top": [
+    "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 10 D NEW",
+    "Ferragamo Benford Men's Brown Calf Leather Gancini Bit Loafers Size 9.5 D NEW"
+   ]
+  },
+  "fer-gedeone-021344": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-giulito-021453": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-gancini-023612": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-gorin-020988": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-gaudino-021095": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-derby-027259": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-bleecker-02b200": {
+   "n": 1,
+   "median": 581.99,
+   "cheapest": 581.99,
+   "p25": 581.99,
+   "top": [
+    "Salvatore Ferragamo Men's Black Bleecker Moccasins Bit Loafers"
+   ]
+  },
+  "bally-planker": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "gucci-tennis1977": {
+   "n": 52,
+   "median": 589.0,
+   "cheapest": 280.0,
+   "p25": 499.0,
+   "top": [
+    "Gucci Tennis 1977 'Ink Blue' Men's Canvas Designer Casual Sneakers",
+    "Gucci Tennis 1977 Denim Low-Top Sneakers Blue GG Web Stripe Lace-Up 859219"
+   ]
+  },
+  "gucci-g75": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "bal-3xl-sock": {
+   "n": 1,
+   "median": 465.29,
+   "cheapest": 465.29,
+   "p25": 465.29,
+   "top": [
+    "Size 15 - Balenciaga 3XL Sock Sneaker Beige"
+   ]
+  },
+  "lanvin-curb-grey": {
+   "n": 7,
+   "median": 450.0,
+   "cheapest": 220.0,
    "p25": 250.0,
    "top": [
-    "Saint Laurent SL/39 Court Classic Mid-Top Sneakers in white canvas size 43+",
-    "Saint Laurent Court Classic SL/39 Mid-Top Sneakers Kiwi Green Men's US 7 New"
+    "Men size 8-12 Lanvin curb sneakers blue, grey, and white brand new condition",
+    "lanvin curb sneakers black and grey(size 11,brand new)"
    ]
   },
-  "sl_gym": {
-   "n": 2,
-   "median": 552.5,
-   "cheapest": 455.0,
-   "p25": 455.0,
-   "top": [
-    "Saint Laurent Gym Leather Low-Top Sneakers (Size EU 40, US 7)",
-    "YSL Saint Laurent Low-Top Gym Sneakers in White and Gold $790! new in box"
-   ]
+  "kenzo-pace-98": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
   },
-  "fer_fergal": {
+  "bally-quarry": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fendi-olock": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-plaque-772357": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "hermes-cdc": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "bally-darsyl-u804": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "bally-smake": {
    "n": 1,
-   "median": 646.99,
-   "cheapest": 646.99,
-   "p25": 646.99,
+   "median": 232.99,
+   "cheapest": 232.99,
+   "p25": 232.99,
    "top": [
-    "Ferragamo Men's Black Fergal Logo Debossed Loafers"
+    "Bally Men's Smake White Leather Low-top Sneakers, Brand Size 6 ( US Size 7 )"
    ]
   },
-  "fer_gancini_orn": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "fer_devis": {
-   "n": 2,
-   "median": 436.99,
-   "cheapest": 373.99,
-   "p25": 373.99,
-   "top": [
-    "Ferragamo Devis Chunky Leather Derby Shoes",
-    "$995 Mens Ferragamo \"Devis\" Chunky Leather Derby Dress Shoes Off-White 8.5 D"
-   ]
-  },
-  "fer_detroit": {
-   "n": 5,
-   "median": 345.0,
-   "cheapest": 230.0,
-   "p25": 315.0,
-   "top": [
-    "Salvatore Ferragamo Men's Detroit Patent Leather Nylon Low Top Sneakers Size 6 ",
-    "Ferragamo Detroit Black Low-Top Fashion  Sneakers Size 12 M"
-   ]
-  },
-  "fer_nima_762764": {
-   "n": 10,
-   "median": 490.5,
-   "cheapest": 231.2,
-   "p25": 308.32,
-   "top": [
-    "Ferragamo Nima Knit Running Sneakers Red Men's US Size 8.5 New",
-    "Ferragamo Nima Knit Running Sneakers Red Gancini Sole Men's 021285 760861 New"
-   ]
-  },
-  "fer_nima_760649": {
-   "n": 10,
-   "median": 490.5,
-   "cheapest": 231.2,
-   "p25": 308.32,
-   "top": [
-    "Ferragamo Nima Knit Running Sneakers Red Men's US Size 8.5 New",
-    "Ferragamo Nima Knit Running Sneakers Red Gancini Sole Men's 021285 760861 New"
-   ]
-  },
-  "bur_terrace": {
-   "n": 10,
-   "median": 372.99,
-   "cheapest": 272.37,
-   "p25": 299.99,
-   "top": [
-    "Burberry Terrace Leather Low-Top Sneakers",
-    "Burberry Men's Terrace Leather Low Top Sneakers Loch 12 US / 45 EU $790"
-   ]
-  },
-  "bally_raise": {
+  "bally-bisko": {
    "n": 1,
-   "median": 396.0,
-   "cheapest": 396.0,
-   "p25": 396.0,
+   "median": 339.9,
+   "cheapest": 339.9,
+   "p25": 339.9,
    "top": [
-    "Bally Raise Lace-Up Sneakers"
-   ]
-  },
-  "autry_wb46": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "autry_ls21": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "cav_chunky": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "cav_zebra_loafer": {
-   "n": 1,
-   "median": 243.99,
-   "cheapest": 243.99,
-   "p25": 243.99,
-   "top": [
-    "Roberto Cavalli Zebra-Print Leather Loafers"
+    "Bally Bisko Men's Cloud Low Top Sneakers, Brand Size 39 ( US Size 6 )"
    ]
   }
  }

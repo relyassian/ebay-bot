@@ -208,5 +208,45 @@
   "kind": "problem",
   "text": "eBay call quota spent after 29 listings; the rest go first next run",
   "at": "2026-12-11T00:19:34+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "burberry-embroidered-logo-crewneck-t-shirt-white-8053422: eBay rejected the draft: Error 21920468: \"XXS\" is not a valid value for Size. Select a value from the available options. [Enter a valid value ",
+  "at": "2026-12-11T12:20:35+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326: eBay rejected the draft: Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-11T12:20:35+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "fendi-match-trainers-green-7e1971b1rg-f1y21: eBay rejected the draft: Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value fo",
+  "at": "2026-12-11T12:20:35+00:00"
+ },
+ {
+  "kind": "approve",
+  "text": "Ferragamo Fergal Logo Debossed Loafers Black Men's Leather Authentic New (reply \"yes ferragamo-fergal-logo-debossed-loafers-black-021723-766575\" to list it)",
+  "at": "2026-12-11T12:20:35+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-demivee-trainers-black-9y2s0n88qap-0qs: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
+  "at": "2026-12-11T12:20:35+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni: eBay rejected the draft: Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-11T12:20:35+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
+  "at": "2026-12-11T12:20:35+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
+  "at": "2026-12-11T12:20:35+00:00"
  }
 ]
