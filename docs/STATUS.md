@@ -1593,3 +1593,7 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Drafts live 382 / waiting_limit 119 / invalid 106 (75 are the eBay limit error again, 31 as before) / blocked 4.
 - source_prices.csv: Jomashop rows (428) fresh; GOAT 381, Nordstrom 237, StockX 130, Cettire 68, END 30 rows older than 12h. Refresh needs a long browser session on those stores; not done this slot (sizes stay live regardless of data age per Rafael Dec 8).
 - Griffati registration link arrived (Dec 10 6:17 PM ET): Rafael must complete the form. Inbox + monitor chains next Sun Dec 13 10 AM ET.
+
+## Dec 11, 3 PM slot (last before Shabbat)
+- No change vs 1 PM. Next: research Sun Dec 13 5 AM ET (trig scheduled), inbox + monitor Sun 10 AM ET, weekly limit request Mon Dec 14 10 AM ET.
+- Open for Rafael: finish Griffati registration form (rafsselect inbox).
