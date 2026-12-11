@@ -1588,3 +1588,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Fixed: Burberry logo tee (dropped XXL, not a valid eBay size option), Bally Charlex loafers (Upper Material: Leather, stated in the product name).
 - Still invalid, not fixed on purpose: 16 trousers/jeans/jacket drafts missing Style (the product name does not state a verifiable style, so none is guessed), 6 shoes with EU/UK-only sizes, 2 jackets missing Outer Shell Material.
 - No new candidates this slot.
+
+## Dec 11, 11 AM slot
+- Drafts live 382 / waiting_limit 119 / invalid 106 (75 are the eBay limit error again, 31 as before) / blocked 4.
+- source_prices.csv: Jomashop rows (428) fresh; GOAT 381, Nordstrom 237, StockX 130, Cettire 68, END 30 rows older than 12h. Refresh needs a long browser session on those stores; not done this slot (sizes stay live regardless of data age per Rafael Dec 8).
+- Griffati registration link arrived (Dec 10 6:17 PM ET): Rafael must complete the form. Inbox + monitor chains next Sun Dec 13 10 AM ET.
