@@ -1575,3 +1575,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - JOOR REJECTED Raf's Select (request #828445, Dec 10 20:44Z): they do not accept retailers selling through eBay/Poshmark/resale sites and require an operating website. Can reapply later by replying once there is a real website and wholesale relationships. EIN/registration document is no longer needed for JOOR.
 - Griffati: confirm link still waiting on Rafael (bot check blocks me).
 - Research slot: no new candidates; supplier research not run this slot. Next: research 7 PM ET, inbox check Dec 11 10 AM ET.
+
+## Dec 10, 7 PM ET slot
+- Drafts: 376 live, 201 waiting_limit (the 168 limit-error drafts now wait instead of failing), 31 invalid, 4 blocked. sale-alerts/messages healthy.
+- Fixed: Burberry logo tee (dropped XXL, not a valid eBay size option), Bally Charlex loafers (Upper Material: Leather, stated in the product name).
+- Still invalid, not fixed on purpose: 16 trousers/jeans/jacket drafts missing Style (the product name does not state a verifiable style, so none is guessed), 6 shoes with EU/UK-only sizes, 2 jackets missing Outer Shell Material.
+- No new candidates this slot.

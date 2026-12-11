@@ -48,16 +48,6 @@ sizes:
   overseas: false
   in_stock_sources: 1
   checked_at: '2026-12-10T19:49:18Z'
-- us: XXL
-  native: XXL
-  cost: 73.95
-  price: 269.99
-  source: Jomashop browser API per-size read 2026-12-10 (productDetail stock + final
-    price; BF45 coupon x0.55; free shipping)
-  url: https://www.jomashop.com/burberry-embroidered-logo-crewneck-t-shirt-8053422.html
-  overseas: false
-  in_stock_sources: 1
-  checked_at: '2026-12-10T19:49:18Z'
 material: 100% Cotton
 extra_specifics:
   Neckline: Crew Neck
