@@ -35,6 +35,8 @@
 # 2026-10-14: Gmail (last 21 days) searched for all 12 stores: only a StockX "100% off seller fees" email (sellers only, not a buyer code).
 # Site banners read in the Mac browser: Cettire FIRST10 (app only, first purchase only); Farfetch GET10 terms read on a product page Oct 13.
 # GOAT and StockX showed no buyer code. Others not re-read today.
+# 2026-12-12: Gmail (relyassian@gmail.com) Cettire email "The 12.12 Sale": up to 60% off, extra 10% with code DOUBLE12 (expiry not stated). Other accounts empty.
 cettire:
+  - {code: DOUBLE12, discount: "extra 10% off new-season sale items (12.12 Sale)", source: "Cettire promo email Dec 12 2026, expiry not stated"}
   - {code: FIRST10, discount: "extra 10% off, first purchase only, Cettire app only", source: "Cettire site banner, read Oct 14"}
 farfetch: []
