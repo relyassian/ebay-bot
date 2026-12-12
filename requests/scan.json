@@ -1,296 +1,86 @@
 [
- {
-  "key": "bally-charlex",
-  "brand": "Bally",
-  "model": "Charlex Capitol Leather Penny Loafers",
-  "colorway": "Black",
-  "style_code": "MSF0HA VT009 U901"
- },
- {
-  "key": "fer-brown-029392",
-  "brand": "Ferragamo",
-  "model": "Brown Gancini Loafers",
-  "colorway": "Brown",
-  "style_code": "029392 642847"
- },
- {
-  "key": "fer-driver-035153",
-  "brand": "Ferragamo",
-  "model": "Gancini Driver Moccasin",
-  "colorway": "Rust",
-  "style_code": "035153 756286"
- },
- {
-  "key": "fer-formia-219727",
-  "brand": "Ferragamo",
-  "model": "Formia Demi Leather Ankle Boots",
-  "colorway": "Black",
-  "style_code": "219727 662080"
- },
- {
-  "key": "fer-formia-021972",
-  "brand": "Ferragamo",
-  "model": "Formia Rounded Toe Ankle Boots",
-  "colorway": "Black",
-  "style_code": "021972 766208"
- },
- {
-  "key": "bally-perthy-i9s1",
-  "brand": "Bally",
-  "model": "Grained Leather Perthy Loafers",
-  "colorway": "Black",
-  "style_code": "MSD02P VT002 I9S1"
- },
- {
-  "key": "fer-calipso-028999",
-  "brand": "Ferragamo",
-  "model": "Calipso Gancini Ornament Driver",
-  "colorway": "Black",
-  "style_code": "028999 774657"
- },
- {
-  "key": "fer-funes-021668",
-  "brand": "Ferragamo",
-  "model": "Funes Leather Penny Loafers",
-  "colorway": "Black",
-  "style_code": "021668 762627"
- },
- {
-  "key": "fer-derby-021954",
-  "brand": "Ferragamo",
-  "model": "Derby With Perforated Detailing",
-  "colorway": "Black",
-  "style_code": "021954 766245"
- },
- {
-  "key": "bur-boulder-8096981",
-  "brand": "Burberry",
-  "model": "Boulder Rubber Ankle Boots",
-  "colorway": "Loch Heath IP Check",
-  "style_code": "8096981"
- },
- {
-  "key": "bally-sweeny",
-  "brand": "Bally",
-  "model": "Sweeny Leather Penny Loafers",
-  "colorway": "Black",
-  "style_code": "MSF0DX U901"
- },
- {
-  "key": "fer-grazioso-768040",
-  "brand": "Ferragamo",
-  "model": "Grazioso Gancini Ornament Moccasins",
-  "colorway": "Blue",
-  "style_code": "020983 768040"
- },
- {
-  "key": "fer-benford-02b151",
-  "brand": "Ferragamo",
-  "model": "Benford Gancini Bit Loafers",
-  "colorway": "Brown",
-  "style_code": "02B151 755993"
- },
- {
-  "key": "fer-gedeone-021344",
-  "brand": "Ferragamo",
-  "model": "Gedeone Leather Saddle Loafers",
-  "colorway": "Brown",
-  "style_code": "021344 761078"
- },
- {
-  "key": "fer-giulito-021453",
-  "brand": "Ferragamo",
-  "model": "Giulito Saddle Driving Shoes",
-  "colorway": "Blue",
-  "style_code": "021453 761395"
- },
- {
-  "key": "fer-gancini-023612",
-  "brand": "Ferragamo",
-  "model": "Gancini Ornament Leather Loafers",
-  "colorway": "White",
-  "style_code": "023612 774050"
- },
- {
-  "key": "fer-gorin-020988",
-  "brand": "Ferragamo",
-  "model": "Gorin Lace-Up Gancini Derby Shoes",
-  "colorway": "Black",
-  "style_code": "020988 757637"
- },
- {
-  "key": "fer-gaudino-021095",
-  "brand": "Ferragamo",
-  "model": "Gaudino Leather Oxford Shoes",
-  "colorway": "Purple",
-  "style_code": "021095 758213"
- },
- {
-  "key": "fer-derby-027259",
-  "brand": "Ferragamo",
-  "model": "Dinamic Lace-Up Derby Shoes",
-  "colorway": "Black",
-  "style_code": "027259 772459"
- },
- {
-  "key": "fer-bleecker-02b200",
-  "brand": "Ferragamo",
-  "model": "Bleecker Moccasins Bit Loafers",
-  "colorway": "Black",
-  "style_code": "02B200 696083"
- },
- {
-  "key": "bally-planker",
-  "brand": "Bally",
-  "model": "Planker Plume Leather Loafers",
-  "colorway": "Black",
-  "style_code": "601898 25140 F020"
- },
- {
-  "key": "gucci-tennis1977",
-  "brand": "Gucci",
-  "model": "Tennis 1977 Sneakers",
-  "colorway": "",
-  "style_code": "854436 FAFS4 9074"
- },
- {
-  "key": "gucci-g75",
-  "brand": "Gucci",
-  "model": "G75 Sneakers Black Suede",
-  "colorway": "",
-  "style_code": "840330 AAE80 1066"
- },
- {
-  "key": "bal-3xl-sock",
-  "brand": "Balenciaga",
-  "model": "3XL Sock Sneaker",
-  "colorway": "Beige",
-  "style_code": "758483 W2DG1 2910"
- },
- {
-  "key": "lanvin-curb-grey",
-  "brand": "Lanvin",
-  "model": "Curb Sneakers",
-  "colorway": "Grey",
-  "style_code": "FM-SKRK11-DRAG-A20"
- },
- {
-  "key": "kenzo-pace-98",
-  "brand": "Kenzo",
-  "model": "Pace 2.0 Low-Top Sneakers",
-  "colorway": "Pale Grey",
-  "style_code": "FF65SN072F98 93"
- },
- {
-  "key": "bally-quarry",
-  "brand": "Bally",
-  "model": "Quarry Leather Low-Top Sneakers",
-  "colorway": "White",
-  "style_code": "MSK0ER WHITE 50"
- },
- {
-  "key": "fendi-olock",
-  "brand": "Fendi",
-  "model": "O'Lock Logo Jacquard Loafers",
-  "colorway": "Tabac",
-  "style_code": "7D1690 AORT F1LQB"
- },
- {
-  "key": "fer-plaque-772357",
-  "brand": "Ferragamo",
-  "model": "Gancini Plaque Slip-On Loafers",
-  "colorway": "Brown",
-  "style_code": "023612 772357"
- },
- {
-  "key": "hermes-cdc",
-  "brand": "Hermes",
-  "model": "Collier de Chien Driving Loafers",
-  "colorway": "",
-  "style_code": "F14-141251ZH 02"
- },
- {
-  "key": "bally-darsyl-u804",
-  "brand": "Bally",
-  "model": "Darsyl Grained Leather Low-Top Sneakers",
-  "colorway": "Ebano",
-  "style_code": "MSK09S U804"
- },
- {
-  "key": "bally-smake",
-  "brand": "Bally",
-  "model": "Smake Leather Low-Top Sneakers",
-  "colorway": "White",
-  "style_code": "6223220"
- },
- {
-  "key": "bally-bisko",
-  "brand": "Bally",
-  "model": "Bisko Low-Top Sneakers",
-  "colorway": "Cloud",
-  "style_code": "6228444"
- },
- {
-  "key": "nug-sl-757317-9030",
-  "brand": "Saint Laurent",
-  "model": "LAX Sneakers White",
-  "colorway": "White",
-  "style_code": "757317 00N00 9030"
- },
- {
-  "key": "nug-fendi-flow",
-  "brand": "Fendi",
-  "model": "Flow Slip-On Sneakers",
-  "colorway": "Black",
-  "style_code": "7E1392 AY9W F1EX4"
- },
- {
-  "key": "nug-gucci-851396",
-  "brand": "Gucci",
-  "model": "Leather Loafers",
-  "colorway": "Black",
-  "style_code": "851396 AADEO 1000"
- },
- {
-  "key": "nug-val-8y2s0m05",
-  "brand": "Valentino",
-  "model": "Leather Loafers",
-  "colorway": "Black",
-  "style_code": "8Y2S0M05MIL 0NO"
- },
- {
-  "key": "nug-val-vlogo-6y2s",
-  "brand": "Valentino",
-  "model": "VLogo Leather Loafers",
-  "colorway": "",
-  "style_code": "6Y2S0J68MIL N58"
- },
- {
-  "key": "nug-dg-ariosto",
-  "brand": "Dolce & Gabbana",
-  "model": "Ariosto Suede Loafers",
-  "colorway": "Black",
-  "style_code": "A50734 AT441 80999"
- },
- {
-  "key": "nug-givenchy-bh00b4",
-  "brand": "Givenchy",
-  "model": "Leather Sneakers",
-  "colorway": "Black",
-  "style_code": "BH00B4H1X1 001"
- },
- {
-  "key": "nug-mcq-778158",
-  "brand": "Alexander McQueen",
-  "model": "Leather Loafer",
-  "colorway": "Black",
-  "style_code": "778158 WIES4 1081"
- },
- {
-  "key": "nug-fer-nima-760648",
-  "brand": "Ferragamo",
-  "model": "Nima Knit Running Sneakers",
-  "colorway": "White",
-  "style_code": "021285 760648"
- }
+{
+"key": "bally-perthy-i9s1",
+"brand": "Bally",
+"model": "Perthy Grained Leather Loafers",
+"colorway": "Black",
+"style_code": "MSD02P VT002 I9S1"
+},
+{
+"key": "bally-charlex",
+"brand": "Bally",
+"model": "Charlex Capitol Leather Penny Loafers",
+"colorway": "Black",
+"style_code": "MSF0HA VT009 U901"
+},
+{
+"key": "gucci-tennis-1977",
+"brand": "Gucci",
+"model": "Tennis 1977 Sneakers",
+"colorway": "",
+"style_code": "854436 FAFS4 9074"
+},
+{
+"key": "gucci-driver-web",
+"brand": "Gucci",
+"model": "Driver with Web Detail Loafers",
+"colorway": "",
+"style_code": "854080 AAFU2 2152"
+},
+{
+"key": "fer-signature-762261",
+"brand": "Ferragamo",
+"model": "Signature Low-Top Leather Sneakers",
+"colorway": "",
+"style_code": "021572 762261"
+},
+{
+"key": "fer-storm-728434",
+"brand": "Ferragamo",
+"model": "Storm Leather Low-Top Sneakers",
+"colorway": "Bordeaux",
+"style_code": "02C115 728434"
+},
+{
+"key": "bally-darsyl-u804",
+"brand": "Bally",
+"model": "Darsyl Grained Leather Low-Top Sneakers",
+"colorway": "Ebano",
+"style_code": "MSK09S U804"
+},
+{
+"key": "bally-sweeny",
+"brand": "Bally",
+"model": "Sweeny Leather Penny Loafers",
+"colorway": "Black",
+"style_code": "MSF0DX U901"
+},
+{
+"key": "kenzo-reflective",
+"brand": "Kenzo",
+"model": "Reflective Details Low-Top Sneakers",
+"colorway": "White",
+"style_code": "FF55SN072F65-1"
+},
+{
+"key": "bal-3xl-sock",
+"brand": "Balenciaga",
+"model": "3XL Sock Sneaker",
+"colorway": "Beige",
+"style_code": "758483 W2DG1 2910"
+},
+{
+"key": "fer-derby-perf",
+"brand": "Ferragamo",
+"model": "Derby with Perforated Detailing",
+"colorway": "Black",
+"style_code": "021954 766245"
+},
+{
+"key": "lanvin-curb-grey",
+"brand": "Lanvin",
+"model": "Curb Sneakers",
+"colorway": "Grey",
+"style_code": "FM-SKRK11-DRAG-A20"
+}
 ]
