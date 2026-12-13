@@ -1604,3 +1604,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 ## Dec 11, 3 PM slot (last before Shabbat)
 - No change vs 1 PM. Next: research Sun Dec 13 5 AM ET (trig scheduled), inbox + monitor Sun 10 AM ET, weekly limit request Mon Dec 14 10 AM ET.
 - Open for Rafael: finish Griffati registration form (rafsselect inbox).
+
+## Dec 13 ~1 AM ET: nothing may end (Rafael)
+- Cause of the Dec 11 "time to relist" emails (Ferragamo Cosma, Bottega Eliot): older listings end when every size hits 0. 7 listings are ended unsold: 820228649253, 820228649208, 820205698211, 820205221528, 820204075830, 820204075737, 820204075517.
+- Out-of-stock option is now CONFIRMED ON (read back from eBay, relist run Dec 13 05:18Z) and the daily sync re-asserts it every run (`ensure_out_of_stock_option`), so no listing ends from zero stock again.
+- New `bot/relist.py` (`python -m bot.cli relist-ended`, workflow relist.yml via requests/relist "live"): RelistFixedPriceItem with every size at qty 0, remaps the new item number in source_prices/price_log/drafts_state, Telegram note. First live try: all 7 refused by eBay monthly limit (21919188, $470k). `daily-sync` now retries it every run (continue-on-error). VerifyRelistFixedPriceItem does not exist, so no dry verify.
+- Untested path: the id remap after a successful relist (runs only when eBay accepts). Check data/relist_log.txt after the first success.

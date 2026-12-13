@@ -32,6 +32,9 @@ jobs:
       - name: Sync listings
         if: ${{ env.EBAY_REFRESH_TOKEN != '' }}
         run: python -m bot.cli sync ${{ vars.LIVE == 'true' && '--live' || '' }} 2>&1 | tee data/sync_log.txt; exit ${PIPESTATUS[0]}
+      - name: Relist anything eBay ended (retries daily; blocked while the monthly limit is full)
+        continue-on-error: true
+        run: python -m bot.cli relist-ended ${{ vars.LIVE == 'true' && '--live' || '' }} 2>&1 | tee data/relist_log.txt
       - name: Sale alerts (backup for the always-on job)
         if: ${{ always() && env.EBAY_REFRESH_TOKEN != '' }}
         continue-on-error: true
