@@ -1621,3 +1621,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Gucci, Ferragamo, Burberry MEN'S SHOES: "No result" (not stocked). Ferragamo men's accessories: none. Gucci men's accessories = sunglasses only (17 seen), EUR 115-229 vs "retailer price" EUR 223-447 (~50% off). Not yet profit-checked; sunglasses are "later" scope.
 - Terms (griffati.com/en/conditions): min order EUR 700 (not for dropshipping); prices exclude VAT and shipping; shipping always charged; non-EU duties on buyer; no returns except defective (10 days, written OK), 20% penalty otherwise; Griffati may cancel/partly cancel an order for stock errors (refund in 10 working days) = cancellation risk vs our never-cancel rule; footer: B2B TRADE S.r.l. "is not an official distributor" of the brands (gray-market/authenticity risk).
 - Verdict: not a fit for luxury shoes. Only possible use: mainstream/sunglasses, thin margin, unverified. Dropshipping Terms and Payments pages unread.
+
+## Dec 13, 5 AM ET research slot
+- Health: sale-alerts green (every ~25 min through 09:42Z). Notices: 76, mostly the known Style/material misses (not guessed). Jomashop reader works in Rafael's Chrome (productDetail via fetch; output must avoid "=" and "&" characters or the tool blocks it).
+- 1 new candidate pushed: Burberry Leather Reversible B Cut Belt 8080803, sizes 90-110 cm, cost $104.95 (190.82 x 0.55 BF45), first-estimate price $229.99 (net ~$83 via bot.profit); market.py re-prices. Skipped: Burberry B Buckle (Small/Medium/Large only, size unmappable), Rocking Horse (price read inconsistent), Gucci Marmont ($219+ cost, no comps).
+- Not done: remaining Jomashop belts pages 2-4, bags, wallets; source_prices refresh of stale GOAT/Nordstrom/StockX rows.
