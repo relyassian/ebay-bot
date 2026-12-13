@@ -1652,3 +1652,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Caveat to confirm with Rafael: eBay Authenticity Guarantee items (sneakers/loafers) must reach the authenticator first; Dec 3 policy check says store-to-authenticator direct shipping risks eBay's drop-shipping rule. Authenticator address is in NJ (Moonachie), so no footwear tax either way.
 - Sale 03-15574-27858 (Off-White Arrow Vulc White/Black US 8, $297.49, ship by Dec 16): Nordstrom Rack $179.97 in stock; est. net $48-63 pending checkout shipping and the $14.95 shipping line.
 - eBay token invalid (invalid_grant): connect-ebay now also sends the approval link to Telegram.
+
+## Dec 13 2:15 PM ET: Rafael's ship-to rule (chat)
+Ship-to is decided PER ITEM, not by a blanket default: it depends on the item, where it must go, and how tax and store shipping work out. For every buy-alert, check at the store checkout (stop before payment) the real shipping charge and tax for each route and state both in the alert:
+- Non-AG item: straight to the customer (Rafael's preference) vs NJ address; use NJ only if checkout shows a big difference.
+- AG item (sneakers/loafers): must reach eBay's authenticator (Moonachie NJ). Routes: Rafael's NJ address first (policy-safe) vs store straight to authenticator (drop-ship risk). Both are NJ, so tax is the same (footwear exempt); only store shipping/speed differ. Default NJ-first unless the difference is big.
