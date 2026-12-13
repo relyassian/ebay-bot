@@ -1,12 +1,14 @@
 {
- "checked": "2026-12-12T12:56:02Z",
+ "checked": "2026-12-13T10:03:48Z",
  "items": {
   "bally-perthy-i9s1": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+   "n": 1,
+   "median": 449.99,
+   "cheapest": 449.99,
+   "p25": 449.99,
+   "top": [
+    "Bally Grained Leather Perthy Loafers Black Men's Authentic New"
+   ]
   },
   "bally-charlex": {
    "n": 0,
@@ -16,8 +18,8 @@
    "top": []
   },
   "gucci-tennis-1977": {
-   "n": 50,
-   "median": 589.0,
+   "n": 46,
+   "median": 577.0,
    "cheapest": 280.0,
    "p25": 499.0,
    "top": [
@@ -84,7 +86,7 @@
    "top": []
   },
   "lanvin-curb-grey": {
-   "n": 7,
+   "n": 6,
    "median": 450.0,
    "cheapest": 220.0,
    "p25": 250.0,
