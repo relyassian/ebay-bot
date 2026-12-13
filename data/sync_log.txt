@@ -16,7 +16,7 @@ Traceback (most recent call last):
   File "/home/runner/work/ebay-bot/ebay-bot/bot/ebay/auth.py", line 78, in access_token
     raise RuntimeError(f"eBay token refresh failed ({r.status_code}): {r.text[:200]}")
 RuntimeError: eBay token refresh failed (400): {"error":"invalid_grant","error_description":"the provided authorization refresh token is invalid or was issued to another client"}
-scan: 12
+scan: 9
 demand: 4
 explore: 0
 order fees failed: eBay token refresh failed (400): {"error":"invalid_grant","error_description":"the provided authorization refresh token is invalid or was issued to another client"}
