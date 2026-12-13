@@ -360,6 +360,13 @@ def run(live: bool) -> list:
     if PAUSE_FLAG.exists():
         return ["⏸ Bot is paused, so no listing changes were made. Send RESUME to turn it back on."]
     token = access_token()
+    if live:   # Dec 13: re-assert every run that zero-stock listings stay up instead of ending
+        try:
+            from bot.ebay.trading import ensure_out_of_stock_option
+            print("Out-of-stock option ON (confirmed)." if ensure_out_of_stock_option(token)
+                  else "WARNING: out-of-stock option not confirmed.")
+        except Exception as e:
+            print("Out-of-stock option check failed:", str(e)[:200])
     sources = load_sources()
     ignore = set(map(str, cfg.get("sync", {}).get("ignore_items", [])))
     from bot.pricing import load_log, save_log

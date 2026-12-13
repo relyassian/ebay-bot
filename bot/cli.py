@@ -135,6 +135,7 @@ def _main(argv=None) -> int:
     sub.add_parser("sales")
     sub.add_parser("drafts")
     pa = sub.add_parser("ads-on"); pa.add_argument("--live", action="store_true")
+    prl = sub.add_parser("relist-ended"); prl.add_argument("--live", action="store_true")
     sub.add_parser("demo")
     pt = sub.add_parser("add-tracking"); pt.add_argument("--order", default=""); pt.add_argument("--tracking", default="")
     pt.add_argument("--carrier", default="FedEx"); pt.add_argument("--days", type=int, default=30); pt.add_argument("--live", action="store_true")
@@ -180,6 +181,9 @@ def _main(argv=None) -> int:
                 add_tracking(args.order, args.tracking, args.carrier, tok)
                 print(f"DONE: added {args.carrier} {args.tracking} to order {args.order}")
         return 0
+    if args.cmd == "relist-ended":
+        from bot.relist import run as relist_run
+        return relist_run(args.live)
     if args.cmd == "ads-on":
         import traceback
         from bot.ads import setup

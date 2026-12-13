@@ -1,0 +1,31 @@
+name: relist-ended
+# Verifies (dry run) or relists listings eBay ended. Push to requests/relist to run; LIVE variable decides if it writes.
+on:
+  push:
+    paths: ["requests/relist"]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: {group: ebay-write, cancel-in-progress: false}
+jobs:
+  relist:
+    runs-on: ubuntu-latest
+    env:
+      EBAY_CLIENT_ID: ${{ vars.EBAY_CLIENT_ID || secrets.EBAY_CLIENT_ID }}
+      EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
+      EBAY_RUNAME: ${{ vars.EBAY_RUNAME || secrets.EBAY_RUNAME }}
+      EBAY_REFRESH_TOKEN: ${{ secrets.EBAY_REFRESH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - run: python -m bot.cli relist-ended $( [ "${{ vars.LIVE }}" = true ] && grep -qi live requests/relist 2>/dev/null && echo --live )
+      - name: Save state
+        if: ${{ always() }}
+        run: |
+          git config user.name "ebay-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data || true
+          git diff --cached --quiet || (git commit -m "bot: relist ended listings" && bash scripts/push_state.sh)

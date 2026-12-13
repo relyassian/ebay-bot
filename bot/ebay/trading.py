@@ -330,3 +330,61 @@ def set_out_of_stock_option(token: str) -> None:
     """Dec 6 (Rafael: listings must never end): with OutOfStockControl ON, a listing whose sizes are all at 0 stays
     on eBay (hidden, no 'time to relist' emails) instead of ending, and the sync can raise quantity later."""
     _call("SetUserPreferences", "<OutOfStockControlPreference>true</OutOfStockControlPreference>", token)
+
+
+def get_out_of_stock_option(token: str) -> bool | None:
+    """Reads the account's out-of-stock option back from eBay (True = zero-stock listings stay up)."""
+    root = _call("GetUserPreferences", "<ShowOutOfStockControlPreference>true</ShowOutOfStockControlPreference>", token)
+    v = root.findtext("e:OutOfStockControlPreference", namespaces=NS)
+    return None if v is None else v.strip().lower() == "true"
+
+
+def ensure_out_of_stock_option(token: str) -> bool:
+    """Dec 13 (Rafael: listings must never end): turn the option on if it isn't, and confirm by reading it back.
+    Cheap (2 calls), so the daily sync runs it every time instead of trusting a one-off."""
+    if get_out_of_stock_option(token) is not True:
+        set_out_of_stock_option(token)
+    return get_out_of_stock_option(token) is True
+
+
+def get_ended_unsold_ids(token: str, days: int = 60) -> list[str]:
+    """Listings eBay ended without a sale (the 'time to relist' emails)."""
+    ids, page = [], 1
+    while True:
+        root = _call("GetMyeBaySelling",
+                     f"<UnsoldList><Include>true</Include><DurationInDays>{days}</DurationInDays><Pagination>"
+                     f"<EntriesPerPage>200</EntriesPerPage><PageNumber>{page}</PageNumber>"
+                     "</Pagination></UnsoldList>", token)
+        ids += [e.text for e in root.findall("e:UnsoldList/e:ItemArray/e:Item/e:ItemID", NS)]
+        pages = int(root.findtext("e:UnsoldList/e:PaginationResult/e:TotalNumberOfPages", "1", NS) or 1)
+        if page >= pages:
+            return ids
+        page += 1
+
+
+def build_relist_xml(listing: Listing) -> str:
+    """RelistFixedPriceItem body. Every size goes back at quantity 0: the normal sync then brings only the sizes
+    a store has in stock (and that clear the floor) back on sale, so a relist can never put an unbuyable pair up."""
+    parts = [f"<Item><ItemID>{escape(listing.item_id)}</ItemID>"]
+    if listing.variations:
+        parts.append("<Variations>")
+        for v in listing.variations:
+            parts.append(
+                "<Variation>"
+                f"<StartPrice>{v.price:.2f}</StartPrice><Quantity>0</Quantity>"
+                "<VariationSpecifics>"
+                + "".join(f"<NameValueList><Name>{escape(k)}</Name><Value>{escape(val)}</Value></NameValueList>"
+                          for k, val in v.specifics.items())
+                + "</VariationSpecifics></Variation>")
+        parts.append("</Variations>")
+    else:
+        parts.append("<Quantity>0</Quantity>")
+    parts.append("<ListingDuration>GTC</ListingDuration></Item>")
+    return "".join(parts)
+
+
+def relist_item(listing: Listing, token: str, live: bool) -> tuple[str | None, list[str]]:
+    """live=False only asks eBay to verify the relist (nothing is created)."""
+    call = "RelistFixedPriceItem" if live else "VerifyRelistFixedPriceItem"
+    ok, root, msgs = _call_soft(call, build_relist_xml(listing), token)
+    return (root.findtext("e:ItemID", namespaces=NS) if ok and live else ("verified" if ok else None)), msgs
