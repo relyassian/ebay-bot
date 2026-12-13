@@ -30,6 +30,14 @@ jobs:
           echo "[Approve the bot on eBay]($(python -m bot.cli auth-url))" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "Then copy the code from the page's address (after code= up to &) and run this workflow again with it. The code expires in about 5 minutes." >> $GITHUB_STEP_SUMMARY
+      - name: Send approval link to Telegram
+        if: ${{ inputs.code == '' && env.TELEGRAM_BOT_TOKEN != '' }}
+        run: |
+          python - <<'PY'
+          from bot.alerts import send
+          from bot.ebay.auth import consent_url
+          send("Reconnect eBay: sign in as rafsselect, tap Agree, then send me the code from the address bar (after code= up to &). Expires in ~5 min.\n" + consent_url())
+          PY
       - name: Save refresh token as a secret
         if: ${{ inputs.code != '' }}
         env:
