@@ -1645,3 +1645,10 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - eBay token still invalid_grant (sale-alerts 14:46Z run still failing on it); waiting on Rafael to approve connect-ebay (run 49118806678 summary) and send the code.
 - Live per stats.json (latest Dec 11): 311 of 395 products live>0 (goal 500); stats not updating while the token is dead.
 - No source rows refreshed, no new candidates this slot (prioritized the token outage). Next monitor Mon Dec 14 10 AM ET.
+
+## Dec 13 12:45 PM ET: Rafael's rules (chat)
+- Verify EVERY shoe's store shipping charge (and tax) at checkout, not from policy text; "shipping" = the store's own shipping charge.
+- Default assumption: ship straight to the customer; use the New Jersey address only when it makes a big difference in cost.
+- Caveat to confirm with Rafael: eBay Authenticity Guarantee items (sneakers/loafers) must reach the authenticator first; Dec 3 policy check says store-to-authenticator direct shipping risks eBay's drop-shipping rule. Authenticator address is in NJ (Moonachie), so no footwear tax either way.
+- Sale 03-15574-27858 (Off-White Arrow Vulc White/Black US 8, $297.49, ship by Dec 16): Nordstrom Rack $179.97 in stock; est. net $48-63 pending checkout shipping and the $14.95 shipping line.
+- eBay token invalid (invalid_grant): connect-ebay now also sends the approval link to Telegram.
