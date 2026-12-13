@@ -1660,3 +1660,8 @@ Ship-to is decided PER ITEM, not by a blanket default: it depends on the item, w
 
 ## Dec 13 2:40 PM ET: Off-White size 8 not buyable
 Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "Not available in White Black", "only available in store", no store near him. My 1 PM read said in stock: WRONG for his location (default ZIP 23462, and the page text only flagged 7 and 10). StockX: no asks at all. Sizes 7, 8, 12 marked in_stock_sources=0 in source_prices.csv (only 9 looks buyable). Open sale 03-15574-27858 (ship-by Dec 16) has NO source yet. LESSON: stock reads of Nordstrom Rack must use the buyer's ship-to ZIP and the add-to-bag state, not page text.
+
+## Dec 13 3:00 PM ET research run (lean; Off-White sale work took priority)
+- Token OK: sale-alerts chain green (last completed 19:25Z, one in progress). Next research slot scheduled for 5 PM ET (trig_014cdHB2FfYkP52fjwTBeB3k).
+- Off-White 03-15574-27858 size 8 (ship-by Dec 16): checked Nordstrom Rack with ZIPs 11021, 08759 and 10003 (all "only available in store", no pickup stores); END, Cettire, Italist, Mytheresa, Farfetch, Neiman, Saks, SSENSE, StockX: nothing. eBay size-8 listings are AG items arriving Dec 18 to Jan 4 (too late) and $195.99 one has contradictory specifics. Plan: re-check Mon 7 AM; Dec 15 6 PM ask Rafael (extra-days message to buyer, or cancel as last resort).
+- RISK: 237 source_prices rows come from Nordstrom Rack (read Dec 7 from page data, not Add-to-Bag for Rafael's ZIP). Dec 13 shows the page data can say sellable when it is not for him. Re-verify these by ZIP/Add-to-Bag state, oldest first, before relying on them for new sales.
