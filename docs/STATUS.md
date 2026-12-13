@@ -1616,3 +1616,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - eBay emails now arrive at rafsselect@gmail.com (Gmail_a46dbaf8). Store order/shipping mail still goes to relyassian@gmail.com (Gmail_a28ecd92). The order monitor must read BOTH (docs/order_monitor.md updated).
 - Bot uses the OAuth refresh token, not the username: verify next sync is green.
 - TODO: Raf's Select logo/banner needs an eBay Store (banner) or profile photo (avatar); Store price check pending Rafael's go.
+
+## Dec 13 ~2 AM ET: Griffati luxury check (read in Rafael's Chrome, logged in)
+- Gucci, Ferragamo, Burberry MEN'S SHOES: "No result" (not stocked). Ferragamo men's accessories: none. Gucci men's accessories = sunglasses only (17 seen), EUR 115-229 vs "retailer price" EUR 223-447 (~50% off). Not yet profit-checked; sunglasses are "later" scope.
+- Terms (griffati.com/en/conditions): min order EUR 700 (not for dropshipping); prices exclude VAT and shipping; shipping always charged; non-EU duties on buyer; no returns except defective (10 days, written OK), 20% penalty otherwise; Griffati may cancel/partly cancel an order for stock errors (refund in 10 working days) = cancellation risk vs our never-cancel rule; footer: B2B TRADE S.r.l. "is not an official distributor" of the brands (gray-market/authenticity risk).
+- Verdict: not a fit for luxury shoes. Only possible use: mainstream/sunglasses, thin margin, unverified. Dropshipping Terms and Payments pages unread.
