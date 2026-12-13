@@ -1,86 +1,65 @@
 [
-{
-"key": "bally-perthy-i9s1",
-"brand": "Bally",
-"model": "Perthy Grained Leather Loafers",
-"colorway": "Black",
-"style_code": "MSD02P VT002 I9S1"
-},
-{
-"key": "bally-charlex",
-"brand": "Bally",
-"model": "Charlex Capitol Leather Penny Loafers",
-"colorway": "Black",
-"style_code": "MSF0HA VT009 U901"
-},
-{
-"key": "gucci-tennis-1977",
-"brand": "Gucci",
-"model": "Tennis 1977 Sneakers",
-"colorway": "",
-"style_code": "854436 FAFS4 9074"
-},
-{
-"key": "gucci-driver-web",
-"brand": "Gucci",
-"model": "Driver with Web Detail Loafers",
-"colorway": "",
-"style_code": "854080 AAFU2 2152"
-},
-{
-"key": "fer-signature-762261",
-"brand": "Ferragamo",
-"model": "Signature Low-Top Leather Sneakers",
-"colorway": "",
-"style_code": "021572 762261"
-},
-{
-"key": "fer-storm-728434",
-"brand": "Ferragamo",
-"model": "Storm Leather Low-Top Sneakers",
-"colorway": "Bordeaux",
-"style_code": "02C115 728434"
-},
-{
-"key": "bally-darsyl-u804",
-"brand": "Bally",
-"model": "Darsyl Grained Leather Low-Top Sneakers",
-"colorway": "Ebano",
-"style_code": "MSK09S U804"
-},
-{
-"key": "bally-sweeny",
-"brand": "Bally",
-"model": "Sweeny Leather Penny Loafers",
-"colorway": "Black",
-"style_code": "MSF0DX U901"
-},
-{
-"key": "kenzo-reflective",
-"brand": "Kenzo",
-"model": "Reflective Details Low-Top Sneakers",
-"colorway": "White",
-"style_code": "FF55SN072F65-1"
-},
-{
-"key": "bal-3xl-sock",
-"brand": "Balenciaga",
-"model": "3XL Sock Sneaker",
-"colorway": "Beige",
-"style_code": "758483 W2DG1 2910"
-},
-{
-"key": "fer-derby-perf",
-"brand": "Ferragamo",
-"model": "Derby with Perforated Detailing",
-"colorway": "Black",
-"style_code": "021954 766245"
-},
-{
-"key": "lanvin-curb-grey",
-"brand": "Lanvin",
-"model": "Curb Sneakers",
-"colorway": "Grey",
-"style_code": "FM-SKRK11-DRAG-A20"
-}
+ {
+  "key": "fer-giuneva-763219",
+  "brand": "Salvatore Ferragamo",
+  "model": "Giuneva Logo Embossed Slides",
+  "colorway": "",
+  "style_code": "021678 763219"
+ },
+ {
+  "key": "fer-giuneva-763220",
+  "brand": "Salvatore Ferragamo",
+  "model": "Giuneva Logo Embossed Slides",
+  "colorway": "",
+  "style_code": "021678 763220"
+ },
+ {
+  "key": "fer-giuneva-763218",
+  "brand": "Salvatore Ferragamo",
+  "model": "Giuneva Logo Embossed Slides white",
+  "colorway": "White",
+  "style_code": "021678 763218"
+ },
+ {
+  "key": "fer-giuneva-763221",
+  "brand": "Salvatore Ferragamo",
+  "model": "Giuneva Logo Embossed Slides blue",
+  "colorway": "Blue",
+  "style_code": "021678 763221"
+ },
+ {
+  "key": "cavalli-zebra-loafer",
+  "brand": "Roberto Cavalli",
+  "model": "Zebra Print Leather Loafers",
+  "colorway": "",
+  "style_code": "ONS010 PR007 MT003"
+ },
+ {
+  "key": "bally-quarry-msk0er",
+  "brand": "Bally",
+  "model": "Quarry Leather Low-Top Sneakers",
+  "colorway": "White",
+  "style_code": "MSK0ER"
+ },
+ {
+  "key": "wb-gazelle-pony",
+  "brand": "Adidas Wales Bonner",
+  "model": "Gazelle Pony",
+  "colorway": "",
+  "style_code": ""
+ },
+ {
+  "key": "fer-nima-762761",
+  "brand": "Salvatore Ferragamo",
+  "model": "Nima Technical Knit Running Sneakers",
+  "colorway": "",
+  "style_code": "021285 762761"
+ },
+ {
+  "key": "sl-lax-757317",
+  "brand": "Saint Laurent",
+  "model": "LAX Colour Block Mid-Top Sneakers",
+  "colorway": "",
+  "style_code": "757317 00NAG 9269"
+ }
 ]
