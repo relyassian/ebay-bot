@@ -1,6 +1,6 @@
 # Order + shipping email monitor (Rafael, Dec 2)
 
-Scheduled task "eBay order and shipping email monitor" reads Gmail (relyassian@gmail.com, connector Gmail_a28ecd92) and keeps eBay in step with real shipments.
+Scheduled task "eBay order and shipping email monitor" reads TWO Gmail inboxes: rafsselect@gmail.com (connector Gmail_a46dbaf8; since Dec 13 the eBay account email, so eBay sale/offer/message emails arrive here) AND relyassian@gmail.com (connector Gmail_a28ecd92; store order and shipping emails still go here) and keeps eBay in step with real shipments.
 Read only in Gmail: never reply, send, delete, label or click links.
 
 ## What it watches

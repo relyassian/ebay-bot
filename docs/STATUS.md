@@ -1610,3 +1610,9 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Out-of-stock option is now CONFIRMED ON (read back from eBay, relist run Dec 13 05:18Z) and the daily sync re-asserts it every run (`ensure_out_of_stock_option`), so no listing ends from zero stock again.
 - New `bot/relist.py` (`python -m bot.cli relist-ended`, workflow relist.yml via requests/relist "live"): RelistFixedPriceItem with every size at qty 0, remaps the new item number in source_prices/price_log/drafts_state, Telegram note. First live try: all 7 refused by eBay monthly limit (21919188, $470k). `daily-sync` now retries it every run (continue-on-error). VerifyRelistFixedPriceItem does not exist, so no dry verify.
 - Untested path: the id remap after a successful relist (runs only when eBay accepts). Check data/relist_log.txt after the first success.
+
+## Dec 13 ~1:30 AM ET: eBay account contact changes (Rafael)
+- eBay username changed rafaelelyassian -> **rafsselect** (148 feedback kept; locked until Jan 11, 2027). Account email -> rafsselect@gmail.com, phone -> 212-814-7013, both verified. Account type still Individual; owner name is legal name. Rafael decided NOT to rename/convert the account (keeps reputation + limits).
+- eBay emails now arrive at rafsselect@gmail.com (Gmail_a46dbaf8). Store order/shipping mail still goes to relyassian@gmail.com (Gmail_a28ecd92). The order monitor must read BOTH (docs/order_monitor.md updated).
+- Bot uses the OAuth refresh token, not the username: verify next sync is green.
+- TODO: Raf's Select logo/banner needs an eBay Store (banner) or profile photo (avatar); Store price check pending Rafael's go.
