@@ -1637,3 +1637,6 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 ## Dec 13, 7 AM ET research slot
 - Health: sale-alerts and market runs green (11:51Z). 613 candidate files.
 - Jomashop belts pages 1-2 read (page 2 only via clicking "2" in the UI; ?p=2 by URL returns 1 result). 0 new candidates: Coach reversible belt has no sizes in stock; Burberry Check Webbing B-Buckle has only "Small" (unmappable) and a different color price; Gucci Marmont $378-398 with no coupon; YSL/Bottega/Montblanc/Tumi cost too high or no comps. Belts pages 3-4, bags, wallets still unread.
+
+## Dec 13, 9 AM ET research slot - URGENT
+- eBay refresh token INVALID (invalid_grant) since the 12:24Z messages run (sale-alerts also failing); caused by the username/email/phone change at ~1:22 AM ET. Bot cannot read sales or revise listings. Fix: connect-ebay workflow (run 49118806678 started 14:01Z shows the approval link in its summary); Rafael signs in as rafsselect, agrees, sends the code; then dispatch connect-ebay with the code. Asked Rafael in chat. No research this slot.
