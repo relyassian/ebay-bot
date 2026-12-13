@@ -1640,3 +1640,8 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 
 ## Dec 13, 9 AM ET research slot - URGENT
 - eBay refresh token INVALID (invalid_grant) since the 12:24Z messages run (sale-alerts also failing); caused by the username/email/phone change at ~1:22 AM ET. Bot cannot read sales or revise listings. Fix: connect-ebay workflow (run 49118806678 started 14:01Z shows the approval link in its summary); Rafael signs in as rafsselect, agrees, sends the code; then dispatch connect-ebay with the code. Asked Rafael in chat. No research this slot.
+
+## Dec 13, 10 AM ET monitor slot
+- eBay token still invalid_grant (sale-alerts 14:46Z run still failing on it); waiting on Rafael to approve connect-ebay (run 49118806678 summary) and send the code.
+- Live per stats.json (latest Dec 11): 311 of 395 products live>0 (goal 500); stats not updating while the token is dead.
+- No source rows refreshed, no new candidates this slot (prioritized the token outage). Next monitor Mon Dec 14 10 AM ET.
