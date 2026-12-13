@@ -1626,3 +1626,7 @@ My disagreements/limits: no fabricated "original price" (real prior price or rea
 - Health: sale-alerts green (every ~25 min through 09:42Z). Notices: 76, mostly the known Style/material misses (not guessed). Jomashop reader works in Rafael's Chrome (productDetail via fetch; output must avoid "=" and "&" characters or the tool blocks it).
 - 1 new candidate pushed: Burberry Leather Reversible B Cut Belt 8080803, sizes 90-110 cm, cost $104.95 (190.82 x 0.55 BF45), first-estimate price $229.99 (net ~$83 via bot.profit); market.py re-prices. Skipped: Burberry B Buckle (Small/Medium/Large only, size unmappable), Rocking Horse (price read inconsistent), Gucci Marmont ($219+ cost, no comps).
 - Not done: remaining Jomashop belts pages 2-4, bags, wallets; source_prices refresh of stale GOAT/Nordstrom/StockX rows.
+
+## Dec 13, 7 AM ET research slot
+- Health: sale-alerts and market runs green (11:51Z). 613 candidate files.
+- Jomashop belts pages 1-2 read (page 2 only via clicking "2" in the UI; ?p=2 by URL returns 1 result). 0 new candidates: Coach reversible belt has no sizes in stock; Burberry Check Webbing B-Buckle has only "Small" (unmappable) and a different color price; Gucci Marmont $378-398 with no coupon; YSL/Bottega/Montblanc/Tumi cost too high or no comps. Belts pages 3-4, bags, wallets still unread.
