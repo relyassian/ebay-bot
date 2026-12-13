@@ -1,98 +1,83 @@
 {
- "checked": "2026-12-13T10:03:48Z",
+ "checked": "2026-12-13T11:52:05Z",
  "items": {
-  "bally-perthy-i9s1": {
+  "fer-giuneva-763219": {
+   "n": 7,
+   "median": 162.99,
+   "cheapest": 85.81,
+   "p25": 149.99,
+   "top": [
+    "Ferragamo Giuneva Logo Embossed Slides",
+    "Authentic Ferragamo Giuneva Logo Embossed Slides MSR $495- $149.99"
+   ]
+  },
+  "fer-giuneva-763220": {
+   "n": 7,
+   "median": 162.99,
+   "cheapest": 85.81,
+   "p25": 149.99,
+   "top": [
+    "Ferragamo Giuneva Logo Embossed Slides",
+    "Authentic Ferragamo Giuneva Logo Embossed Slides MSR $495- $149.99"
+   ]
+  },
+  "fer-giuneva-763218": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "fer-giuneva-763221": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "cavalli-zebra-loafer": {
    "n": 1,
-   "median": 449.99,
-   "cheapest": 449.99,
-   "p25": 449.99,
+   "median": 243.99,
+   "cheapest": 243.99,
+   "p25": 243.99,
    "top": [
-    "Bally Grained Leather Perthy Loafers Black Men's Authentic New"
+    "Roberto Cavalli Zebra-Print Leather Loafers"
    ]
   },
-  "bally-charlex": {
+  "bally-quarry-msk0er": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "gucci-tennis-1977": {
-   "n": 46,
-   "median": 577.0,
-   "cheapest": 280.0,
-   "p25": 499.0,
+  "wb-gazelle-pony": {
+   "n": 3,
+   "median": 250.0,
+   "cheapest": 115.0,
+   "p25": 115.0,
    "top": [
-    "Gucci Tennis 1977 'Ink Blue' Men's Canvas Designer Casual Sneakers",
-    "Gucci Tennis 1977 Denim Low-Top Sneakers Blue GG Web Stripe Lace-Up 859219"
+    "Adidas X Wales Bonner Gazelle Indoor Pony, Brown, Men\u2019s Size US 11.5",
+    "adidas Originals Wales Bonner x Gazelle Pony Low Top Sneaker KK3640 Brown Beige"
    ]
   },
-  "gucci-driver-web": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "fer-nima-762761": {
+   "n": 2,
+   "median": 469.11,
+   "cheapest": 308.32,
+   "p25": 308.32,
+   "top": [
+    "Ferragamo Nima Technical Knit Running Sneakers, Size 7",
+    "Ferragamo Nima Technical Knit Running Sneakers"
+   ]
   },
-  "fer-signature-762261": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "fer-storm-728434": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "bally-darsyl-u804": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "bally-sweeny": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "kenzo-reflective": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "bal-3xl-sock": {
+  "sl-lax-757317": {
    "n": 1,
-   "median": 465.29,
-   "cheapest": 465.29,
-   "p25": 465.29,
+   "median": 776.99,
+   "cheapest": 776.99,
+   "p25": 776.99,
    "top": [
-    "Size 15 - Balenciaga 3XL Sock Sneaker Beige"
-   ]
-  },
-  "fer-derby-perf": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "lanvin-curb-grey": {
-   "n": 6,
-   "median": 450.0,
-   "cheapest": 220.0,
-   "p25": 250.0,
-   "top": [
-    "Men size 8-12 Lanvin curb sneakers blue, grey, and white brand new condition",
-    "lanvin curb sneakers black and grey(size 11,brand new)"
+    "Saint Laurent Lax Colour-Block Mid-Top Sneakers"
    ]
   }
  }
