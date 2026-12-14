@@ -1679,3 +1679,7 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 ## Dec 14 5:00 AM ET research run (lean)
 - Token check: see sales.yml runs (green). No new listing research this slot; Nordstrom Rack row re-verify (237 rows) still pending. Off-White size 8 still unavailable (9:47 PM check); checks resume 7:10 AM.
 - Dec 14 7:10 AM ET: Off-White size 8 still 'Not available in White Black' at Nordstrom Rack.
+
+## Dec 14 9:00 AM ET research run
+- Token OK (sales.yml green). Nordstrom Rack has 23 distinct product URLs behind the 237 rows (biggest: bruno-magli-magnifico-low-top 68 rows, bruno-magli-domenico 29, arden-chelsea-boot 19). Method learned: page text shows "Unavailable" next to the color even when sizes are buyable (it is a struck-through OTHER swatch); the reliable test is click the size, then read "Shipping to 11021 ... Arrives <date>" + Add to Bag. Per-size "Not available in <color>" text = out of stock.
+- Verified: Bruno Magli Magnifico (Black) size 9 buyable at $99.97, free shipping over $89, arrives Dec 18. Other sizes/products not yet re-verified.
