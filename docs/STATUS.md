@@ -1665,3 +1665,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 - Token OK: sale-alerts chain green (last completed 19:25Z, one in progress). Next research slot scheduled for 5 PM ET (trig_014cdHB2FfYkP52fjwTBeB3k).
 - Off-White 03-15574-27858 size 8 (ship-by Dec 16): checked Nordstrom Rack with ZIPs 11021, 08759 and 10003 (all "only available in store", no pickup stores); END, Cettire, Italist, Mytheresa, Farfetch, Neiman, Saks, SSENSE, StockX: nothing. eBay size-8 listings are AG items arriving Dec 18 to Jan 4 (too late) and $195.99 one has contradictory specifics. Plan: re-check Mon 7 AM; Dec 15 6 PM ask Rafael (extra-days message to buyer, or cancel as last resort).
 - RISK: 237 source_prices rows come from Nordstrom Rack (read Dec 7 from page data, not Add-to-Bag for Rafael's ZIP). Dec 13 shows the page data can say sellable when it is not for him. Re-verify these by ZIP/Add-to-Bag state, oldest first, before relying on them for new sales.
+
+## Dec 13 7:00 PM ET research run (lean)
+- Token OK: sales.yml green (last completed 23:13Z, one in progress). Banners for Facebook/YouTube/X/TikTok made (brand/). Off-White size 8 still unavailable at Nordstrom Rack (6:40 PM check). No new listing research this slot; Nordstrom Rack row re-verify still pending.
