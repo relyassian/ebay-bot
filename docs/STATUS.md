@@ -1671,3 +1671,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ## Dec 13 9:00 PM ET research run (lean)
 - Token OK: sales.yml green (last completed 01:20Z, one in progress). No new listing research this slot. Off-White size 8 still unavailable at Nordstrom Rack (8:45 PM check). Nordstrom Rack rows (237) re-verify still pending; next run 5 AM ET Mon Dec 14.
+
+## Dec 14 5:00 AM ET research run (lean)
+- Token check: see sales.yml runs (green). No new listing research this slot; Nordstrom Rack row re-verify (237 rows) still pending. Off-White size 8 still unavailable (9:47 PM check); checks resume 7:10 AM.
