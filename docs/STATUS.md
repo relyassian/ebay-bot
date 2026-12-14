@@ -1688,3 +1688,8 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 - Dec 14: Bally Darsyl (820429839637) buyer nq_797 wants 10.5: Jomashop page lists only brand sizes 5/6/7 (US 6/7/8) in stock; Google shows other stores (Maison de Bouchard $300 sizes 8-11 but model may be Darsyl Outline, unverified; Level Shoes $660 different SKU) - no confirmed US 10.5 of MSK09S-U901 black. NOT replied to buyer yet.
 - Dec 14 2:10 PM ET: replied to nq_797 (Bally Darsyl 10.5): only size 8 available. Sent via messages.yml with Rafael's OK.
 - Dec 14 2:30 PM ET: Off-White 03-15574-27858 other sources: StockX canvas high-top White/Black (IA119C99 FAB004) has no asks; StockX Vulcanized Hi White Black is the leather IA225C99 (different item); GOAT High Top Vulcanized White Black $614 (far above ~$265 break-even). No viable source. Dec 13 misses: END, Cettire, Italist, Mytheresa, Farfetch, Neiman, Saks, SSENSE.
+
+## Dec 14 3 PM ET run
+- Desk: both inboxes clean (only our own nq_797 reply notice); message check: 0 unanswered. Token OK (sales.yml chain running).
+- Off-White US 8 recheck (web search): results are the leather IA225C99 or other models; no canvas high-top White/Black size 8 source found. Nordstrom 30-min check continues. No cancel, no buyer message (Rafael Dec 14 2:21 PM).
+- Source-price refresh not done this slot (Nordstrom Rack row refresh pending).
