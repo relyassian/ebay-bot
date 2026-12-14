@@ -1668,3 +1668,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ## Dec 13 7:00 PM ET research run (lean)
 - Token OK: sales.yml green (last completed 23:13Z, one in progress). Banners for Facebook/YouTube/X/TikTok made (brand/). Off-White size 8 still unavailable at Nordstrom Rack (6:40 PM check). No new listing research this slot; Nordstrom Rack row re-verify still pending.
+
+## Dec 13 9:00 PM ET research run (lean)
+- Token OK: sales.yml green (last completed 01:20Z, one in progress). No new listing research this slot. Off-White size 8 still unavailable at Nordstrom Rack (8:45 PM check). Nordstrom Rack rows (237) re-verify still pending; next run 5 AM ET Mon Dec 14.
