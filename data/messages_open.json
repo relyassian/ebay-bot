@@ -1,6 +1,13 @@
 {
- "at": "2026-12-14T14:01:00+00:00",
- "unanswered": [],
+ "at": "2026-12-14T15:01:09+00:00",
+ "unanswered": [
+  {
+   "message_id": "6757500870019",
+   "sender": "nq_797",
+   "item_id": "820429839637",
+   "body": "I need 10.5"
+  }
+ ],
  "history": [
   {
    "message_id": "3553221590010",
@@ -170,6 +177,16 @@
    "status": "Answered",
    "date": "2026-12-06T06:59:42.000Z",
    "question": "I am interested in this boot, but I would like to know the measurement from toe to heel for a men\u2019s size 8. I am a US size 9, but I previously bought a pair of Balenciaga boots in a size 41\u2014which are supposed to be a US size 9\u2014and they ended up being too big for me.",
+   "response": ""
+  },
+  {
+   "message_id": "6757500870019",
+   "sender": "nq_797",
+   "item_id": "820429839637",
+   "title": "Bally Darsyl Leather Low Top Sneakers Black Men's Authentic New",
+   "status": "Unanswered",
+   "date": "2026-12-14T14:49:22.000Z",
+   "question": "I need 10.5",
    "response": ""
   },
   {
