@@ -1693,3 +1693,8 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 - Desk: both inboxes clean (only our own nq_797 reply notice); message check: 0 unanswered. Token OK (sales.yml chain running).
 - Off-White US 8 recheck (web search): results are the leather IA225C99 or other models; no canvas high-top White/Black size 8 source found. Nordstrom 30-min check continues. No cancel, no buyer message (Rafael Dec 14 2:21 PM).
 - Source-price refresh not done this slot (Nordstrom Rack row refresh pending).
+
+## Dec 14 5 PM ET run
+- Desk: inboxes clean (only an unrelated Amazon order mail), 0 unanswered buyer messages. eBay token OK (sales.yml chain running).
+- Off-White US 8: Nordstrom checks through 4:47 PM all unavailable; no new source. Rafael asked "give up?" at 4:26 PM; recommended deadline Dec 15 6 PM ET, then ask OK to cancel as out of stock (GOAT $614 = about $350 loss). No cancel/buyer message without his OK.
+- Source-price refresh still pending (no rows refreshed this slot).
