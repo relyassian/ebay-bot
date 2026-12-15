@@ -1703,3 +1703,7 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 - Desk: inboxes empty (2h), 0 unanswered buyer messages. eBay token OK (sales.yml chain running).
 - Off-White US 8: Nordstrom checks through 6:47 PM all unavailable. No new source. Waiting for Rafael's decision at Dec 15 6 PM ET (cancel vs keep looking).
 - Source-price refresh and other-store recheck not done this slot.
+
+## Dec 14 9 PM ET run
+- eBay token OK (sales.yml chain in progress). Nordstrom Off-White US 8 checks through 8:47 PM all unavailable after clicking the size. No new source; no cancel or buyer message. Waiting for Rafael's decision at Dec 15 6 PM ET.
+- Source-price refresh and other-store recheck not done this slot (Firecrawl out of credits until about 11:35 PM ET).
