@@ -1727,3 +1727,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ### Dec 15 11 AM ET research run
 - Token OK (sale-alerts in progress). No source refresh or other-store recheck: Firecrawl out of credits until 2026-12-16T04:35Z. Off-White US 8: Nordstrom still unavailable (10:10, 10:40 AM). Decision with Rafael at 6 PM ET.
+
+### Dec 15 1 PM ET research run
+- Token OK. No refresh/other-store recheck (Firecrawl out until 2026-12-16T04:35Z). Nordstrom US 8 unavailable through 12:40 PM.
