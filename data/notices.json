@@ -1583,5 +1583,20 @@
   "kind": "problem",
   "text": "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
   "at": "2026-12-15T12:35:30+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "comme-des-garcons-x-converse-chuck-taylor-sneakers-beige-az-k129-051-beige: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to ",
+  "at": "2026-12-15T12:41:05+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "gallery-dept-gd-logo-dusty-tee-white-top043-cleanwhite: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 245.39 more in t",
+  "at": "2026-12-15T12:41:05+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "hed-mayner-pleated-denim-pants-blue-hmmc67021ahc190-455: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 245.39 more in ",
+  "at": "2026-12-15T12:41:05+00:00"
  }
 ]
