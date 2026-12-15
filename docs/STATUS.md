@@ -1698,3 +1698,8 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 - Desk: inboxes clean (only an unrelated Amazon order mail), 0 unanswered buyer messages. eBay token OK (sales.yml chain running).
 - Off-White US 8: Nordstrom checks through 4:47 PM all unavailable; no new source. Rafael asked "give up?" at 4:26 PM; recommended deadline Dec 15 6 PM ET, then ask OK to cancel as out of stock (GOAT $614 = about $350 loss). No cancel/buyer message without his OK.
 - Source-price refresh still pending (no rows refreshed this slot).
+
+## Dec 14 7 PM ET run
+- Desk: inboxes empty (2h), 0 unanswered buyer messages. eBay token OK (sales.yml chain running).
+- Off-White US 8: Nordstrom checks through 6:47 PM all unavailable. No new source. Waiting for Rafael's decision at Dec 15 6 PM ET (cancel vs keep looking).
+- Source-price refresh and other-store recheck not done this slot.
