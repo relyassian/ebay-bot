@@ -1724,3 +1724,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 - No new candidates pushed, no drafts fixed, no sizes flagged under $50 (no new numbers read).
 - Off-White US 8 (03-15574-27858): Nordstrom checks through 9:40 AM unavailable; decision with Rafael at 6 PM ET.
 - Next: stale-row refresh after credits return (Dec 16 10 AM run).
+
+### Dec 15 11 AM ET research run
+- Token OK (sale-alerts in progress). No source refresh or other-store recheck: Firecrawl out of credits until 2026-12-16T04:35Z. Off-White US 8: Nordstrom still unavailable (10:10, 10:40 AM). Decision with Rafael at 6 PM ET.
