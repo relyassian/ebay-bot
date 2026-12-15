@@ -1707,3 +1707,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 ## Dec 14 9 PM ET run
 - eBay token OK (sales.yml chain in progress). Nordstrom Off-White US 8 checks through 8:47 PM all unavailable after clicking the size. No new source; no cancel or buyer message. Waiting for Rafael's decision at Dec 15 6 PM ET.
 - Source-price refresh and other-store recheck not done this slot (Firecrawl out of credits until about 11:35 PM ET).
+
+## Dec 15 5 AM ET run
+- eBay token OK (sales.yml chain running). Firecrawl still out of credits (next reset 2026-12-16T04:35Z). Off-White US 8: Nordstrom checks through 9:47 PM ET unavailable; no new source. Source-price refresh and other-store recheck not done this slot. Decision point still Dec 15 6 PM ET (ask Rafael OK to cancel as out of stock).
