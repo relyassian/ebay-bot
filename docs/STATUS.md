@@ -1717,3 +1717,10 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ## Dec 15 (first Nordstrom check of the day, 7:10 AM ET)
 - Off-White US 8 still unavailable after clicking the size; checks through 8:10 AM all unavailable. Decision point Dec 15 6 PM ET unchanged.
+
+### Dec 15 10 AM ET price/stock monitor
+- Token OK (sale-alerts chain in progress). Live products with a live size: 311 (893 live sizes) per data/stats.json of Dec 13 (latest snapshot).
+- source_prices.csv: 627 rows checked <12h, 1060 rows >48h old. No re-reads today: Firecrawl out of credits until 2026-12-16T04:35Z, Jomashop tab not used.
+- No new candidates pushed, no drafts fixed, no sizes flagged under $50 (no new numbers read).
+- Off-White US 8 (03-15574-27858): Nordstrom checks through 9:40 AM unavailable; decision with Rafael at 6 PM ET.
+- Next: stale-row refresh after credits return (Dec 16 10 AM run).
