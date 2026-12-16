@@ -1750,3 +1750,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ## Dec 16 11 AM ET research run
 - Token OK. Firecrawl out until 2026-12-17T04:35Z; no refresh. Off-White US 8: no new source; Nordstrom unavailable at 10 AM. Cancel-or-wait question unanswered.
+
+## Dec 16 1 PM ET research run
+- Token OK. Firecrawl out until 2026-12-17T04:35Z; no refresh. Off-White US 8: no new source; cancel-or-wait unanswered. Desk: quiet, 0 unanswered buyer messages.
