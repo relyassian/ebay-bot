@@ -1759,3 +1759,6 @@ Desk quiet (promo/notification mail only, 0 unanswered buyer messages, sale-aler
 
 ## Dec 16 3:18 PM ET Rafael: "not yet" (re cancel-or-keep-watching)
 Decision: do NOT cancel order 03-15574-27858 yet; keep watching (Nordstrom 4x/day, other stores on research runs). Stop re-asking every reply; raise again only if a source appears, or Dec 17 morning (ship-by already passed).
+
+## Dec 16 5 PM ET desk + research + Raf Select
+All light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts running, token OK. Firecrawl out until 2026-12-17T04:35Z so no source refresh. Merged monitor into research run per Rafael (15:30 ET).
