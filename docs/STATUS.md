@@ -1747,3 +1747,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ### Dec 16 10 AM ET (monitor + desk + Nordstrom + Raf's Select)
 - Token OK (sale-alerts in progress). Desk: inboxes quiet, 0 unanswered buyer messages. Off-White US 8: Nordstrom unavailable after click (first check of Dec 16); no new source; cancel-or-wait question to Rafael unanswered. Stock monitor: Firecrawl out until 2026-12-17T04:35Z, Jomashop re-reads not run this slot; no sizes flagged (no new numbers). Raf's Select: nothing to label; no supplier research this slot.
+
+## Dec 16 11 AM ET research run
+- Token OK. Firecrawl out until 2026-12-17T04:35Z; no refresh. Off-White US 8: no new source; Nordstrom unavailable at 10 AM. Cancel-or-wait question unanswered.
