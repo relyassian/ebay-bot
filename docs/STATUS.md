@@ -1730,3 +1730,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ### Dec 15 1 PM ET research run
 - Token OK. No refresh/other-store recheck (Firecrawl out until 2026-12-16T04:35Z). Nordstrom US 8 unavailable through 12:40 PM.
+
+## Dec 16 5 AM ET research run
+- eBay token OK (sale-alerts chain in progress). Firecrawl still out of credits, now until 2026-12-17T04:35Z, so no source refresh or other-store recheck. Off-White US 8: no new source; Nordstrom checks now 4x/day (10 AM, 2, 6, 10 PM ET). No cancel or buyer message (Rafael has not answered).
