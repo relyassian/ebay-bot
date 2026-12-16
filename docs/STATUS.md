@@ -1756,3 +1756,6 @@ Rafael's screenshot (ship to 11021): Nordstrom Rack White/Black size 8 shows "No
 
 ## Dec 16 3 PM ET desk + research run
 Desk quiet (promo/notification mail only, 0 unanswered buyer messages, sale-alerts running). Research light: Firecrawl out of credits until 2026-12-17T04:35Z, no new source for Off-White US 8. 2 PM Nordstrom check: size 8 unavailable. Open cancel-or-wait question to Rafael still unanswered.
+
+## Dec 16 3:18 PM ET Rafael: "not yet" (re cancel-or-keep-watching)
+Decision: do NOT cancel order 03-15574-27858 yet; keep watching (Nordstrom 4x/day, other stores on research runs). Stop re-asking every reply; raise again only if a source appears, or Dec 17 morning (ship-by already passed).
