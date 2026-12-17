@@ -239,6 +239,13 @@ def _main(argv=None) -> int:
                 for m in _re.findall(rf"<(?:\w+:)?{tag}[ >].*?</(?:\w+:)?{tag}>", raw, flags=_re.S):
                     clean = _re.sub(r'<(/?)ns\d+:', lambda mm: '<' + mm.group(1), m)[:3000]
                     out.append(f"== {iid} {tag}\n{clean}")
+        try:    # read-only: the account-level "exclude shipping locations" list (Dec 17: a Mexico buyer could not buy)
+            prefs = _call("GetUserPreferences", "<ShowSellerExcludeShipToLocationPreference>true</ShowSellerExcludeShipToLocationPreference>", tok)
+            praw = _ET.tostring(prefs, encoding="unicode")
+            praw = _re.sub(r'<(/?)ns\d+:', lambda mm: '<' + mm.group(1), praw)
+            out.append("== ACCOUNT SellerExcludeShipToLocationPreference\n" + praw[:3000])
+        except Exception as e:
+            out.append(f"== ACCOUNT SellerExcludeShipToLocationPreference\nerror: {str(e)[:300]}")
         (ROOT / "data" / "shipping_dump.txt").write_text("\n".join(out))
         return 0
     if args.cmd == "catalog":
