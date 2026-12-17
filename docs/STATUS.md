@@ -1765,3 +1765,5 @@ All light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts
 
 ## Dec 16 7 PM ET desk + research
 Light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts running, token OK. Firecrawl out until 2026-12-17T04:35Z. 6 PM Nordstrom: all sizes 6-10 unavailable online.
+
+- Dec 16 10 PM ET desk + Nordstrom: inboxes quiet, 0 unanswered messages; Nordstrom US 8 still unavailable after click (sizes 6-10 all unavailable, only in store). Order 03-15574-27858 not cancelled per Rafael "not yet"; raise once Dec 17 morning.
