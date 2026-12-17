@@ -1779,3 +1779,6 @@ Token OK (sales-alerts running). 320 live listings (goal 500); all 320 newest so
 ## Dec 17 ~10 AM ET: Off-White US 8 big check + Mexico
 - Off-White Arrow Vulc canvas high top White/Black US 8 (order 03-15574-27858, sold $297.49, break-even ~$265): no buyable source. Nordstrom Rack sizes 6-10 out (online), StockX no asks, GOAT only Mid 'White Burgundy' $250 (other colorway), DSW Bone/Taupe US 8 out, END page 404, Italist white low-top (OMIA293) US 8 $446 (different model, loses ~$150). Rafael messages buyer himself; bot does not.
 - Mexico: item 820448321359 already ShipToLocations=Worldwide, no listing-level exclusions; account exclude list not readable via API. Likely account-level Exclude Shipping Locations or EIS coverage. Buyer message 6773744006019 left unanswered.
+
+## Dec 17 3 PM ET desk + research
+Desk: inboxes quiet (promos only), no sales/store mail; only open buyer message is Mexico (not re-flagged). Research/monitor: token OK (sales chain running), light pass, no new candidates; stale rows still need a browser pass (Firecrawl out until Dec 18 04:35Z). Next: desk 4 PM, research 5 PM, Nordstrom Off-White 6 PM.
