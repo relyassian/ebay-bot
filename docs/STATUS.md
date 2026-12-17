@@ -1775,3 +1775,7 @@ Light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts run
 
 ## Dec 17 5 AM ET research + monitor
 Token OK (sales-alerts running). 320 live listings (goal 500); all 320 newest source rows are older than 12h (Jomashop 187, GOAT 56, Nordstrom 32 rows). Nordstrom re-check: Bruno Magli Magnifico size 9 buyable at $99.97 (read after clicking size; ships Dec 21). Rest of Nordstrom/GOAT/Jomashop rows not re-read this run: full re-verification needs a dedicated pass. No new candidates. Off-White US 8: no new source.
+
+## Dec 17 ~10 AM ET: Off-White US 8 big check + Mexico
+- Off-White Arrow Vulc canvas high top White/Black US 8 (order 03-15574-27858, sold $297.49, break-even ~$265): no buyable source. Nordstrom Rack sizes 6-10 out (online), StockX no asks, GOAT only Mid 'White Burgundy' $250 (other colorway), DSW Bone/Taupe US 8 out, END page 404, Italist white low-top (OMIA293) US 8 $446 (different model, loses ~$150). Rafael messages buyer himself; bot does not.
+- Mexico: item 820448321359 already ShipToLocations=Worldwide, no listing-level exclusions; account exclude list not readable via API. Likely account-level Exclude Shipping Locations or EIS coverage. Buyer message 6773744006019 left unanswered.
