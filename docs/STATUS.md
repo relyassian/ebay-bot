@@ -1767,3 +1767,6 @@ All light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts
 Light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts running, token OK. Firecrawl out until 2026-12-17T04:35Z. 6 PM Nordstrom: all sizes 6-10 unavailable online.
 
 - Dec 16 10 PM ET desk + Nordstrom: inboxes quiet, 0 unanswered messages; Nordstrom US 8 still unavailable after click (sizes 6-10 all unavailable, only in store). Order 03-15574-27858 not cancelled per Rafael "not yet"; raise once Dec 17 morning.
+
+## Dec 17 5 AM ET research + monitor
+Token OK (sales-alerts running). 320 live listings (goal 500); all 320 newest source rows are older than 12h (Jomashop 187, GOAT 56, Nordstrom 32 rows). Nordstrom re-check: Bruno Magli Magnifico size 9 buyable at $99.97 (read after clicking size; ships Dec 21). Rest of Nordstrom/GOAT/Jomashop rows not re-read this run: full re-verification needs a dedicated pass. No new candidates. Off-White US 8: no new source.
