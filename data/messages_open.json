@@ -1,6 +1,13 @@
 {
- "at": "2026-12-17T03:00:51+00:00",
- "unanswered": [],
+ "at": "2026-12-17T12:01:10+00:00",
+ "unanswered": [
+  {
+   "message_id": "6773744006019",
+   "sender": "abrahammanuemarquezmelende-0",
+   "item_id": "820448321359",
+   "body": "Hola, rafsselect:\nMe gustar\u00eda comprar este art\u00edculo, pero el env\u00edo a mi pa\u00eds no est\u00e1 disponible. \u00bfPodr\u00edas habilitar el env\u00edo a M\u00e9xico?"
+  }
+ ],
  "history": [
   {
    "message_id": "3553221590010",
@@ -160,6 +167,16 @@
    "status": "Answered",
    "date": "2026-12-03T09:42:45.000Z",
    "question": "Good day \nIs the size option in ferragamo size or US size ",
+   "response": ""
+  },
+  {
+   "message_id": "6773744006019",
+   "sender": "abrahammanuemarquezmelende-0",
+   "item_id": "820448321359",
+   "title": "Ferragamo Fulvio Leather Ankle Boots Black Men's New",
+   "status": "Unanswered",
+   "date": "2026-12-17T07:52:43.000Z",
+   "question": "Hola, rafsselect:\nMe gustar\u00eda comprar este art\u00edculo, pero el env\u00edo a mi pa\u00eds no est\u00e1 disponible. \u00bfPodr\u00edas habilitar el env\u00edo a M\u00e9xico?",
    "response": ""
   },
   {
