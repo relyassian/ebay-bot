@@ -1762,3 +1762,6 @@ Decision: do NOT cancel order 03-15574-27858 yet; keep watching (Nordstrom 4x/da
 
 ## Dec 16 5 PM ET desk + research + Raf Select
 All light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts running, token OK. Firecrawl out until 2026-12-17T04:35Z so no source refresh. Merged monitor into research run per Rafael (15:30 ET).
+
+## Dec 16 7 PM ET desk + research
+Light: no sale/store/tracking mail, 0 unanswered buyer messages, sale-alerts running, token OK. Firecrawl out until 2026-12-17T04:35Z. 6 PM Nordstrom: all sizes 6-10 unavailable online.
