@@ -1782,3 +1782,6 @@ Token OK (sales-alerts running). 320 live listings (goal 500); all 320 newest so
 
 ## Dec 17 3 PM ET desk + research
 Desk: inboxes quiet (promos only), no sales/store mail; only open buyer message is Mexico (not re-flagged). Research/monitor: token OK (sales chain running), light pass, no new candidates; stale rows still need a browser pass (Firecrawl out until Dec 18 04:35Z). Next: desk 4 PM, research 5 PM, Nordstrom Off-White 6 PM.
+
+## Dec 18 5 AM ET research+monitor
+Token OK (sales chain success). No new research. All 392 products still have newest source row >12h old (Jomashop reads Dec 17, GOAT Dec 8, Nordstrom Dec 7); a real pass needs Rafaels Chrome for Jomashop. Off-White US 8 still unavailable at Nordstrom Rack (10 PM Dec 17); Nordstrom check chain ended per its task.
