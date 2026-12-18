@@ -1790,3 +1790,9 @@ Desk: inboxes quiet (promos only), no sales/store mail; only open buyer message 
 
 ## Dec 18 5 AM ET research+monitor
 Token OK (sales chain success). No new research. All 392 products still have newest source row >12h old (Jomashop reads Dec 17, GOAT Dec 8, Nordstrom Dec 7); a real pass needs Rafaels Chrome for Jomashop. Off-White US 8 still unavailable at Nordstrom Rack (10 PM Dec 17); Nordstrom check chain ended per its task.
+
+## Dec 18 12:30 PM ET (desk + Rafael's instructions)
+- Rafael 11:53-11:55 AM: read ONLY rafsselect@gmail.com from now on (stop reading relyassian); answer every buyer message as soon as possible.
+- Mexico buyer (abrahammanuemarquezmelende-0, item 820448321359): holding reply sent in Spanish + English (requests/messages/mexico-holding-20261218.json, processed; seen in Sent). Seller Hub > Shipping preferences > Exclude shipping locations: every region shows (0) excluded, Mexico is NOT excluded, so the block is not our exclusion list (likely eBay International Shipping coverage). Nothing changed on eBay.
+- Correction: Jomashop rows were re-read Dec 18 11:00 UTC (6 AM ET, 417 rows), so they are NOT stale. Only GOAT (Dec 8), Nordstrom Rack (Dec 7) and StockX (Dec 4-6) rows are old.
+- Seller Hub overview: 417 active listings, 0 unread member messages.
