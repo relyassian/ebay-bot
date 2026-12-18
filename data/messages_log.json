@@ -70,5 +70,13 @@
   "buyer": "abrahammanuemarquezmelende-0",
   "question": "Hola, rafsselect:\nMe gustar\u00eda comprar este art\u00edculo, pero el env\u00edo a mi pa\u00eds no est\u00e1 disponible. \u00bfPodr\u00edas habilitar el env\u00edo a M\u00e9xico?",
   "body": "Hola, gracias por su inter\u00e9s y disculpe la demora. Estamos revisando c\u00f3mo habilitar el env\u00edo a M\u00e9xico para este art\u00edculo y le confirmaremos pronto.\n\nHello, thank you for your interest, and sorry for the delay. We are looking into enabling shipping to Mexico for this item and will confirm shortly."
+ },
+ {
+  "at": "2026-12-18T18:15:54+00:00",
+  "file": "offwhite-update-20261218.json",
+  "status": "refused",
+  "item_id": "820448321599",
+  "buyer": "andbor-7138",
+  "error": "no unanswered message from that buyer on that item (already answered, or wrong item/buyer)"
  }
 ]
