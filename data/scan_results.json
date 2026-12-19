@@ -1,84 +1,66 @@
 {
- "checked": "2026-12-18T16:53:54Z",
+ "checked": "2026-12-19T12:05:42Z",
  "items": {
-  "fer-giuneva-763219": {
-   "n": 6,
-   "median": 162.99,
-   "cheapest": 85.81,
-   "p25": 149.99,
-   "top": [
-    "Ferragamo Giuneva Logo Embossed Slides",
-    "Authentic Ferragamo Giuneva Logo Embossed Slides MSR $495- $149.99"
-   ]
-  },
-  "fer-giuneva-763220": {
-   "n": 6,
-   "median": 162.99,
-   "cheapest": 85.81,
-   "p25": 149.99,
-   "top": [
-    "Ferragamo Giuneva Logo Embossed Slides",
-    "Authentic Ferragamo Giuneva Logo Embossed Slides MSR $495- $149.99"
-   ]
-  },
-  "fer-giuneva-763218": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "fer-giuneva-763221": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "cavalli-zebra-loafer": {
-   "n": 1,
-   "median": 243.99,
-   "cheapest": 243.99,
-   "p25": 243.99,
-   "top": [
-    "Roberto Cavalli Zebra-Print Leather Loafers"
-   ]
-  },
-  "bally-quarry-msk0er": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "wb-gazelle-pony": {
-   "n": 4,
-   "median": 222.45,
-   "cheapest": 115.0,
-   "p25": 194.9,
-   "top": [
-    "Adidas X Wales Bonner Gazelle Indoor Pony, Brown, Men\u2019s Size US 11.5",
-    "Adidas x Wales Bonner Gazelle Pony Aurora Coffee Wonder White KK3640 Authentic"
-   ]
-  },
-  "fer-nima-762761": {
+  "jom-dolce-768332": {
    "n": 3,
-   "median": 308.32,
-   "cheapest": 305.28,
-   "p25": 305.28,
+   "median": 295.99,
+   "cheapest": 230.99,
+   "p25": 230.99,
    "top": [
-    "Ferragamo Nima Technical Knit Running Sneakers, Size 9",
-    "Ferragamo Nima Technical Knit Running Sneakers, Size 7"
+    "Ferragamo Dolce Open-Toe Sandals Z-2R9SX",
+    "Ferragamo Dolce Open-Toe Sandals"
    ]
   },
-  "sl-lax-757317": {
+  "jom-dolce-772060": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "jom-giunone-760634": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "jom-burb-mules-8083577": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "jom-devis-768459": {
    "n": 1,
-   "median": 776.99,
-   "cheapest": 776.99,
-   "p25": 776.99,
+   "median": 499.99,
+   "cheapest": 499.99,
+   "p25": 499.99,
    "top": [
-    "Saint Laurent Lax Colour-Block Mid-Top Sneakers"
+    "$995 Mens Ferragamo \"Devis\" Chunky Leather Derby Dress Shoes Off-White 8.5 D"
    ]
+  },
+  "jom-planker-601898": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "jom-mm6-court-sh1ws0003": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
+  },
+  "jom-cavalli-hnlza1": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
   }
  }
 }
