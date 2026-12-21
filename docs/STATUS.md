@@ -1826,4 +1826,5 @@ Token OK (sales chain success). No new research. All 392 products still have new
 2. Email management: how Claude deletes/organizes mail (current rule: label only, never archive/delete; needs his decision).
 3. Claude buying items itself (confirm profit, coupons, discounts, then buy; CLAUDE.md rule 10 "never auto-buy" not yet changed).
 4. Off-White buyer andbor-7138 (order 03-15574-27858): message never delivered, availability search, how to send.
-5. Other items he may add.
+5. Feedback: respond to buyer feedback (positive and negative), leave feedback for buyers, ways to raise stars and views (Rafael, Dec 21 2:52 PM).
+6. Other items he may add.
