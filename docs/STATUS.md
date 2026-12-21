@@ -1839,3 +1839,6 @@ Checks and fixes via Claude's own browser; delete unneeded rafsselect mail and k
 
 ## Dec 21 6:17 PM ET: Rafael's additions
 Fast buyer-message replies (15-min watch queued; bot alert is a to-do); add in-stock sizes that clear $50 without asking (Off-White White/Black US 11 qualifies: net ~$57 at $289.99, cost $179.97, no reship); accounts created as sales come in; Claude buying alone OFF for now.
+
+## Dec 21 ~6:40 PM ET: Off-White 820448321599 revised directly on eBay (Chrome, Rafael's Windows PC "Browser 1")
+Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live sizes set to $289.99 (the active markdown sale showed $269.99, which nets only ~$41, under the $50 floor; the revise drops the listing from the sale). Size 8 stays 0 (sold). Source row for size 11 added to data/source_prices.csv.
