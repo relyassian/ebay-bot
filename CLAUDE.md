@@ -123,5 +123,15 @@ Nothing a buyer can see (title, subtitle, description, item specifics, photo fil
 - **Stores**: read reviews, do not dismiss on a hunch; a doubtful store gets at most a test order by Rafael.
 - **Returns (Rafael, Dec 8 01:06 ET): never hold inventory.** Returns stay OFF (`listing.returns: none`) unless the store's own window verifiably covers the buyer's window so the pair can always go back for a full refund. No store qualifies yet, so no listing offers returns. The 30-day test is cancelled.
 
-## Buyer message sign-off (Rafael, Dec 21 3:04 PM ET)
-Every buyer message: body, then a blank line, then "Thank you," and on the next line "The Raf's Select Team". Applies to all `requests/messages/*.json` bodies (use \n\n and \n in the JSON string).
+## Buyer message format (Rafael, Dec 21 3:04 and 4:14 PM ET)
+Every buyer message: open with a short thanks ("Thank you for reaching out to us," / "Thank you for shopping with us,"), blank line, the message, blank line, "Thank you," and on the next line "The Raf's Select Team". Applies to all `requests/messages/*.json` bodies (use \n\n and \n in the JSON string).
+
+## Rafael's Dec 21 4:14 PM ET operating orders (chat)
+- **Checks without Firecrawl**: do email, price and stock checks in Claude's own browser. If a size or price needs fixing on eBay right now, fix it directly in the browser (Rafael's signed-in Chrome) instead of waiting for the bot. Raises stay within auto_raise_pct; drops must still clear the floor.
+- **Email (rafsselect@gmail.com only)**: once an email is no longer needed, delete it (trash). Mark everything read after reading; nothing should stay unread. relyassian@gmail.com stays read-only. Keep emails still needed (pending replies, tracking, receipts for open orders) until done.
+- **Prospect follow-ups**: if someone asks a question and hasn't bought, follow up after ~1 day, ~1 week, ~1 month (stop at a reply, a purchase, or a no). No price negotiation, no returns promises.
+- **Feedback**: leave feedback for buyers after every sale (once eligible) and respond to feedback received, positive or negative; negative goes to NEEDS RAFAEL first. Do whatever else is honest and allowed to raise stars, views and sales.
+- **Accounts for buying**: create store accounts with rafsselect@gmail.com (Rafael types passwords and verification codes; needs his OK per store).
+- **Coupons**: always look for and store coupons/promos (data/coupons.md); buy cheaper, sell higher.
+- **Claude buying on its own**: still undecided (rule 10 stands: never auto-buy).
+- Keep everything constantly updated and watched.

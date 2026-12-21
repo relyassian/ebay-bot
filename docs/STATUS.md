@@ -1833,3 +1833,6 @@ Token OK (sales chain success). No new research. All 392 products still have new
 - Buyer-message sign-off rule added to CLAUDE.md (blank line, "Thank you," / "The Raf's Select Team"). Desk-check prompt (trig_01KTXC9bCgdHwJ7gfKX9RUVT and renewals) should follow it.
 - Nordstrom Rack's page showed Off-White Arrow Vulc size 8 White/Black as available, but Rafael hit "out of stock" at purchase: page "Not available" labels are NOT reliable for Rack; treat Rack stock as unconfirmed until a cart test.
 - Jomashop width question submitted via help-center form (verified email); reply goes to rafsselect@gmail.com. Zakmah-81 told we're confirming width.
+
+## Dec 21 4:14 PM ET: Rafael's orders (summary; full text in CLAUDE.md)
+Checks and fixes via Claude's own browser; delete unneeded rafsselect mail and keep everything read (done once at 4:20 PM: ~37 automated threads trashed, rest marked read); buyer message format; prospect follow-ups day 1 / week 1 / month 1; feedback after every sale; accounts with rafsselect Gmail for buying (needs his OK per store; he types passwords); coupons stored in data/coupons.md; Claude buying alone still undecided.
