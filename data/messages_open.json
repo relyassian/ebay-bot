@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T12:01:59+00:00",
+ "at": "2026-12-21T01:01:24+00:00",
  "unanswered": [
   {
    "message_id": "6782579619019",
@@ -8,10 +8,16 @@
    "body": "8.5 reg (d) or wide (E,EE,EEE)\nSend me picture of  the sole or proof of the width "
   },
   {
-   "message_id": "6787281253019",
+   "message_id": "6791607297019",
    "sender": "zakmah-81",
    "item_id": "820414809204",
-   "body": "Waiting for your answer "
+   "body": "What about photo of the box to show the width\nI got screwed up for the same shoe and it was wide when I received it "
+  },
+  {
+   "message_id": "6791616308019",
+   "sender": "zakmah-81",
+   "item_id": "820414809204",
+   "body": "Bluefly has the same shoe and 20% off\nCan you match it?"
   }
  ],
  "history": [
@@ -210,7 +216,7 @@
    "sender": "zakmah-81",
    "item_id": "820414809204",
    "title": "Ferragamo White Florida Gancini Ornament Moccasin Leather Loafers Men's New",
-   "status": "Unanswered",
+   "status": "Answered",
    "date": "2026-12-19T22:06:58.000Z",
    "question": "Waiting for your answer ",
    "response": ""
@@ -233,6 +239,26 @@
    "status": "Answered",
    "date": "2026-12-03T12:16:30.000Z",
    "question": "Hello I used my ferragamo soze wich is less one size than ferragamo size could you please send me the stamped on the shoes 9.5 ",
+   "response": ""
+  },
+  {
+   "message_id": "6791607297019",
+   "sender": "zakmah-81",
+   "item_id": "820414809204",
+   "title": "Ferragamo White Florida Gancini Ornament Moccasin Leather Loafers Men's New",
+   "status": "Unanswered",
+   "date": "2026-12-21T00:49:32.000Z",
+   "question": "What about photo of the box to show the width\nI got screwed up for the same shoe and it was wide when I received it ",
+   "response": ""
+  },
+  {
+   "message_id": "6791616308019",
+   "sender": "zakmah-81",
+   "item_id": "820414809204",
+   "title": "Ferragamo White Florida Gancini Ornament Moccasin Leather Loafers Men's New",
+   "status": "Unanswered",
+   "date": "2026-12-21T00:51:53.000Z",
+   "question": "Bluefly has the same shoe and 20% off\nCan you match it?",
    "response": ""
   }
  ]
