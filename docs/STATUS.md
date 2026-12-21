@@ -2,6 +2,15 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Research run 2026-12-21 ~6:40-8:20am ET (scheduled, cloud + Mac built-in browser) - Parts A (partial), C, E; D partial
+- **eBay selling limit is used up: AmountLimitRemaining $0.00** (snapshot today; was $1,734.44). New listings/added sizes will likely be refused until it resets (probably the new month, not verified). Part B skipped. 417 listings, 924 live sizes, listed value $442,869 (snapshot taken before today's sync).
+- Jomashop (Part E): all 245 keys read per size. 403 unchanged, 34 cheaper (coupon back on, e.g. Ferragamo Nima, Fendi), 0 pricier, 9 newly sold out (rows blanked). BF45 still on (has_coupon=1, 237 of 333 men's items).
+- GOAT: 72 products read. 261 sizes unchanged, 69 down, 53 up, 5 now none, 1 back. 12 rows left as before (2 products returned no data).
+- Nordstrom Rack: only 6 of 27 product pages read (116 rows: 90 in stock, 26 sold out and blanked), then the site served a bot challenge; stopped, not bypassed. 157 priced rows on 21 pages are still from Dec 7: biggest cancellation risk.
+- NOT checked: StockX, Cettire, Farfetch, Antonioli, SSENSE, Mytheresa, Neiman Last Call, Luisaviaroma, Century 21, Yoox, Italist, Nugnes (Desktop STATUS copy on the Mac also not read: no folder access).
+- Part D: 10 Jomashop leads sent to requests/scan.json; the market run was cancelled (collided with daily-sync), so no comps and no candidates. Nothing could list anyway while the limit is $0.
+- Part C: Gmail 8 of 15 accounts: no promo codes.
+
 ## Research run 2026-12-20 ~6:40am ET (scheduled, cloud + Mac built-in browser) - PART E + PART C only
 - Mac reachable; guard passed (newest row Dec 19 12:20Z). Jomashop BF45 still on (category has_coupon=1 on 240 of 332 men's items). Refreshed all 216 keys (205 in data/jomashop_keys.json + 11 candidate keys not on that list) per size via productDetail, ~65 min. Result vs Dec 19: 401 sizes unchanged, 0 pricier, 0 cheaper, 5 newly sold out (rows blanked), 34 size rows added (in stock but not previously in the CSV), 0 back-in-stock rows. Multiplier from the category has_coupon flag; inferred from the old row ratio only where the key was missing from the category list.
 - TIP: keep the browser tab fronted (tabs_select) or the timer loop crawls; 216 products took ~65 min this time.
