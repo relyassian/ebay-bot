@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-21T20:51:03Z",
+ "checked": "2026-12-21T23:21:39Z",
  "items": {
   "jom-derby-772459": {
-   "n": 60,
+   "n": 57,
    "median": 515.0,
    "cheapest": 235.67,
-   "p25": 425.0,
+   "p25": 405.0,
    "top": [
     "Salvatore Ferragamo Charles 2 Men\u2019s Black Woven Fabric Derby Shoes 10 EEE New",
     "Salvatore Ferragamo New Leather Derby Shoes 11 D"
@@ -23,9 +23,9 @@
   },
   "jom-bleecker-696083": {
    "n": 1,
-   "median": 273.43,
-   "cheapest": 273.43,
-   "p25": 273.43,
+   "median": 425.01,
+   "cheapest": 425.01,
+   "p25": 425.01,
    "top": [
     "Salvatore Ferragamo Men's Black Bleecker Moccasins Bit Loafers"
    ]
@@ -38,8 +38,8 @@
    "top": []
   },
   "jom-burb-8052334": {
-   "n": 50,
-   "median": 346.0,
+   "n": 51,
+   "median": 345.5,
    "cheapest": 196.05,
    "p25": 299.99,
    "top": [
@@ -67,11 +67,11 @@
   "jom-nima-762761": {
    "n": 8,
    "median": 353.66,
-   "cheapest": 239.99,
+   "cheapest": 214.07,
    "p25": 305.28,
    "top": [
-    "Ferragamo Nima Knit Running Sneakers Red Men's Authentic New",
-    "Ferragamo Nima Knit Running Sneakers"
+    "Ferragamo Nima Knit Running Sneakers",
+    "Ferragamo Nima Knit Running Sneakers Red Men's Authentic New"
    ]
   },
   "jom-bally-dewan": {
