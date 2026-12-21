@@ -1820,3 +1820,10 @@ Token OK (sales chain success). No new research. All 392 products still have new
 - Mexico buyer (abrahammanuemarquezmelende-0, item 820448321359): holding reply sent in Spanish + English (requests/messages/mexico-holding-20261218.json, processed; seen in Sent). Seller Hub > Shipping preferences > Exclude shipping locations: every region shows (0) excluded, Mexico is NOT excluded, so the block is not our exclusion list (likely eBay International Shipping coverage). Nothing changed on eBay.
 - Correction: Jomashop rows were re-read Dec 18 11:00 UTC (6 AM ET, 417 rows), so they are NOT stale. Only GOAT (Dec 8), Nordstrom Rack (Dec 7) and StockX (Dec 4-6) rows are old.
 - Seller Hub overview: 417 active listings, 0 unread member messages.
+
+## To discuss with Rafael (his list, Dec 21 2:50 PM ET) - bring up when he asks "what do we have to do"
+1. Recurring tasks: email checks, price/stock checks, desk check frequency (hourly vs less vs delete), convert one-shot chain to a true recurring task, review all scheduled tasks.
+2. Email management: how Claude deletes/organizes mail (current rule: label only, never archive/delete; needs his decision).
+3. Claude buying items itself (confirm profit, coupons, discounts, then buy; CLAUDE.md rule 10 "never auto-buy" not yet changed).
+4. Off-White buyer andbor-7138 (order 03-15574-27858): message never delivered, availability search, how to send.
+5. Other items he may add.
