@@ -1828,3 +1828,8 @@ Token OK (sales chain success). No new research. All 392 products still have new
 4. Off-White buyer andbor-7138 (order 03-15574-27858): message never delivered, availability search, how to send.
 5. Feedback: respond to buyer feedback (positive and negative), leave feedback for buyers, ways to raise stars and views (Rafael, Dec 21 2:52 PM).
 6. Other items he may add.
+
+## Dec 21 3:05 PM ET
+- Buyer-message sign-off rule added to CLAUDE.md (blank line, "Thank you," / "The Raf's Select Team"). Desk-check prompt (trig_01KTXC9bCgdHwJ7gfKX9RUVT and renewals) should follow it.
+- Nordstrom Rack's page showed Off-White Arrow Vulc size 8 White/Black as available, but Rafael hit "out of stock" at purchase: page "Not available" labels are NOT reliable for Rack; treat Rack stock as unconfirmed until a cart test.
+- Jomashop width question submitted via help-center form (verified email); reply goes to rafsselect@gmail.com. Zakmah-81 told we're confirming width.

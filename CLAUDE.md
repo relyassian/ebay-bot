@@ -122,3 +122,6 @@ Nothing a buyer can see (title, subtitle, description, item specifics, photo fil
 - **Bot blocks**: never bypassed (CAPTCHA/bot-detection is off-limits); use official feeds, APIs, slower reads, Rafael's own logged-in browser.
 - **Stores**: read reviews, do not dismiss on a hunch; a doubtful store gets at most a test order by Rafael.
 - **Returns (Rafael, Dec 8 01:06 ET): never hold inventory.** Returns stay OFF (`listing.returns: none`) unless the store's own window verifiably covers the buyer's window so the pair can always go back for a full refund. No store qualifies yet, so no listing offers returns. The 30-day test is cancelled.
+
+## Buyer message sign-off (Rafael, Dec 21 3:04 PM ET)
+Every buyer message: body, then a blank line, then "Thank you," and on the next line "The Raf's Select Team". Applies to all `requests/messages/*.json` bodies (use \n\n and \n in the JSON string).
