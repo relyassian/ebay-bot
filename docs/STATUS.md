@@ -2,6 +2,9 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Selling-limit request 2026-12-21 10:00 ET (scheduled)
+- NOT submitted. Chrome is signed in to Seller Hub, the built-in browser is signed out. I could not find the selling-limits page (guessed URLs /sh/lst/limits and /sellerhub/limits errored/redirected); no form was opened and nothing was changed. AmountLimitRemaining is $0.00 (data/selling_limits.json). Needs the exact limits page path from Rafael or a click path from Seller Hub overview.
+
 ## Research run 2026-12-21 ~6:40-8:20am ET (scheduled, cloud + Mac built-in browser) - Parts A (partial), C, E; D partial
 - **eBay selling limit is used up: AmountLimitRemaining $0.00** (snapshot today; was $1,734.44). New listings/added sizes will likely be refused until it resets (probably the new month, not verified). Part B skipped. 417 listings, 924 live sizes, listed value $442,869 (snapshot taken before today's sync).
 - Jomashop (Part E): all 245 keys read per size. 403 unchanged, 34 cheaper (coupon back on, e.g. Ferragamo Nima, Fendi), 0 pricier, 9 newly sold out (rows blanked). BF45 still on (has_coupon=1, 237 of 333 men's items).
