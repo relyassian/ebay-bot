@@ -546,10 +546,12 @@
     "status": "live"
   },
   "bruno-magli-magnifico-gore-leather-slip-on-sneaker-black-rack9201818": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bruno-magli-magnifico-gore-leather-slip-on-sneaker-brown-rack9201818": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bruno-magli-magnifico-gore-leather-slip-on-sneaker-white-rack9201818": {
     "item_id": "820492860147",
@@ -587,7 +589,8 @@
     "status": "waiting_limit"
   },
   "bruno-magli-reggio-oxford-loafer-dark-brown-rack8882782": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "bruno-magli-reno-derby-black-rack8798082": {
     "status": "waiting_limit"
@@ -641,8 +644,8 @@
   },
   "burberry-check-terrace-sneakers-beige-8095276-b9368": {
     "errors": [
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42.5]",
       "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
     ],
@@ -657,7 +660,8 @@
     "status": "live"
   },
   "burberry-cotton-jersey-half-zip-sweatshirt-black-8135965-a1189": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "burberry-creeper-leather-chelsea-boots-black-8076670": {
     "item_id": "820429840230",
@@ -726,7 +730,8 @@
     "status": "live"
   },
   "comme-des-garcons-homme-plus-cut-out-cotton-nylon-sweater-black-pqn0010511-black": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "comme-des-garcons-homme-plus-cut-out-knitted-sweater-black-pqn0050511-black": {
     "errors": [
@@ -863,21 +868,21 @@
   },
   "fendi-match-sneakers-white-7e1971b17v-f1xjv": {
     "errors": [
+      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
       "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]",
-      "Error 21920468: \"UK 6.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6.5]",
+      "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
       "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]",
-      "Error 21920468: \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 7.5]",
-      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]"
+      "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]"
     ],
     "status": "invalid"
   },
   "fendi-match-trainers-green-7e1971b1rg-f1y21": {
     "errors": [
       "Error 21920468: \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9.5]",
+      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
       "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]",
       "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
-      "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]",
-      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]"
+      "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]"
     ],
     "status": "invalid"
   },
@@ -1102,7 +1107,8 @@
     "status": "live"
   },
   "ferragamo-giasone-leather-ankle-chukka-boots-brown-rack8633822": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ferragamo-grazioso-suede-driving-loafers-red-020983-762346": {
     "item_id": "820428186766",
@@ -1284,7 +1290,8 @@
     "status": "waiting_limit"
   },
   "giorgio-armani-virgin-wool-t-shirt-blue-gm003127af24701-ub102": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "givenchy-couture-seam-cargo-trousers-black-bm51pn15xz-001": {
     "errors": [
@@ -1600,7 +1607,8 @@
     "status": "invalid"
   },
   "helmut-lang-cotton-blend-bomber-jacket-black-rack8633713": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "helmut-lang-logo-sweater-graphite-rack8613967": {
     "errors": [
@@ -1789,7 +1797,8 @@
     "status": "invalid"
   },
   "laminar-printed-nylon-ripstop-windbreaker-beige-gi00215ul12855j-2154": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "laminar-quilted-lightweight-nylon-vest-black-gi00208ul12852s-9300t04": {
     "errors": [
@@ -1906,7 +1915,8 @@
     "status": "invalid"
   },
   "maison-margiela-sprinter-sneakers-green-s57ws0512p7549-h9046": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "maison-mihara-yasuhiro-check-puffer-overshirt-black-j17sh185-black": {
     "status": "waiting_limit"
@@ -1974,7 +1984,8 @@
     "status": "invalid"
   },
   "massimo-osti-studio-nylon-silk-bomber-blue-20mmow030a110502g-888": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-nylon-silk-chinos-blue-20mmpa033a110502g-888": {
     "errors": [
@@ -1995,10 +2006,12 @@
     "status": "invalid"
   },
   "mastercraft-union-straight-leg-jeans-blue-7031017-mid-vintage": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "mastermind-world-zip-up-track-jacket-black-mj26ee1bl031600-black": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "mcqueen-francis-jeans-blue-845485qyabu-4211": {
     "errors": [
@@ -2134,10 +2147,8 @@
     "status": "invalid"
   },
   "palm-angels-classic-logo-oversized-t-shirt-black-white-rack9304385": {
-    "errors": [
-      "Error 10007: System error. Unable to process your request. Please try again later."
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-classic-track-jacket-navy-rack9356636": {
     "errors": [
@@ -2158,7 +2169,8 @@
     "status": "invalid"
   },
   "palm-angels-full-zip-track-jacket-offwhite-rack9356635": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-graphic-t-shirt-ivory-black-rack9078455": {
     "errors": [
@@ -2170,7 +2182,8 @@
     "status": "waiting_limit"
   },
   "palm-angels-logo-track-jacket-black-white-rack9292193": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-money-logo-graphic-t-shirt-ivory-black-rack9292192": {
     "errors": [
@@ -2185,7 +2198,8 @@
     "status": "invalid"
   },
   "palm-angels-racing-graphic-hoodie-black-white-rack9304386": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "prada-monolith-loafer-black": {
     "item_id": "820228649857",
@@ -2217,7 +2231,8 @@
     "status": "invalid"
   },
   "rick-owens-temple-tailored-firebanks-brown-ru01f2359n-78": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "rick-owens-x-moncler-drawstring-jogger-dark-dust": {
     "item_id": "820416407649",
@@ -2416,16 +2431,19 @@
     "status": "live"
   },
   "saint-laurent-lax-high-top-sneakers-white-757317-00ni0": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "santoni-dilate-leather-derby-sneakers-light-brown-rack7465447": {
     "status": "waiting_limit"
   },
   "santoni-easy-leather-wingtip-brogue-derby-shoes-brown-rack8970046": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "santoni-elisir-leather-loafers-black-rack8747005": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "second-layer-aces-satin-club-jacket-red-ss2624001-red": {
     "errors": [
@@ -2480,13 +2498,16 @@
     "status": "live"
   },
   "stuart-weitzman-adam-leather-lace-up-boots-black-rack7834200": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-adam-leather-lace-up-boots-tan-black-rack7834200": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-aiden-leather-chelsea-boots-black-rack7834197": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-aiden-leather-chelsea-boots-taupe-black-rack7834197": {
     "status": "waiting_limit"
@@ -2504,10 +2525,12 @@
     "status": "live"
   },
   "stuart-weitzman-carter-leather-chukka-boots-camel-tan-rack8571440": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-carter-leather-chukka-boots-ebony-rack8571440": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-chris-leather-chelsea-boots-black-rack9411579": {
     "status": "waiting_limit"
@@ -2525,10 +2548,12 @@
     "status": "invalid"
   },
   "stuart-weitzman-cooper-leather-boots-black-rack8571455": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-cooper-leather-boots-dark-brown-rack8571455": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-crew-leather-buckle-boots-black-rack8571445": {
     "errors": [
@@ -2540,10 +2565,12 @@
     "status": "waiting_limit"
   },
   "stuart-weitzman-cyrus-leather-boots-black-rack9411580": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-cyrus-leather-boots-cognac-black-rack9411580": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "studio-nicholson-crinkle-denim-jacket-white-nylesnm1225-white": {
     "errors": [
@@ -2562,7 +2589,8 @@
     "status": "waiting_limit"
   },
   "to-boot-new-york-middleton-suede-low-top-sneaker-grey-rack8143966": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tod-s-ideal-suede-chukka-boots-dark-brown-rack7914818": {
     "errors": [
@@ -2578,7 +2606,8 @@
     "status": "invalid"
   },
   "tom-ford-cotton-silk-mesh-polo-black-kps040ymc046-naa": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tom-ford-cut-and-sewn-shirt-sleeve-polo-shirt-black-jps011jmt013-naa": {
     "errors": [
@@ -2602,11 +2631,11 @@
   },
   "uma-wang-calf-hair-and-suede-sneakers-black-us9588-uw900": {
     "errors": [
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]"
     ],
     "status": "invalid"
   },
@@ -2641,11 +2670,11 @@
   },
   "valentino-garavani-demivee-trainers-black-9y2s0n88qap-0qs": {
     "errors": [
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
       "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
+      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]"
     ],
     "status": "invalid"
   },
@@ -2653,54 +2682,55 @@
     "errors": [
       "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
       "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
       "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]"
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]"
     ],
     "status": "invalid"
   },
   "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51": {
     "errors": [
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
       "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]"
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]"
     ],
     "status": "invalid"
   },
   "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa": {
     "errors": [
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
       "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
     ],
     "status": "invalid"
   },
   "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6": {
     "errors": [
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
       "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]"
     ],
     "status": "invalid"
   },
   "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no": {
     "errors": [
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
       "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]"
     ],
     "status": "invalid"
   },
   "valentino-le-chat-de-la-maison-icon-muse-anti-hero-t-shirt-off-white-8v3mg18bbbu-0an": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-love-dances-on-the-abyss-t-shirt-blue-8v3mg17ubba-blm": {
     "errors": [
@@ -2710,7 +2740,8 @@
     "status": "invalid"
   },
   "valentino-panther-print-sweatshirt-blue-8v3mf29nbau-9se": {
-    "status": "waiting_limit"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-panther-t-shirt-black-8v3mg18abar-0nr": {
     "errors": [

@@ -1,66 +1,96 @@
 {
- "checked": "2026-12-21T11:55:18Z",
+ "checked": "2026-12-21T12:32:33Z",
  "items": {
-  "jom-dolce-768332": {
-   "n": 3,
-   "median": 217.25,
-   "cheapest": 151.53,
-   "p25": 151.53,
+  "jom-derby-772459": {
+   "n": 54,
+   "median": 515.0,
+   "cheapest": 235.67,
+   "p25": 459.99,
    "top": [
-    "Ferragamo Dolce Open-Toe Sandals Z-2R9SX",
-    "Ferragamo Dolce Open-Toe Sandals"
+    "Salvatore Ferragamo Charles 2 Men\u2019s Black Woven Fabric Derby Shoes 10 EEE New",
+    "Salvatore Ferragamo New Leather Derby Shoes 11 D"
    ]
   },
-  "jom-dolce-772060": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "jom-sl-lax-9269": {
+   "n": 6,
+   "median": 545.5,
+   "cheapest": 306.35,
+   "p25": 464.0,
+   "top": [
+    "Saint Laurent Lax Colour-Block Mid-Top Sneakers",
+    "Saint Laurent Paris Greenwich LAX Mid Top Sneakers in Blanc Optique BNWB 43"
+   ]
   },
-  "jom-giunone-760634": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "jom-burb-mules-8083577": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
-  },
-  "jom-devis-768459": {
+  "jom-bleecker-696083": {
    "n": 1,
-   "median": 499.99,
-   "cheapest": 499.99,
-   "p25": 499.99,
+   "median": 273.43,
+   "cheapest": 273.43,
+   "p25": 273.43,
    "top": [
-    "$995 Mens Ferragamo \"Devis\" Chunky Leather Derby Dress Shoes Off-White 8.5 D"
+    "Salvatore Ferragamo Men's Black Bleecker Moccasins Bit Loafers"
    ]
   },
-  "jom-planker-601898": {
+  "jom-gaudino-758213": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "jom-mm6-court-sh1ws0003": {
+  "jom-burb-8052334": {
+   "n": 49,
+   "median": 345.5,
+   "cheapest": 202.49,
+   "p25": 299.99,
+   "top": [
+    "Burberry Quilted Dark Biscuit Leather Classic Trainer Sneakers 43 NEW Check Shoe",
+    "BURBERRY Men's Ranger Leather Sneakers Brown 41.5/8.5 - Authentic New w/ Box"
+   ]
+  },
+  "jom-burb-8052335": {
+   "n": 16,
+   "median": 327.98,
+   "cheapest": 189.0,
+   "p25": 327.98,
+   "top": [
+    "Burberry Knitted Sub High-Top Sock Sneakers Black Mens US 15 EU 48 NIB",
+    "Burberry Men's Black Sub High-Top Sneakers, Brand Size 50 ( US Size 17 )"
+   ]
+  },
+  "jom-gorin-757637": {
    "n": 0,
    "median": null,
    "cheapest": null,
    "p25": null,
    "top": []
   },
-  "jom-cavalli-hnlza1": {
-   "n": 0,
-   "median": null,
-   "cheapest": null,
-   "p25": null,
-   "top": []
+  "jom-nima-762761": {
+   "n": 8,
+   "median": 353.66,
+   "cheapest": 214.07,
+   "p25": 305.28,
+   "top": [
+    "Ferragamo Nima Knit Running Sneakers",
+    "Ferragamo Nima Knit Running Sneakers Red Men's Authentic New"
+   ]
+  },
+  "jom-bally-dewan": {
+   "n": 1,
+   "median": 316.89,
+   "cheapest": 316.89,
+   "p25": 316.89,
+   "top": [
+    "Bally Dewan-T Knit-Effect Outline Sneakers, Brand Size 11 ( US Size 12 )"
+   ]
+  },
+  "jom-moc-768040": {
+   "n": 1,
+   "median": 211.95,
+   "cheapest": 211.95,
+   "p25": 211.95,
+   "top": [
+    "Ferragamo Men's Blue Grazioso Leather Gancini Ornament Moccasins"
+   ]
   }
  }
 }
