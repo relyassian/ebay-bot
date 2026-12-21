@@ -1836,3 +1836,6 @@ Token OK (sales chain success). No new research. All 392 products still have new
 
 ## Dec 21 4:14 PM ET: Rafael's orders (summary; full text in CLAUDE.md)
 Checks and fixes via Claude's own browser; delete unneeded rafsselect mail and keep everything read (done once at 4:20 PM: ~37 automated threads trashed, rest marked read); buyer message format; prospect follow-ups day 1 / week 1 / month 1; feedback after every sale; accounts with rafsselect Gmail for buying (needs his OK per store; he types passwords); coupons stored in data/coupons.md; Claude buying alone still undecided.
+
+## Dec 21 6:17 PM ET: Rafael's additions
+Fast buyer-message replies (15-min watch queued; bot alert is a to-do); add in-stock sizes that clear $50 without asking (Off-White White/Black US 11 qualifies: net ~$57 at $289.99, cost $179.97, no reship); accounts created as sales come in; Claude buying alone OFF for now.

@@ -135,3 +135,9 @@ Every buyer message: open with a short thanks ("Thank you for reaching out to us
 - **Coupons**: always look for and store coupons/promos (data/coupons.md); buy cheaper, sell higher.
 - **Claude buying on its own**: still undecided (rule 10 stands: never auto-buy).
 - Keep everything constantly updated and watched.
+
+## Rafael's Dec 21 6:17 PM ET additions (chat)
+- **Answer buyer messages fast**: any new buyer message gets a reply as soon as possible (a "buyer message watch" runs every ~15 min in daytime; the bot upgrade to alert on new messages is a to-do).
+- **Add sizes without asking** when a store has the size in stock and it clears the $50 net floor (state the assumption afterwards).
+- **Store accounts** with the rafsselect Gmail are created as sales come in (Rafael types passwords/codes).
+- **Claude buying on its own: OFF** until the business is bigger (rule 10 stands; revisit later).
