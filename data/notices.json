@@ -2,526 +2,161 @@
  {
   "kind": "problem",
   "text": "44-label-group-felpa-senza-maniche-xenomorph-black-b0030578fa679-p686: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and ",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "ann-demeulemeester-agdar-trousers-black-b0014259fa558-099: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try aga",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "bally-charlex-capitol-leather-penny-loafers-black-msf0ha-vt009-u901: eBay rejected the draft: Error 21919303: The item specific Upper Material\u00a0is missing.\u00a0Add Upper Material to this listing, enter a v",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "burberry-check-terrace-sneakers-beige-8095276-b9368: eBay rejected the draft: Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid v",
-  "at": "2026-12-21T20:50:16+00:00"
+  "text": "burberry-check-terrace-sneakers-beige-8095276-b9368: eBay rejected the draft: Error 21920468: \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "burberry-embroidered-logo-crewneck-t-shirt-white-8053422: eBay rejected the draft: Error 21920468: \"XXS\" is not a valid value for Size. Select a value from the available options. [Enter a valid value ",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326: eBay rejected the draft: Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
-  "at": "2026-12-21T20:50:16+00:00"
+  "text": "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326: eBay rejected the draft: Error 21920468: \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "fendi-match-sneakers-white-7e1971b17v-f1xjv: eBay rejected the draft: Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for ",
-  "at": "2026-12-21T20:50:16+00:00"
+  "text": "fendi-match-sneakers-white-7e1971b17v-f1xjv: eBay rejected the draft: Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for ",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "fendi-match-trainers-green-7e1971b1rg-f1y21: eBay rejected the draft: Error 21920468: \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value fo",
-  "at": "2026-12-21T20:50:16+00:00"
+  "text": "fendi-match-trainers-green-7e1971b1rg-f1y21: eBay rejected the draft: Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value fo",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "gallery-dept-melrose-jeans-blue-btm008mdwi-32: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The ite",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "hed-mayner-pleated-denim-pants-white-hmmc67021ahc300-100: eBay rejected the draft: Error 10007: System error. Unable to process your request. Please try again later.",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "junya-watanabe-junya-watanabe-man-x-levi-s-linen-denim-trousers-blue-wqp2030511-indigo: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a ",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "laminar-nylon-pants-brown-pt00075ul13285-9300: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The ite",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "lardini-ecovero-trousers-black-cnpaluk-999: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item s",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "lardini-linen-cotton-silk-trousers-black-pavice-999: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [T",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "lardini-linen-cotton-silk-trousers-blue-pavice-850: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [Th",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "loewe-trousers-in-cotton-beige-h526y04x77-2140: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The it",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "maison-mihara-yasuhiro-folded-12oz-jeans-black-a17pt024-black: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "maison-mihara-yasuhiro-vest-combined-bomber-jacket-black-a16bl051-black: eBay rejected the draft: Error 21919303: The item specific Outer Shell Material\u00a0is missing.\u00a0Add Outer Shell Material to this li",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "marking-distance-saddle-denim-blue-md6smt02ap-425: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "mcqueen-francis-jeans-blue-845485qyabu-4211: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item ",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "second-layer-aces-satin-club-jacket-red-ss2624001-red: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. ",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "song-for-the-mute-pin-stitch-pants-brown-261mpt107-camel: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try agai",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "studio-nicholson-crinkle-denim-jacket-white-nylesnm1225-white: eBay rejected the draft: Error 21919303: The item specific Outer Shell Material\u00a0is missing.\u00a0Add Outer Shell Material to this listing, ent",
-  "at": "2026-12-21T20:50:16+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "uma-wang-calf-hair-and-suede-sneakers-black-us9588-uw900: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a va",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-demivee-trainers-black-9y2s0n88qap-0qs: eBay rejected the draft: Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni: eBay rejected the draft: Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51: eBay rejected the draft: Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa: eBay rejected the draft: Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a ",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-wool-pants-black-8v3rbn85ak8-0no: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item s",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-wool-trousers-black-8v0rbo94bdw-0no: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The ite",
-  "at": "2026-12-21T20:50:16+00:00"
- },
- {
-  "kind": "problem",
-  "text": "820484506657: couldn't open it to other countries (ReviseFixedPriceItem failed: [\"It looks like this listing is for an item you already have on eBay: Gucci Ace GG Embossed Low Top Sneakers Black Leath",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bottega Eliot Mid Top Sneakers Multi-Color New (820476913832): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Gucci Ace GG Embossed Low Top Sneakers Black\u2026 (820476914027): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Gucci Horsebit Driver Loafer with Web\u2026 (820476914684): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00 i",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Autry Bicolor Medalist Low Leather Sneakers\u2026 (820466431137): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Autry Medalist Low Bicolor Sneakers\u2026 (820466431272): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in ",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Autry Medalist Low Sneakers White/Amazon New (820466431435): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Autry Medalist Low Sneakers White/Black New (820466431574): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Ferragamo Nima Knit Gancini Low-Top Sneakers\u2026 (820434609909): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Isabel Marant Ewie Sporty Leather Sneakers\u2026 (820434610024): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Joshua Sanders Ladies Red Sneakers Sock All\u2026 (820434610162): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Gucci x adidas Gazelle Suede Low Top Sneakers\u2026 (820204075474): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Gucci Re-Web GG Canvas Low Top Sneakers\u2026 (820204075633): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Gucci Interlocking G Driver Moccasin Washed\u2026 (820205221563): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Louis Vuitton LV Skate Low Top Sneakers\u2026 (820205389034): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Gucci Basket High Black Demetra High Top\u2026 (820207186346): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Gucci Basket Low White Demetra Green Low Top\u2026 (820207186465): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Ferragamo Derby With Squared Toe Black New (820414807223): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Bahati Calf Suede Sneakers Black/Blush\u2026 (820429894248): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Fridia Leather Low-Top Sneakers Blanc\u2026 (820429894768): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Mikki Leather Low-Top Sneakers\u2026 (820429894981): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bottega Orbit Technical Runner Sneakers\u2026 (820429895188): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Common Projects Track Premium Sneakers Coffee\u2026 (820429895485): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Ferragamo Cosma High Top Panelled Sneakers\u2026 (820429895657): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Ferragamo Dennis Macrame Low-Top Sneakers Pink\u2026 (820429895934): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Jimmy Choo Rome/F Leather Low-Top Sneakers\u2026 (820429934200): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Jimmy Choo Rome/F Leather Low-Top Trainers\u2026 (820429934346): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Roberto Cavalli Animal-Print Low-Top Sneakers\u2026 (820429934527): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Stuart Weitzman Arden Chelsea Boots Black New (820448384641): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Stuart Weitzman Arden Chelsea Boots Tan/Black\u2026 (820448384740): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bruno Magli Magnifico Slip-On Leather Loafers\u2026 (820448321160): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bruno Magli Ricci Leather Oxfords Cognac New (820448321184): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Off-White Arrow Vulc Canvas High Top Sneakers\u2026 (820448321599): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Fendi Flow FF Jacquard Slip-On Sneakers\u2026 (820444329562): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Autry Medalist Low Bicolor Sneakers White/Black\u2026 (820434917526): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 47",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Axel Arigato Court Sneakers White/Pink Women's\u2026 (820434917817): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Axel Arigato Dice-A Low-Top Sneakers\u2026 (820434918085): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Asha Leather High-Top Sneakers Black\u2026 (820434918546): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Bitti Nubuck Leather Sneakers Blue Sky\u2026 (820434918772): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Fridia Leather Low-Top Sneakers Black\u2026 (820434918974): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,00",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Glendy Leather Low-Top Sneakers Ink/Blue\u2026 (820434919120): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Wiera White Leather Low-top Sneakers\u2026 (820434919258): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Athyna Calf Suede Low-Top Sneakers\u2026 (820434858685): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Biara Woven Leather Low-Top Sneakers\u2026 (820434858782): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Dean Fabric and Leather Sneakers Dusty\u2026 (820434607776): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,0",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Delisa Black Leather Loafers Women's New (820434607845): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Janelle Buckle Leather Loafers Black\u2026 (820434608104): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Lyder Zebra Print Hair Calf Sneakers\u2026 (820434608448): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Bally Sussex Sonney Low-Top Sneakers\u2026 (820434609029): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "Burberry Check Knit Box Low-Top Sneakers Lichen\u2026 (820434609413): eBay refused the change (ReviseFixedPriceItem failed: [\"It looks like you've reached the amount you can list. You can list up to USD 47",
-  "at": "2026-12-21T21:17:39+00:00"
- },
- {
-  "kind": "problem",
-  "text": "burberry-check-terrace-sneakers-beige-8095276-b9368: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid v",
-  "at": "2026-12-21T21:22:41+00:00"
- },
- {
-  "kind": "problem",
-  "text": "fendi-match-trainers-green-7e1971b1rg-f1y21: eBay rejected the draft: Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for ",
-  "at": "2026-12-21T21:22:41+00:00"
- },
- {
-  "kind": "problem",
-  "text": "uma-wang-calf-hair-and-suede-sneakers-black-us9588-uw900: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a va",
-  "at": "2026-12-21T21:22:41+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
-  "at": "2026-12-21T21:22:41+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51: eBay rejected the draft: Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T21:22:41+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a ",
-  "at": "2026-12-21T21:22:41+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T21:22:41+00:00"
- },
- {
-  "kind": "problem",
-  "text": "burberry-check-terrace-sneakers-beige-8095276-b9368: eBay rejected the draft: Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid v",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326: eBay rejected the draft: Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "fendi-match-sneakers-white-7e1971b17v-f1xjv: eBay rejected the draft: Error 21920468: \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value fo",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "song-for-the-mute-slim-coach-jacket-black-262mjk122-black: eBay rejected the draft: Error 21919303: The item specific Outer Shell Material\u00a0is missing.\u00a0Add Outer Shell Material to this listing, enter a",
-  "at": "2026-12-21T23:51:08+00:00"
+  "text": "uma-wang-calf-hair-and-suede-sneakers-black-us9588-uw900: eBay rejected the draft: Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a va",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "valentino-garavani-demivee-trainers-black-9y2s0n88qap-0qs: eBay rejected the draft: Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T23:51:08+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni: eBay rejected the draft: Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a ",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6: eBay rejected the draft: Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
-  "at": "2026-12-21T23:51:08+00:00"
- },
- {
-  "kind": "problem",
-  "text": "44-label-group-felpa-senza-maniche-xenomorph-black-b0030578fa679-p686: eBay rejected the draft: Error 10007: System error. Unable to process your request. Please try again later.",
-  "at": "2026-12-22T12:54:52+00:00"
- },
- {
-  "kind": "problem",
-  "text": "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326: eBay rejected the draft: Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
-  "at": "2026-12-22T12:54:52+00:00"
- },
- {
-  "kind": "problem",
-  "text": "uma-wang-calf-hair-and-suede-sneakers-black-us9588-uw900: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a va",
-  "at": "2026-12-22T12:54:52+00:00"
+  "text": "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni: eBay rejected the draft: Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
   "text": "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
-  "at": "2026-12-22T12:54:52+00:00"
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa: eBay rejected the draft: Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a ",
-  "at": "2026-12-22T12:54:52+00:00"
+  "text": "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a ",
+  "at": "2026-12-22T18:43:00+00:00"
  },
  {
   "kind": "problem",
-  "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 10007: System error. Unable to process your request. Please try again later.",
-  "at": "2026-12-22T12:54:52+00:00"
+  "text": "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
+  "at": "2026-12-22T18:43:00+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
+  "at": "2026-12-22T18:43:00+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-wool-pants-black-8v3rbn85ak8-0no: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The item s",
+  "at": "2026-12-22T18:43:00+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-wool-trousers-black-8v0rbo94bdw-0no: eBay rejected the draft: Error 21919303: The item specific Style\u00a0is missing.\u00a0Add Style to this listing, enter a valid value, and then try again. [The ite",
+  "at": "2026-12-22T18:43:00+00:00"
  }
 ]
