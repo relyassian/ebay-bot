@@ -1842,3 +1842,8 @@ Fast buyer-message replies (15-min watch queued; bot alert is a to-do); add in-s
 
 ## Dec 21 ~6:40 PM ET: Off-White 820448321599 revised directly on eBay (Chrome, Rafael's Windows PC "Browser 1")
 Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live sizes set to $289.99 (the active markdown sale showed $269.99, which nets only ~$41, under the $50 floor; the revise drops the listing from the sale). Size 8 stays 0 (sold). Source row for size 11 added to data/source_prices.csv.
+
+## Dec 21 ~7:15 PM ET: zakmah-81 follow-up plan (Rafael: don't leave buyers hanging after "Ok")
+- Last outbound to zakmah-81: width holding reply (Dec 21 3 PM). He replied "Ok" 6:53 PM. Still open: exact width of US 8.5 (Jomashop help-center request unanswered), his ask to accept a free return if wide (NOT promised; goes to Rafael, returns OFF).
+- Chase scheduled Tue Dec 22 10 AM ET: check Jomashop reply, relay exactly, else resubmit request + status message to buyer; Rafael can call Jomashop 1-877-834-1434. Prospect follow-ups then ~Dec 28 and ~Jan 21.
+- Flag: earlier replies told him the pair is "regular width, no E/EE/EEE" but Jomashop labels neighboring sizes EEE and the 8.5 row has no width label, so that claim is not verified. Do not repeat it; say "confirming the width".
