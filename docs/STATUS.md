@@ -2,6 +2,13 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Research run 2026-12-22 ~6:40-8:15am ET (scheduled, cloud + Mac built-in browser) - PART E (partial D/C)
+- Mac reachable; guard passed (newest row Dec 21 23:20Z). Jomashop: all 245 keys read per size via productDetail (~75 min, browser timers slow). 400 priced sizes unchanged, 21 pricier, 0 cheaper, 10 newly sold out (rows blanked).
+- **Coupon ended on 7 tracked Jomashop items** (category has_coupon=0 now, plain price used, cost up ~82%): Ferragamo Nima running 021285-760861 (10 sizes), Demi loafers 027947 (6.5), Fendi Flow jacquard 7e1392 (2), Gucci Ragazzo 867510 (2), CDG Play heart beige (4), Cavalli ors105 mt338 (2). Sizes that no longer clear the floor will come off sale in the sync. BF45 still on for 235 of 331 men's items.
+- eBay AmountLimitRemaining still $0.00 in data/selling_limits.json (file not refreshed today): Part B skipped; no new listings possible anyway.
+- NOT checked: GOAT, StockX, Nordstrom Rack (157 rows still from Dec 7, plus 90 from Dec 21), Cettire, Farfetch, SSENSE, Mytheresa, Neiman Last Call, Luisaviaroma, Century 21, Yoox, Italist, Nugnes. Part D: category list shows 123 untracked items at <=45% of retail (mostly sandals/small sizes, already judged in earlier runs); no eBay comps run, no candidates written. Part C: Gmail 1 of 15 accounts, empty.
+- New in-stock Jomashop sizes not already in source_prices.csv were not added (only existing rows refreshed).
+
 ## Selling-limit request 2026-12-21 10:00 ET (scheduled)
 - NOT submitted. Chrome is signed in to Seller Hub, the built-in browser is signed out. I could not find the selling-limits page (guessed URLs /sh/lst/limits and /sellerhub/limits errored/redirected); no form was opened and nothing was changed. AmountLimitRemaining is $0.00 (data/selling_limits.json). Needs the exact limits page path from Rafael or a click path from Seller Hub overview.
 
