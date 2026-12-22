@@ -140,5 +140,14 @@
   "item_id": "820448321599",
   "buyer": "andbor-7138",
   "error": "no unanswered message from that buyer on that item (already answered, or wrong item/buyer)"
+ },
+ {
+  "at": "2026-12-22T13:40:40+00:00",
+  "file": "andbor-7138-ack.json",
+  "status": "sent",
+  "item_id": "820448321599",
+  "buyer": "andbor-7138",
+  "question": "1",
+  "body": "Thank you for reaching out to us,\n\nThank you, we have noted option 1. We are keeping your White/Black size 8 order and will update you as soon as it is on its way.\n\nThank you,\nThe Raf's Select Team"
  }
 ]
