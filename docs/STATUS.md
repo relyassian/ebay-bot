@@ -1847,3 +1847,10 @@ Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live s
 - Last outbound to zakmah-81: width holding reply (Dec 21 3 PM). He replied "Ok" 6:53 PM. Still open: exact width of US 8.5 (Jomashop help-center request unanswered), his ask to accept a free return if wide (NOT promised; goes to Rafael, returns OFF).
 - Chase scheduled Tue Dec 22 10 AM ET: check Jomashop reply, relay exactly, else resubmit request + status message to buyer; Rafael can call Jomashop 1-877-834-1434. Prospect follow-ups then ~Dec 28 and ~Jan 21.
 - Flag: earlier replies told him the pair is "regular width, no E/EE/EEE" but Jomashop labels neighboring sizes EEE and the 8.5 row has no width label, so that claim is not verified. Do not repeat it; say "confirming the width".
+
+## Dec 22 7 AM ET research: NOT completed
+- No built-in/Chrome browser available to this run. Store sites are outside this cloud session's allowed network domains (tried www.jomashop.com and antonioli.eu; stopped there), so no per-size stock or price was read. data/source_prices.csv unchanged: Jomashop, GOAT and most Nordstrom Rack rows are from Dec 21 ~11:50Z; StockX, Farfetch, Antonioli, Cettire and END rows are older.
+- The Shopify feed scans in data/store_scans (today) have no URL in common with any source row, so no rows were updated from them.
+- Part B skipped: data/selling_limits.json shows AmountLimitRemaining 0.
+- Promos: Gmail search (elyassianventures, 21 days, store senders) returned nothing; data/promos.yaml unchanged.
+- data/rafael_requests.txt: no new requests.
