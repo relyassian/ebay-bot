@@ -1861,3 +1861,11 @@ Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live s
 - Part B skipped: data/selling_limits.json shows AmountLimitRemaining 0.
 - Promos: Gmail search (elyassianventures, 21 days, store senders) returned nothing; data/promos.yaml unchanged.
 - data/rafael_requests.txt: no new requests.
+
+## Dec 23 7 AM ET research: NOT completed (second day in a row)
+- No built-in browser available to this run; store sites are outside this cloud session's allowed network domains (jomashop.com, antonioli.eu, goat.com, stockx.com, cettire.com, nugnes1920.com refused). data/source_prices.csv unchanged.
+- The Shopify feed scans in data/store_scans share no product URL with any source row.
+- Part B skipped (AmountLimitRemaining 0 in data/selling_limits.json). Part D not run.
+- Promos: Gmail (elyassianventures, last 3 days, store senders) empty; data/promos.yaml unchanged.
+- data/rafael_requests.txt: no new requests.
+- Fix: add the store domains to the environment's network access, or run this routine where the Mac browser is reachable.
