@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-23T12:21:06Z",
+ "checked": "2026-12-23T18:08:31Z",
  "items": {
   "jom-derby-772459": {
-   "n": 57,
+   "n": 56,
    "median": 515.0,
    "cheapest": 235.67,
-   "p25": 405.0,
+   "p25": 459.95,
    "top": [
     "Salvatore Ferragamo Charles 2 Men\u2019s Black Woven Fabric Derby Shoes 10 EEE New",
     "Ferragamo Gorin Lace-Up Gancini Derby Shoes"
@@ -13,7 +13,7 @@
   },
   "jom-sl-lax-9269": {
    "n": 6,
-   "median": 545.5,
+   "median": 620.5,
    "cheapest": 306.35,
    "p25": 464.0,
    "top": [
@@ -39,12 +39,12 @@
   },
   "jom-burb-8052334": {
    "n": 51,
-   "median": 345.5,
+   "median": 346.5,
    "cheapest": 202.49,
    "p25": 299.99,
    "top": [
     "Burberry Quilted Dark Biscuit Leather Classic Trainer Sneakers 43 NEW Check Shoe",
-    "BURBERRY Men's Ranger Leather Sneakers Brown 41.5/8.5 - Authentic New w/ Box"
+    "Burberry Terrace Leather Low-Top Sneakers Z-5W4YZ"
    ]
   },
   "jom-burb-8052335": {
@@ -67,7 +67,7 @@
   "jom-nima-762761": {
    "n": 7,
    "median": 333.85,
-   "cheapest": 191.81,
+   "cheapest": 214.07,
    "p25": 305.28,
    "top": [
     "Ferragamo Nima Knit Running Sneakers",
@@ -75,13 +75,12 @@
    ]
   },
   "jom-bally-dewan": {
-   "n": 2,
-   "median": 316.38,
+   "n": 1,
+   "median": 315.88,
    "cheapest": 315.88,
    "p25": 315.88,
    "top": [
-    "Bally Dewan-T Knit-Effect Outline Sneakers, Brand Size 7 ( US Size 8 )",
-    "Bally Dewan-T Knit-Effect Outline Sneakers, Brand Size 11 ( US Size 12 )"
+    "Bally Dewan-T Knit-Effect Outline Sneakers, Brand Size 7 ( US Size 8 )"
    ]
   },
   "jom-moc-768040": {
