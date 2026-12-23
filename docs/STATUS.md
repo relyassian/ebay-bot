@@ -1876,3 +1876,4 @@ Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live s
 - Promos: Gmail (elyassianventures, last 3 days, store senders) empty; data/promos.yaml unchanged.
 - data/rafael_requests.txt: no new requests.
 - Fix: add the store domains to the environment's network access, or run this routine where the Mac browser is reachable.
+- Dec 23 14:51 ET: Rafael bought Off-White Arrow Vulc White/Black US 8 at Nordstrom Rack ($179.97, free ship, $0 tax) for eBay order 03-15574-27858 (andbor-7138, item 820448321599). Shipped DIRECT to the authenticator address (Moonachie NJ, eVTN on line 2) at his decision, overriding the Dec 3 rule. Store order number: pending from Rafael. Rafael marks the eBay order shipped himself; the bot/desk check ONLY adds the real tracking number (relyassian inbox, Rack shipping email, est. delivery Dec 28-Jan 4) via requests/tracking/03-15574-27858.json. Do not add tracking before a real number exists.
