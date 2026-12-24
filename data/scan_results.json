@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-24T12:22:15Z",
+ "checked": "2026-12-24T17:54:37Z",
  "items": {
   "jom-derby-772459": {
-   "n": 59,
+   "n": 57,
    "median": 515.0,
    "cheapest": 235.67,
    "p25": 405.0,
@@ -38,10 +38,10 @@
    "top": []
   },
   "jom-burb-8052334": {
-   "n": 52,
-   "median": 347.0,
+   "n": 50,
+   "median": 346.0,
    "cheapest": 202.49,
-   "p25": 300.0,
+   "p25": 299.99,
    "top": [
     "Burberry Quilted Dark Biscuit Leather Classic Trainer Sneakers 43 NEW Check Shoe",
     "Burberry Terrace Leather Low-Top Sneakers Z-5W4YZ"
@@ -75,11 +75,12 @@
    ]
   },
   "jom-bally-dewan": {
-   "n": 1,
-   "median": 315.88,
-   "cheapest": 315.88,
-   "p25": 315.88,
+   "n": 2,
+   "median": 257.58,
+   "cheapest": 199.28,
+   "p25": 199.28,
    "top": [
+    "Bally Dewan-T Knit-Effect Outline Sneakers, Brand Size 7 ( US Size 8 ) Z-JWP7D",
     "Bally Dewan-T Knit-Effect Outline Sneakers, Brand Size 7 ( US Size 8 )"
    ]
   },
@@ -103,9 +104,9 @@
   },
   "jom-bally-perthy-i9s1": {
    "n": 4,
-   "median": 301.01,
-   "cheapest": 194.99,
-   "p25": 257.53,
+   "median": 344.49,
+   "cheapest": 257.53,
+   "p25": 344.49,
    "top": [
     "Bally Grained Leather Perthy Loafers",
     "Bally Grained Leather Perthy Loafers"
