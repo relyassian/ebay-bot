@@ -24,5 +24,18 @@
   "store": "Jomashop",
   "store_order": "M40GXI0U",
   "email_id": "1a29a7a437daf245"
+ },
+ {
+  "at": "2026-12-24T18:40:36+00:00",
+  "file": "03-15574-27858.json",
+  "status": "verified",
+  "order_id": "03-15574-27858",
+  "item_id": "820448321599",
+  "size": "8",
+  "carrier": "USPS",
+  "tracking": "9234690272144582745938",
+  "store": "Nordstrom Rack",
+  "store_order": "1083086158",
+  "email_id": "1a2a9587e43807ec"
  }
 ]
