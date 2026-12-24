@@ -169,7 +169,7 @@ def build_specifics(c: dict) -> dict:
         "Department": dept(c),
         "Type": c.get("type") or TYPE.get(c["category"], "Casual"),
         "Color": c.get("color") or c.get("colorway"),
-        "Upper Material": c.get("upper_material"),
+        "Upper Material": c.get("upper_material") or (c.get("material") if c["category"] in SHOES else None),
         "Product Line": c.get("product_line"),
         "Style": c.get("style") or STYLE.get(c["category"]),
     }
@@ -180,6 +180,12 @@ def build_specifics(c: dict) -> dict:
         s["Model"] = c.get("model") if c.get("model_specific", True) else None
         # only verified extras from the candidate file (Sleeve Length, Neckline, Fit, Rise, Pattern, ...)
         s.update(c.get("extra_specifics") or {})
+        # eBay requires Style on pants/jeans; the file states none, so say so rather than guess (Dec 23)
+        if c["category"] in ("pants", "jeans", "w_pants", "w_jeans") and not s.get("Style"):
+            s["Style"] = "Does not apply"
+        # a denim jacket's outer shell is denim (stated in the model name)
+        if c["category"] in ("jacket", "w_jacket") and not s.get("Outer Shell Material") and "denim" in str(c.get("model", "")).lower():
+            s["Outer Shell Material"] = "Denim"
     elif c["category"] in ("bag", "wallet", "belt", "tie", "w_bag", "w_scarf"):
         # accessories use "Material", not the shoe-only "Upper Material" (only when the candidate states it)
         s["Material"] = c.get("material") or c.get("upper_material")
