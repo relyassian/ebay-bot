@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-24T02:30:27Z",
+ "checked": "2026-12-24T12:05:21Z",
  "items": {
   "jom-derby-772459": {
-   "n": 58,
+   "n": 59,
    "median": 515.0,
    "cheapest": 235.67,
    "p25": 405.0,
@@ -38,8 +38,8 @@
    "top": []
   },
   "jom-burb-8052334": {
-   "n": 50,
-   "median": 346.0,
+   "n": 53,
+   "median": 345.5,
    "cheapest": 202.49,
    "p25": 299.99,
    "top": [
@@ -91,6 +91,42 @@
    "top": [
     "Ferragamo Men's Blue Grazioso Leather Gancini Ornament Moccasins"
    ]
+  },
+  "jom-cav-zebra-loafer-mt003": {
+   "n": 1,
+   "median": 162.13,
+   "cheapest": 162.13,
+   "p25": 162.13,
+   "top": [
+    "Roberto Cavalli Zebra-Print Leather Loafers"
+   ]
+  },
+  "jom-bally-perthy-i9s1": {
+   "n": 4,
+   "median": 344.49,
+   "cheapest": 257.53,
+   "p25": 344.49,
+   "top": [
+    "Bally Grained Leather Perthy Loafers",
+    "Bally Grained Leather Perthy Loafers"
+   ]
+  },
+  "jom-sl-lax-high-9041": {
+   "n": 5,
+   "median": 417.59,
+   "cheapest": 349.99,
+   "p25": 349.99,
+   "top": [
+    "NIB Saint Laurent Lax White Yellow Green Leather High Top Sneakers 41 US 8 $1090",
+    "NIB Saint Laurent Lax White Distressed Leather High Top Sneakers 43 US 10 $1290"
+   ]
+  },
+  "jom-ferr-gasco-760485": {
+   "n": 0,
+   "median": null,
+   "cheapest": null,
+   "p25": null,
+   "top": []
   }
  }
 }
