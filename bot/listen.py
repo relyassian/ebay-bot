@@ -40,6 +40,12 @@ def run(minutes: int, live: bool) -> None:
                     _route(done); changed = True
             except Exception as e:
                 print("sales/publish error:", e)
+            try:
+                from bot.messages import new_message_alerts
+                for a in new_message_alerts():
+                    send(a); changed = True
+            except Exception as e:
+                print("message alert error:", e)
             next_sales = time.time() + 600
         _pull()
         try:

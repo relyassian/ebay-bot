@@ -137,3 +137,22 @@ def apply_requests(live: bool) -> int:
             tg_send(f"Reply to {buyer} on {item} FAILED: {str(e)[:200]}")
         f.rename(DONE / f.name)
     return 0
+
+
+def new_message_alerts() -> list[str]:
+    """One short Telegram line per NEW unanswered buyer message (Rafael, Dec 23: tell me about eBay messages).
+    Seen ids live in data/messages_alerted.json, so each message alerts once."""
+    from bot.ebay.auth import access_token
+    seen_f = ROOT / "data" / "messages_alerted.json"
+    seen = set(json.loads(seen_f.read_text())) if seen_f.exists() else set()
+    open_msgs = unanswered(access_token(), days=7)
+    first_run = not seen_f.exists()
+    out = []
+    for m in open_msgs:
+        if m["message_id"] in seen:
+            continue
+        seen.add(m["message_id"])
+        if not first_run:                  # first run only records what is already open
+            out.append(f"New eBay message from {m['sender']} on item {m['item_id']}: {m['body'][:200]}")
+    seen_f.write_text(json.dumps(sorted(seen)))
+    return out
