@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T12:05:21Z",
+ "checked": "2026-12-24T12:22:15Z",
  "items": {
   "jom-derby-772459": {
    "n": 59,
@@ -38,10 +38,10 @@
    "top": []
   },
   "jom-burb-8052334": {
-   "n": 53,
-   "median": 345.5,
+   "n": 52,
+   "median": 347.0,
    "cheapest": 202.49,
-   "p25": 299.99,
+   "p25": 300.0,
    "top": [
     "Burberry Quilted Dark Biscuit Leather Classic Trainer Sneakers 43 NEW Check Shoe",
     "Burberry Terrace Leather Low-Top Sneakers Z-5W4YZ"
@@ -103,9 +103,9 @@
   },
   "jom-bally-perthy-i9s1": {
    "n": 4,
-   "median": 344.49,
-   "cheapest": 257.53,
-   "p25": 344.49,
+   "median": 301.01,
+   "cheapest": 194.99,
+   "p25": 257.53,
    "top": [
     "Bally Grained Leather Perthy Loafers",
     "Bally Grained Leather Perthy Loafers"
