@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-23T18:08:31Z",
+ "checked": "2026-12-24T02:30:27Z",
  "items": {
   "jom-derby-772459": {
-   "n": 56,
+   "n": 58,
    "median": 515.0,
    "cheapest": 235.67,
-   "p25": 459.95,
+   "p25": 405.0,
    "top": [
     "Salvatore Ferragamo Charles 2 Men\u2019s Black Woven Fabric Derby Shoes 10 EEE New",
     "Ferragamo Gorin Lace-Up Gancini Derby Shoes"
@@ -38,8 +38,8 @@
    "top": []
   },
   "jom-burb-8052334": {
-   "n": 51,
-   "median": 346.5,
+   "n": 50,
+   "median": 346.0,
    "cheapest": 202.49,
    "p25": 299.99,
    "top": [
