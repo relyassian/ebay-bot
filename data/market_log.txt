@@ -1,10 +1,7 @@
-scan: 14
+scan: 18
 demand: 4
 explore: 0
-order fees: 5
-market 820395041791: ours 299.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Loch Men
-market 820395124454: ours 349.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Black Me
-market 820395124651: ours 409.99 vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers White Me
+order fees: 6
 market 820277097048: ours 1119.99 vs cheapest - (0 others) · Gucci Horsebit Loafers Ivory Merino Wool Men's Aut
 market 820277097224: ours 969.99 vs cheapest - (0 others) · Gucci MAC80 Low Top Sneakers Dune Leather Men's Au
 market 820277097445: ours 864.49 vs cheapest - (0 others) · Gucci MAC80 High Top Sneakers Black/Off-White Leat
@@ -14,11 +11,11 @@ market 820277097979: ours 889.99 vs cheapest 492.0 (2 others) · Gucci Re-Web Lo
 market 820277098190: ours 959.99 vs cheapest 311.99 (20 others) · Gucci Re-Web Low Top Sneakers White Leather Men's 
 market 820277098381: ours 729.99 vs cheapest 750.0 (1 others) · Gucci Run Low Top Sneakers Light Grey/Brown Suede 
 market 820277098563: ours 759.99 vs cheapest 594.95 (2 others) · Gucci Screener GG Supreme Low Top Sneakers Dark Bl
-market 820281910101: ours 859.99 vs cheapest 859.99 (1 others) · Gucci Cordovan Lux Lace-Up Shoe Black Men's New
-market 820281910201: ours 569.99 vs cheapest 380.0 (12 others) · Gucci Driver Horsebit Black Leather Driving Shoes 
+market 820281910101: ours 769.99 vs cheapest 769.99 (1 others) · Gucci Cordovan Lux Lace-Up Shoe Black Men's New
+market 820281910201: ours 569.99 vs cheapest 499.0 (11 others) · Gucci Driver Horsebit Black Leather Driving Shoes 
 market 820281910306: ours 439.99 vs cheapest 340.49 (20 others) · Gucci Driver Horsebit Green Suede Driving Shoes Me
-market 820281910460: ours 659.99 vs cheapest 434.99 (31 others) · Gucci Horsebit Loafers Black Leather Men's Authent
-market 820281910571: ours 399.99 vs cheapest 447.0 (4 others) · Gucci Tennis 1977 White Green Red Leather Low Top 
+market 820281910460: ours 659.99 vs cheapest 434.99 (30 others) · Gucci Horsebit Loafers Black Leather Men's Authent
+market 820281910571: ours 399.99 vs cheapest 530.95 (3 others) · Gucci Tennis 1977 White Green Red Leather Low Top 
 market 355066429434: ours None vs cheapest - (0 others) · Salvatore Ferragamo Grandioso Moccasin with Gancin
 market 355066509978: ours None vs cheapest - (0 others) · Salvatore Ferragamo Rolo Moccasin with Reversible 
 market 355066574768: ours None vs cheapest - (0 others) · Salvatore Ferragamo Moccasin with Gancini Ornament
@@ -29,7 +26,7 @@ market 355422678861: ours None vs cheapest - (0 others) · Dolce & Gabbana Porto
 market 355422689102: ours None vs cheapest - (0 others) · Dolce & Gabbana Saint Tropez Sneakers Black Calfsk
 market 355422702908: ours None vs cheapest - (0 others) · Dolce & Gabbana New Roma Sneakers Black Calfskin N
 market 820414642197: ours None vs cheapest 211.95 (1 others) · Ferragamo Blue Leather Gancini Ornament Moccasins 
-market 820414642405: ours None vs cheapest - (0 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
+market 820414642405: ours None vs cheapest 527.88 (1 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
 market 820414642620: ours 269.99 vs cheapest 269.99 (1 others) · Ferragamo Cassina Slip On Sneakers Light Yellow Me
 market 820414642767: ours None vs cheapest - (0 others) · Ferragamo Demi Leather Summer Loafers Black Men's 
 market 820414642913: ours None vs cheapest 399.0 (1 others) · Ferragamo Detroit Low Top Sneakers Black Men's Aut
@@ -59,15 +56,15 @@ market 820414805787: ours None vs cheapest 702.5 (1 others) · Ferragamo Benford
 market 820414805985: ours None vs cheapest 425.0 (10 others) · Ferragamo Benford Gancini Bit Loafers Brown Leathe
 market 820414806270: ours None vs cheapest 295.69 (1 others) · Ferragamo Black Fergal Logo Debossed Loafers Leath
 market 820414806568: ours None vs cheapest - (0 others) · Ferragamo Black Gorin Lace Up Gancini Derby Shoe L
-market 820414806772: ours 359.99 vs cheapest 228.0 (74 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
+market 820414806772: ours 359.99 vs cheapest 205.2 (76 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
 market 820414807021: ours None vs cheapest - (0 others) · Ferragamo Debros Gancini Ornament Loafers Black Le
 market 820414807223: ours 339.99 vs cheapest 339.99 (1 others) · Ferragamo Derby With Squared Toe Black Men's New
-market 820414807492: ours None vs cheapest 389.99 (1 others) · Ferragamo Devis Chunky Leather Derby Shoes White M
+market 820414807492: ours None vs cheapest 499.99 (1 others) · Ferragamo Devis Chunky Leather Derby Shoes White M
 market 820414807694: ours 269.99 vs cheapest 369.99 (1 others) · Ferragamo Festo Wing Tip Leather Oxfords Black Men
 market 820414807988: ours 229.99 vs cheapest 229.99 (2 others) · Ferragamo Fiorino Leather Oxford Shoes Black Men's
-market 820414808262: ours 429.99 vs cheapest 389.99 (3 others) · Ferragamo Forest Side Buckle Leather Loafers Black
+market 820414808262: ours 429.99 vs cheapest 429.99 (3 others) · Ferragamo Forest Side Buckle Leather Loafers Black
 market 820414808497: ours 359.99 vs cheapest 359.99 (1 others) · Ferragamo Gancini Plaque Round Toe Loafers Green S
-market 820414808742: ours 209.99 vs cheapest 467.99 (4 others) · Ferragamo Open Toe Loafers Black Leather Men's Aut
+market 820414808742: ours 209.99 vs cheapest 470.0 (4 others) · Ferragamo Open Toe Loafers Black Leather Men's Aut
 market 820414808966: ours 279.99 vs cheapest 211.95 (2 others) · Ferragamo Red Grenoble Penny Driver Suede Driving 
 market 820414809204: ours 489.99 vs cheapest 489.99 (1 others) · Ferragamo White Florida Gancini Ornament Moccasin 
 market 820415024835: ours None vs cheapest 232.6 (14 others) · Bally Black Leather Oxford Shoes Men's New
@@ -79,7 +76,7 @@ market 820415025082: ours 269.99 vs cheapest 269.99 (1 others) · Bally Gylon Sa
 market 820415025115: ours None vs cheapest - (0 others) · Jimmy Choo Finnion Monkstrap In Sage Men's New
 market 820415043820: ours 209.99 vs cheapest 269.99 (1 others) · Bally Santa Ana Suede Low Top Sneakers Deserto Men
 market 820415043890: ours 159.99 vs cheapest 199.99 (1 others) · Bally Santa Ana Suede Low Top Sneakers Vanana Men'
-market 355423513413: ours 699.99 vs cheapest 524.99 (4 others) · Gucci Tennis 1977 Low Top Sneakers Beige/Ebony GG 
+market 355423513413: ours 679.99 vs cheapest 524.99 (4 others) · Gucci Tennis 1977 Low Top Sneakers Beige/Ebony GG 
 market 820416364159: ours None vs cheapest - (0 others) · Ferragamo Gancini Driver Moccasin Rust Driving Sho
 market 820416364224: ours None vs cheapest 882.95 (1 others) · Gucci Driver With Horsebit Black Leather Driving S
 market 820416364247: ours None vs cheapest - (0 others) · Gucci Havel Leather Driver Loafers Black/Black Dri
@@ -98,7 +95,7 @@ market 355428047951: ours 519.99 vs cheapest - (0 others) · Gucci Ace Embroider
 market 355428079713: ours 739.99 vs cheapest 673.9 (1 others) · Gucci Ace Embroidered Bee Low Top Sneakers Black L
 market 355429309757: ours 959.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Blue 
 market 355429340181: ours 719.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Green
-market 355429355271: ours 729.99 vs cheapest 445.0 (2 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Black
+market 355429355271: ours 679.99 vs cheapest 620.0 (1 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Black
 market 355429385763: ours 979.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Web Beige/Ebony GG
 market 820428186619: ours None vs cheapest - (0 others) · Balenciaga Circuit Ultra Lightweight Sneakers Silv
 market 820428186674: ours 529.99 vs cheapest 529.99 (1 others) · Ferragamo Clayton Low-Cut Sneakers White Suede Men
@@ -107,8 +104,8 @@ market 820428186729: ours 669.99 vs cheapest 669.99 (1 others) · Ferragamo Fior
 market 820428186766: ours 409.99 vs cheapest 409.99 (1 others) · Ferragamo Grazioso Suede Driving Loafers Red Shoes
 market 820428186854: ours None vs cheapest - (0 others) · Ferragamo Nima Knit Low Top Sneakers Silver/Grey M
 market 820428206795: ours 299.99 vs cheapest 299.99 (1 others) · Burberry Checkered Box Sneakers Primrose IP Check 
-market 820428206927: ours 319.99 vs cheapest 449.99 (1 others) · Ferragamo Cassina Gancini Low Top Sneakers Black C
-market 820428207039: ours 459.99 vs cheapest 506.99 (3 others) · Ferragamo Gancini Ornament Ankle Boots Black Men's
+market 820428206927: ours 319.99 vs cheapest 319.99 (1 others) · Ferragamo Cassina Gancini Low Top Sneakers Black C
+market 820428207039: ours 459.99 vs cheapest 549.99 (3 others) · Ferragamo Gancini Ornament Ankle Boots Black Men's
 market 820428207225: ours None vs cheapest - (0 others) · Jimmy Choo Diamond X Strap/M Low Top Trainers X Bl
 market 820428207446: ours None vs cheapest - (0 others) · Jimmy Choo Rome/M Low Top Lace-Up Trainers White/S
 market 820428255117: ours None vs cheapest - (0 others) · Bally Odeon Oliver Leather Brogue Oxfords Black Me
@@ -131,7 +128,7 @@ market 820429841219: ours 219.99 vs cheapest - (0 others) · Common Projects Tou
 market 820429841325: ours 189.99 vs cheapest - (0 others) · Common Projects Track 90 Low-Top Sneakers Clay Wom
 market 820429841406: ours 179.99 vs cheapest - (0 others) · Common Projects Track Low-Top Sneakers Sky Blue Wo
 market 820429841464: ours 199.99 vs cheapest 199.99 (1 others) · Common Projects Track SS24 Low Top Sneakers Green 
-market 820429841524: ours 209.99 vs cheapest 389.99 (1 others) · Ferragamo Cosma High-Top Sneakers White Women's Ne
+market 820429841524: ours 209.99 vs cheapest 499.99 (1 others) · Ferragamo Cosma High-Top Sneakers White Women's Ne
 market 820429841620: ours 649.99 vs cheapest - (0 others) · Ferragamo Dania Gancini Low-Top Sneakers White Wom
 market 820429841683: ours 367.49 vs cheapest - (0 others) · Ferragamo Debossed Logo Lace-Up Sneakers Green Wom
 market 820429841762: ours 269.99 vs cheapest 299.99 (3 others) · Ferragamo Fede Leather Combat Boots Yellow Men's N
@@ -207,8 +204,8 @@ market 820434609150: ours 309.99 vs cheapest 332.9 (1 others) · Bally Wiggles C
 market 820434609206: ours None vs cheapest - (0 others) · Burberry Box Checked Leather Sneakers Salt Check M
 market 820434609256: ours 449.99 vs cheapest - (0 others) · Burberry Bubble Lace-Up Sneakers Clay Women's New
 market 820434609305: ours 299.99 vs cheapest 154.02 (3 others) · Burberry Check Knit Box Low Top Sneakers Black Che
-market 820434609360: ours 319.99 vs cheapest 319.99 (2 others) · Burberry Check Knit Box Low Top Sneakers Lichen Ch
-market 820434609413: ours 279.99 vs cheapest 319.99 (2 others) · Burberry Check Knit Box Low-Top Sneakers Lichen Ch
+market 820434609360: ours 339.99 vs cheapest 339.99 (2 others) · Burberry Check Knit Box Low Top Sneakers Lichen Ch
+market 820434609413: ours 279.99 vs cheapest 339.99 (2 others) · Burberry Check Knit Box Low-Top Sneakers Lichen Ch
 market 820434609480: ours None vs cheapest - (0 others) · Burberry Stock Leather EKD Logo Low Top Sneakers W
 market 820434609560: ours None vs cheapest - (0 others) · Burberry Terrace Check Low-Top Sneakers Breeze Che
 market 820434609603: ours 379.99 vs cheapest 319.99 (1 others) · Ferragamo Atlante 2 Hybrid Combat Boots Black Wome
@@ -229,7 +226,7 @@ market 820434610254: ours None vs cheapest - (0 others) · Roberto Cavalli Embro
 market 820434610311: ours None vs cheapest - (0 others) · Roberto Cavalli Low Top Leather Sneakers Black/Whi
 market 820434610352: ours 254.99 vs cheapest - (0 others) · Roberto Cavalli Low-Top Zebra Accent Sneakers Whit
 market 820434610474: ours 259.99 vs cheapest - (0 others) · Stella McCartney S-Wave 1 Panelled Sneakers White/
-market 820434778987: ours 299.99 vs cheapest - (0 others) · Bally Emme 55 Leather Ankle Boots Silver Women's N
+market 820434778987: ours None vs cheapest - (0 others) · Bally Emme 55 Leather Ankle Boots Silver Women's N
 market 820434779038: ours 469.99 vs cheapest - (0 others) · Bally Gioele Leather and Recycled Polyester Boots 
 market 820434779071: ours 262.49 vs cheapest - (0 others) · Burberry Rubber Marsh Slip-On Ankle Boots Manilla 
 market 820434779127: ours None vs cheapest - (0 others) · Roberto Cavalli Hair-on-Calf Chelsea Ankle Boots N
@@ -248,7 +245,7 @@ market 820434918974: ours 189.99 vs cheapest - (0 others) · Bally Fridia Leathe
 market 820434919120: ours None vs cheapest - (0 others) · Bally Glendy Leather Low-Top Sneakers Ink/Blue Nav
 market 820434919258: ours None vs cheapest 127.15 (1 others) · Bally Wiera White Leather Low-top Sneakers Women's
 market 820204075354: ours 769.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Web Black/Navy/Red
-market 820204075398: ours 1019.99 vs cheapest 565.0 (2 others) · Gucci Ace Low Top Sneakers with Web White/Green/Re
+market 820204075398: ours 1019.99 vs cheapest 700.0 (1 others) · Gucci Ace Low Top Sneakers with Web White/Green/Re
 market 820204075433: ours 739.99 vs cheapest - (0 others) · Gucci x adidas Gazelle GG Monogram Low Top Sneaker
 market 820204075474: ours None vs cheapest - (0 others) · Gucci x adidas Gazelle Suede Low Top Sneakers Ligh
 market 820204075592: ours 599.99 vs cheapest 499.99 (3 others) · Gucci Horsebit Driver Loafer Black Leather Driving
@@ -261,8 +258,8 @@ market 820205221855: ours 1239.99 vs cheapest - (0 others) · Gucci Re-Web GG Ca
 market 820205329339: ours None vs cheapest 468.95 (2 others) · Gucci Ace GG Supreme Bees Low Top Sneakers Beige/E
 market 820205329431: ours 535.49 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Perforated Interlo
 market 820205329595: ours None vs cheapest 450.0 (15 others) · Gucci MAC80 Low Top Sneakers Off-White Leather Men
-market 820205329783: ours 519.99 vs cheapest 544.95 (1 others) · Gucci Tennis 1977 High Top Sneakers Beige/Ebony GG
-market 820205389034: ours 2399.99 vs cheapest 1400.0 (2 others) · Louis Vuitton LV Skate Low Top Sneakers Beige/Whit
+market 820205329783: ours 599.99 vs cheapest 544.95 (1 others) · Gucci Tennis 1977 High Top Sneakers Beige/Ebony GG
+market 820205389034: ours 2399.99 vs cheapest 1295.0 (3 others) · Louis Vuitton LV Skate Low Top Sneakers Beige/Whit
 market 820440204158: ours 149.99 vs cheapest - (0 others) · Bally Bitti Nubuck Leather Sneakers Caillou Women'
 market 820440204243: ours 199.99 vs cheapest 35.91 (1 others) · Bally Davyn Low-Top Sneakers Dye Blue/Flor Women's
 market 820440204372: ours 179.99 vs cheapest - (0 others) · Bally Davyn Mesh Low-Top Sneakers Black/Garconne W
@@ -289,15 +286,15 @@ market 820207186594: ours None vs cheapest - (0 others) · Gucci GG Screener Gre
 market 820207186615: ours 449.99 vs cheapest 450.0 (8 others) · Gucci MAC80 Low Top Sneakers White Blue Leather Me
 market 820207186641: ours 529.99 vs cheapest 529.99 (2 others) · Gucci Rhyton Interlocking G Star Leather Low Top S
 market 820207186667: ours 649.99 vs cheapest 764.99 (1 others) · Gucci Rhyton Maxi GG Supreme Black Khaki Beige Low
-market 820207186704: ours 649.99 vs cheapest 500.0 (3 others) · Gucci Rhyton White Red Green Reflective Mesh Low T
+market 820207186704: ours 649.99 vs cheapest 346.5 (4 others) · Gucci Rhyton White Red Green Reflective Mesh Low T
 market 820207186744: ours 839.99 vs cheapest - (0 others) · Gucci Run Low Top Sneakers Beige Ebony Monogram Le
-market 820207186774: ours 549.99 vs cheapest 250.0 (9 others) · Gucci Run Low Top Sneakers Black Knit Men's Authen
+market 820207186774: ours 549.99 vs cheapest 250.0 (10 others) · Gucci Run Low Top Sneakers Black Knit Men's Authen
 market 820207186802: ours 429.99 vs cheapest 349.0 (2 others) · Gucci Run Low Top Sneakers White Black Knit Men's 
 market 820207186833: ours 809.99 vs cheapest - (0 others) · Gucci Run Low Top Sneakers White Suede Men's Authe
 market 820207186853: ours 789.99 vs cheapest 725.0 (2 others) · Gucci Screener GG Supreme Black Grey Leather Low T
 market 820207186878: ours 649.99 vs cheapest 280.0 (3 others) · Gucci Tennis 1977 Black Ivory Canvas Low Top Sneak
 market 820207186919: ours 549.99 vs cheapest 283.0 (7 others) · Gucci Tennis 1977 Blue Ivory Canvas Low Top Sneake
-market 820207186962: ours 719.99 vs cheapest 719.99 (1 others) · Gucci Tennis 1977 Low GG Monogram Ebony Beige Low 
+market 820207186962: ours None vs cheapest - (0 others) · Gucci Tennis 1977 Low GG Monogram Ebony Beige Low 
 market 820444328475: ours 649.99 vs cheapest 674.99 (1 others) · Bally Black Leather Plume Moccasin Men's Authentic
 market 820444328634: ours 374.99 vs cheapest 374.99 (1 others) · Bally Demmy-T Low Top Sneakers White/Tide Men's Au
 market 820444328776: ours 449.99 vs cheapest 449.99 (1 others) · Bally Grained Leather Perthy Loafers Black Men's A
@@ -308,11 +305,11 @@ market 820444329253: ours 284.99 vs cheapest - (0 others) · Bally Shennon Leath
 market 820444329361: ours None vs cheapest - (0 others) · Bally Sussex Sonney Low-Top Sneakers Sole/White/Ne
 market 820444329462: ours 189.99 vs cheapest - (0 others) · Bally Vrey Leather Low-Top Sneakers White Women's 
 market 820444329562: ours None vs cheapest - (0 others) · Fendi Flow FF Jacquard Slip-On Sneakers Black/Anth
-market 820444329664: ours 1329.99 vs cheapest - (0 others) · Fendi Flow Technical Fabric Sneakers Maya/Giallino
+market 820444329664: ours 1979.99 vs cheapest - (0 others) · Fendi Flow Technical Fabric Sneakers Maya/Giallino
 market 820444329834: ours 559.99 vs cheapest 637.49 (1 others) · Ferragamo Atlante Lace-Up Hybrid Shoes Red Men's N
 market 820444329959: ours None vs cheapest - (0 others) · Ferragamo Cosma Gancini Low Top Sneakers Black Men
 market 820444330092: ours 399.99 vs cheapest 399.99 (1 others) · Ferragamo Cosma Gancini Sock Sneakers Black Men's 
-market 820444330201: ours 509.99 vs cheapest 389.99 (2 others) · Ferragamo Gancini Padded Ski Boots Black Men's New
+market 820444330201: ours 509.99 vs cheapest 499.99 (2 others) · Ferragamo Gancini Padded Ski Boots Black Men's New
 market 820444330324: ours 499.99 vs cheapest 539.99 (1 others) · Ferragamo Gancini Slip-On Sneakers Blue Leather Me
 market 820444330453: ours 449.99 vs cheapest 449.99 (1 others) · Ferragamo Hybrid Slip-Ons Brown Men's New
 market 820444330553: ours 509.99 vs cheapest 509.99 (1 others) · Ferragamo Cosma Gancini Slip-On Sneakers Black Lea
@@ -342,7 +339,7 @@ market 820448321436: ours 299.99 vs cheapest 269.99 (2 others) · Ferragamo Luna
 market 820448321486: ours 409.99 vs cheapest 409.99 (1 others) · Ferragamo Nima Knit Gancini Sneakers Red Men's Aut
 market 820448321515: ours 489.99 vs cheapest 489.99 (1 others) · Givenchy TK-360 Knit Sneakers Off White Men's Auth
 market 820448321559: ours 269.99 vs cheapest 269.99 (2 others) · Off-White Arrow Vulc Canvas High Top Sneakers Blac
-market 820448321599: ours 289.99 vs cheapest 269.99 (2 others) · Off-White Arrow Vulc Canvas High Top Sneakers Whit
+market 820448321599: ours 269.99 vs cheapest 269.99 (2 others) · Off-White Arrow Vulc Canvas High Top Sneakers Whit
 market 820448321640: ours 239.99 vs cheapest 239.99 (1 others) · Roberto Cavalli Bit Leather Loafers Black Men's Au
 market 820448321669: ours 259.99 vs cheapest 259.99 (1 others) · Roberto Cavalli Broome Leather Chelsea Boots Black
 market 820448321700: ours 259.99 vs cheapest 259.99 (1 others) · Roberto Cavalli Broome Leather Chelsea Boots Cuoio
@@ -410,7 +407,7 @@ market 820492860466: ours 449.99 vs cheapest 449.99 (1 others) · Bryan Jimenez 
 market 820253018496: ours 999.99 vs cheapest - (0 others) · Dolce & Gabbana Portofino Lambskin Low Top Sneaker
 market 820253018812: ours None vs cheapest - (0 others) · Givenchy Padded Nylon and Leather Trainer Low Top 
 market 820253018968: ours 1239.99 vs cheapest - (0 others) · Lanvin Curb Cut-Out Lace-Up Low Top Sneakers Pink 
-market 820253019164: ours 1049.99 vs cheapest - (0 others) · Maison Margiela Sprinters Low Top Sneakers Black L
+market: 820253019164 ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 market 820500959796: ours None vs cheapest - (0 others) · Brunello Cucinelli Panelled Suede Low Top Sneakers
 market 820500960160: ours None vs cheapest - (0 others) · Bally Logo-Plaque Leather Loafers Grey Men's Authe
 market 820500960484: ours None vs cheapest 194.9 (3 others) · Bally Leather Loafers Blue Men's Authentic New
@@ -427,4 +424,10 @@ market 820508880980: ours 219.99 vs cheapest - (0 others) · Bruno Magli Magnifi
 market 820508881065: ours 289.99 vs cheapest - (0 others) · Bruno Magli Reggio Oxford Loafers Dark Brown Leath
 market 820508881092: ours 619.99 vs cheapest 619.99 (1 others) · Burberry Cotton Jersey Half-Zip Sweatshirt Black M
 market 820508881132: ours 1199.99 vs cheapest 1199.99 (1 others) · Comme Des Garcons Homme Plus Cut-Out Cotton Nylon 
-Price check: 425 listings compared, 52 priced more than 5% above another seller.
+market 820520364275: ours 289.99 vs cheapest 289.99 (1 others) · 44 Label Group Felpa senza maniche Xenomorph Black
+market 820520364342: ours 419.99 vs cheapest 419.99 (1 others) · Bally Charlex Capitol Leather Penny Loafers Black 
+market 820520364375: ours 189.99 vs cheapest 209.99 (1 others) · Comme des Garcons Play x Converse Multi Heart Snea
+market 820524143010: ours None vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers White Me
+market 820524143358: ours None vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Black Me
+market 820524143650: ours None vs cheapest - (0 others) · Burberry Terrace Leather Low Top Sneakers Loch Men
+Price check: 427 listings compared, 50 priced more than 5% above another seller.
