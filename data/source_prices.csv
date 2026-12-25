@@ -652,30 +652,30 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 820312366372,S,253,END US apparel S (browser read 2026-11-09 11:52Z),https://www.endclothing.com/us/rick-owens-x-moncler-jumbo-short-sleeve-t-shirt-mu01f8c04-89b7r-256.html,true,1,2026-12-08T06:12:20Z
 820312366372,M,,no in-stock source found 2026-12-08,https://www.endclothing.com/us/rick-owens-x-moncler-jumbo-short-sleeve-t-shirt-mu01f8c04-89b7r-256.html,true,0,2026-12-08T06:12:20Z
 820312366372,L,,no in-stock source found 2026-12-08,https://www.endclothing.com/us/rick-owens-x-moncler-jumbo-short-sleeve-t-shirt-mu01f8c04-89b7r-256.html,true,0,2026-12-08T06:12:20Z
-820395041791,6,199.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8099414.html,false,1,2026-12-25T12:29:39Z
-820395041791,7,205.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8099414.html,false,1,2026-12-25T12:29:39Z
-820395041791,7.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395041791,8.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395041791,9,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395041791,9.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395041791,10,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395041791,10.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395041791,11,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124454,6,250.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095227.html,false,1,2026-12-25T12:29:39Z
-820395124454,7,256.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095227.html,false,1,2026-12-25T12:29:39Z
-820395124454,8,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124454,9,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124454,10,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124454,12,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,6,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,6.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,7,256.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095452.html,false,1,2026-12-25T12:29:39Z
-820395124651,7.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,8,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,8.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,9,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,10,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
-820395124651,11,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143650,6,199.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8099414.html,false,1,2026-12-25T12:29:39Z
+820524143650,7,205.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8099414.html,false,1,2026-12-25T12:29:39Z
+820524143650,7.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143650,8.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143650,9,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143650,9.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143650,10,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143650,10.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143650,11,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143358,6,250.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095227.html,false,1,2026-12-25T12:29:39Z
+820524143358,7,256.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095227.html,false,1,2026-12-25T12:29:39Z
+820524143358,8,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143358,9,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143358,10,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143358,12,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,6,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,6.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,7,256.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/burberry-terrace-leather-low-top-sneakers-8095452.html,false,1,2026-12-25T12:29:39Z
+820524143010,7.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,8,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,8.5,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,9,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,10,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
+820524143010,11,,not in stock at Jomashop (Jomashop productDetail per-size read 2026-12-25),,false,0,2026-12-25T12:29:39Z
 820414642405,6,,not in stock at Jomashop (Jomashop browser API per-size read 2026-12-10),,false,0,2026-12-10T11:51:29Z
 820414642620,7,176.95,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/ferragamo-cassina-slip-on-sneakers-030358-758456.html,false,1,2026-12-25T12:29:39Z
 820414642620,7.5,388.00,Jomashop productDetail per-size read 2026-12-25 via Mac browser (stock + final_price x0.55 BF45 coupon when promo active; free shipping),https://www.jomashop.com/ferragamo-cassina-slip-on-sneakers-030358-758456.html,false,1,2026-12-25T12:29:39Z

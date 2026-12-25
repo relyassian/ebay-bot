@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T17:54:42.278732+00:00",
+ "checked": "2026-12-25T12:31:10.787727+00:00",
  "orders": [
   {
    "order": "23-15364-04589",
@@ -441,6 +441,95 @@
       },
       "taxes": [],
       "legacyItemId": "820414807223"
+     }
+    ]
+   }
+  },
+  {
+   "order": "15-15596-96852",
+   "total": "786.39",
+   "status": "Completed",
+   "fees": {
+    "FeeOrCreditAmount": [
+     "0.0"
+    ]
+   },
+   "items": [
+    {
+     "item": "820207186962",
+     "title": "Gucci Tennis 1977 Low GG Monogram Ebony Beige Low Top Sneakers Men's New[10]",
+     "category": null,
+     "price": "719.99",
+     "fvf": null
+    }
+   ],
+   "fulfillment": {
+    "totalMarketplaceFee": {
+     "value": "61.63",
+     "currency": "USD"
+    },
+    "pricingSummary": {
+     "priceSubtotal": {
+      "value": "719.99",
+      "currency": "USD"
+     },
+     "deliveryCost": {
+      "value": "0.0",
+      "currency": "USD"
+     },
+     "deliveryDiscount": {
+      "value": "0.0",
+      "currency": "USD"
+     },
+     "total": {
+      "value": "719.99",
+      "currency": "USD"
+     }
+    },
+    "paymentSummary": {
+     "totalDueSeller": {
+      "value": "658.36",
+      "currency": "USD"
+     },
+     "refunds": [],
+     "payments": [
+      {
+       "paymentMethod": "EBAY",
+       "paymentReferenceId": "420004_S",
+       "paymentDate": "2026-12-24T18:18:51.878Z",
+       "amount": {
+        "value": "658.36",
+        "currency": "USD"
+       },
+       "paymentStatus": "PAID",
+       "paymentHolds": [
+        {
+         "holdReason": "PSA_HOLD",
+         "holdAmount": {
+          "value": "658.36",
+          "currency": "USD"
+         },
+         "holdState": "HELD",
+         "expectedReleaseDate": "2027-01-24T17:52:15.000Z",
+         "releaseDate": "2026-12-24T18:18:51.424Z"
+        }
+       ]
+      }
+     ]
+    },
+    "lineItems": [
+     {
+      "title": "Gucci Tennis 1977 Low GG Monogram Ebony Beige Low Top Sneakers Men's New",
+      "total": {
+       "value": "719.99",
+       "currency": "USD"
+      },
+      "lineItemCost": {
+       "value": "719.99",
+       "currency": "USD"
+      },
+      "taxes": [],
+      "legacyItemId": "820207186962"
      }
     ]
    }

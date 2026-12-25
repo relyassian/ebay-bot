@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-24T17:54:37Z",
+ "checked": "2026-12-25T12:31:05Z",
  "items": {
   "jom-derby-772459": {
-   "n": 57,
+   "n": 58,
    "median": 515.0,
    "cheapest": 235.67,
-   "p25": 405.0,
+   "p25": 459.99,
    "top": [
     "Salvatore Ferragamo Charles 2 Men\u2019s Black Woven Fabric Derby Shoes 10 EEE New",
     "Ferragamo Gorin Lace-Up Gancini Derby Shoes"
@@ -13,9 +13,9 @@
   },
   "jom-sl-lax-9269": {
    "n": 6,
-   "median": 620.5,
+   "median": 678.5,
    "cheapest": 306.35,
-   "p25": 464.0,
+   "p25": 580.0,
    "top": [
     "Saint Laurent Lax Colour-Block Mid-Top Sneakers",
     "Saint Laurent Paris Greenwich LAX Mid Top Sneakers in Blanc Optique BNWB 43"
@@ -38,8 +38,8 @@
    "top": []
   },
   "jom-burb-8052334": {
-   "n": 50,
-   "median": 346.0,
+   "n": 49,
+   "median": 345.5,
    "cheapest": 202.49,
    "p25": 299.99,
    "top": [
@@ -114,7 +114,7 @@
   },
   "jom-sl-lax-high-9041": {
    "n": 5,
-   "median": 417.59,
+   "median": 358.23,
    "cheapest": 349.99,
    "p25": 349.99,
    "top": [
