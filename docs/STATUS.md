@@ -1904,3 +1904,11 @@ Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live s
 - Part B skipped (AmountLimitRemaining 0 in data/selling_limits.json). Part D not run.
 - Promos: Gmail (elyassianventures, last 3 days) showed no store promos; data/promos.yaml unchanged.
 - data/rafael_requests.txt: no new requests.
+
+## Dec 26 7 AM ET research: NOT completed (this cloud session)
+- No built-in browser available; store domains are outside this session's allowed network (jomashop.com, goat.com, stockx.com, nugnes1920.com, italist.com refused). No per-size stock or price read; data/source_prices.csv unchanged (newest rows 2026-12-25 12:58Z).
+- Against the Dec 23 listing snapshot, 225 of 924 live sizes (63 listings) rest on reads 7+ days old; 5 live sizes have no source row.
+- Today's data/store_scans feeds share no product URL with any source row.
+- Part B skipped (AmountLimitRemaining 0 in data/selling_limits.json). Part D not run.
+- Promos: Gmail (elyassianventures only, 21 days, store senders) empty; data/promos.yaml unchanged.
+- data/rafael_requests.txt: no new requests.
