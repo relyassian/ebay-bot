@@ -63,5 +63,60 @@
   "kind": "problem",
   "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
   "at": "2026-12-25T18:30:13+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "820484506657: couldn't open it to other countries (ReviseFixedPriceItem failed: [\"It looks like this listing is for an item you already have on eBay: Gucci Ace GG Embossed Low Top Sneakers Black Leath",
+  "at": "2026-12-26T12:47:37+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Ferragamo Nima Knit Gancini Low-Top Sneakers\u2026 (820434609909): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to",
+  "at": "2026-12-26T12:47:37+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326: eBay rejected the draft: Error 21920468: \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "fendi-match-sneakers-white-7e1971b17v-f1xjv: eBay rejected the draft: Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for ",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "fendi-match-trainers-green-7e1971b1rg-f1y21: eBay rejected the draft: Error 21920468: \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value fo",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "approve",
+  "text": "Ferragamo Fergal Logo Debossed Loafers Black Men's Leather Authentic New (reply \"yes ferragamo-fergal-logo-debossed-loafers-black-021723-766575\" to list it)",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "uma-wang-calf-hair-and-suede-sneakers-black-us9588-uw900: eBay rejected the draft: Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a va",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-demivee-trainers-black-9y2s0n88qap-0qs: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni: eBay rejected the draft: Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
+  "at": "2026-12-26T12:54:22+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa: eBay rejected the draft: Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a ",
+  "at": "2026-12-26T12:54:22+00:00"
  }
 ]
