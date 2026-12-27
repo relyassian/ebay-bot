@@ -523,5 +523,35 @@
   "kind": "problem",
   "text": "valentino-wool-tailored-trousers-grey-9v3rbn8625s-4h2: eBay refused to list it: Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales t",
   "at": "2026-12-26T13:27:54+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "Gucci Tennis 1977 Low GG Monogram Ebony Beige\u2026 (820207186962): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up t",
+  "at": "2026-12-27T12:24:42+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "burberry-check-terrace-sneakers-beige-8095276-b9368: eBay rejected the draft: Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid v",
+  "at": "2026-12-27T12:34:16+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "fendi-match-sneakers-white-7e1971b17v-f1xjv: eBay rejected the draft: Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for ",
+  "at": "2026-12-27T12:34:16+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "fendi-match-trainers-green-7e1971b1rg-f1y21: eBay rejected the draft: Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for ",
+  "at": "2026-12-27T12:34:16+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni: eBay rejected the draft: Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-27T12:34:16+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
+  "at": "2026-12-27T12:34:16+00:00"
  }
 ]
