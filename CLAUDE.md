@@ -141,3 +141,6 @@ Every buyer message: open with a short thanks ("Thank you for reaching out to us
 - **Add sizes without asking** when a store has the size in stock and it clears the $50 net floor (state the assumption afterwards).
 - **Store accounts** with the rafsselect Gmail are created as sales come in (Rafael types passwords/codes).
 - **Claude buying on its own: OFF** until the business is bigger (rule 10 stands; revisit later).
+
+## Width questions (Rafael, Dec 26 10:26 PM ET)
+Whenever a buyer or prospect asks about a shoe's width, check the brand's own website (e.g. ferragamo.com) for that style before replying, then answer only what the brand page and our data show. If the brand no longer lists it, say so; never state a width neither shows. Never name the store we buy from.
