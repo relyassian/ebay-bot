@@ -221,5 +221,13 @@
   "buyer": "buyarttoday",
   "question": "Can you please send me a photo of the size on the box?  I have 2 pair of Ferragamo loafers very similar to these and they are width EE.  8.5/9.5 EE a 10 US EE would work also.  Thank you",
   "body": "Thank you for reaching out to us,\n\nThis pair is a US size 10 only. We don't have a photo of the size label on the box to send, and we can't confirm the width of this pair, so we can't tell you whether it is an EE. If an EE width is a must for you, we would not want you to buy it on the chance that it is. Please keep in mind that we don't accept returns on this item.\n\nThank you,\nThe Raf's Select Team"
+ },
+ {
+  "at": "2026-12-27T03:27:44+00:00",
+  "file": "buyarttoday-width2.json",
+  "status": "refused",
+  "item_id": "820428186729",
+  "buyer": "buyarttoday",
+  "error": "no unanswered message from that buyer on that item (already answered, or wrong item/buyer)"
  }
 ]
