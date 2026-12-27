@@ -1,40 +1,5 @@
 [
  {
-  "key": "jom-fergal-766575",
-  "brand": "Salvatore Ferragamo",
-  "model": "Fergal Logo Debossed Loafers",
-  "colorway": "Black",
-  "style_code": "021723 766575"
- },
- {
-  "key": "jom-gancini-bit-755993",
-  "brand": "Salvatore Ferragamo",
-  "model": "Benford Gancini Bit Loafers",
-  "colorway": "",
-  "style_code": "02B151 755993"
- },
- {
-  "key": "jom-gancini-driver-756286",
-  "brand": "Salvatore Ferragamo",
-  "model": "Gancini Driver Moccasin",
-  "colorway": "",
-  "style_code": "035153 756286"
- },
- {
-  "key": "jom-gedeone-761078",
-  "brand": "Salvatore Ferragamo",
-  "model": "Gedeone Leather Saddle Loafers",
-  "colorway": "",
-  "style_code": "021344 761078"
- },
- {
-  "key": "jom-gaudino-758213b",
-  "brand": "Salvatore Ferragamo",
-  "model": "Gaudino Leather Oxford Shoes",
-  "colorway": "",
-  "style_code": "021095 758213"
- },
- {
   "key": "jom-giulito-761395",
   "brand": "Salvatore Ferragamo",
   "model": "Giulito Saddle Driving Shoes",
@@ -42,25 +7,18 @@
   "style_code": "021453 761395"
  },
  {
-  "key": "jom-storm-728434",
+  "key": "jom-gedeone-761078",
   "brand": "Salvatore Ferragamo",
-  "model": "Storm Leather Low Top Sneakers",
+  "model": "Gedeone Saddle Loafers",
   "colorway": "",
-  "style_code": "02C115 728434"
+  "style_code": "021344 761078"
  },
  {
-  "key": "jom-gancini-774050",
-  "brand": "Salvatore Ferragamo",
-  "model": "Gancini Ornament Leather Loafers",
+  "key": "jom-bally-planker-f020",
+  "brand": "Bally",
+  "model": "Planker Plume Leather Loafers",
   "colorway": "",
-  "style_code": "023612 774050"
- },
- {
-  "key": "jom-kenzo-ff55sn072f65-1",
-  "brand": "Kenzo",
-  "model": "Reflective Details Low Top Sneakers",
-  "colorway": "",
-  "style_code": "FF55SN072F65 1"
+  "style_code": "601898 25140 F020"
  },
  {
   "key": "jom-bally-yverdon-6231520",
@@ -70,59 +28,31 @@
   "style_code": "6231520"
  },
  {
-  "key": "jom-bally-sweeny-u901",
-  "brand": "Bally",
-  "model": "Sweeny Leather Penny Loafers",
-  "colorway": "Black",
-  "style_code": "MSF0DX U901"
- },
- {
-  "key": "jom-bally-6223220",
-  "brand": "Bally",
-  "model": "Sneakers",
-  "colorway": "",
-  "style_code": "6223220"
- },
- {
-  "key": "jom-sl-bump-822731",
-  "brand": "Saint Laurent",
-  "model": "Bump Low Top Leather Sneakers",
-  "colorway": "",
-  "style_code": "822731 00NA1 9093"
- },
- {
-  "key": "jom-mm6-court-white-sand",
-  "brand": "MM6 Maison Margiela",
-  "model": "Court Low Top Sneakers",
-  "colorway": "White Sand",
-  "style_code": "SH1WS0003 T8041"
- },
- {
-  "key": "jom-autry-aulmls33",
-  "brand": "Autry",
-  "model": "Medalist Low Sneakers Leather Suede",
-  "colorway": "White",
-  "style_code": "AULMLS33"
- },
- {
-  "key": "jom-autry-aulmwb01",
-  "brand": "Autry",
-  "model": "Medalist Low Bicolor Sneakers",
-  "colorway": "White Black",
-  "style_code": "AULMWB01"
- },
- {
-  "key": "jom-cdg-converse-k129-beige",
-  "brand": "Comme des Garcons x Converse",
-  "model": "Chuck Taylor Sneakers",
-  "colorway": "Beige",
-  "style_code": "AZ-K129 051"
- },
- {
-  "key": "jom-cav-ors101",
+  "key": "jom-cav-zebra-loafer-mt003",
   "brand": "Roberto Cavalli",
-  "model": "White Leather Low Top Sneakers",
-  "colorway": "White",
-  "style_code": "ORS101 PZ590 09178"
+  "model": "Zebra Print Leather Loafers",
+  "colorway": "",
+  "style_code": "ONS010 PR007 MT003"
+ },
+ {
+  "key": "jom-bally-perthy-i9s1",
+  "brand": "Bally",
+  "model": "Grained Leather Perthy Loafers",
+  "colorway": "",
+  "style_code": "MSD02P VT002 I9S1"
+ },
+ {
+  "key": "jom-sl-lax-high-9041",
+  "brand": "Saint Laurent",
+  "model": "Lax High Top Sneakers",
+  "colorway": "",
+  "style_code": "757317 00NI0 9041"
+ },
+ {
+  "key": "jom-ferr-gasco-760485",
+  "brand": "Salvatore Ferragamo",
+  "model": "Gasco Leather Mules",
+  "colorway": "",
+  "style_code": "021336 760485"
  }
 ]
