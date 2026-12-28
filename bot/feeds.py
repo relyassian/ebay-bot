@@ -1,5 +1,5 @@
 """Read public Shopify product feeds and keep a record of every price and size (Rafael, Dec 8).
-Writes data/store_scans/<store>.csv (latest state) and appends changes to data/feed_history/<day>.csv
+Writes data/store_scans/<store>.csv (latest state), the store's last scan time to data/scan_times.csv, and appends changes to data/feed_history/<day>.csv
 (one file per UTC day, so no file reaches GitHub's 100 MB limit; data/feed_history.csv is the frozen history up to the switch).
 Polite: 2 s between requests, honest user agent, stops a store on 403/429. Never bypasses protection."""
 from __future__ import annotations
@@ -9,7 +9,7 @@ from pathlib import Path
 import requests, yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-FIELDS = ["handle", "vendor", "title", "type", "price", "compare_at", "discount", "sizes_in_stock", "sizes_total", "url", "checked_at"]
+FIELDS = ["handle", "vendor", "title", "type", "price", "compare_at", "discount", "sizes_in_stock", "sizes_total", "url"]     # no timestamp: it rewrote every line on every scan
 UA = "Mozilla/5.0 (compatible; price-reader/1.0)"
 
 
@@ -87,8 +87,19 @@ def save(name: str, rows: list[dict], root: Path = ROOT) -> int:
             if h not in {r["handle"] for r in rows}:
                 w.writerow([rows[0]["checked_at"] if rows else "", name, h, "gone", o["price"], "", ""]); n += 1
     with p.open("w", newline="") as f:
-        w2 = csv.DictWriter(f, FIELDS); w2.writeheader(); w2.writerows(rows)
+        w2 = csv.DictWriter(f, FIELDS, extrasaction="ignore"); w2.writeheader(); w2.writerows(rows)
+    if rows:
+        _record_time(name, rows[0]["checked_at"], root)
     return n
+
+
+def _record_time(name: str, when: str, root: Path = ROOT) -> None:
+    """One line per store: when it was last scanned."""
+    p = root / "data" / "scan_times.csv"
+    times = {r["store"]: r["checked_at"] for r in csv.DictReader(p.open())} if p.exists() else {}
+    times[name] = when
+    with p.open("w", newline="") as f:
+        w = csv.writer(f); w.writerow(["store", "checked_at"]); w.writerows(sorted(times.items()))
 
 
 def main() -> None:

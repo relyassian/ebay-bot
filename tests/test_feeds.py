@@ -28,3 +28,12 @@ def test_history_is_one_file_per_day_and_old_file_untouched(tmp_path, monkeypatc
     assert sorted(f.name for f in d.iterdir()) == ["2026-12-28.csv", "2026-12-29.csv"]
     assert all(f.read_text().startswith("checked_at,store,handle,change") for f in d.iterdir())
     assert digest._feed_history().name == "2026-12-29.csv" and old.read_bytes() == before
+
+def test_store_file_has_no_timestamp_and_times_are_recorded_once(tmp_path):
+    save("x", parse(P, "https://x.com", "2026-12-28T06:00:00Z"), tmp_path)
+    f = tmp_path / "data" / "store_scans" / "x.csv"
+    first = f.read_bytes()
+    save("x", parse(P, "https://x.com", "2026-12-28T12:00:00Z"), tmp_path)
+    assert f.read_bytes() == first and b"checked_at" not in first     # unchanged store = unchanged file
+    save("y", parse(P, "https://x.com", "2026-12-28T12:01:00Z"), tmp_path)
+    assert (tmp_path / "data" / "scan_times.csv").read_text().split() == ["store,checked_at", "x,2026-12-28T12:00:00Z", "y,2026-12-28T12:01:00Z"]
