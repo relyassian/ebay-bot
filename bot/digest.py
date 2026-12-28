@@ -175,6 +175,12 @@ def _ago(ts) -> str:
     return f"{day} {t:%-I:%M%p}".lower().replace("am", " AM").replace("pm", " PM")
 
 
+def _feed_history():
+    """Newest daily feed history file; the old single file until the first daily one exists."""
+    days = sorted((ROOT / "data" / "feed_history").glob("*.csv"))
+    return days[-1] if days else ROOT / "data" / "feed_history.csv"
+
+
 def _latest(path, col):
     try:
         rows = [r[col] for r in csv.DictReader(path.open()) if r.get(col)]
@@ -228,7 +234,7 @@ def build(token: str) -> str:
     DAYLOG.write_text("{}")
     needs = pop_all()
     msg = format_digest(now, sold, len(cur), len(on_sale), watchers, dw, views, un, _health(),
-                        [n for n in needs if n["kind"] in ("approve", "problem")], _store_count(), dw7, _latest(ROOT / "data" / "feed_history.csv", "checked_at"),
+                        [n for n in needs if n["kind"] in ("approve", "problem")], _store_count(), dw7, _latest(_feed_history(), "checked_at"),
                         _latest(ROOT / "data" / "source_prices.csv", "checked_at"), _room())
     SENT.write_text(today + "\n")
     return msg

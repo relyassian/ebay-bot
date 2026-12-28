@@ -14,3 +14,17 @@ def test_save_records_changes(tmp_path):
     assert save("x", rows, tmp_path) == 0          # unchanged
     for v in P[0]["variants"]: v["price"] = "120.00"
     assert save("x", parse(P, "https://x.com", "t2"), tmp_path) == 1   # price up
+
+def test_history_is_one_file_per_day_and_old_file_untouched(tmp_path, monkeypatch):
+    from bot import digest
+    old = tmp_path / "data" / "feed_history.csv"; old.parent.mkdir(parents=True)
+    old.write_text("checked_at,store,handle\n2026-12-01T00:00:00Z,x,a\n")
+    before = old.read_bytes()
+    monkeypatch.setattr(digest, "ROOT", tmp_path)
+    assert digest._feed_history() == old                      # before the first daily file
+    save("x", parse(P, "https://x.com", "2026-12-28T23:59:00Z"), tmp_path)
+    save("y", parse(P, "https://x.com", "2026-12-29T00:01:00Z"), tmp_path)
+    d = tmp_path / "data" / "feed_history"
+    assert sorted(f.name for f in d.iterdir()) == ["2026-12-28.csv", "2026-12-29.csv"]
+    assert all(f.read_text().startswith("checked_at,store,handle,change") for f in d.iterdir())
+    assert digest._feed_history().name == "2026-12-29.csv" and old.read_bytes() == before

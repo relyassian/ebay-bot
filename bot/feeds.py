@@ -1,5 +1,6 @@
 """Read public Shopify product feeds and keep a record of every price and size (Rafael, Dec 8).
-Writes data/store_scans/<store>.csv (latest state) and appends changes to data/feed_history.csv.
+Writes data/store_scans/<store>.csv (latest state) and appends changes to data/feed_history/<day>.csv
+(one file per UTC day, so no file reaches GitHub's 100 MB limit; data/feed_history.csv is the frozen history up to the switch).
 Polite: 2 s between requests, honest user agent, stops a store on 403/429. Never bypasses protection."""
 from __future__ import annotations
 import csv, time
@@ -63,7 +64,9 @@ def save(name: str, rows: list[dict], root: Path = ROOT) -> int:
     d = root / "data" / "store_scans"; d.mkdir(parents=True, exist_ok=True)
     p = d / f"{name}.csv"
     old = {r["handle"]: r for r in csv.DictReader(p.open())} if p.exists() else {}
-    hist = root / "data" / "feed_history.csv"
+    day = (rows[0]["checked_at"] if rows else datetime.now(timezone.utc).strftime("%Y-%m-%d"))[:10]
+    hist = root / "data" / "feed_history" / f"{day}.csv"
+    hist.parent.mkdir(parents=True, exist_ok=True)
     new_hist = not hist.exists(); n = 0
     with hist.open("a", newline="") as hf:
         w = csv.writer(hf)
