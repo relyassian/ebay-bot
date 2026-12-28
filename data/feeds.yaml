@@ -1,7 +1,7 @@
 # Public Shopify product feeds read by bot/feeds.py (Rafael, Dec 8: every website possible; log everything, even unlisted items).
 # One request per 2 s per store; a store that answers 403/429/challenge is skipped for the run (never bypassed).
 stores:
-  - {name: antonioli,  base: "https://www.antonioli.eu/en-us", collections: [shoes-man, clothing-man, bags-man]}
+  - {name: antonioli,  base: "https://www.antonioli.eu/en-us", collections: [man-shoes, man-clothing, man-bags]}
   - {name: nugnes1920, base: "https://www.nugnes1920.com/en-us", collections: [shoes-man, clothing-man, bags-man]}
   - {name: julian-fashion, base: "https://www.julian-fashion.com/en-us", collections: [""]}
   - {name: kith,       base: "https://kith.com", collections: [""]}
@@ -12,7 +12,7 @@ stores:
   - {name: a-ma-maniere, base: "https://www.a-ma-maniere.com", collections: [""]}
   - {name: shoepalace, base: "https://www.shoepalace.com", collections: [""]}
   - {name: sneakerpolitics, base: "https://www.sneakerpolitics.com", collections: [""]}
-  - {name: italist,    base: "https://italist.com/us", collections: [""]}   # skip Vendor::BGW
+  - {name: italist,    base: "https://www.italist.com", collections: [""]}   # skip Vendor::BGW
   - {name: packershoes, base: "https://packershoes.com", collections: [""]}
   - {name: notre, base: "https://www.notre-shop.com", collections: [""]}
   - {name: feature, base: "https://feature.com", collections: [""]}
