@@ -63,7 +63,7 @@ The bot adopts listings that already exist on the seller account (keeping watche
 Telegram first (instant setup), WhatsApp Business Cloud API later (needs Meta-approved templates). Alert on every Tier A/B opportunity, sales, offers needing a decision, paused listings, and adapter failures. Daily summary. "PAUSE" / "RESUME" kill switch.
 
 ## Also required
-Google Sheet dashboard (read-only) each run · bookkeeping per order (sale, fees, cost, tax, promo, net) with a monthly CSV export · read eBay selling limits each run · per-store authentication pass/fail tracking · AI-drafted buyer replies, Rafael approves before sending.
+Google Sheet dashboard (read-only) each run · bookkeeping per order (sale, fees, cost, tax, promo, net) with a monthly CSV export · read eBay selling limits each run · per-store authentication pass/fail tracking · AI-drafted buyer replies, sent per the Buyer message rule above.
 
 ## Product scope
 - Now: luxury men's shoes (sneakers, loafers, dress shoes). Belts and ties are supported but only listed when a deep discount clears the floor: new luxury belts/ties resell on eBay below retail (checked Sept 30), so typical buy-price ceilings are ~65–80% off retail (e.g. Gucci GG Supreme belt ≤ ~$199, Ferragamo Gancini ≤ ~$128); ties almost never qualify.
@@ -126,10 +126,16 @@ Nothing a buyer can see (title, subtitle, description, item specifics, photo fil
 ## Buyer message format (Rafael, Dec 21 3:04 and 4:14 PM ET)
 Every buyer message: open with a short thanks ("Thank you for reaching out to us," / "Thank you for shopping with us,"), blank line, the message, blank line, "Thank you," and on the next line "The Raf's Select Team". Applies to all `requests/messages/*.json` bodies (use \n\n and \n in the JSON string).
 
+## Buyer message rule (Rafael, Dec 27 7:38 PM ET; overrides every other message rule here or in any task text)
+1. Never message a buyer about delays, shipping problems or anything they didn't ask about. Still tell Rafael about them.
+2. If a buyer asks a question and the answer is clear and confirmed from the listing or Rafael's records, answer it without asking him.
+3. If you don't have the answer, aren't sure, the question is about a delay or problem, or the answer would be no, we don't have it or we can't help: ask Rafael first with a draft. Look for a way to say yes. Never tell a buyer to shop somewhere else.
+4. Anything to ask or tell Rafael goes in the existing main luxury resale chat, not a new or separate chat. If a task can't post there, tell him which one and why before changing how it runs.
+
 ## Rafael's Dec 21 4:14 PM ET operating orders (chat)
 - **Checks without Firecrawl**: do email, price and stock checks in Claude's own browser. If a size or price needs fixing on eBay right now, fix it directly in the browser (Rafael's signed-in Chrome) instead of waiting for the bot. Raises stay within auto_raise_pct; drops must still clear the floor.
 - **Email (rafsselect@gmail.com only)**: once an email is no longer needed, delete it (trash). Mark everything read after reading; nothing should stay unread. relyassian@gmail.com stays read-only. Keep emails still needed (pending replies, tracking, receipts for open orders) until done.
-- **Prospect follow-ups**: if someone asks a question and hasn't bought, follow up after ~1 day, ~1 week, ~1 month (stop at a reply, a purchase, or a no). No price negotiation, no returns promises.
+- **Prospect follow-ups**: if someone asks a question and hasn't bought, draft a follow-up after ~1 day, ~1 week, ~1 month and send it only after Rafael's OK (stop at a reply, a purchase, or a no). No price negotiation, no returns promises.
 - **Feedback**: leave feedback for buyers after every sale (once eligible) and respond to feedback received, positive or negative; negative goes to NEEDS RAFAEL first. Do whatever else is honest and allowed to raise stars, views and sales.
 - **Accounts for buying**: create store accounts with rafsselect@gmail.com (Rafael types passwords and verification codes; needs his OK per store).
 - **Coupons**: always look for and store coupons/promos (data/coupons.md); buy cheaper, sell higher.
@@ -137,7 +143,7 @@ Every buyer message: open with a short thanks ("Thank you for reaching out to us
 - Keep everything constantly updated and watched.
 
 ## Rafael's Dec 21 6:17 PM ET additions (chat)
-- **Answer buyer messages fast**: any new buyer message gets a reply as soon as possible (a "buyer message watch" runs every ~15 min in daytime; the bot upgrade to alert on new messages is a to-do).
+- **Buyer messages**: follow the "Buyer message rule" above (the desk check reads them; the bot upgrade to alert on new messages is a to-do).
 - **Add sizes without asking** when a store has the size in stock and it clears the $50 net floor (state the assumption afterwards).
 - **Store accounts** with the rafsselect Gmail are created as sales come in (Rafael types passwords/codes).
 - **Claude buying on its own: OFF** until the business is bigger (rule 10 stands; revisit later).
