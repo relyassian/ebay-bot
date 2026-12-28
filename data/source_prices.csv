@@ -1,11 +1,11 @@
 item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
-355066574768,5,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
-355066574768,5.5,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
-355066574768,6,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
-355066574768,6.5,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
-355066574768,7,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
-355066574768,8,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
-355066574768,9,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
+820537254937,5,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
+820537254937,5.5,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
+820537254937,6,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
+820537254937,6.5,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
+820537254937,7,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
+820537254937,8,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
+820537254937,9,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
 355422689102,6,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
 355422689102,6.5,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
 355422689102,7,,no in-stock source found 2026-09-30,,false,0,2026-09-30T23:22:02Z
@@ -46,16 +46,16 @@ item_id,size,cost,source,url,overseas,in_stock_sources,checked_at
 355426430327,12,,END US sold out 2026-09-30 (page read); other stores sold out or unprofitable,,false,0,2026-09-30T23:22:02Z
 355426430327,13,,END US sold out 2026-09-30 (page read); other stores sold out or unprofitable,,false,0,2026-09-30T23:22:02Z
 356084785661,,,no in-stock source found 2026-12-02 (Cettire page shows SoldOut; was $228.08),,false,0,2026-12-02T21:10:00Z
-355066429434,5,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
-355066429434,5.5,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
-355066429434,6,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
-355066429434,6.5,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
-355066429434,7,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
-355066429434,7.5,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
-355066429434,8,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
-355066429434,9,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
-355066429434,9.5,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
-355066429434,10,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
+820537255294,5,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
+820537255294,5.5,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
+820537255294,6,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
+820537255294,6.5,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
+820537255294,7,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
+820537255294,7.5,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
+820537255294,8,,"no in-stock source found 2026-10-23 (checked: Italist/CHN boutique, all sizes sold out)",,true,0,2026-10-23T10:51:00Z
+820537255294,9,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
+820537255294,9.5,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
+820537255294,10,,no in-stock source found 2026-10-22 (checked: Italist/CHN boutique),,false,0,2026-10-22T11:07:00Z
 355420832785,5,1032.00,Farfetch (US 5 Wide; style 686084; duties included; browser read 2026-12-08 11:51Z),https://www.farfetch.com/shopping/men/ferragamo-moccasins-with-gancini-reversible-ornament-item-12576370.aspx,false,1,2026-12-08T06:14:50Z
 355420832785,5.5,950.00,Farfetch (US 5.5 Wide; style 686084; duties included; browser read 2026-12-08 11:51Z),https://www.farfetch.com/shopping/men/ferragamo-moccasins-with-gancini-reversible-ornament-item-12576370.aspx,false,1,2026-12-08T06:14:50Z
 355420832785,6,855.00,Farfetch (US 6 Wide; style 686084; duties included; browser read 2026-12-08 11:51Z),https://www.farfetch.com/shopping/men/ferragamo-moccasins-with-gancini-reversible-ornament-item-12576370.aspx,false,1,2026-12-08T06:14:50Z
