@@ -1,0 +1,70 @@
+# What it costs to get an item from each feed store to New Jersey (used by bot/screen.py).
+# currency = what GitHub's runner got from the store on Dec 28, 2026. A store is costed ("verified") only if it has
+# ship_usd or only_above from its own published policy, prices in USD, and duty is domestic or included in the shown price.
+# Everything else is marked unverified and left out of the buy list. Re-check figures against `source` before relying on them.
+stores:
+  antonioli: {currency: USD, note: 'site says prices include duty and ships for $30, but its feed prices were found wrong on Dec 8'}
+  nugnes1920: {currency: EUR}
+  julian-fashion: {currency: USD, note: duty is added 'at checkout'; not clear the listed price includes it}
+  kith: {currency: USD}
+  undefeated: {currency: USD, country: US, duty: domestic, source: 'https://undefeated.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 15.0}
+  extrabutter: {currency: USD}
+  bodega: {currency: USD}
+  slamjam: {currency: EUR}
+  a-ma-maniere: {currency: USD}
+  shoepalace: {currency: USD, country: US, duty: domestic, source: 'https://www.shoepalace.com/pages/shipping', checked: '2026-12-28', ship_usd: 12.95, note: highest listed footwear rate; free offers have exclusions}
+  sneakerpolitics: {currency: USD}
+  italist: {currency: USD}
+  packershoes: {currency: USD}
+  notre: {currency: USD, country: US, duty: domestic, source: 'https://www.notre-shop.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 20.0, note: highest listed lower-48 ground rate (heavy/limited); standard is $9.99}
+  feature: {currency: USD}
+  apb: {currency: USD}
+  dtlr: {currency: USD}
+  sneakersnstuff: {currency: EUR}
+  oneblockdown: {currency: EUR}
+  overkill: {currency: EUR}
+  asphaltgold: {currency: EUR}
+  stadiumgoods: {currency: USD}
+  doverstreet: {currency: GBP}
+  baseblu: {currency: EUR}
+  thedoublef: {currency: EUR, note: 'listed prices include duty, but US price and US shipping fee not read'}
+  eleonorabonucci: {currency: EUR, note: 'US orders are duty-paid, but the US dollar price differs from the euro feed price'}
+  rubaiyat: {currency: SAR}
+  nakedcph: {currency: DKK}
+  patta: {currency: EUR}
+  nrml: {currency: CAD}
+  blendsus: {currency: USD}
+  lapstone: {currency: USD}
+  rickowens-eu: {currency: EUR, note: duty not included for New Jersey delivery}
+  cncpts: {currency: USD, country: US, duty: domestic, source: 'https://cncpts.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 10.0, free_at: 250}
+  deadstock: {currency: CAD}
+  ruvilla: {currency: USD}
+  shoegallerymiami: {currency: USD}
+  footdistrict: {currency: EUR}
+  addictmiami: {currency: USD, country: US, duty: domestic, source: 'https://www.addictmiami.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 0.0, only_above: 175, note: free over $175; rate below that not published}
+  endclothing: {currency: GBP}
+  brownsfashion: {currency: GBP}
+  forzieri: {currency: EUR}
+  gebnegozionline: {currency: EUR}
+  modes: {currency: EUR}
+  biffi: {currency: EUR, note: 'US orders are duty-paid, but the US dollar price differs from the euro feed price'}
+  antonia: {currency: EUR}
+  paolofiorillo: {currency: EUR}
+  slowear: {currency: EUR}
+  14oz: {currency: EUR}
+  basketrevolution: {currency: CAD, note: does not ship to the US}
+  afew-store: {currency: EUR}
+  hanon: {currency: USD}
+  bluefly: {currency: USD, country: US, duty: domestic, source: 'https://www.bluefly.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 4.99}
+  zulily: {currency: USD}
+  lordandtaylor: {currency: USD, country: US, duty: domestic, source: 'https://lordandtaylor.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 10.0, free_at: 300}
+  crockettandjones: {currency: GBP}
+  aldenshop: {currency: USD}
+  cultgaia: {currency: USD, country: US, duty: domestic, source: 'https://cultgaia.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 0.0, only_above: 150, note: free over $150; rate below that not published}
+  shopwss: {currency: USD}
+  balmain: {currency: EUR}
+  amiparis: {currency: EUR}
+  bally: {currency: EUR}
+  moschino: {currency: EUR}
+  reebok: {currency: USD, country: US, duty: domestic, source: 'https://www.reebok.com/policies/shipping-policy', checked: '2026-12-28', ship_usd: 9.95, free_at: 75}
+  stussy: {currency: USD}
