@@ -1,0 +1,42 @@
+name: tmp-currency-check
+# Temporary, read-only (Rafael OK'd Dec 28). No secrets, writes nothing. Delete the branch when done.
+on:
+  push: {branches: [check/currency]}
+permissions: {contents: read}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pyyaml
+      - name: Read each store's currency once
+        run: |
+          python - <<'PY'
+          import time, yaml, requests
+          UA = {"User-Agent": "Mozilla/5.0 (compatible; price-reader/1.0)"}
+          def get(u):
+              r = requests.get(u, headers=UA, timeout=25)
+              time.sleep(2)
+              return r
+          for s in yaml.safe_load(open("data/feeds.yaml"))["stores"]:
+              b, col = s["base"], s["collections"][0]
+              if s["name"] in ("slamjam", "nugnes1920"):
+                  b = b.split("/en")[0]
+              cur = feed = item = "-"
+              try:
+                  r = get(b + "/cart.js"); cur = r.json().get("currency") if r.status_code == 200 else f"HTTP{r.status_code}"
+                  r = get(b + (f"/collections/{col}" if col else "") + "/products.json?limit=1")
+                  if r.status_code == 200 and r.json().get("products"):
+                      p = r.json()["products"][0]; feed = p["variants"][0]["price"]
+                      r = get(b + f"/products/{p['handle']}.js")
+                      if r.status_code == 200:
+                          item = f"{r.json()['variants'][0]['price'] / 100:.2f}"
+                  else:
+                      feed = f"HTTP{r.status_code}"
+              except Exception as e:
+                  item = "error:" + type(e).__name__
+              print("CUR", s["name"], cur, feed, item, flush=True)
+          PY
