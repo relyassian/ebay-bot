@@ -1938,3 +1938,5 @@ Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live s
 - Part B skipped (AmountLimitRemaining 0 in data/selling_limits.json). Part D not run.
 - Promos: Gmail (elyassianventures only, 21 days, store senders) empty; data/promos.yaml unchanged.
 - data/rafael_requests.txt: no new requests.
+
+- Dec 28 10 AM ET: weekly limit request NOT submitted: Chrome extension not connected and the built-in browser has no open pane (it was signed out to Seller Hub before). data/selling_limits.json still shows AmountLimitRemaining 0.0 (monthly reset may free room Jan 1). Needs Rafael to open Chrome signed in to Seller Hub; retry Mon Jan 4 10 AM ET.
