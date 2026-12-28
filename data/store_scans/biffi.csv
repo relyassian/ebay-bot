@@ -2,7 +2,7 @@ handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,ur
 sneakers-progrid-tiumph-4-s101262-1001,Saucony,SNEAKERS PROGRID TIUMPH 4,Sneakers,190.00,190.00,,"8|8,5|9|9,5|10|11",7,https://www.biffi.com/products/sneakers-progrid-tiumph-4-s101262-1001
 orbit-sneakers-741357-v2x404152-2,Bottega Veneta,ORBIT SNEAKERS,Sneakers,890.00,890.00,,40|41|42|43|45,6,https://www.biffi.com/products/orbit-sneakers-741357-v2x404152-2
 orbit-sneakers-741357-v2x401425-1,Bottega Veneta,ORBIT SNEAKERS,Sneakers,890.00,890.00,,42|44,6,https://www.biffi.com/products/orbit-sneakers-741357-v2x401425-1
-pantaloni-cargo-rccmsp717a-005086w888-1,C.P. Company,PANTALONI CARGO,Pantaloni,200.00,200.00,,S|M|L|XL,4,https://www.biffi.com/products/pantaloni-cargo-rccmsp717a-005086w888-1
+pantaloni-cargo-rccmsp717a-005086w888-1,C.P. Company,PANTALONI CARGO,Pantaloni,200.00,200.00,,L|S|M,4,https://www.biffi.com/products/pantaloni-cargo-rccmsp717a-005086w888-1
 borsa-andiamo-piccola-766014-vcpp11139-2,Bottega Veneta,BORSA ANDIAMO PICCOLA,Borse a spalla,4300.00,4300.00,,,1,https://www.biffi.com/products/borsa-andiamo-piccola-766014-vcpp11139-2
 jeans-the-undercover-sneak-111051156-oeh,Mother,JEANS THE UNDERCOVER SNEAK,Jeans,375.00,375.00,,24|25|26|27|28|29|30|31,8,https://www.biffi.com/products/jeans-the-undercover-sneak-111051156-oeh
 sneakers-ballerina-gel-ds-trainer-sp-1203b057-020,Asics,SNEAKERS BALLERINA GEL-DS TRAINER SP,Sneakers,120.00,120.00,,"4,5|5|5,5|6|6,5|7|7,5",7,https://www.biffi.com/products/sneakers-ballerina-gel-ds-trainer-sp-1203b057-020
@@ -14,7 +14,7 @@ ninfea-abito-lungo-a-sottoveste-t210130a-tnp229180,The Andamane,NINFEA ABITO LUN
 abito-la-robe-miami-courte-drw01011aj00399-110,Jacquemus,ABITO LA ROBE MIAMI COURTE,Abiti,490.00,490.00,,XS|S|M,3,https://www.biffi.com/products/abito-la-robe-miami-courte-drw01011aj00399-110
 jeans-the-twister-sneak-fray-11025753-cfs,Mother,JEANS THE TWISTER SNEAK FRAY,Jeans,333.00,333.00,,23|24|25|26|27|28|29|30,8,https://www.biffi.com/products/jeans-the-twister-sneak-fray-11025753-cfs
 pura-canotta-in-satin-t210921a-tnp229351,The Andamane,PURA CANOTTA IN SATIN,Top,220.00,220.00,,38|40|42,3,https://www.biffi.com/products/pura-canotta-in-satin-t210921a-tnp229351
-mocassini-mule-aven-in-pelle-vintage-s10138001-vintageeffectbrown,Alohas,MOCASSINI MULE AVEN IN PELLE VINTAGE,Mocassini e Slippers,165.00,165.00,,36|39|37|38|40,6,https://www.biffi.com/products/mocassini-mule-aven-in-pelle-vintage-s10138001-vintageeffectbrown
+mocassini-mule-aven-in-pelle-vintage-s10138001-vintageeffectbrown,Alohas,MOCASSINI MULE AVEN IN PELLE VINTAGE,Mocassini e Slippers,165.00,165.00,,36|39|37|38,6,https://www.biffi.com/products/mocassini-mule-aven-in-pelle-vintage-s10138001-vintageeffectbrown
 borsa-shopping-t-timeless-mini-in-pelle-xbwtsba9100w3g-b999,Tod's,BORSA SHOPPING T TIMELESS MINI IN PELLE,Borse a mano,1800.00,1800.00,,TU,1,https://www.biffi.com/products/borsa-shopping-t-timeless-mini-in-pelle-xbwtsba9100w3g-b999
 camicia-corta-reversed-in-cotone-271wst100w123-p1000,Jean Paul Gaultier,CAMICIA CORTA REVERSED IN COTONE,Camicie e Bluse,650.00,650.00,,36|38|40,3,https://www.biffi.com/products/camicia-corta-reversed-in-cotone-271wst100w123-p1000
 maglietta-classica-pf26jts00120-white,Casablanca,MAGLIETTA CLASSICA,T-Shirt,230.00,230.00,,S|L|XL,5,https://www.biffi.com/products/maglietta-classica-pf26jts00120-white
@@ -114,14 +114,14 @@ t-shirt-con-logo-gros-grain-tsm00133aj00226-100-1,Jacquemus,T-SHIRT CON LOGO GRO
 borsa-a-mano-le-panier-soli-baw00045ac01c02-990-1,Jacquemus,BORSA A MANO LE PANIER SOLI,Borse a spalla,450.00,450.00,,TU,1,https://www.biffi.com/products/borsa-a-mano-le-panier-soli-baw00045ac01c02-990-1
 le-panier-soli-baw00045ac01c04-811-1,Jacquemus,LE PANIER SOLI,Borse a spalla,450.00,450.00,,TU,1,https://www.biffi.com/products/le-panier-soli-baw00045ac01c04-811-1
 borsa-le-turismo-long-baw00467ac03a03-880-1,Jacquemus,BORSA LE TURISMO LONG,Borse a spalla,1190.00,1190.00,,TU,1,https://www.biffi.com/products/borsa-le-turismo-long-baw00467ac03a03-880-1
-campo-sneakers-cp0502429-extrawhiteb-2,Veja,CAMPO SNEAKERS,Sneakers,140.00,140.00,,41|42|43|44,4,https://www.biffi.com/products/campo-sneakers-cp0502429-extrawhiteb-2
+campo-sneakers-cp0502429-extrawhiteb-2,Veja,CAMPO SNEAKERS,Sneakers,140.00,140.00,,41|42|43|44,7,https://www.biffi.com/products/campo-sneakers-cp0502429-extrawhiteb-2
 borsa-le-grand-bambino-in-pelle-baw00007bc01a01-850-1,Jacquemus,BORSA LE GRAND BAMBINO IN PELLE,Borse a spalla,850.00,850.00,,TU,1,https://www.biffi.com/products/borsa-le-grand-bambino-in-pelle-baw00007bc01a01-850-1
 le-bob-artichaut-cappello-in-cotone-acu00002bw00092-560-1,Jacquemus,LE BOB ARTICHAUT CAPPELLO IN COTONE,Cappelli,150.00,150.00,,56,3,https://www.biffi.com/products/le-bob-artichaut-cappello-in-cotone-acu00002bw00092-560-1
 le-grand-bambino-borsa-in-pelle-baw00007bc01c01-990-1,Jacquemus,LE GRAND BAMBINO BORSA IN PELLE,Borse a spalla,850.00,850.00,,TU,1,https://www.biffi.com/products/le-grand-bambino-borsa-in-pelle-baw00007bc01c01-990-1
 borsa-le-bambino-long-baw00013ac01c02-990-1,Jacquemus,BORSA LE BAMBINO LONG,Borse a spalla,850.00,850.00,,TU,1,https://www.biffi.com/products/borsa-le-bambino-long-baw00013ac01c02-990-1
-v-90-sneakekrs-vd2003380-extrawhite-2,Veja,V-90 SNEAKEKRS,Sneakers,165.00,165.00,,40|42|43|44,4,https://www.biffi.com/products/v-90-sneakekrs-vd2003380-extrawhite-2
-sneakers-campo-cp0501537-extrawhiteb-2,Veja,SNEAKERS CAMPO,Sneakers,140.00,140.00,,41|42|43|44|45|46,6,https://www.biffi.com/products/sneakers-campo-cp0501537-extrawhiteb-2
-le-bob-artichaut-cappello-in-cotone-acu00002ae00014-990-1,Jacquemus,LE BOB ARTICHAUT CAPPELLO IN COTONE,Cappelli,150.00,150.00,,56|58|60,3,https://www.biffi.com/products/le-bob-artichaut-cappello-in-cotone-acu00002ae00014-990-1
+v-90-sneakekrs-vd2003380-extrawhite-2,Veja,V-90 SNEAKEKRS,Sneakers,165.00,165.00,,40|42|43|44,7,https://www.biffi.com/products/v-90-sneakekrs-vd2003380-extrawhite-2
+sneakers-campo-cp0501537-extrawhiteb-2,Veja,SNEAKERS CAMPO,Sneakers,140.00,140.00,,41|42|43|44|45|46,7,https://www.biffi.com/products/sneakers-campo-cp0501537-extrawhiteb-2
+le-bob-artichaut-cappello-in-cotone-acu00002ae00014-990-1,Jacquemus,LE BOB ARTICHAUT CAPPELLO IN COTONE,Cappelli,150.00,150.00,,60|58|56,3,https://www.biffi.com/products/le-bob-artichaut-cappello-in-cotone-acu00002ae00014-990-1
 la-pochette-rond-carre-baw00356ac27l14-990-1,Jacquemus,LA POCHETTE ROND CARRE,Borse a mano,950.00,950.00,,TU,1,https://www.biffi.com/products/la-pochette-rond-carre-baw00356ac27l14-990-1
 gonna-midi-a-balze-dream-garden-soft-pink-373457-27029,Farm Rio,GONNA MIDI A BALZE DREAM GARDEN SOFT PINK,Gonne,270.00,270.00,,XS|S,2,https://www.biffi.com/products/gonna-midi-a-balze-dream-garden-soft-pink-373457-27029
 cappello-in-raffia-follow-the-rainbow-lwla052r27mat001-2084,Alanui,CAPPELLO IN RAFFIA FOLLOW THE RAINBOW,Cappelli,240.00,240.00,,TU,1,https://www.biffi.com/products/cappello-in-raffia-follow-the-rainbow-lwla052r27mat001-2084
@@ -200,7 +200,7 @@ le-bisou-perle-borsa-baw00057ac01c01-990-1,Jacquemus,LE BISOU PERLE BORSA,Borse 
 borsa-andiamo-media-766016-vcpp12272,Bottega Veneta,BORSA ANDIAMO MEDIA,Borse a mano,5200.00,5200.00,,,1,https://www.biffi.com/products/borsa-andiamo-media-766016-vcpp12272
 borsa-media-falabella-drawstring-shaggy-deer-7b0180-w93551000,Stella McCartney,BORSA MEDIA FALABELLA DRAWSTRING SHAGGY DEER,Borse a spalla,925.00,925.00,,TU,1,https://www.biffi.com/products/borsa-media-falabella-drawstring-shaggy-deer-7b0180-w93551000
 borsa-a-spalla-baby-ninon-puaatf67027-aah,A.P.C.,BORSA A SPALLA BABY NINON,Borse a spalla,190.00,190.00,,TU,1,https://www.biffi.com/products/borsa-a-spalla-baby-ninon-puaatf67027-aah
-bfusw035730-001,Ami Paris,FELPA IN COTONE RED AMI DE COEUR,Felpe,240.00,240.00,,S|M|L,4,https://www.biffi.com/products/bfusw035730-001
+bfusw035730-001,Ami Paris,FELPA IN COTONE RED AMI DE COEUR,Felpe,240.00,240.00,,M|L,4,https://www.biffi.com/products/bfusw035730-001
 giacca-soft-shell-4100118s0a22-v0020-1,Stone Island,GIACCA SOFT SHELL,Giacche,620.00,620.00,,S|M|L|XL,4,https://www.biffi.com/products/giacca-soft-shell-4100118s0a22-v0020-1
 felpa-girocollo-rccmss713a-005086w999-1,C.P. Company,FELPA GIROCOLLO,Felpe,200.00,200.00,,M|L|XL,3,https://www.biffi.com/products/felpa-girocollo-rccmss713a-005086w999-1
 polo-slim-2200008s0017-v0020-1,Stone Island,POLO SLIM,T-Shirt,180.00,180.00,,S|M|L|XL|XXL,5,https://www.biffi.com/products/polo-slim-2200008s0017-v0020-1
@@ -210,11 +210,11 @@ stivale-camion-boot-a4247cda-1,Our Legacy,STIVALE CAMION BOOT,Stivali,590.00,590
 la-passeggiata-borsa-small-250wah00058-lbt108aa853-2,The Attico,BORSA LA PASSEGGIATA BORSA,Borse a spalla,1350.00,1350.00,,TU,1,https://www.biffi.com/products/la-passeggiata-borsa-small-250wah00058-lbt108aa853-2
 borsa-la-passeggiata-small-top-handle-250wah00058-lbt070aa002-1,The Attico,BORSA 'LA PASSEGGIATA SMALL' TOP HANDLE,Borse a spalla,1350.00,1350.00,,TU,1,https://www.biffi.com/products/borsa-la-passeggiata-small-top-handle-250wah00058-lbt070aa002-1
 t-shirt-logo-2100027s0013-v0020-1,Stone Island,T-SHIRT LOGO,T-Shirt,150.00,150.00,,S|M|L|XL|XXL,5,https://www.biffi.com/products/t-shirt-logo-2100027s0013-v0020-1
-felpa-girocollo-red-ami-de-coeur-bfusw035730-430-1,Ami Paris,FELPA IN COTONE RED AMI DE COEUR,Felpe,240.00,240.00,,S|M|L,4,https://www.biffi.com/products/felpa-girocollo-red-ami-de-coeur-bfusw035730-430-1
+felpa-girocollo-red-ami-de-coeur-bfusw035730-430-1,Ami Paris,FELPA IN COTONE RED AMI DE COEUR,Felpe,240.00,240.00,,S|XL|M|L,4,https://www.biffi.com/products/felpa-girocollo-red-ami-de-coeur-bfusw035730-430-1
 maglietta-ami-de-coeur-fts347724-100-1,Ami Paris,MAGLIETTA AMI DE COEUR,T-Shirt,140.00,140.00,,L,4,https://www.biffi.com/products/maglietta-ami-de-coeur-fts347724-100-1
 cappello-in-gabardine-rccmac750a-006288a888-1,C.P. Company,CAPPELLO IN GABARDINE,Cappelli,95.00,95.00,,TU,1,https://www.biffi.com/products/cappello-in-gabardine-rccmac750a-006288a888-1
 borsa-la-passeggiata-small-top-handle-251wah00058-lbt108aa084-1,The Attico,BORSA 'LA PASSEGGIATA SMALL' TOP HANDLE,Borse a spalla,1350.00,1350.00,,TU,1,https://www.biffi.com/products/borsa-la-passeggiata-small-top-handle-251wah00058-lbt108aa084-1
-arizona-birkenstock-051793-black-1,Birkenstock,ARIZONA BIRKENSTOCK,Sandali,90.00,90.00,,36|40|37|38|39|41|42|43|44|45,10,https://www.biffi.com/products/arizona-birkenstock-051793-black-1
+arizona-birkenstock-051793-black-1,Birkenstock,ARIZONA BIRKENSTOCK,Sandali,90.00,90.00,,36|41|37|38|39|40|42|43|44|45,10,https://www.biffi.com/products/arizona-birkenstock-051793-black-1
 la-passeggiata-borsa-small-250wah00058-lbt019aa100-2,The Attico,BORSA LA PASSEGGIATA BORSA SMALL,Borse a spalla,1250.00,1250.00,,TU,1,https://www.biffi.com/products/la-passeggiata-borsa-small-250wah00058-lbt019aa100-2
 maglietta-regular-fox-head-pm00107kj7026-p100-1,Maison Kitsuné,MAGLIETTA REGULAR FOX HEAD,T-Shirt,90.00,90.00,,L,1,https://www.biffi.com/products/maglietta-regular-fox-head-pm00107kj7026-p100-1
 borsa-top-handle-la-passeggiata-medium-250wah00054-lbt007aa850-1,The Attico,BORSA TOP HANDLE 'LA PASSEGGIATA MEDIUM',Borse a spalla,1490.00,1490.00,,TU,1,https://www.biffi.com/products/borsa-top-handle-la-passeggiata-medium-250wah00054-lbt007aa850-1
@@ -223,7 +223,7 @@ cintura-in-pelle-a2208bbr-1,Our Legacy,CINTURA IN PELLE,Cinture,190.00,190.00,,8
 maglietta-new-box-m2206nw-1,Our Legacy,MAGLIETTA NEW BOX,T-Shirt,130.00,130.00,,46|48|50|52|54,5,https://www.biffi.com/products/maglietta-new-box-m2206nw-1
 maglietta-red-ami-de-coeur-bfuts035724-430-1,Ami Paris,MAGLIETTA RED AMI DE COEUR,T-Shirt,140.00,140.00,,S|M|L,4,https://www.biffi.com/products/maglietta-red-ami-de-coeur-bfuts035724-430-1
 polo-red-ami-de-coeur-bfupl001760-100-1,Ami Paris,POLO RED AMI DE COEUR,T-Shirt,180.00,180.00,,M|L|XL,3,https://www.biffi.com/products/polo-red-ami-de-coeur-bfupl001760-100-1
-cintura-in-pelle-a2208bbla-1,Our Legacy,CINTURA IN PELLE,Cinture,190.00,190.00,,90|80|100,3,https://www.biffi.com/products/cintura-in-pelle-a2208bbla-1
+cintura-in-pelle-a2208bbla-1,Our Legacy,CINTURA IN PELLE,Cinture,190.00,190.00,,80|100,3,https://www.biffi.com/products/cintura-in-pelle-a2208bbla-1
 felpa-girocollo-6100060s0051-v0001-1,Stone Island,FELPA GIROCOLLO,Felpe,280.00,280.00,,S|M|L|XL,4,https://www.biffi.com/products/felpa-girocollo-6100060s0051-v0001-1
 polo-piquet-dts202-105-1,Drumohr,POLO PIQUET,T-Shirt,175.00,175.00,,M,5,https://www.biffi.com/products/polo-piquet-dts202-105-1
 cappellino-ricamato-red-ami-de-coeur-bfucp006aw0041-001-1,Ami Paris,CAPPELLINO RICAMATO RED AMI DE COEUR,Cappelli,130.00,130.00,,TU,1,https://www.biffi.com/products/cappellino-ricamato-red-ami-de-coeur-bfucp006aw0041-001-1
@@ -273,7 +273,7 @@ polo-red-ami-de-coeur-bfupl001760-001-1,Ami Paris,POLO RED AMI DE COEUR,T-Shirt,
 abito-lungo-in-raso-infinity-271wdr246c092-p1000,Jean Paul Gaultier,"ABITO LUNGO IN RASO ""INFINITY""",Abiti,890.00,890.00,,40,2,https://www.biffi.com/products/abito-lungo-in-raso-infinity-271wdr246c092-p1000
 felpa-con-cappuccio-6100061s0051-v0029-1,Stone Island,FELPA CON CAPPUCCIO,Felpe,365.00,365.00,,S,6,https://www.biffi.com/products/felpa-con-cappuccio-6100061s0051-v0029-1
 cappellino-con-visiera-22cmac750a-006288a110,C.P. Company,CAPPELLINO CON VISIERA,Cappelli,95.00,95.00,,TU,1,https://www.biffi.com/products/cappellino-con-visiera-22cmac750a-006288a110
-maglietta-red-ami-de-coeur-bfuts035724-100-1,Ami Paris,MAGLIETTA RED AMI DE COEUR,T-Shirt,140.00,140.00,,L|XS|S|M|XL,5,https://www.biffi.com/products/maglietta-red-ami-de-coeur-bfuts035724-100-1
+maglietta-red-ami-de-coeur-bfuts035724-100-1,Ami Paris,MAGLIETTA RED AMI DE COEUR,T-Shirt,140.00,140.00,,L|S|M|XL,5,https://www.biffi.com/products/maglietta-red-ami-de-coeur-bfuts035724-100-1
 piumino-in-nylon-pi001994d-12017z9300-1,Herno,PIUMINO IN NYLON,Giacche,660.00,660.00,,40|42|44|46,4,https://www.biffi.com/products/piumino-in-nylon-pi001994d-12017z9300-1
 quota-tshirt-with-contrasted-ami-de-coeur-fts347724-045,Ami Paris,QUOTA - TSHIRT WITH CONTRASTED AMI DE COEUR,T-Shirt,140.00,140.00,,XS|S|M|L,4,https://www.biffi.com/products/quota-tshirt-with-contrasted-ami-de-coeur-fts347724-045
 canotta-asimmetrica-in-cotone-con-fibbia-in-stile-salopette-271wto587j104-p1000,Jean Paul Gaultier,CANOTTA ASIMMETRICA IN COTONE CON FIBBIA IN STILE SALOPETTE,Top,190.00,190.00,,S|M,2,https://www.biffi.com/products/canotta-asimmetrica-in-cotone-con-fibbia-in-stile-salopette-271wto587j104-p1000
@@ -311,7 +311,7 @@ sneakers-reelwind-low-in-nylon-e-suede-wwlm-nc37,Autry,SNEAKERS REELWIND LOW IN 
 ballerine-numeric-in-mesh-e-pelle-s59wz0117-p7138t4017,MM6 Maison Margiela,BALLERINE NUMERIC IN MESH E PELLE,Ballerine,490.00,490.00,,"36|36,5|37|37,5|38|38,5|39|40",8,https://www.biffi.com/products/ballerine-numeric-in-mesh-e-pelle-s59wz0117-p7138t4017
 suede-sneakers-2711317000132-509,Dries Van Noten,SUEDE SNEAKERS,Sneakers,445.00,445.00,,36|40|37|38|39|41,6,https://www.biffi.com/products/suede-sneakers-2711317000132-509
 suede-sneakers-2711317000132-353,Dries Van Noten,SUEDE SNEAKERS,Sneakers,445.00,445.00,,38|36|37|39|40|41,6,https://www.biffi.com/products/suede-sneakers-2711317000132-353
-sneakers-clifton-11-1176573-ost,Hoka,SNEAKERS CLIFTON 11,Sneakers,160.00,160.00,,36|36 2/3|37 1/3|38|38 2/3|39 1/3|40|41 1/3,8,https://www.biffi.com/products/sneakers-clifton-11-1176573-ost
+sneakers-clifton-11-1176573-ost,Hoka,SNEAKERS CLIFTON 11,Sneakers,160.00,160.00,,38|36|36 2/3|37 1/3|38 2/3|39 1/3|40|41 1/3,8,https://www.biffi.com/products/sneakers-clifton-11-1176573-ost
 pantofole-signet-terry-in-spugna-di-cotone-i037682-89xx,Carhartt WIP,PANTOFOLE SIGNET TERRY IN SPUGNA DI COTONE,Mocassini e Slippers,45.00,45.00,,S|M,3,https://www.biffi.com/products/pantofole-signet-terry-in-spugna-di-cotone-i037682-89xx
 scarpe-lidia-slingback-45-px2188-xvn01paleyellow,Paris Texas,SCARPE LIDIA SLINGBACK 45,Scarpe con Tacco,645.00,645.00,,"38,5|36|37|37,5|38|39|40|41",8,https://www.biffi.com/products/scarpe-lidia-slingback-45-px2188-xvn01paleyellow
 borsa-dustbag-notte-844626-vcpp04049,Bottega Veneta,BORSA DUSTBAG NOTTE,Borse a spalla,2800.00,2800.00,,TU,1,https://www.biffi.com/products/borsa-dustbag-notte-844626-vcpp04049
@@ -348,7 +348,7 @@ maglietta-le-t-shirt-banane-tsm00323aj00226-1it,Jacquemus,MAGLIETTA LE T-SHIRT B
 giacca-field-con-colletto-rimovibile-fbc988c-f1373415,Thom Browne,GIACCA FIELD CON COLLETTO RIMOVIBILE,Giacche,3770.00,3770.00,,38|40,2,https://www.biffi.com/products/giacca-field-con-colletto-rimovibile-fbc988c-f1373415
 og-chicago-jacket-dearborn-i037787-05b47,Carhartt WIP,OG CHICAGO JACKET DEARBORN,Giacche,239.00,239.00,,L|S,3,https://www.biffi.com/products/og-chicago-jacket-dearborn-i037787-05b47
 t-shirt-equine-sketch-fops27tt13012-0053,Found,T-SHIRT EQUINE SKETCH,T-Shirt,105.00,105.00,,S|M|L,3,https://www.biffi.com/products/t-shirt-equine-sketch-fops27tt13012-0053
-felpa-mezza-zip-eaton-i037802-btxx,Carhartt WIP,FELPA MEZZA ZIP EATON,Felpe,129.00,129.00,,,3,https://www.biffi.com/products/felpa-mezza-zip-eaton-i037802-btxx
+felpa-mezza-zip-eaton-i037802-btxx,Carhartt WIP,FELPA MEZZA ZIP EATON,Felpe,129.00,129.00,,S,3,https://www.biffi.com/products/felpa-mezza-zip-eaton-i037802-btxx
 t-shirt-in-jersey-di-cotone-pleated-22cmts230a-110643p843,C.P. Company,T-SHIRT IN JERSEY DI COTONE PLEATED,T-Shirt,200.00,200.00,,S|M|L|XL,4,https://www.biffi.com/products/t-shirt-in-jersey-di-cotone-pleated-22cmts230a-110643p843
 gilet-teddy-grigio-con-cappuccio-staccabile-gtmu0017lq-utp83300n20,Marni,GILET TEDDY GRIGIO CON CAPPUCCIO STACCABILE,Giacche,1350.00,1350.00,,46|50,3,https://www.biffi.com/products/gilet-teddy-grigio-con-cappuccio-staccabile-gtmu0017lq-utp83300n20
 bold-slogan-t-shirt-nts203-co002ow,Drôle De Monsieur,BOLD SLOGAN T-SHIRT,T-Shirt,115.00,115.00,,S|M|L|XL,4,https://www.biffi.com/products/bold-slogan-t-shirt-nts203-co002ow
@@ -394,7 +394,7 @@ camicia-in-twill-di-viscosa-a-quadri-2711307075131-350,Dries Van Noten,CAMICIA I
 pantaloni-aaron-in-denim-i036728-0117,Carhartt WIP,PANTALONI AARON IN DENIM,Jeans,129.00,129.00,,30|31|32|33|34,5,https://www.biffi.com/products/pantaloni-aaron-in-denim-i036728-0117
 gonna-a-portafoglio-in-seta-stampata-2711308065023-508,Dries Van Noten,GONNA A PORTAFOGLIO IN SETA STAMPATA,Gonne,495.00,495.00,,,1,https://www.biffi.com/products/gonna-a-portafoglio-in-seta-stampata-2711308065023-508
 giacca-teddy-in-alpaca-e-lana-2711081011600-031,Max Mara,GIACCA TEDDY IN ALPACA E LANA,Giacche,1700.00,1700.00,,36|38|40|42,4,https://www.biffi.com/products/giacca-teddy-in-alpaca-e-lana-2711081011600-031
-pantaloni-pachas-con-motivo-stampato-2711309015000-103,Dries Van Noten,PANTALONI PACHAS CON MOTIVO STAMPATO,Pantaloni,545.00,545.00,,36|38|40,3,https://www.biffi.com/products/pantaloni-pachas-con-motivo-stampato-2711309015000-103
+pantaloni-pachas-con-motivo-stampato-2711309015000-103,Dries Van Noten,PANTALONI PACHAS CON MOTIVO STAMPATO,Pantaloni,545.00,545.00,,36|40,3,https://www.biffi.com/products/pantaloni-pachas-con-motivo-stampato-2711309015000-103
 pantaloni-pachas-con-motivo-stampato-2711309015001-202,Dries Van Noten,PANTALONI PACHAS CON MOTIVO STAMPATO,Pantaloni,445.00,445.00,,38|40,3,https://www.biffi.com/products/pantaloni-pachas-con-motivo-stampato-2711309015001-202
 pantaloni-puvis-con-motivo-floreale-2711309115028-976,Dries Van Noten,PANTALONI PUVIS CON MOTIVO FLOREALE,Pantaloni,745.00,745.00,,36|38|40,3,https://www.biffi.com/products/pantaloni-puvis-con-motivo-floreale-2711309115028-976
 biffi-com-digital-gift-card,Biffi Boutiques,BIFFI.COM DIGITAL GIFT CARD,,100.00,,,€100.00|€150.00|€200.00|€250.00|€300.00|€350.00,6,https://www.biffi.com/products/biffi-com-digital-gift-card
@@ -562,7 +562,7 @@ calzini-3-pack-455p18194001-ivory,Polo Ralph Lauren,CALZINI 3-PACK,Calzini,45.00
 camicia-con-ricami-e-pizzo-fairlight-1291trs271-ivo,Zimmermann,CAMICIA CON RICAMI E PIZZO FAIRLIGHT,Camicie e Bluse,750.00,750.00,,0|1,2,https://www.biffi.com/products/camicia-con-ricami-e-pizzo-fairlight-1291trs271-ivo
 orecchini-pendenti-con-cristalli-e-perla-rs27600egd-gold,Self-Portrait,ORECCHINI PENDENTI CON CRISTALLI E PERLA,Gioielli,160.00,160.00,,TU,1,https://www.biffi.com/products/orecchini-pendenti-con-cristalli-e-perla-rs27600egd-gold
 bracciale-le-bracelet-valerie-jww00826aot4003-280,Jacquemus,BRACCIALE LE BRACELET VALERIE,Gioielli,490.00,490.00,,S-M|M-L,3,https://www.biffi.com/products/bracciale-le-bracelet-valerie-jww00826aot4003-280
-cardigan-jacquard-bandana-in-cashmere-lwhb064r27kni002-of84,Alanui,CARDIGAN JACQUARD BANDANA IN CASHMERE,Maglieria,2750.00,2750.00,,M,2,https://www.biffi.com/products/cardigan-jacquard-bandana-in-cashmere-lwhb064r27kni002-of84
+cardigan-jacquard-bandana-in-cashmere-lwhb064r27kni002-of84,Alanui,CARDIGAN JACQUARD BANDANA IN CASHMERE,Maglieria,2750.00,2750.00,,,2,https://www.biffi.com/products/cardigan-jacquard-bandana-in-cashmere-lwhb064r27kni002-of84
 orecchini-pendenti-a-fiocco-con-cristalli-blu-rs27621ebl-blue,Self-Portrait,ORECCHINI PENDENTI A FIOCCO CON CRISTALLI BLU,Gioielli,230.00,230.00,,TU,1,https://www.biffi.com/products/orecchini-pendenti-a-fiocco-con-cristalli-blu-rs27621ebl-blue
 maglia-le-cardigan-cachemire-cdw00842ak00264-130,Jacquemus,MAGLIA LE CARDIGAN CACHEMIRE,Maglieria,1050.00,1050.00,,34|36,3,https://www.biffi.com/products/maglia-le-cardigan-cachemire-cdw00842ak00264-130
 camicia-sciancrata-in-cotone-stretch-ca82171e2-ai6,Elisabetta Franchi,CAMICIA SCIANCRATA IN COTONE STRETCH,Camicie e Bluse,360.00,360.00,,38|40|42|44,4,https://www.biffi.com/products/camicia-sciancrata-in-cotone-stretch-ca82171e2-ai6
@@ -633,7 +633,7 @@ cardigan-polo-a-righe-211b34322001-bluestripemulti,Polo Ralph Lauren,CARDIGAN PO
 camicia-in-velluto-a-coste-ch8821-02s,Lacoste,CAMICIA IN VELLUTO A COSTE,Camicie e Bluse,140.00,140.00,,39,4,https://www.biffi.com/products/camicia-in-velluto-a-coste-ch8821-02s
 jeans-classici-a-cinque-tasche-in-denim-mtu345s-f1215480,Thom Browne,JEANS CLASSICI A CINQUE TASCHE IN DENIM,Jeans,880.00,880.00,,1|2|3,3,https://www.biffi.com/products/jeans-classici-a-cinque-tasche-in-denim-mtu345s-f1215480
 t-shirt-in-lana-a-coste-2712361171600-005,Sportmax,T-SHIRT IN LANA A COSTE,T-Shirt,195.00,195.00,,S|M|L,3,https://www.biffi.com/products/t-shirt-in-lana-a-coste-2712361171600-005
-cappello-con-logo-acu00670aw00092-990-1,Jacquemus,CAPPELLO CON LOGO,Cappelli,150.00,150.00,,60|58,3,https://www.biffi.com/products/cappello-con-logo-acu00670aw00092-990-1
+cappello-con-logo-acu00670aw00092-990-1,Jacquemus,CAPPELLO CON LOGO,Cappelli,150.00,150.00,,58|60,3,https://www.biffi.com/products/cappello-con-logo-acu00670aw00092-990-1
 collana-con-fiocco-e-cristalli-multicolore-rs27612nmu-multi,Self-Portrait,COLLANA CON FIOCCO E CRISTALLI MULTICOLORE,Gioielli,320.00,320.00,,TU,1,https://www.biffi.com/products/collana-con-fiocco-e-cristalli-multicolore-rs27612nmu-multi
 mary-jane-running-sneakers-snzw020602-p7613zp081-1,Marni,MARY JANE RUNNING SNEAKERS,Sneakers,450.00,450.00,,36|37|38|39|40|41,6,https://www.biffi.com/products/mary-jane-running-sneakers-snzw020602-p7613zp081-1
 cardigan-relaxed-fit-con-scollo-a-v-fkc334a-y1014415,Thom Browne,CARDIGAN RELAXED FIT CON SCOLLO A V,Maglieria,1270.00,1270.00,,38|40|42|44,4,https://www.biffi.com/products/cardigan-relaxed-fit-con-scollo-a-v-fkc334a-y1014415
@@ -649,10 +649,10 @@ t-shirt-regular-fit-bm71nk3yvn-100,Givenchy,T-SHIRT REGULAR FIT,T-Shirt,550.00,5
 abito-lungo-svasato-in-tessuto-mesh-a-fiori-1170712189-2189,Rotate,ABITO LUNGO SVASATO IN TESSUTO MESH A FIORI,Abiti,350.00,350.00,,34|36|38,3,https://www.biffi.com/products/abito-lungo-svasato-in-tessuto-mesh-a-fiori-1170712189-2189
 borsa-tote-trinity-small-in-pelle-trinitysmall-black,Ibeliv,BORSA TOTE TRINITY SMALL IN PELLE,Borse a spalla,390.00,390.00,,TU,1,https://www.biffi.com/products/borsa-tote-trinity-small-in-pelle-trinitysmall-black
 maglione-a-trecce-con-paillettes-290p27156001-luxcream,Ralph Lauren Collection,MAGLIONE A TRECCE CON PAILLETTES,Maglieria,2300.00,2300.00,,S|M|L,3,https://www.biffi.com/products/maglione-a-trecce-con-paillettes-290p27156001-luxcream
-maglietta-in-cotone-4-bar-fjs102g-07862100,Thom Browne,MAGLIETTA IN COTONE 4-BAR,T-Shirt,290.00,290.00,,42,3,https://www.biffi.com/products/maglietta-in-cotone-4-bar-fjs102g-07862100
+maglietta-in-cotone-4-bar-fjs102g-07862100,Thom Browne,MAGLIETTA IN COTONE 4-BAR,T-Shirt,290.00,290.00,,38|42,3,https://www.biffi.com/products/maglietta-in-cotone-4-bar-fjs102g-07862100
 gonna-midi-in-pizzo-rs27172mskgr-grey,Self-Portrait,GONNA MIDI IN PIZZO,Gonne,340.00,340.00,,6|8|10|12|14,5,https://www.biffi.com/products/gonna-midi-in-pizzo-rs27172mskgr-grey
 polo-a-maniche-lunghe-a-righe-116003858-858,Rotate,POLO A MANICHE LUNGHE A RIGHE,Felpe,140.00,140.00,,XS|S|M,3,https://www.biffi.com/products/polo-a-maniche-lunghe-a-righe-116003858-858
-sneakers-shot-in-suede-e-pelle-a00e6x-v3qe61732,Bottega Veneta,SNEAKERS SHOT IN SUEDE E PELLE,Sneakers,1100.00,1100.00,,40|43|41|42|44|45,6,https://www.biffi.com/products/sneakers-shot-in-suede-e-pelle-a00e6x-v3qe61732
+sneakers-shot-in-suede-e-pelle-a00e6x-v3qe61732,Bottega Veneta,SNEAKERS SHOT IN SUEDE E PELLE,Sneakers,1100.00,1100.00,,40|41|42|43|45,6,https://www.biffi.com/products/sneakers-shot-in-suede-e-pelle-a00e6x-v3qe61732
 top-a-portafoglio-in-maglia-pointelle-con-peplo-rs27558tc-cream,Self-Portrait,TOP A PORTAFOGLIO IN MAGLIA POINTELLE CON PEPLO,Maglieria,360.00,360.00,,M|L,3,https://www.biffi.com/products/top-a-portafoglio-in-maglia-pointelle-con-peplo-rs27558tc-cream
 borsa-falabella-con-coulisse-7b0180-w91321000,Stella McCartney,BORSA FALABELLA CON COULISSE,Borse a spalla,925.00,925.00,,TU,1,https://www.biffi.com/products/borsa-falabella-con-coulisse-7b0180-w91321000
 abito-midi-in-pizzo-con-profilo-di-perline-rs27084mp-pink,Self-Portrait,ABITO MIDI IN PIZZO CON PROFILO DI PERLINE,Abiti,540.00,540.00,,8|10|12,3,https://www.biffi.com/products/abito-midi-in-pizzo-con-profilo-di-perline-rs27084mp-pink
@@ -748,11 +748,11 @@ sneakers-medalist-low-in-suede-laminato-aulw-yb06,Autry,SNEAKERS MEDALIST LOW IN
 canotta-a-coste-con-logo-bm71p73yut-100,Givenchy,CANOTTA A COSTE CON LOGO,T-Shirt,350.00,350.00,,M|S|L|XL,4,https://www.biffi.com/products/canotta-a-coste-con-logo-bm71p73yut-100
 borsa-a-spalla-nodo-medium-a00e8d-v0hw08425,Bottega Veneta,BORSA A SPALLA NODO MEDIUM,Borse a spalla,2100.00,2100.00,,TU,1,https://www.biffi.com/products/borsa-a-spalla-nodo-medium-a00e8d-v0hw08425
 top-in-chiffon-con-volant-117067857-857,Rotate,TOP IN CHIFFON CON VOLANT,Camicie e Bluse,220.00,220.00,,34|36|38,3,https://www.biffi.com/products/top-in-chiffon-con-volant-117067857-857
-giacca-da-sci-lesarcs-2l-in-ripstop-k31468w-m30,K-Way,GIACCA DA SCI LESARCS 2L IN RIPSTOP,Cappotti,450.00,450.00,,S|XL,5,https://www.biffi.com/products/giacca-da-sci-lesarcs-2l-in-ripstop-k31468w-m30
+giacca-da-sci-lesarcs-2l-in-ripstop-k31468w-m30,K-Way,GIACCA DA SCI LESARCS 2L IN RIPSTOP,Cappotti,450.00,450.00,,XL,5,https://www.biffi.com/products/giacca-da-sci-lesarcs-2l-in-ripstop-k31468w-m30
 sneakers-s-rubber-553770-wiaih9182-1,Alexander McQueen,SNEAKERS S RUBBER,Sneakers,500.00,500.00,,"35|35,5|36|36,5|37|37,5|38|38,5|39|40|41",11,https://www.biffi.com/products/sneakers-s-rubber-553770-wiaih9182-1
 felpa-oversize-con-cappuccio-e-strass-d150jh-d0962,Des Phemmes,FELPA OVERSIZE CON CAPPUCCIO E STRASS,Felpe,395.00,395.00,,38,2,https://www.biffi.com/products/felpa-oversize-con-cappuccio-e-strass-d150jh-d0962
 sciarpa-da-calcio-in-maglia-con-motivo-a-fragole-kw1635-yn0468459,JW Anderson,SCIARPA DA CALCIO IN MAGLIA CON MOTIVO A FRAGOLE,Sciarpe,90.00,90.00,,TU,1,https://www.biffi.com/products/sciarpa-da-calcio-in-maglia-con-motivo-a-fragole-kw1635-yn0468459
-sneakers-superstar-in-suede-e-glitter-gwf00101-f00894755534,Golden Goose,SNEAKERS SUPERSTAR IN SUEDE E GLITTER,Sneakers,535.00,535.00,,36|40|41,6,https://www.biffi.com/products/sneakers-superstar-in-suede-e-glitter-gwf00101-f00894755534
+sneakers-superstar-in-suede-e-glitter-gwf00101-f00894755534,Golden Goose,SNEAKERS SUPERSTAR IN SUEDE E GLITTER,Sneakers,535.00,535.00,,36|38|40,6,https://www.biffi.com/products/sneakers-superstar-in-suede-e-glitter-gwf00101-f00894755534
 borsa-campana-media-844249-v4sc01019-1,Bottega Veneta,BORSA CAMPANA MEDIA,Borse a mano,4300.00,4300.00,,,1,https://www.biffi.com/products/borsa-campana-media-844249-v4sc01019-1
 costume-da-bagno-bma01s16ey-498,Givenchy,COSTUME DA BAGNO,Beachwear,550.00,550.00,,S|M|L|XL|XXL,5,https://www.biffi.com/products/costume-da-bagno-bma01s16ey-498
 giacca-monopetto-harry-blazer-pied-de-poule-26aa7jed21a-p03,Jejia,GIACCA MONOPETTO HARRY BLAZER PIED DE POULE,Giacche,830.00,830.00,,40|42,2,https://www.biffi.com/products/giacca-monopetto-harry-blazer-pied-de-poule-26aa7jed21a-p03
@@ -822,7 +822,7 @@ borsa-la-pochette-salon-baw00413ac10c06-9pm,Jacquemus,BORSA LA POCHETTE SALON,Bo
 pantaloni-andrea-in-popeline-di-cotone-26aa7jed05a-805,Jejia,PANTALONI ANDREA IN POPELINE DI COTONE,Pantaloni,345.00,345.00,,38|40|42,3,https://www.biffi.com/products/pantaloni-andrea-in-popeline-di-cotone-26aa7jed05a-805
 moon-boot-x-guest-in-residence-icon-knit-postcard-80d1403330-ml11,Moon Boot,MOON BOOT X GUEST IN RESIDENCE ICON KNIT POSTCARD,Stivali,395.00,395.00,,35/38|39/41,2,https://www.biffi.com/products/moon-boot-x-guest-in-residence-icon-knit-postcard-80d1403330-ml11
 borsa-museo-soft-east-west-shmp0069r0-p6533zp361,Marni,BORSA MUSEO SOFT EAST WEST,Borse Tote,1195.00,1195.00,,TU,1,https://www.biffi.com/products/borsa-museo-soft-east-west-shmp0069r0-p6533zp361
-superstar-sneakers-gmf00101-f00892616121,Golden Goose,SUPERSTAR SNEAKERS,Sneakers,495.00,495.00,,40|41|43|44,6,https://www.biffi.com/products/superstar-sneakers-gmf00101-f00892616121
+superstar-sneakers-gmf00101-f00892616121,Golden Goose,SUPERSTAR SNEAKERS,Sneakers,495.00,495.00,,45|44|41|43,6,https://www.biffi.com/products/superstar-sneakers-gmf00101-f00892616121
 borsa-rond-carre-in-suede-baw00472ac09a04-8gf,Jacquemus,BORSA ROND CARRÉ IN SUEDE,Borse a mano,1050.00,1050.00,,,1,https://www.biffi.com/products/borsa-rond-carre-in-suede-baw00472ac09a04-8gf
 decollete-les-slingbacks-poisson-fow00223ac33h01-470,Jacquemus,DÉCOLLETÉ LES SLINGBACKS POISSON,Scarpe con Tacco,790.00,790.00,,36|37|38,7,https://www.biffi.com/products/decollete-les-slingbacks-poisson-fow00223ac33h01-470
 borsa-le-bisou-chaine-piccola-baw00404ac10c06-9pm,Jacquemus,BORSA LE BISOU CHAINE PICCOLA,Borse a spalla,790.00,790.00,,,1,https://www.biffi.com/products/borsa-le-bisou-chaine-piccola-baw00404ac10c06-9pm
@@ -870,11 +870,11 @@ abito-corto-in-mesh-271wdr232m033-p2000,Jean Paul Gaultier,ABITO CORTO IN MESH,A
 t-shirt-tattoo-sailor-strip-271wto618j032-v1003,Jean Paul Gaultier,T-SHIRT TATTOO SAILOR STRIP,T-Shirt,250.00,250.00,,S|M,2,https://www.biffi.com/products/t-shirt-tattoo-sailor-strip-271wto618j032-v1003
 cardigan-icon-jacquard-in-cashmere-lwhb064r27kni001-2017,Alanui,CARDIGAN ICON JACQUARD IN CASHMERE,Maglieria,2750.00,2750.00,,S|M,2,https://www.biffi.com/products/cardigan-icon-jacquard-in-cashmere-lwhb064r27kni001-2017
 maglia-henley-a-maniche-lunghe-con-stampa-a-rovescio-jo0335-pg2053486,JW Anderson,MAGLIA HENLEY A MANICHE LUNGHE CON STAMPA A ROVESCIO,T-Shirt,290.00,290.00,,XS|S|M,3,https://www.biffi.com/products/maglia-henley-a-maniche-lunghe-con-stampa-a-rovescio-jo0335-pg2053486
-cardigan-paradise-grove-in-lana-e-cotone-jacquard-lwhb064r27kni003-of45,Alanui,CARDIGAN PARADISE GROVE IN LANA E COTONE JACQUARD,Maglieria,1850.00,1850.00,,XS|S|M,3,https://www.biffi.com/products/cardigan-paradise-grove-in-lana-e-cotone-jacquard-lwhb064r27kni003-of45
+cardigan-paradise-grove-in-lana-e-cotone-jacquard-lwhb064r27kni003-of45,Alanui,CARDIGAN PARADISE GROVE IN LANA E COTONE JACQUARD,Maglieria,1850.00,1850.00,,S|M,3,https://www.biffi.com/products/cardigan-paradise-grove-in-lana-e-cotone-jacquard-lwhb064r27kni003-of45
 top-smanicato-in-cotone-367216-l0025,Farm Rio,TOP SMANICATO IN COTONE,Top,248.00,248.00,,XS|S,2,https://www.biffi.com/products/top-smanicato-in-cotone-367216-l0025
 polo-rugby-con-ricamo-baby-jo0332-pg1938515,JW Anderson,POLO RUGBY CON RICAMO 'BABY',Maglieria,390.00,390.00,,XXS|XS,2,https://www.biffi.com/products/polo-rugby-con-ricamo-baby-jo0332-pg1938515
 t-shirt-con-cristalli-gwp01220-p00067310363,Golden Goose,T-SHIRT CON CRISTALLI,T-Shirt,270.00,270.00,,XS|S|M|L,4,https://www.biffi.com/products/t-shirt-con-cristalli-gwp01220-p00067310363
-sneakers-hyperlight-in-pelle-hxm5630fr30uai-0rvk,Hogan,SNEAKERS HYPERLIGHT IN PELLE,Sneakers,460.00,460.00,,"6|7|7,5|8|8,5|9|10|11",9,https://www.biffi.com/products/sneakers-hyperlight-in-pelle-hxm5630fr30uai-0rvk
+sneakers-hyperlight-in-pelle-hxm5630fr30uai-0rvk,Hogan,SNEAKERS HYPERLIGHT IN PELLE,Sneakers,460.00,460.00,,"9,5|6|7|7,5|8|8,5|9|10|11",9,https://www.biffi.com/products/sneakers-hyperlight-in-pelle-hxm5630fr30uai-0rvk
 pochette-mythologie-cancro-83myta77-cance,Irié,POCHETTE MYTHOLOGIE CANCRO,Borse a mano,350.00,350.00,,TU,1,https://www.biffi.com/products/pochette-mythologie-cancro-83myta77-cance
 pochette-mythologie-scorpione-83myta77-scor,Irié,POCHETTE MYTHOLOGIE SCORPIONE,Borse a mano,350.00,350.00,,TU,1,https://www.biffi.com/products/pochette-mythologie-scorpione-83myta77-scor
 pochette-mythologie-toro-83myta77-taure,Irié,POCHETTE MYTHOLOGIE TORO,Borse a mano,350.00,350.00,,TU,1,https://www.biffi.com/products/pochette-mythologie-toro-83myta77-taure
@@ -894,7 +894,7 @@ camicia-denim-211b17137001-toftywash-1,Polo Ralph Lauren,CAMICIA DENIM,Camicie e
 larry-sneakers-553680-wiaig9061-2,Alexander McQueen,LARRY SNEAKERS,Sneakers,500.00,500.00,,"41|40|40,5|41,5|42|42,5|43|43,5|44|44,5|45|46",12,https://www.biffi.com/products/larry-sneakers-553680-wiaig9061-2
 sneakers-in-nabuk-xxm04l0jf406rn-c416-1,Tod's,SNEAKERS IN NABUK,Sneakers,590.00,590.00,,"6|7|8|8,5|9|10|11",7,https://www.biffi.com/products/sneakers-in-nabuk-xxm04l0jf406rn-c416-1
 borsa-apa-2-manici-mini-xbwapafl100qri-b999-1,Tod's,BORSA APA 2 MANICI MINI,Borse a spalla,1400.00,1400.00,,TU,1,https://www.biffi.com/products/borsa-apa-2-manici-mini-xbwapafl100qri-b999-1
-l-s-pocket-t-shirt-cotton-single-jersey-i030437-89xx-1,Carhartt WIP,T-SHIRT A MANICHE LUNGHE CON TASCHINO,T-Shirt,39.00,39.00,,S|L|XL,4,https://www.biffi.com/products/l-s-pocket-t-shirt-cotton-single-jersey-i030437-89xx-1
+l-s-pocket-t-shirt-cotton-single-jersey-i030437-89xx-1,Carhartt WIP,T-SHIRT A MANICHE LUNGHE CON TASCHINO,T-Shirt,39.00,39.00,,S|M|L|XL,4,https://www.biffi.com/products/l-s-pocket-t-shirt-cotton-single-jersey-i030437-89xx-1
 camicia-a-maniche-lunghe-211969458001-mercedwash-1,Polo Ralph Lauren,CAMICIA A MANICHE LUNGHE,Camicie e Bluse,200.00,200.00,,,5,https://www.biffi.com/products/camicia-a-maniche-lunghe-211969458001-mercedwash-1
 borsa-tote-ninon-puaatm61565-lzz-1,A.P.C.,BORSA TOTE NINON,Borse Tote,260.00,260.00,,TU,1,https://www.biffi.com/products/borsa-tote-ninon-puaatm61565-lzz-1
 borsa-elongated-loafer-cabas-hb0783-la0364600-1,JW Anderson,BORSA ELONGATED LOAFER CABAS,Borse a spalla,1850.00,1850.00,,TU,1,https://www.biffi.com/products/borsa-elongated-loafer-cabas-hb0783-la0364600-1
@@ -905,7 +905,7 @@ borsa-bang-bang-vanity-case-789109-v3iv18425-1,Bottega Veneta,BORSA BANG BANG VA
 ball-star-sneakers-gmf00117-f00872283406-1,Golden Goose,BALL STAR SNEAKERS,Sneakers,485.00,485.00,,40|43|41|42|44|45,6,https://www.biffi.com/products/ball-star-sneakers-gmf00117-f00872283406-1
 borsa-corriere-867484-v60g08803-1,Bottega Veneta,BORSA CORRIERE,Borse a spalla,4200.00,4200.00,,,1,https://www.biffi.com/products/borsa-corriere-867484-v60g08803-1
 sneakers-larry-oversized-in-pelle-553680-wiaig1070-1,Alexander McQueen,SNEAKERS LARRY OVERSIZED IN PELLE,Sneakers,500.00,500.00,,"40|41,5|40,5|41|42|42,5|43|43,5|44|45",10,https://www.biffi.com/products/sneakers-larry-oversized-in-pelle-553680-wiaig1070-1
-superstar-sneakers-gmf00101-f00416415430-1,Golden Goose,SUPERSTAR SNEAKERS,Sneakers,485.00,485.00,,44|40|41|42|45,7,https://www.biffi.com/products/superstar-sneakers-gmf00101-f00416415430-1
+superstar-sneakers-gmf00101-f00416415430-1,Golden Goose,SUPERSTAR SNEAKERS,Sneakers,485.00,485.00,,41|44|40|42|45,7,https://www.biffi.com/products/superstar-sneakers-gmf00101-f00416415430-1
 ballstar-tomaia-glitter-gwf00117-f00398990100-1,Golden Goose,BALLSTAR TOMAIA GLITTER,Sneakers,550.00,550.00,,,6,https://www.biffi.com/products/ballstar-tomaia-glitter-gwf00117-f00398990100-1
 t-shirt-n-267-tina-26714911fe05-snow-1,Extreme Cashmere X,T-SHIRT N.267 TINA,T-Shirt,180.00,180.00,,TU,1,https://www.biffi.com/products/t-shirt-n-267-tina-26714911fe05-snow-1
 camicia-manica-lunga-con-bottoni-davanti-211891376001-white-1,Polo Ralph Lauren,CAMICIA MANICA LUNGA CON BOTTONI DAVANTI,Camicie e Bluse,190.00,190.00,,4|0|2|6|8|10,6,https://www.biffi.com/products/camicia-manica-lunga-con-bottoni-davanti-211891376001-white-1
@@ -1021,7 +1021,7 @@ bandana-the-wild-rag-in-cashmere-jacquard-a29510al-charcoal,Guest In Residence,B
 borsa-gyoza-media-in-pelle-yuzrs27hbgz-l088,Yuzefi,BORSA GYOZA MEDIA IN PELLE,Borse a mano,595.00,595.00,,TU,1,https://www.biffi.com/products/borsa-gyoza-media-in-pelle-yuzrs27hbgz-l088
 scarpe-da-barca-h693-olympia-hxw6930ga90vgg-0epa,Hogan,SCARPE DA BARCA H693 OLYMPIA,Mocassini e Slippers,420.00,420.00,,"36|36,5|37|37,5|38|38,5|39|39,5|40",9,https://www.biffi.com/products/scarpe-da-barca-h693-olympia-hxw6930ga90vgg-0epa
 borsa-polo-id-piccola-in-denim-e-camoscio-428p24930001-cindywash,Polo Ralph Lauren,BORSA POLO ID PICCOLA IN DENIM E CAMOSCIO,Borse a spalla,550.00,550.00,,,1,https://www.biffi.com/products/borsa-polo-id-piccola-in-denim-e-camoscio-428p24930001-cindywash
-blouson-con-zip-ks26fjk35-topbrown,Kaptain Sunshine,BLOUSON CON ZIP,Giacche,1230.00,1230.00,,2,3,https://www.biffi.com/products/blouson-con-zip-ks26fjk35-topbrown
+blouson-con-zip-ks26fjk35-topbrown,Kaptain Sunshine,BLOUSON CON ZIP,Giacche,1230.00,1230.00,,,3,https://www.biffi.com/products/blouson-con-zip-ks26fjk35-topbrown
 sneakers-cool-in-nappa-e-suede-hxw6470fb60uhc-0fg3,Hogan,SNEAKERS COOL IN NAPPA E SUEDE,Sneakers,360.00,360.00,,"36|36,5|37|37,5|38|38,5|39|39,5|40|41",10,https://www.biffi.com/products/sneakers-cool-in-nappa-e-suede-hxw6470fb60uhc-0fg3
 borsa-tote-polo-play-in-pelle-428p21989004-jellyfish,Polo Ralph Lauren,BORSA TOTE POLO PLAY IN PELLE,Borse Tote,600.00,600.00,,TU,1,https://www.biffi.com/products/borsa-tote-polo-play-in-pelle-428p21989004-jellyfish
 borsa-a-spalla-baby-ninon-puaatf67027-lzz,A.P.C.,BORSA A SPALLA BABY NINON,Borse a spalla,190.00,190.00,,TU,1,https://www.biffi.com/products/borsa-a-spalla-baby-ninon-puaatf67027-lzz
@@ -1043,7 +1043,7 @@ borsa-tote-santa-fe-i037760-47xx,Carhartt WIP,BORSA TOTE SANTA FE,Borse Tote,119
 borsa-basket-grande-sbmp0329u0-p9753zp352,Marni,BORSA BASKET GRANDE,Borse Tote,850.00,850.00,,TU,1,https://www.biffi.com/products/borsa-basket-grande-sbmp0329u0-p9753zp352
 ballstar-sneakers-gmf00117-f00931140626,Golden Goose,BALLSTAR SNEAKERS,Sneakers,495.00,495.00,,40|44|45,6,https://www.biffi.com/products/ballstar-sneakers-gmf00117-f00931140626
 ballerine-numeric-in-raso-s59wz0093-p5560t4095,MM6 Maison Margiela,BALLERINE NUMERIC IN RASO,Ballerine,490.00,490.00,,"36|36,5|37|37,5|38|38,5|39|40|41",9,https://www.biffi.com/products/ballerine-numeric-in-raso-s59wz0093-p5560t4095
-ballstar-sneakers-gmf00117-f00893155100,Golden Goose,BALLSTAR SNEAKERS,Sneakers,495.00,495.00,,41,6,https://www.biffi.com/products/ballstar-sneakers-gmf00117-f00893155100
+ballstar-sneakers-gmf00117-f00893155100,Golden Goose,BALLSTAR SNEAKERS,Sneakers,495.00,495.00,,,6,https://www.biffi.com/products/ballstar-sneakers-gmf00117-f00893155100
 decollete-ravenna-in-pelle-a00j7j-v2ed01000,Bottega Veneta,DÉCOLLETÉ RAVENNA IN PELLE,Scarpe con Tacco,1150.00,1150.00,,"36,5|37,5|41",8,https://www.biffi.com/products/decollete-ravenna-in-pelle-a00j7j-v2ed01000
 orbit-snekaers-755915-v2x406656,Bottega Veneta,ORBIT SNEKAERS,Sneakers,890.00,890.00,,36|37|38|39|40|41,6,https://www.biffi.com/products/orbit-snekaers-755915-v2x406656
 borsa-a-spalla-veneta-piccola-873188-v66v01019,Bottega Veneta,BORSA A SPALLA VENETA PICCOLA,Borse a mano,4200.00,4200.00,,TU,1,https://www.biffi.com/products/borsa-a-spalla-veneta-piccola-873188-v66v01019
@@ -1107,7 +1107,7 @@ borsa-tracolla-logo-con-tracolla-grainy-alter-mat-700073-wp00571506,Stella McCar
 borsa-logo-crossbody-eco-700073-wp05632942,Stella McCartney,BORSA LOGO CROSSBODY ECO,Borse a spalla,850.00,850.00,,TU,1,https://www.biffi.com/products/borsa-logo-crossbody-eco-700073-wp05632942
 anchor-sneaker-se0036-la0431875,JW Anderson,ANCHOR SNEAKER,Sneakers,490.00,490.00,,41|43|44|45,6,https://www.biffi.com/products/anchor-sneaker-se0036-la0431875
 mini-borsa-shopping-in-pelle-br-xbwapael000qri-4l64,Tod's,MINI BORSA SHOPPING IN PELLE,Borse a mano,480.00,1200.00,0.60,,1,https://www.biffi.com/products/mini-borsa-shopping-in-pelle-br-xbwapael000qri-4l64
-birkenstock-1774-london-candem-s-club-sabot-london-in-pelle-spazzolata-lucida-1033422-black,Birkenstock 1774,BIRKENSTOCK 1774 LONDON CAMDEN'S CLUB SABOT LONDON IN PELLE SPAZZOLATA LUCIDA,Mocassini e Slippers,370.00,370.00,,41|42|43|44|45,5,https://www.biffi.com/products/birkenstock-1774-london-candem-s-club-sabot-london-in-pelle-spazzolata-lucida-1033422-black
+birkenstock-1774-london-candem-s-club-sabot-london-in-pelle-spazzolata-lucida-1033422-black,Birkenstock 1774,BIRKENSTOCK 1774 LONDON CAMDEN'S CLUB SABOT LONDON IN PELLE SPAZZOLATA LUCIDA,Mocassini e Slippers,370.00,370.00,,41|43|42|44|45,5,https://www.biffi.com/products/birkenstock-1774-london-candem-s-club-sabot-london-in-pelle-spazzolata-lucida-1033422-black
 birkenstock-1774-london-candem-s-club-sandali-arizona-in-pelle-liscia-con-borchie-1033417-black,Birkenstock 1774,BIRKENSTOCK 1774 LONDON CAMDEN'S CLUB SANDALI ARIZONA IN PELLE LISCIA CON BORCHIE,Mocassini e Slippers,370.00,370.00,,41|42|43|44|45,5,https://www.biffi.com/products/birkenstock-1774-london-candem-s-club-sandali-arizona-in-pelle-liscia-con-borchie-1033417-black
 birkenstock-1774-london-candem-s-club-sandali-arizona-in-pelle-liscia-con-borchie-1033461-black,Birkenstock 1774,BIRKENSTOCK 1774 LONDON CAMDEN'S CLUB SANDALI ARIZONA IN PELLE LISCIA CON BORCHIE,Sandali,370.00,370.00,,38|39,5,https://www.biffi.com/products/birkenstock-1774-london-candem-s-club-sandali-arizona-in-pelle-liscia-con-borchie-1033461-black
 birkenstock-1774-london-candem-s-club-sandali-boston-in-pelle-liscia-con-borchie-1033460-black,Birkenstock 1774,BIRKENSTOCK 1774 LONDON CAMDEN'S CLUB SANDALI BOSTON IN PELLE LISCIA CON BORCHIE,Sandali,390.00,390.00,,36|38|37|39|40,5,https://www.biffi.com/products/birkenstock-1774-london-candem-s-club-sandali-boston-in-pelle-liscia-con-borchie-1033460-black
@@ -1182,7 +1182,7 @@ sneakers-samba-night-indigo-ki7235-nindig,Adidas Originals,SNEAKERS SAMBA NIGHT 
 bomber-miles-in-lana-cfwoou2023mbut5041-123,Woolrich,BOMBER MILES IN LANA,Cappotti,595.00,595.00,,,4,https://www.biffi.com/products/bomber-miles-in-lana-cfwoou2023mbut5041-123
 giacca-in-sherpa-con-zip-bh8672-z7x,Lacoste,GIACCA IN SHERPA CON ZIP,Giacche,210.00,210.00,,,3,https://www.biffi.com/products/giacca-in-sherpa-con-zip-bh8672-z7x
 ls-pocket-t-shirt-cotton-i030437-02xx,Carhartt WIP,T-SHIRT A MANICHE LUNGHE CON TASCHINO,T-Shirt,39.00,39.00,,S|L|XL,4,https://www.biffi.com/products/ls-pocket-t-shirt-cotton-i030437-02xx
-maglietta-4-bar-mjs168g-07862100,Thom Browne,MAGLIETTA 4-BAR,T-Shirt,290.00,290.00,,1|4,4,https://www.biffi.com/products/maglietta-4-bar-mjs168g-07862100
+maglietta-4-bar-mjs168g-07862100,Thom Browne,MAGLIETTA 4-BAR,T-Shirt,290.00,290.00,,1|3|4,4,https://www.biffi.com/products/maglietta-4-bar-mjs168g-07862100
 portacarte-nero-in-pelle-maw031l-00198001,Thom Browne,PORTACARTE NERO IN PELLE,Portafogli,250.00,250.00,,TU,1,https://www.biffi.com/products/portacarte-nero-in-pelle-maw031l-00198001
 collana-dorata-con-ciondolo-miau-nrpu420000yg09k-j1000,Aliita,COLLANA DORATA CON CIONDOLO 'MIAU',Gioielli,350.00,350.00,,TU,1,https://www.biffi.com/products/collana-dorata-con-ciondolo-miau-nrpu420000yg09k-j1000
 sneakers-medalist-low-in-pelle-aulw-ll06,Autry,SNEAKERS MEDALIST LOW IN PELLE,Sneakers,175.00,175.00,,36|37|38|39|41,6,https://www.biffi.com/products/sneakers-medalist-low-in-pelle-aulw-ll06
@@ -1237,7 +1237,7 @@ t-shirt-regular-fit-bm71nk3ysj-100,Givenchy,T-SHIRT REGULAR FIT,T-Shirt,450.00,4
 giacca-corta-in-eco-pelliccia-gc000608d-124211985,Herno,GIACCA CORTA IN ECO PELLICCIA,Giacche,595.00,595.00,,44,4,https://www.biffi.com/products/giacca-corta-in-eco-pelliccia-gc000608d-124211985
 sabot-naples-wrapped-in-pelle-scamosciata-1029712-concretegray,Birkenstock,SABOT NAPLES WRAPPED IN PELLE SCAMOSCIATA,Sandali,160.00,160.00,,,7,https://www.biffi.com/products/sabot-naples-wrapped-in-pelle-scamosciata-1029712-concretegray
 maglietta-regular-fit-bm71nk3yvf-001,Givenchy,MAGLIETTA REGULAR FIT,T-Shirt,550.00,550.00,,S|M|L|XL,4,https://www.biffi.com/products/maglietta-regular-fit-bm71nk3yvf-001
-giacca-patch-teddy-1001670-832,Les Deux,GIACCA PATCH TEDDY,Giacche,199.00,199.00,,S|L|XL,5,https://www.biffi.com/products/giacca-patch-teddy-1001670-832
+giacca-patch-teddy-1001670-832,Les Deux,GIACCA PATCH TEDDY,Giacche,199.00,199.00,,S|XL,5,https://www.biffi.com/products/giacca-patch-teddy-1001670-832
 t-shirt-boyfriend-con-stampa-animal-forest-6j01583-sqb269000,Stella McCartney,T-SHIRT BOYFRIEND CON STAMPA ANIMAL FOREST,T-Shirt,350.00,350.00,,XS|S|M|L,4,https://www.biffi.com/products/t-shirt-boyfriend-con-stampa-animal-forest-6j01583-sqb269000
 felpa-polo-couture-seam-in-cotone-garzato-bmj0qj3yta-001,Givenchy,FELPA POLO COUTURE SEAM IN COTONE GARZATO,Felpe,850.00,850.00,,S|M|L,3,https://www.biffi.com/products/felpa-polo-couture-seam-in-cotone-garzato-bmj0qj3yta-001
 t-shirt-henley-a-maniche-lunghe-in-cotone-2078-001,Sunflower,T-SHIRT HENLEY A MANICHE LUNGHE IN COTONE,T-Shirt,140.00,140.00,,S|M|L,3,https://www.biffi.com/products/t-shirt-henley-a-maniche-lunghe-in-cotone-2078-001
@@ -1263,7 +1263,7 @@ cardigan-imbottito-in-misto-cashmere-9b00045m4281-999,Moncler,CARDIGAN IMBOTTITO
 t-shirt-con-etichetta-logo-a00gx6-v6f209071,Bottega Veneta,T-SHIRT CON ETICHETTA LOGO,T-Shirt,500.00,500.00,,S|M|L|XL,4,https://www.biffi.com/products/t-shirt-con-etichetta-logo-a00gx6-v6f209071
 t-shirt-a-maniche-lunghe-slogan-permts286-co248bl,Drôle De Monsieur,T-SHIRT A MANICHE LUNGHE SLOGAN,T-Shirt,125.00,125.00,,S|M|L,3,https://www.biffi.com/products/t-shirt-a-maniche-lunghe-slogan-permts286-co248bl
 maxi-abito-echo-billow-in-seta-con-stampa-floreale-0375drs272-bljb,Zimmermann,MAXI ABITO ECHO BILLOW IN SETA CON STAMPA FLOREALE,Abiti,1375.00,1375.00,,0|1,2,https://www.biffi.com/products/maxi-abito-echo-billow-in-seta-con-stampa-floreale-0375drs272-bljb
-pantaloni-tortona-carrot-fit-tortona1p-1820855,Cruna,PANTALONI TORTONA CARROT FIT,Pantaloni,325.00,325.00,,46|48|50|52|54,6,https://www.biffi.com/products/pantaloni-tortona-carrot-fit-tortona1p-1820855
+pantaloni-tortona-carrot-fit-tortona1p-1820855,Cruna,PANTALONI TORTONA CARROT FIT,Pantaloni,325.00,325.00,,46|48|50|54,6,https://www.biffi.com/products/pantaloni-tortona-carrot-fit-tortona1p-1820855
 glacier-giacca-in-pile-nf0a8d2f-n7j1,The North Face,GLACIER GIACCA IN PILE,Giacche,90.00,90.00,,,5,https://www.biffi.com/products/glacier-giacca-in-pile-nf0a8d2f-n7j1
 2001-stella-football-t-shirt-maniche-lunghe-6j05183-sqb279000,Stella McCartney,2001 STELLA FOOTBALL T-SHIRT MANICHE LUNGHE,T-Shirt,590.00,590.00,,XS|S,2,https://www.biffi.com/products/2001-stella-football-t-shirt-maniche-lunghe-6j05183-sqb279000
 boston-shearling-1032432-darktea,Birkenstock,BOSTON SHEARLING,Sandali,195.00,195.00,,,6,https://www.biffi.com/products/boston-shearling-1032432-darktea
@@ -1358,13 +1358,13 @@ medalist-low-sneakers-in-pelle-aulw-ls28,Autry,MEDALIST LOW SNEAKERS IN PELLE,Sn
 t-shirt-regular-fit-bm71nk3ysj-001,Givenchy,T-SHIRT REGULAR FIT,T-Shirt,450.00,450.00,,S|M|L|XL,4,https://www.biffi.com/products/t-shirt-regular-fit-bm71nk3ysj-001
 aly-portafoglio-pxawvh63153-lzz,A.P.C.,ALY PORTAFOGLIO,Portafogli,180.00,180.00,,TU,1,https://www.biffi.com/products/aly-portafoglio-pxawvh63153-lzz
 stardan-sneakers-gmf00128-f00056710509,Golden Goose,STARDAN SNEAKERS,Sneakers,520.00,520.00,,44|41|42|43|45,6,https://www.biffi.com/products/stardan-sneakers-gmf00128-f00056710509
-maglia-greer-2026309-jn,Lisa Yang,MAGLIA GREER,Maglieria,320.00,320.00,,0|1|2,3,https://www.biffi.com/products/maglia-greer-2026309-jn
+maglia-greer-2026309-jn,Lisa Yang,MAGLIA GREER,Maglieria,320.00,320.00,,0|1,3,https://www.biffi.com/products/maglia-greer-2026309-jn
 t-shirt-rubie-in-cotone-e-cashmere-2025145-dlb,Lisa Yang,T-SHIRT RUBIE IN COTONE E CASHMERE,T-Shirt,260.00,260.00,,1,1,https://www.biffi.com/products/t-shirt-rubie-in-cotone-e-cashmere-2025145-dlb
 polo-a-manica-lunga-710681126038-newportnavy,Polo Ralph Lauren,POLO A MANICA LUNGA,T-Shirt,150.00,150.00,,M|S,4,https://www.biffi.com/products/polo-a-manica-lunga-710681126038-newportnavy
 maglia-a-maniche-lunghe-vivian-2025146-sig,Lisa Yang,MAGLIA A MANICHE LUNGHE VIVIAN,T-Shirt,280.00,280.00,,0|1|2,3,https://www.biffi.com/products/maglia-a-maniche-lunghe-vivian-2025146-sig
 maglia-a-polo-katriel-2026310-sal,Lisa Yang,MAGLIA A POLO KATRIEL,Maglieria,390.00,390.00,,0|1|2,3,https://www.biffi.com/products/maglia-a-polo-katriel-2026310-sal
 dino-bold-bracciale-perle-bespj200nhyg09k-j1000,Aliita,DINO BOLD BRACCIALE PERLE,Gioielli,390.00,390.00,,,1,https://www.biffi.com/products/dino-bold-bracciale-perle-bespj200nhyg09k-j1000
-sabot-con-tacco-elle-85-g11050-85ricgsvprlp,Gianvito Rossi,SABOT CON TACCO ELLE 85,Scarpe con Tacco,750.00,750.00,,"36|36,5|37|37,5|38|40",8,https://www.biffi.com/products/sabot-con-tacco-elle-85-g11050-85ricgsvprlp
+sabot-con-tacco-elle-85-g11050-85ricgsvprlp,Gianvito Rossi,SABOT CON TACCO ELLE 85,Scarpe con Tacco,750.00,750.00,,"36|36,5|37|37,5|40",8,https://www.biffi.com/products/sabot-con-tacco-elle-85-g11050-85ricgsvprlp
 pantaloni-chino-a-gamba-larga-211873988001-montanakhaki,Polo Ralph Lauren,PANTALONI CHINO A GAMBA LARGA,Pantaloni,200.00,200.00,,2|0|4|6|8|10|12,7,https://www.biffi.com/products/pantaloni-chino-a-gamba-larga-211873988001-montanakhaki
 maglia-polo-katriel-2026310-jn,Lisa Yang,MAGLIA POLO KATRIEL,Maglieria,390.00,390.00,,0|1|2,3,https://www.biffi.com/products/maglia-polo-katriel-2026310-jn
 cintura-label-in-pelle-bk407nk21q-002,Givenchy,CINTURA LABEL IN PELLE,Cinture,490.00,490.00,,90|95|100,3,https://www.biffi.com/products/cintura-label-in-pelle-bk407nk21q-002
@@ -1392,7 +1392,7 @@ polo-ylvie-in-cashmere-a-trecce-2027015-bum,Lisa Yang,POLO YLVIE IN CASHMERE A T
 concert-pochette-794258-vcpp18425,Bottega Veneta,CONCERT POCHETTE,Borse a spalla,2100.00,2100.00,,TU,1,https://www.biffi.com/products/concert-pochette-794258-vcpp18425
 maglia-marilowe-in-cashmere-2027018-yi,Lisa Yang,MAGLIA MARILOWE IN CASHMERE,Maglieria,390.00,390.00,,0|1|2,3,https://www.biffi.com/products/maglia-marilowe-in-cashmere-2027018-yi
 camicia-sport-in-cotone-710928254008-bluewhiteb,Polo Ralph Lauren,CAMICIA SPORT IN COTONE,Camicie e Bluse,160.00,160.00,,S|XL,4,https://www.biffi.com/products/camicia-sport-in-cotone-710928254008-bluewhiteb
-jeans-501-90-s-a1959-0106,Levi Strauss & Co.,JEANS 501 90'S,Jeans,120.00,120.00,,24|25|27|29|30,7,https://www.biffi.com/products/jeans-501-90-s-a1959-0106
+jeans-501-90-s-a1959-0106,Levi Strauss & Co.,JEANS 501 90'S,Jeans,120.00,120.00,,24|27|25|29|30,7,https://www.biffi.com/products/jeans-501-90-s-a1959-0106
 jeans-the-gray-2055210-tlat,Frame,JEANS THE GRAY,Jeans,260.00,260.00,,23|24|25|26|27|28|30,8,https://www.biffi.com/products/jeans-the-gray-2055210-tlat
 oversize-fit-cotton-shirt-211968219001-white,Polo Ralph Lauren,OVERSIZE FIT COTTON SHIRT,Camicie e Bluse,190.00,190.00,,XS|S|M,3,https://www.biffi.com/products/oversize-fit-cotton-shirt-211968219001-white
 gonna-echo-bias-con-stampa-jacobean-3561srs272-mtjac,Zimmermann,GONNA ECHO BIAS CON STAMPA JACOBEAN,Gonne,675.00,675.00,,0|1|2,3,https://www.biffi.com/products/gonna-echo-bias-con-stampa-jacobean-3561srs272-mtjac
@@ -1445,7 +1445,7 @@ t-shirt-con-stampa-fiocco-5195p89ab0569-whiteshell,Simone Rocha,T-SHIRT CON STAM
 t-shirt-con-stampa-fiocco-5195p89ab0569-pinkred,Simone Rocha,T-SHIRT CON STAMPA PRESSED BOW,T-Shirt,215.00,215.00,,XS|S|M,3,https://www.biffi.com/products/t-shirt-con-stampa-fiocco-5195p89ab0569-pinkred
 t-shirt-a-maniche-lunghe-con-calligrafia-logo-5194p83w0569-whiteblack,Simone Rocha,T-SHIRT A MANICHE LUNGHE CON CALLIGRAFIA LOGO,T-Shirt,215.00,215.00,,XS|S,2,https://www.biffi.com/products/t-shirt-a-maniche-lunghe-con-calligrafia-logo-5194p83w0569-whiteblack
 pantaloni-flare-in-saglia-di-lana-stretch-2622136012600-003,Sportmax,PANTALONI FLARE IN SAGLIA DI LANA STRETCH,Pantaloni,370.00,370.00,,40|44,6,https://www.biffi.com/products/pantaloni-flare-in-saglia-di-lana-stretch-2622136012600-003
-62201629-30,Porter-Yoshida & Co,ZAINO TANKER IN TESSUTO TECNICO,Zaini,532.00,532.00,,TU,1,https://www.biffi.com/products/62201629-30
+62201629-30,Porter-Yoshida & Co,ZAINO TANKER IN TESSUTO TECNICO,Zaini,532.00,532.00,,,1,https://www.biffi.com/products/62201629-30
 bikini-bottom-stampa-onda-6umx28-6u825p07,Emilio Pucci,BIKINI BOTTOM STAMPA ONDA,Beachwear,170.00,170.00,,,3,https://www.biffi.com/products/bikini-bottom-stampa-onda-6umx28-6u825p07
 borsa-micro-con-tracolla-perlata-bag110b0773-pearl,Simone Rocha,BORSA MICRO CON TRACOLLA PERLATA,Borse a spalla,570.00,570.00,,TU,1,https://www.biffi.com/products/borsa-micro-con-tracolla-perlata-bag110b0773-pearl
 top-bikini-in-stampa-onda-6umx23-6u825p07,Emilio Pucci,TOP BIKINI IN STAMPA ONDA,Beachwear,190.00,190.00,,L,3,https://www.biffi.com/products/top-bikini-in-stampa-onda-6umx23-6u825p07
@@ -1467,7 +1467,7 @@ macho-cap-170016-45l4,Borsalino,MACHO CAP,Cappelli,200.00,200.00,,,4,https://www
 tanker-sling-bag-62208634-10,Porter-Yoshida & Co,TANKER SLING BAG,Borse a spalla,316.00,316.00,,,1,https://www.biffi.com/products/tanker-sling-bag-62208634-10
 completo-giacca-pantaloni-bruce-in-lana-2fbr20b01-150205s3168,Tagliatore,COMPLETO GIACCA PANTALONI BRUCE IN LANA,Abiti,890.00,890.00,,50|52|54,6,https://www.biffi.com/products/completo-giacca-pantaloni-bruce-in-lana-2fbr20b01-150205s3168
 kaban-maculato-pp898-wo607667,Alberto Biani,KABAN MACULATO,Cappotti,1290.00,1290.00,,42,3,https://www.biffi.com/products/kaban-maculato-pp898-wo607667
-maglione-girocollo-in-lana-slavato-4469av-41,Customer Lovers,MAGLIONE GIROCOLLO IN LANA SLAVATO,Maglieria,264.00,264.00,,S,4,https://www.biffi.com/products/maglione-girocollo-in-lana-slavato-4469av-41
+maglione-girocollo-in-lana-slavato-4469av-41,Customer Lovers,MAGLIONE GIROCOLLO IN LANA SLAVATO,Maglieria,264.00,264.00,,L|S,4,https://www.biffi.com/products/maglione-girocollo-in-lana-slavato-4469av-41
 polo-a-maniche-lunghe-in-pura-lana-merino-57105-22795308,Gran Sasso,POLO A MANICHE LUNGHE IN PURA LANA MERINO,Maglieria,255.00,255.00,,56,5,https://www.biffi.com/products/polo-a-maniche-lunghe-in-pura-lana-merino-57105-22795308
 piumino-a-collo-alto-con-eco-pelliccia-pi002017d-12017z9300,Herno,PIUMINO A COLLO ALTO CON ECO PELLICCIA,Cappotti,615.00,615.00,,,3,https://www.biffi.com/products/piumino-a-collo-alto-con-eco-pelliccia-pi002017d-12017z9300
 camicia-bustier-basque-620208-3fu3029200,Stella McCartney,CAMICIA BUSTIER BASQUE,Camicie e Bluse,690.00,690.00,,44,4,https://www.biffi.com/products/camicia-bustier-basque-620208-3fu3029200
@@ -1493,7 +1493,7 @@ giacca-corta-in-eco-pelliccia-gc000608d-124212157,Herno,GIACCA CORTA IN ECO PELL
 tanker-tote-bag-62205487-10,Porter-Yoshida & Co,TANKER TOTE BAG,Borse a spalla,469.00,469.00,,TU,1,https://www.biffi.com/products/tanker-tote-bag-62205487-10
 tanker-sling-bag-62208634-30,Porter-Yoshida & Co,TANKER SLING BAG,Borse a spalla,316.00,316.00,,,1,https://www.biffi.com/products/tanker-sling-bag-62208634-30
 pantaloni-gamba-larga-in-batavia-di-pura-lana-2621136063600-005,Max Mara,PANTALONI GAMBA LARGA IN BATAVIA DI PURA LANA,Pantaloni,490.00,490.00,,38|40,4,https://www.biffi.com/products/pantaloni-gamba-larga-in-batavia-di-pura-lana-2621136063600-005
-cardigan-zip-garzato-tubico-d8w202gl-585,Drumohr,CARDIGAN ZIP GARZATO TUBICO,Maglieria,490.00,490.00,,48|50|54|56,7,https://www.biffi.com/products/cardigan-zip-garzato-tubico-d8w202gl-585
+cardigan-zip-garzato-tubico-d8w202gl-585,Drumohr,CARDIGAN ZIP GARZATO TUBICO,Maglieria,490.00,490.00,,54|56,7,https://www.biffi.com/products/cardigan-zip-garzato-tubico-d8w202gl-585
 force-daypack-zaino-85505902-10,Porter-Yoshida & Co,FORCE DAYPACK ZAINO,Zaini,660.00,660.00,,,1,https://www.biffi.com/products/force-daypack-zaino-85505902-10
 tanker-rucksack-62201630-10,Porter-Yoshida & Co,TANKER RUCKSACK,Zaini,587.00,587.00,,,1,https://www.biffi.com/products/tanker-rucksack-62201630-10
 borsa-tanker-2way-document-bag-62215152-10,Porter-Yoshida & Co,BORSA TANKER 2WAY DOCUMENT BAG,Borse a spalla,587.00,587.00,,,1,https://www.biffi.com/products/borsa-tanker-2way-document-bag-62215152-10
@@ -1501,7 +1501,7 @@ piumino-corto-vivantesse-1a00261597yw-462,Moncler,PIUMINO CORTO VIVANTESSE,Cappo
 tanker-2way-document-bag-62215152-30,Porter-Yoshida & Co,TANKER 2WAY DOCUMENT BAG,Borse a spalla,587.00,587.00,,,1,https://www.biffi.com/products/tanker-2way-document-bag-62215152-30
 tanker-rucksack-62201630-30,Porter-Yoshida & Co,TANKER RUCKSACK,Zaini,587.00,587.00,,TU,1,https://www.biffi.com/products/tanker-rucksack-62201630-30
 giacca-imbottia-hypolais-1a00107597z8-999,Moncler,GIACCA IMBOTTIA HYPOLAIS,Cappotti,2150.00,2150.00,,,4,https://www.biffi.com/products/giacca-imbottia-hypolais-1a00107597z8-999
-maglione-girocollo-in-lana-slavato-4469av-63,Customer Lovers,MAGLIONE GIROCOLLO IN LANA SLAVATO,Maglieria,264.00,264.00,,S,4,https://www.biffi.com/products/maglione-girocollo-in-lana-slavato-4469av-63
+maglione-girocollo-in-lana-slavato-4469av-63,Customer Lovers,MAGLIONE GIROCOLLO IN LANA SLAVATO,Maglieria,264.00,264.00,,M|S,4,https://www.biffi.com/products/maglione-girocollo-in-lana-slavato-4469av-63
 tanker-tote-bag-l-62226109-50,Porter-Yoshida & Co,TANKER TOTE BAG (L),Borse a spalla,595.00,595.00,,,1,https://www.biffi.com/products/tanker-tote-bag-l-62226109-50
 sovracamicia-a-quadri-in-lana-1002281-832,Les Deux,SOVRACAMICIA A QUADRI IN LANA,Camicie e Bluse,339.00,339.00,,S|M|L,4,https://www.biffi.com/products/sovracamicia-a-quadri-in-lana-1002281-832
 cappotto-doppiopetto-reversibile-in-lana-bwwplj-kp03,Péro,CAPPOTTO DOPPIOPETTO REVERSIBILE IN LANA,Cappotti,2100.00,2100.00,,36|38|40,4,https://www.biffi.com/products/cappotto-doppiopetto-reversibile-in-lana-bwwplj-kp03
@@ -1518,7 +1518,7 @@ macho-cap-170016-63k4,Borsalino,MACHO CAP,Cappelli,200.00,200.00,,,4,https://www
 tanker-2way-document-bag-62215152-50,Porter-Yoshida & Co,TANKER 2WAY DOCUMENT BAG,Borse a spalla,587.00,587.00,,,1,https://www.biffi.com/products/tanker-2way-document-bag-62215152-50
 maglia-full-zip-in-lana-e-cashmere-57144-19588905,Gran Sasso,MAGLIA FULL ZIP IN LANA E CASHMERE,Maglieria,260.00,260.00,,54,5,https://www.biffi.com/products/maglia-full-zip-in-lana-e-cashmere-57144-19588905
 giacca-con-cappuccio-writer-floating-storm-w26088-24,Roberto Ricci Design,GIACCA CON CAPPUCCIO WRITER FLOATING STORM,Cappotti,690.00,690.00,,48|50|52,3,https://www.biffi.com/products/giacca-con-cappuccio-writer-floating-storm-w26088-24
-giacca-insulated-canvas-outfitter-jac-8-wale-corduroy-fmcps0190-w1286310,Filson,GIACCA INSULATED CANVAS OUTFITTER JAC 8 WALE CORDUROY,Giacche,240.00,240.00,,M,4,https://www.biffi.com/products/giacca-insulated-canvas-outfitter-jac-8-wale-corduroy-fmcps0190-w1286310
+giacca-insulated-canvas-outfitter-jac-8-wale-corduroy-fmcps0190-w1286310,Filson,GIACCA INSULATED CANVAS OUTFITTER JAC 8 WALE CORDUROY,Giacche,240.00,240.00,,,4,https://www.biffi.com/products/giacca-insulated-canvas-outfitter-jac-8-wale-corduroy-fmcps0190-w1286310
 giacca-imbottita-con-cappuccio-fly-tubic-18-w26075-27,Roberto Ricci Design,GIACCA IMBOTTITA CON CAPPUCCIO FLY TUBIC 18,Cappotti,590.00,590.00,,46|48,4,https://www.biffi.com/products/giacca-imbottita-con-cappuccio-fly-tubic-18-w26075-27
 giacca-elba-2756wt-9061,Canada Goose,GIACCA ELBA,Cappotti,950.00,950.00,,L,3,https://www.biffi.com/products/giacca-elba-2756wt-9061
 felpa-girocollo-polo-bear-710b28740001-poloblack,Polo Ralph Lauren,FELPA GIROCOLLO POLO BEAR,Felpe,245.00,245.00,,,5,https://www.biffi.com/products/felpa-girocollo-polo-bear-710b28740001-poloblack
@@ -1542,9 +1542,9 @@ maglia-girocollo-a-trecce-in-lana-e-cashmere-211971865002-collectioncamel,Polo R
 mothtech-t-shirt-11006-01a08,Satisfy,MOTHTECH T-SHIRT,T-Shirt,120.00,120.00,,S|M|L,4,https://www.biffi.com/products/mothtech-t-shirt-11006-01a08
 maglione-girocollo-in-lana-slavato-4469av-7,Customer Lovers,MAGLIONE GIROCOLLO IN LANA SLAVATO,Maglieria,264.00,264.00,,S|L,4,https://www.biffi.com/products/maglione-girocollo-in-lana-slavato-4469av-7
 camicia-in-twill-di-lana-869829-v6db01010,Bottega Veneta,CAMICIA IN TWILL DI LANA,Camicie e Bluse,1300.00,1300.00,,36,4,https://www.biffi.com/products/camicia-in-twill-di-lana-869829-v6db01010
-pantaloni-bg21-4000538,Briglia 1949,PANTALONI,Pantaloni,195.00,195.00,,46|50|52|54,6,https://www.biffi.com/products/pantaloni-bg21-4000538
+pantaloni-bg21-4000538,Briglia 1949,PANTALONI,Pantaloni,195.00,195.00,,52|46|50|54,6,https://www.biffi.com/products/pantaloni-bg21-4000538
 sandali-fussbett-in-pelle-fbms019801-p722600v55,Marni,SANDALI FUSSBETT IN PELLE,Sandali,695.00,695.00,,36|37|38|39|40|41,6,https://www.biffi.com/products/sandali-fussbett-in-pelle-fbms019801-p722600v55
-cardigan-zip-garzato-tubico-d8w202gl-790,Drumohr,CARDIGAN ZIP GARZATO TUBICO,Maglieria,490.00,490.00,,52|54|56,7,https://www.biffi.com/products/cardigan-zip-garzato-tubico-d8w202gl-790
+cardigan-zip-garzato-tubico-d8w202gl-790,Drumohr,CARDIGAN ZIP GARZATO TUBICO,Maglieria,490.00,490.00,,48|52|54|56,7,https://www.biffi.com/products/cardigan-zip-garzato-tubico-d8w202gl-790
 felpa-reversibile-in-pile-teddy-a-quadri-8g0001789bjw-f81,Moncler Grenoble,FELPA REVERSIBILE IN PILE TEDDY A QUADRI,Giacche,1250.00,1250.00,,L,3,https://www.biffi.com/products/felpa-reversibile-in-pile-teddy-a-quadri-8g0001789bjw-f81
 pantaloni-belleville-slim-tapered-belleville-1810158,Cruna,PANTALONI BELLEVILLE SLIM TAPERED,Pantaloni,205.00,205.00,,46,5,https://www.biffi.com/products/pantaloni-belleville-slim-tapered-belleville-1810158
 camicia-double-cuffs-cleric-az262cw1258-pink,Anrealage,CAMICIA DOUBLE CUFFS CLERIC,Camicie e Bluse,505.00,505.00,,38|46,2,https://www.biffi.com/products/camicia-double-cuffs-cleric-az262cw1258-pink
@@ -1564,7 +1564,7 @@ overshirt-a-quadri-in-lana-con-collo-in-pelle-bm01eu16kb-181,Givenchy,OVERSHIRT 
 stivaletti-aguila-mex-11-l3278557r5r-mxw6matrustperroloco,Mexicana Boots,STIVALETTI AGUILA MEX 11,Stivali,535.00,535.00,,36|39|40|41,6,https://www.biffi.com/products/stivaletti-aguila-mex-11-l3278557r5r-mxw6matrustperroloco
 camicia-a-quadri-cumu0297a2-utc738chn27,Marni,CAMICIA A QUADRI,Camicie e Bluse,1050.00,1050.00,,46|48|50,3,https://www.biffi.com/products/camicia-a-quadri-cumu0297a2-utc738chn27
 stivali-fantasia-plus-17-l428224l9964-mxw6matchocolate,Mexicana Boots,STIVALI FANTASIA PLUS 17,Stivali,620.00,620.00,,36|37|41,6,https://www.biffi.com/products/stivali-fantasia-plus-17-l428224l9964-mxw6matchocolate
-gilet-in-cashmere-con-ricami-a-mano-floralvest-khaki,Mandkhai,GILET IN CASHMERE CON RICAMI A MANO,Maglieria,1120.00,1120.00,,S-M,2,https://www.biffi.com/products/gilet-in-cashmere-con-ricami-a-mano-floralvest-khaki
+gilet-in-cashmere-con-ricami-a-mano-floralvest-khaki,Mandkhai,GILET IN CASHMERE CON RICAMI A MANO,Maglieria,1120.00,1120.00,,,2,https://www.biffi.com/products/gilet-in-cashmere-con-ricami-a-mano-floralvest-khaki
 pantalone-rebel-in-velluto-a-coste-cortzaz40fwd-tu93n022,PT01,PANTALONE REBEL IN VELLUTO A COSTE,Pantaloni,305.00,305.00,,46|54,6,https://www.biffi.com/products/pantalone-rebel-in-velluto-a-coste-cortzaz40fwd-tu93n022
 cappotto-doppiopetto-c6501p-fb57120330,Boglioli,CAPPOTTO DOPPIOPETTO,Cappotti,1480.00,1480.00,,48|52,4,https://www.biffi.com/products/cappotto-doppiopetto-c6501p-fb57120330
 pullover-a-collo-alto-cherwell-faulknerbrown,John Smedley,PULLOVER A COLLO ALTO,Maglieria,310.00,310.00,,XL|XXL,4,https://www.biffi.com/products/pullover-a-collo-alto-cherwell-faulknerbrown
@@ -1613,7 +1613,7 @@ sciarpa-chunky-in-cashmere-e-lana-con-ricami-scarf-khaki,Mandkhai,SCIARPA CHUNKY
 slip-on-in-suede-con-lacci-decorativi-quill-1181470-chestnut,Ugg,SLIP-ON IN SUEDE CON LACCI DECORATIVI QUILL,Mocassini e Slippers,170.00,170.00,,,7,https://www.biffi.com/products/slip-on-in-suede-con-lacci-decorativi-quill-1181470-chestnut
 sciarpa-tartan-cambridge-usc0373-tn39,Barbour,SCIARPA TARTAN CAMBRIDGE,Sciarpe,115.00,115.00,,,1,https://www.biffi.com/products/sciarpa-tartan-cambridge-usc0373-tn39
 sciarpa-a-righe-twisted-in-lana-m1a151f-w10527,Paul Smith,SCIARPA A RIGHE TWISTED IN LANA,Sciarpe,140.00,140.00,,,1,https://www.biffi.com/products/sciarpa-a-righe-twisted-in-lana-m1a151f-w10527
-cintura-in-pelle-204130-bruciato,Alberto Luti,CINTURA IN PELLE,Cinture,130.00,130.00,,85|95,6,https://www.biffi.com/products/cintura-in-pelle-204130-bruciato
+cintura-in-pelle-204130-bruciato,Alberto Luti,CINTURA IN PELLE,Cinture,130.00,130.00,,105|85|95,6,https://www.biffi.com/products/cintura-in-pelle-204130-bruciato
 sciarpa-a-righe-in-lana-iver-m1a151f-w10245,Paul Smith,SCIARPA A RIGHE IN LANA IVER,Sciarpe,140.00,140.00,,,1,https://www.biffi.com/products/sciarpa-a-righe-in-lana-iver-m1a151f-w10245
 berretto-in-maglia-a-coste-449964247001-herbalmilk,Polo Ralph Lauren,BERRETTO IN MAGLIA A COSTE,Cappelli,95.00,95.00,,,1,https://www.biffi.com/products/berretto-in-maglia-a-coste-449964247001-herbalmilk
 sciarpa-a-righe-twisted-in-lana-m1a151f-w10547,Paul Smith,SCIARPA A RIGHE TWISTED IN LANA,Sciarpe,140.00,140.00,,,1,https://www.biffi.com/products/sciarpa-a-righe-twisted-in-lana-m1a151f-w10547
@@ -1704,14 +1704,14 @@ jeans-italo-cropped-in-denim-ita01-l03d001,Tela Genova,JEANS ITALO CROPPED IN DE
 camicia-every-shirt-m4262etc,Our Legacy,CAMICIA EVERY SHIRT,Camicie e Bluse,390.00,390.00,,46|48|50|52,5,https://www.biffi.com/products/camicia-every-shirt-m4262etc
 porta-carte-in-pelle-intrecciato-742330-vcpp38425,Bottega Veneta,PORTA CARTE IN PELLE INTRECCIATO,Portafogli,590.00,590.00,,TU,1,https://www.biffi.com/products/porta-carte-in-pelle-intrecciato-742330-vcpp38425
 yoshimoto-nara-x-stella-mccartney-adidas-tokyo-810779-e003442546,Stella McCartney,YOSHITOMO NARA X STELLA MCCARTNEY ADIDAS TOKYO,Sneakers,290.00,290.00,,,2,https://www.biffi.com/products/yoshimoto-nara-x-stella-mccartney-adidas-tokyo-810779-e003442546
-sovracamicia-dehor-150764-cw41869,Cellar Door,SOVRACAMICIA DEHOR,Camicie e Bluse,365.00,365.00,,S|L,3,https://www.biffi.com/products/sovracamicia-dehor-150764-cw41869
+sovracamicia-dehor-150764-cw41869,Cellar Door,SOVRACAMICIA DEHOR,Camicie e Bluse,365.00,365.00,,L,3,https://www.biffi.com/products/sovracamicia-dehor-150764-cw41869
 calze-capri-b01,Ant45,CALZE,Calzini,30.00,30.00,,,1,https://www.biffi.com/products/calze-capri-b01
 maglione-girocollo-in-lana-e-cashmere-con-toppe-in-camoscio-710b27270004-basaltnavy,Polo Ralph Lauren,MAGLIONE GIROCOLLO IN LANA E CASHMERE CON TOPPE IN CAMOSCIO,Maglieria,345.00,345.00,,L,2,https://www.biffi.com/products/maglione-girocollo-in-lana-e-cashmere-con-toppe-in-camoscio-710b27270004-basaltnavy
 stivali-da-neve-icon-glance-80d1401680-b003,Moon Boot,STIVALI DA NEVE ICON GLANCE,Stivali,220.00,220.00,,35/38|39/41,2,https://www.biffi.com/products/stivali-da-neve-icon-glance-80d1401680-b003
 teen-jodie-borsa-a-mano-in-pelle-690225-vcpp08425,Bottega Veneta,TEEN JODIE BORSA A MANO IN PELLE,Borse a mano,3700.00,3700.00,,,1,https://www.biffi.com/products/teen-jodie-borsa-a-mano-in-pelle-690225-vcpp08425
 pantaloni-sartoriali-modello-master-pinces-coatmaza0cl1-tu91y475,PT01,PANTALONI SARTORIALI MODELLO MASTER PINCES,Pantaloni,300.00,300.00,,46|50,6,https://www.biffi.com/products/pantaloni-sartoriali-modello-master-pinces-coatmaza0cl1-tu91y475
 borsa-scene-wallet-on-chain-2f6smn012s01-001,Marc Jacobs,BORSA SCENE WALLET ON CHAIN,Borse a spalla,295.00,295.00,,TU,1,https://www.biffi.com/products/borsa-scene-wallet-on-chain-2f6smn012s01-001
-pantaloni-bg21-4000511,Briglia 1949,PANTALONI,Pantaloni,195.00,195.00,,46|52|54,6,https://www.biffi.com/products/pantaloni-bg21-4000511
+pantaloni-bg21-4000511,Briglia 1949,PANTALONI,Pantaloni,195.00,195.00,,46|54,6,https://www.biffi.com/products/pantaloni-bg21-4000511
 ballerine-jane-in-suede-f4058964-l964491,Khaite,BALLERINE JANE IN SUEDE,Ballerine,790.00,790.00,,"37|37,5|38|38,5|39|40",6,https://www.biffi.com/products/ballerine-jane-in-suede-f4058964-l964491
 sandali-con-tacco-sophie-f3129857-l857741,Khaite,SANDALI CON TACCO SOPHIE,Sandali,870.00,870.00,,"36|37|37,5|38|39|40",6,https://www.biffi.com/products/sandali-con-tacco-sophie-f3129857-l857741
 yoshitomo-nara-x-stella-mccartney-felpa-con-cappuccio-601846-3sqb051000,Stella McCartney,YOSHITOMO NARA X STELLA MCCARTNEY FELPA CON CAPPUCCIO,Felpe,690.00,690.00,,XXS|XS,4,https://www.biffi.com/products/yoshitomo-nara-x-stella-mccartney-felpa-con-cappuccio-601846-3sqb051000
@@ -1748,7 +1748,7 @@ stivaletto-alto-in-pelle-xxw31m0ks10n6m-b999,Tod's,STIVALETTO ALTO IN PELLE,Stiv
 giacca-cenis-sherpa-lana-merino-k7146cw-228,K-Way,GIACCA CENIS SHERPA LANA MERINO,Giacche,300.00,300.00,,S|M|L|XL,5,https://www.biffi.com/products/giacca-cenis-sherpa-lana-merino-k7146cw-228
 ballerine-mary-jane-con-perle-bpt13b0844-blackpearlclear,Simone Rocha,BALLERINE MARY JANE CON PERLE,Ballerine,595.00,595.00,,36|37|38|39|40,6,https://www.biffi.com/products/ballerine-mary-jane-con-perle-bpt13b0844-blackpearlclear
 foulard-quadrato-in-seta-a-doppia-stampa-6ugb42-6uc122,Emilio Pucci,FOULARD QUADRATO IN SETA A  DOPPIA STAMPA,Sciarpe,390.00,390.00,,TU,1,https://www.biffi.com/products/foulard-quadrato-in-seta-a-doppia-stampa-6ugb42-6uc122
-pantaloni-queyras-2l-ripstop-k8144dw-m30,K-Way,PANTALONI QUEYRAS 2L RIPSTOP,Pantaloni,300.00,300.00,,S|M|L|XL,5,https://www.biffi.com/products/pantaloni-queyras-2l-ripstop-k8144dw-m30
+pantaloni-queyras-2l-ripstop-k8144dw-m30,K-Way,PANTALONI QUEYRAS 2L RIPSTOP,Pantaloni,300.00,300.00,,M|L|XL,5,https://www.biffi.com/products/pantaloni-queyras-2l-ripstop-k8144dw-m30
 maglione-dolcevita-in-lana-21cmkn268a-006595a985,C.P. Company,MAGLIONE DOLCEVITA IN LANA,Maglieria,350.00,350.00,,L|XL,2,https://www.biffi.com/products/maglione-dolcevita-in-lana-21cmkn268a-006595a985
 felpa-con-colletto-a-polo-6100054s0458-v0020,Stone Island,FELPA CON COLLETTO A POLO,Felpe,460.00,460.00,,,4,https://www.biffi.com/products/felpa-con-colletto-a-polo-6100054s0458-v0020
 sciarpa-in-alpaca-ami-de-coeur-jacquard-usf673aw0004-2221,Ami Paris,SCIARPA IN ALPACA AMI DE COEUR JACQUARD,Sciarpe,290.00,290.00,,TU,1,https://www.biffi.com/products/sciarpa-in-alpaca-ami-de-coeur-jacquard-usf673aw0004-2221
@@ -1796,7 +1796,7 @@ collant-in-maglia-stretch-con-stampa-iride-6uge30-6u001014,Emilio Pucci,COLLANT 
 pareo-in-cotone-con-stampa-combinata-6upd00-6u973p81,Emilio Pucci,PAREO IN COTONE CON STAMPA COMBINATA,Sciarpe,250.00,250.00,,,1,https://www.biffi.com/products/pareo-in-cotone-con-stampa-combinata-6upd00-6u973p81
 cappello-black-ami-de-coeur-ubo006018-151,Ami Paris,CAPPELLO BLACK AMI DE COEUR,Cappelli,130.00,130.00,,,1,https://www.biffi.com/products/cappello-black-ami-de-coeur-ubo006018-151
 giacca-in-sherpa-woolly-mrf26cs011-cream,Bode New York,GIACCA IN SHERPA WOOLLY,Giacche,940.00,940.00,,,3,https://www.biffi.com/products/giacca-in-sherpa-woolly-mrf26cs011-cream
-maglione-boxy-scollo-a-v-l5k482-391,Drumohr,MAGLIONE BOXY SCOLLO A V,Maglieria,460.00,460.00,,M|L,5,https://www.biffi.com/products/maglione-boxy-scollo-a-v-l5k482-391
+maglione-boxy-scollo-a-v-l5k482-391,Drumohr,MAGLIONE BOXY SCOLLO A V,Maglieria,460.00,460.00,,M,5,https://www.biffi.com/products/maglione-boxy-scollo-a-v-l5k482-391
 borsa-andiamo-media-766016-vcpp11139,Bottega Veneta,BORSA ANDIAMO MEDIA,Borse a mano,5200.00,5200.00,,,1,https://www.biffi.com/products/borsa-andiamo-media-766016-vcpp11139
 cappotto-esturia-2629016101600-005,S Max Mara,CAPPOTTO ESTURIA,Cappotti,785.00,785.00,,46,5,https://www.biffi.com/products/cappotto-esturia-2629016101600-005
 borsa-tim-shopping-mini-xbwtima0100wka-s600,Tod's,BORSA TIM SHOPPING MINI,Borse a mano,1700.00,1700.00,,,1,https://www.biffi.com/products/borsa-tim-shopping-mini-xbwtima0100wka-s600
@@ -1830,7 +1830,7 @@ dolcevita-in-lana-merinos-nmmc1532440-cqtb211,Fay,DOLCEVITA IN LANA MERINOS,Magl
 morning-coat-in-popeline-tecnico-nam62530160-ax2s405,Fay,MORNING COAT IN POPELINE TECNICO,Cappotti,790.00,790.00,,M|L,4,https://www.biffi.com/products/morning-coat-in-popeline-tecnico-nam62530160-ax2s405
 maglione-a-collo-alto-con-zip-ah3052-050,Lacoste,MAGLIONE A COLLO ALTO CON ZIP,Maglieria,160.00,160.00,,,4,https://www.biffi.com/products/maglione-a-collo-alto-con-zip-ah3052-050
 camicia-a-maniche-lunghe-in-velluto-1002201-460,Les Deux,CAMICIA A MANICHE LUNGHE IN VELLUTO,Camicie e Bluse,119.00,119.00,,S|L|XL,5,https://www.biffi.com/products/camicia-a-maniche-lunghe-in-velluto-1002201-460
-toggle-coat-in-panno-di-lana-naw59533430-yncb202,Fay,TOGGLE COAT IN PANNO DI LANA,Cappotti,1250.00,1250.00,,S|M,5,https://www.biffi.com/products/toggle-coat-in-panno-di-lana-naw59533430-yncb202
+toggle-coat-in-panno-di-lana-naw59533430-yncb202,Fay,TOGGLE COAT IN PANNO DI LANA,Cappotti,1250.00,1250.00,,M,5,https://www.biffi.com/products/toggle-coat-in-panno-di-lana-naw59533430-yncb202
 pantaloni-belleville-slim-tapered-belleville-1810511,Cruna,PANTALONI BELLEVILLE SLIM TAPERED,Pantaloni,205.00,205.00,,46|48,5,https://www.biffi.com/products/pantaloni-belleville-slim-tapered-belleville-1810511
 jeans-bluetab-0033v-0009,Levi Strauss & Co.,JEANS BLUETAB,Jeans,180.00,180.00,,32,7,https://www.biffi.com/products/jeans-bluetab-0033v-0009
 pantaloni-slim-fit-in-velluto-a-coste-ntm8653187t-unys816,Fay,PANTALONI SLIM FIT IN VELLUTO A COSTE,Pantaloni,320.00,320.00,,31|32|33|34|36|38,7,https://www.biffi.com/products/pantaloni-slim-fit-in-velluto-a-coste-ntm8653187t-unys816
@@ -1862,7 +1862,7 @@ giacca-nuptse-1996-retro-nf0a3xeo-nmf1,The North Face,GIACCA NUPTSE 1996 RETRO,C
 set-regalo-sciarpa-e-berretto-lgs0107-re51,Barbour,SET REGALO SCIARPA E BERRETTO,Sciarpe,110.00,110.00,,,1,https://www.biffi.com/products/set-regalo-sciarpa-e-berretto-lgs0107-re51
 giacca-in-pile-retro-denali-nf0a88yr-rm11,The North Face,GIACCA IN PILE RETRO DENALI,Giacche,200.00,200.00,,,3,https://www.biffi.com/products/giacca-in-pile-retro-denali-nf0a88yr-rm11
 maglia-in-lana-e-cashmere-con-motivo-argyle-2626366082600-002,Max Mara Studio,MAGLIA IN LANA E CASHMERE CON MOTIVO ARGYLE,Maglieria,299.00,299.00,,,4,https://www.biffi.com/products/maglia-in-lana-e-cashmere-con-motivo-argyle-2626366082600-002
-camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-grey,Kaptain Sunshine,CAMICIA A DUE TASCHE IN LANA E ALPACA,Camicie e Bluse,560.00,560.00,,3|4,3,https://www.biffi.com/products/camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-grey
+camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-grey,Kaptain Sunshine,CAMICIA A DUE TASCHE IN LANA E ALPACA,Camicie e Bluse,560.00,560.00,,4,3,https://www.biffi.com/products/camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-grey
 giacca-da-sci-bessin-imbottita-1a00012n0105-p99,Moncler Grenoble,GIACCA DA SCI BESSIN IMBOTTITA,Cappotti,2500.00,2500.00,,2,2,https://www.biffi.com/products/giacca-da-sci-bessin-imbottita-1a00012n0105-p99
 stivali-da-neve-icon-80d1400440-a001,Moon Boot,STIVALI DA NEVE ICON,Stivali,185.00,185.00,,39/41,2,https://www.biffi.com/products/stivali-da-neve-icon-80d1400440-a001
 mocassino-dan-dallas-in-pelle-scamosciata-711225w-abu,Sebago,MOCASSINO DAN DALLAS IN PELLE SCAMOSCIATA,Mocassini e Slippers,280.00,280.00,,"8,5|11",9,https://www.biffi.com/products/mocassino-dan-dallas-in-pelle-scamosciata-711225w-abu
@@ -1893,7 +1893,7 @@ borsa-a-tracolla-le-correo-in-pelle-bam00434ac03c14-990,Jacquemus,BORSA A TRACOL
 berretto-con-pon-pon-3b00003n1208-p04,Moncler Grenoble,BERRETTO CON PON PON,Cappelli,290.00,290.00,,,1,https://www.biffi.com/products/berretto-con-pon-pon-3b00003n1208-p04
 fascia-zephyra-66563-942889900,Stand Studio,FASCIA ZEPHYRA,Cappelli,169.00,169.00,,TU,1,https://www.biffi.com/products/fascia-zephyra-66563-942889900
 felpa-con-capuccio-e-zip-in-pile-di-cotone-211971693001-darkvintage,Polo Ralph Lauren,FELPA CON CAPUCCIO E ZIP IN PILE DI COTONE,Felpe,200.00,200.00,,XS,4,https://www.biffi.com/products/felpa-con-capuccio-e-zip-in-pile-di-cotone-211971693001-darkvintage
-jeans-511-slim-red-tab-04511-6527,Levi Strauss & Co.,JEANS 511 SLIM RED TAB,Jeans,160.00,160.00,,30|32|33|34,7,https://www.biffi.com/products/jeans-511-slim-red-tab-04511-6527
+jeans-511-slim-red-tab-04511-6527,Levi Strauss & Co.,JEANS 511 SLIM RED TAB,Jeans,160.00,160.00,,33|34|30|32,7,https://www.biffi.com/products/jeans-511-slim-red-tab-04511-6527
 cappello-con-visiera-in-velluto-a-coste-710847175502-orange,Polo Ralph Lauren,CAPPELLO CON VISIERA IN VELLUTO A COSTE,Cappelli,95.00,95.00,,,1,https://www.biffi.com/products/cappello-con-visiera-in-velluto-a-coste-710847175502-orange
 berretto-in-lana-5026m-9115,Canada Goose,BERRETTO IN LANA,Cappelli,195.00,195.00,,,1,https://www.biffi.com/products/berretto-in-lana-5026m-9115
 berretto-in-lana-710886137500-camelmelange,Polo Ralph Lauren,BERRETTO IN LANA,Cappelli,85.00,85.00,,,1,https://www.biffi.com/products/berretto-in-lana-710886137500-camelmelange
@@ -2027,7 +2027,7 @@ maglia-dolcevita-in-pura-lana-2621366302600-011,Max Mara,MAGLIA DOLCEVITA IN PUR
 field-jacket-in-tin-cloth-fmcps0147-w02006308,Filson,FIELD JACKET IN TIN CLOTH,Giacche,500.00,500.00,,S,4,https://www.biffi.com/products/field-jacket-in-tin-cloth-fmcps0147-w02006308
 field-jacket-in-tin-cloth-fmcps0147-w0200240,Filson,FIELD JACKET IN TIN CLOTH,Giacche,500.00,500.00,,,4,https://www.biffi.com/products/field-jacket-in-tin-cloth-fmcps0147-w0200240
 felpa-in-jersey-di-lana-e-cachemire-con-cappuccio-2621926013600-001,Max Mara,FELPA IN JERSEY DI LANA E CACHEMIRE CON CAPPUCCIO,Felpe,780.00,780.00,,,4,https://www.biffi.com/products/felpa-in-jersey-di-lana-e-cachemire-con-cappuccio-2621926013600-001
-camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-darknavy,Kaptain Sunshine,CAMICIA A DUE TASCHE IN LANA E ALPACA,Camicie e Bluse,560.00,560.00,,2,3,https://www.biffi.com/products/camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-darknavy
+camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-darknavy,Kaptain Sunshine,CAMICIA A DUE TASCHE IN LANA E ALPACA,Camicie e Bluse,560.00,560.00,,2|4,3,https://www.biffi.com/products/camicia-a-due-tasche-in-lana-e-alpaca-ks26fsh11-darknavy
 cappotto-foulard-reversibile-in-cachemire-2621016085600-033,Max Mara,CAPPOTTO FOULARD REVERSIBILE IN CACHEMIRE,Cappotti,4200.00,4200.00,,40|42,4,https://www.biffi.com/products/cappotto-foulard-reversibile-in-cachemire-2621016085600-033
 pullover-girocollo-couture-seam-bm90x94yqp-259,Givenchy,PULLOVER GIROCOLLO COUTURE SEAM,Maglieria,990.00,990.00,,M,4,https://www.biffi.com/products/pullover-girocollo-couture-seam-bm90x94yqp-259
 cappotto-foulard-reversibile-in-cachemire-2621016085600-034,Max Mara,CAPPOTTO FOULARD REVERSIBILE IN CACHEMIRE,Cappotti,4200.00,4200.00,,38|40,3,https://www.biffi.com/products/cappotto-foulard-reversibile-in-cachemire-2621016085600-034
@@ -2073,7 +2073,7 @@ cardigan-in-lana-merino-con-intarsio-ancora-e-4-bar-fkc729a-y1005055,Thom Browne
 pantaloni-joggers-in-tessuto-tecnico-micro-soft-2a0000259876-825,Moncler Grenoble,PANTALONI JOGGERS IN TESSUTO TECNICO MICRO SOFT,Pantaloni,690.00,690.00,,S,3,https://www.biffi.com/products/pantaloni-joggers-in-tessuto-tecnico-micro-soft-2a0000259876-825
 giacca-wind-breaker-in-tweed-a-tartan-the-langdon-710b15991001-blackwatch,Polo Ralph Lauren,GIACCA WIND-BREAKER IN TWEED A TARTAN THE LANGDON,Cappotti,795.00,795.00,,,5,https://www.biffi.com/products/giacca-wind-breaker-in-tweed-a-tartan-the-langdon-710b15991001-blackwatch
 felpa-crop-in-jersey-di-lana-e-cachemire-2621926033600-003,Max Mara,FELPA CROP IN JERSEY DI LANA E CACHEMIRE,Maglieria,650.00,650.00,,42|44,4,https://www.biffi.com/products/felpa-crop-in-jersey-di-lana-e-cachemire-2621926033600-003
-blusa-in-raso-di-seta-2621116014600-007,Max Mara,BLUSA IN RASO DI SETA,Camicie e Bluse,550.00,550.00,,38|40|42,6,https://www.biffi.com/products/blusa-in-raso-di-seta-2621116014600-007
+blusa-in-raso-di-seta-2621116014600-007,Max Mara,BLUSA IN RASO DI SETA,Camicie e Bluse,550.00,550.00,,38|40,6,https://www.biffi.com/products/blusa-in-raso-di-seta-2621116014600-007
 cappotto-a-vestaglia-in-drap-di-lana-2626016172600-095,Max Mara Studio,CAPPOTTO A VESTAGLIA IN DRAP DI LANA,Cappotti,829.00,829.00,,44,5,https://www.biffi.com/products/cappotto-a-vestaglia-in-drap-di-lana-2626016172600-095
 piumino-sten-huy022-black,Pyrenex,PIUMINO STEN,Cappotti,530.00,530.00,,,4,https://www.biffi.com/products/piumino-sten-huy022-black
 cappotto-manuela-2621016062600-038,Max Mara,CAPPOTTO MANUELA,Cappotti,1900.00,1900.00,,,4,https://www.biffi.com/products/cappotto-manuela-2621016062600-038
@@ -2102,7 +2102,7 @@ stivali-al-ginocchio-elasticizzati-s66ww0106-p7867t8243,MM6 Maison Margiela,STIV
 borsa-a-tracolla-bellissima-mini-sem1114bellimin-noi0122w,Soeur,BORSA A TRACOLLA BELLISSIMA MINI,Borse a spalla,395.00,395.00,,,1,https://www.biffi.com/products/borsa-a-tracolla-bellissima-mini-sem1114bellimin-noi0122w
 giacca-da-sci-bessin-imbottita-1a00012n0105-p02,Moncler Grenoble,GIACCA DA SCI BESSIN IMBOTTITA,Cappotti,2500.00,2500.00,,1,2,https://www.biffi.com/products/giacca-da-sci-bessin-imbottita-1a00012n0105-p02
 sneakers-hiking-roccia-basso-sport-di26fwrbm-f03x059blk,Diemme,SNEAKERS HIKING ROCCIA BASSO SPORT,Sneakers,479.00,479.00,,40|41|42,7,https://www.biffi.com/products/sneakers-hiking-roccia-basso-sport-di26fwrbm-f03x059blk
-stivaletti-da-neve-altive-mid-4h00100m7287-21i,Moncler,STIVALETTI DA NEVE ALTIVE MID,Stivali,590.00,590.00,,36|40,6,https://www.biffi.com/products/stivaletti-da-neve-altive-mid-4h00100m7287-21i
+stivaletti-da-neve-altive-mid-4h00100m7287-21i,Moncler,STIVALETTI DA NEVE ALTIVE MID,Stivali,590.00,590.00,,40,6,https://www.biffi.com/products/stivaletti-da-neve-altive-mid-4h00100m7287-21i
 sneakers-hiking-cingino-in-pelle-ybuw1295le58-brw0001,Roa,SNEAKERS HIKING CINGINO IN PELLE,Sneakers,310.00,310.00,,,6,https://www.biffi.com/products/sneakers-hiking-cingino-in-pelle-ybuw1295le58-brw0001
 giacca-arizona-i036997-89xx,Carhartt WIP,GIACCA ARIZONA,Giacche,299.00,299.00,,,4,https://www.biffi.com/products/giacca-arizona-i036997-89xx
 mocassini-ranger-artisan-texas-72124dw-912,Sebago,MOCASSINI RANGER ARTISAN TEXAS,Mocassini e Slippers,280.00,280.00,,"7|7,5|8|8,5|9,5|10|11",9,https://www.biffi.com/products/mocassini-ranger-artisan-texas-72124dw-912
@@ -2168,7 +2168,7 @@ sneakers-2000-u20009mp-pumpernickel,New Balance,SNEAKERS 2000,Sneakers,180.00,18
 top-a-foulard-in-seta-stampa-labirinto-6urm20-6u741018,Emilio Pucci,TOP A FOULARD IN SETA STAMPA LABIRINTO,Top,690.00,690.00,,,3,https://www.biffi.com/products/top-a-foulard-in-seta-stampa-labirinto-6urm20-6u741018
 giacca-in-pile-retro-denali-nf0a8jjy-t211,The North Face,GIACCA IN PILE RETRO DENALI,Giacche,210.00,210.00,,,4,https://www.biffi.com/products/giacca-in-pile-retro-denali-nf0a8jjy-t211
 giacca-duffle-con-capuccio-in-cachemire-a-trecce-e-jacquard-fair-isle-mkj148a-y2007960,Thom Browne,GIACCA DUFFLE CON CAPUCCIO IN CACHEMIRE A TRECCE E JACQUARD FAIR ISLE,Giacche,4140.00,4140.00,,,2,https://www.biffi.com/products/giacca-duffle-con-capuccio-in-cachemire-a-trecce-e-jacquard-fair-isle-mkj148a-y2007960
-giacca-piumino-retro-nuptse-1996-nf0a3c8d-rh11,The North Face,GIACCA PIUMINO RETRO NUPTSE 1996,Cappotti,350.00,350.00,,S|L,4,https://www.biffi.com/products/giacca-piumino-retro-nuptse-1996-nf0a3c8d-rh11
+giacca-piumino-retro-nuptse-1996-nf0a3c8d-rh11,The North Face,GIACCA PIUMINO RETRO NUPTSE 1996,Cappotti,350.00,350.00,,,4,https://www.biffi.com/products/giacca-piumino-retro-nuptse-1996-nf0a3c8d-rh11
 cappotto-monopetto-m2r667z-w2280949,PS Paul Smith,CAPPOTTO MONOPETTO,Cappotti,585.00,585.00,,S|M,4,https://www.biffi.com/products/cappotto-monopetto-m2r667z-w2280949
 bomber-in-tweed-di-lana-pi001412u-334661986,Herno,BOMBER IN TWEED DI LANA,Giacche,1350.00,1350.00,,52,6,https://www.biffi.com/products/bomber-in-tweed-di-lana-pi001412u-334661986
 parka-sing-floating-rrd-w26093-60,Roberto Ricci Design,PARKA SING FLOATING RRD,Cappotti,590.00,590.00,,54,4,https://www.biffi.com/products/parka-sing-floating-rrd-w26093-60
@@ -2194,7 +2194,7 @@ giacca-fleece-city-wax-in-lana-nfl13-x02indigo,Rier,GIACCA FLEECE CITY WAX IN LA
 cappotto-lungo-doppiopetto-con-cintura-cp02d66e2-h88,Elisabetta Franchi,CAPPOTTO LUNGO DOPPIOPETTO CON CINTURA,Cappotti,790.00,790.00,,,4,https://www.biffi.com/products/cappotto-lungo-doppiopetto-con-cintura-cp02d66e2-h88
 giacca-trucker-in-lana-felted-2621046233600-003,Max Mara,GIACCA TRUCKER IN LANA FELTED,Giacche,1500.00,1500.00,,42|44,4,https://www.biffi.com/products/giacca-trucker-in-lana-felted-2621046233600-003
 gonna-in-twill-di-lana-a009yv-v3f702611,Bottega Veneta,GONNA IN TWILL DI LANA,Gonne,2200.00,2200.00,,38|40|42,4,https://www.biffi.com/products/gonna-in-twill-di-lana-a009yv-v3f702611
-jeans-aime-cropped-wide-leg-jeans-31w33001dr0459-vintageblack,3X1,JEANS AIME CROPPED WIDE-LEG JEANS,Jeans,255.00,255.00,,25|28,7,https://www.biffi.com/products/jeans-aime-cropped-wide-leg-jeans-31w33001dr0459-vintageblack
+jeans-aime-cropped-wide-leg-jeans-31w33001dr0459-vintageblack,3X1,JEANS AIME CROPPED WIDE-LEG JEANS,Jeans,255.00,255.00,,28|25,7,https://www.biffi.com/products/jeans-aime-cropped-wide-leg-jeans-31w33001dr0459-vintageblack
 blazer-doppiopetto-in-batavia-lana-2621046103600-005,Max Mara,BLAZER DOPPIOPETTO IN BATAVIA LANA,Giacche,850.00,850.00,,38|42,4,https://www.biffi.com/products/blazer-doppiopetto-in-batavia-lana-2621046103600-005
 blusa-in-raso-di-seta-2621116014600-009,Max Mara,BLUSA IN RASO DI SETA,Camicie e Bluse,550.00,550.00,,40|42,6,https://www.biffi.com/products/blusa-in-raso-di-seta-2621116014600-009
 jeans-lilah-high-rise-bootcut-2037d-1617blvd,Citizens of Humanity,JEANS LILAH HIGH RISE BOOTCUT,Jeans,329.00,329.00,,26|23|24|25|27|28|29|30,8,https://www.biffi.com/products/jeans-lilah-high-rise-bootcut-2037d-1617blvd
@@ -2408,7 +2408,7 @@ maglietta-tennis-club-icon-printed-classic-aw26jts00106-brightwhite,Casablanca,M
 cappotto-carcoat-collapse-in-lana-a-quadri-m4251cbc,Our Legacy,CAPPOTTO CARCOAT COLLAPSE IN LANA A QUADRI,Cappotti,1200.00,1200.00,,50,3,https://www.biffi.com/products/cappotto-carcoat-collapse-in-lana-a-quadri-m4251cbc
 t-shirt-a-maniche-lunghe-fgl-union-foa409403-100,Oakley,T-SHIRT A MANICHE LUNGHE FGL UNION,T-Shirt,70.00,70.00,,,4,https://www.biffi.com/products/t-shirt-a-maniche-lunghe-fgl-union-foa409403-100
 maglia-polo-in-misto-alpaca-fuzzy-m4263eg,Our Legacy,MAGLIA POLO IN MISTO ALPACA FUZZY,Maglieria,490.00,490.00,,,4,https://www.biffi.com/products/maglia-polo-in-misto-alpaca-fuzzy-m4263eg
-sabot-tasman-ii-1174470-lightbronze,Ugg,SABOT TASMAN II,Mocassini e Slippers,140.00,140.00,,5,7,https://www.biffi.com/products/sabot-tasman-ii-1174470-lightbronze
+sabot-tasman-ii-1174470-lightbronze,Ugg,SABOT TASMAN II,Mocassini e Slippers,140.00,140.00,,,7,https://www.biffi.com/products/sabot-tasman-ii-1174470-lightbronze
 mothtech-t-shirt-11006-01a01,Satisfy,MOTHTECH T-SHIRT,T-Shirt,120.00,120.00,,,4,https://www.biffi.com/products/mothtech-t-shirt-11006-01a01
 felpa-con-cappuccio-metal-rise-foa407826-68s,Oakley,FELPA CON CAPPUCCIO METAL RISE,Felpe,90.00,90.00,,S,5,https://www.biffi.com/products/felpa-con-cappuccio-metal-rise-foa407826-68s
 felpa-con-zip-e-monogramma-jacquard-sh1368-41i,Lacoste,FELPA CON ZIP E MONOGRAMMA JACQUARD,Felpe,190.00,190.00,,,3,https://www.biffi.com/products/felpa-con-zip-e-monogramma-jacquard-sh1368-41i
@@ -2611,17 +2611,17 @@ polo-a-righe-a-maniche-lunghe-m2r223z-w2277949,PS Paul Smith,POLO A RIGHE A MANI
 maglione-in-lana-a-collo-alto-fox-head-intarsia-merino-nm00807km0329-0630,Maison Kitsuné,MAGLIONE  IN LANA A COLLO ALTO FOX HEAD INTARSIA MERINO,Maglieria,390.00,390.00,,S,4,https://www.biffi.com/products/maglione-in-lana-a-collo-alto-fox-head-intarsia-merino-nm00807km0329-0630
 sovracamicia-a-quadri-vega-unica,Portuguese Flannel,SOVRACAMICIA A QUADRI,Camicie e Bluse,250.00,250.00,,,4,https://www.biffi.com/products/sovracamicia-a-quadri-vega-unica
 foulard-quadrato-in-twill-di-seta-6ugb44-6uc282,Emilio Pucci,FOULARD QUADRATO IN TWILL DI SETA,Sciarpe,390.00,390.00,,TU,1,https://www.biffi.com/products/foulard-quadrato-in-twill-di-seta-6ugb44-6uc282
-alpaca-cardigan-3093-016,Sunflower,ALPACA CARDIGAN,Maglieria,350.00,350.00,,,4,https://www.biffi.com/products/alpaca-cardigan-3093-016
+alpaca-cardigan-3093-016,Sunflower,ALPACA CARDIGAN,Maglieria,350.00,350.00,,M,4,https://www.biffi.com/products/alpaca-cardigan-3093-016
 camicia-a-quadri-logia-unica,Portuguese Flannel,CAMICIA A QUADRI,Camicie e Bluse,137.00,137.00,,,3,https://www.biffi.com/products/camicia-a-quadri-logia-unica
 camicia-a-quadri-710b30144003-royalpink,Polo Ralph Lauren,CAMICIA A QUADRI,Camicie e Bluse,185.00,185.00,,S|XL,5,https://www.biffi.com/products/camicia-a-quadri-710b30144003-royalpink
 giacca-camicia-jacquard-mia-unica,Portuguese Flannel,GIACCA CAMICIA JACQUARD,Camicie e Bluse,400.00,400.00,,,3,https://www.biffi.com/products/giacca-camicia-jacquard-mia-unica
 felpa-con-cappuccio-con-ricamo-logo-usw803je0273-a202,Ami Paris,FELPA CON CAPPUCCIO CON RICAMO LOGO,Felpe,420.00,420.00,,M,4,https://www.biffi.com/products/felpa-con-cappuccio-con-ricamo-logo-usw803je0273-a202
-camicia-a-quadri-castor-unica,Portuguese Flannel,CAMICIA A QUADRI,Camicie e Bluse,137.00,137.00,,,3,https://www.biffi.com/products/camicia-a-quadri-castor-unica
+camicia-a-quadri-castor-unica,Portuguese Flannel,CAMICIA A QUADRI,Camicie e Bluse,137.00,137.00,,M,3,https://www.biffi.com/products/camicia-a-quadri-castor-unica
 maglia-yak-3033-120,Sunflower,MAGLIA YAK,Maglieria,280.00,280.00,,M,5,https://www.biffi.com/products/maglia-yak-3033-120
 sovracamicia-a-quadri-polaris-unica,Portuguese Flannel,SOVRACAMICIA A QUADRI,Camicie e Bluse,250.00,250.00,,,4,https://www.biffi.com/products/sovracamicia-a-quadri-polaris-unica
 cardigan-con-righe-a-contrasto-kw1543-yn0451575,JW Anderson,CARDIGAN CON RIGHE A CONTRASTO,Maglieria,690.00,690.00,,XS|M|L,5,https://www.biffi.com/products/cardigan-con-righe-a-contrasto-kw1543-yn0451575
 polo-in-lana-a-maniche-lunghe-m2ra059-w2251446,PS Paul Smith,POLO IN LANA A MANICHE LUNGHE,Maglieria,300.00,300.00,,S,3,https://www.biffi.com/products/polo-in-lana-a-maniche-lunghe-m2ra059-w2251446
-felpa-girocollo-polo-bear-710b27080001-andoverheather,Polo Ralph Lauren,FELPA GIROCOLLO POLO BEAR,Felpe,275.00,275.00,,XL,5,https://www.biffi.com/products/felpa-girocollo-polo-bear-710b27080001-andoverheather
+felpa-girocollo-polo-bear-710b27080001-andoverheather,Polo Ralph Lauren,FELPA GIROCOLLO POLO BEAR,Felpe,275.00,275.00,,M|XL,5,https://www.biffi.com/products/felpa-girocollo-polo-bear-710b27080001-andoverheather
 giacca-plaid-reversibile-058j-1,Arte Antwerp,GIACCA PLAID REVERSIBILE,Giacche,410.00,410.00,,S,4,https://www.biffi.com/products/giacca-plaid-reversibile-058j-1
 felpa-zip-con-cappuccio-710881517519-brown,Polo Ralph Lauren,FELPA ZIP CON CAPPUCCIO,Felpe,200.00,200.00,,S,5,https://www.biffi.com/products/felpa-zip-con-cappuccio-710881517519-brown
 giacca-in-pile-mrmwv11wm2046-0438,Maison Kitsuné,GIACCA IN PILE,Giacche,320.00,320.00,,,5,https://www.biffi.com/products/giacca-in-pile-mrmwv11wm2046-0438
@@ -2711,7 +2711,7 @@ camicia-boxy-di-flanella-a-quadri-msh271-co333gy,Drôle De Monsieur,CAMICIA BOXY
 felpa-girocollo-boxer-ring-msw220-co127ow,Drôle De Monsieur,FELPA GIROCOLLO BOXER RING,Felpe,220.00,220.00,,M|L,5,https://www.biffi.com/products/felpa-girocollo-boxer-ring-msw220-co127ow
 maglione-girocollo-5100050s0n22-v0029,Stone Island,MAGLIONE GIROCOLLO,Maglieria,550.00,550.00,,,5,https://www.biffi.com/products/maglione-girocollo-5100050s0n22-v0029
 felpa-polo-bear-710b28795001-cruiseolive,Polo Ralph Lauren,FELPA POLO BEAR,Felpe,245.00,245.00,,M,5,https://www.biffi.com/products/felpa-polo-bear-710b28795001-cruiseolive
-pullover-marcos-wpaaph23521-pkb,A.P.C.,PULLOVER MARCOS,Maglieria,350.00,350.00,,S,3,https://www.biffi.com/products/pullover-marcos-wpaaph23521-pkb
+pullover-marcos-wpaaph23521-pkb,A.P.C.,PULLOVER MARCOS,Maglieria,350.00,350.00,,L|S,3,https://www.biffi.com/products/pullover-marcos-wpaaph23521-pkb
 giacca-extreme-pile-2-con-stampa-nf0a8kr2-t3y1,The North Face,GIACCA EXTREME PILE 2 CON STAMPA,Giacche,180.00,180.00,,,4,https://www.biffi.com/products/giacca-extreme-pile-2-con-stampa-nf0a8kr2-t3y1
 maglia-lupetto-daniel-wvaxuh23505-jaa,A.P.C.,MAGLIA LUPETTO DANIEL,Maglieria,350.00,350.00,,S,4,https://www.biffi.com/products/maglia-lupetto-daniel-wvaxuh23505-jaa
 best-polo-manica-lunga-l1312-3ke,Lacoste,BEST POLO MANICA LUNGA,T-Shirt,120.00,120.00,,,3,https://www.biffi.com/products/best-polo-manica-lunga-l1312-3ke
@@ -2788,7 +2788,7 @@ cloudtilt-3we1005-5258,On Running,CLOUDTILT,Sneakers,158.95,158.95,,,8,https://w
 occhiali-da-sole-a009h8-vbl801234,Bottega Veneta,OCCHIALI DA SOLE,Occhiali da Sole,450.00,450.00,,TU,1,https://www.biffi.com/products/occhiali-da-sole-a009h8-vbl801234
 cappello-in-eco-pelliccia-sable-66559-947789985,Stand Studio,CAPPELLO IN ECO PELLICCIA SABLE,Cappelli,179.00,179.00,,,1,https://www.biffi.com/products/cappello-in-eco-pelliccia-sable-66559-947789985
 n-35-bandana-sciarpa-a-triangolo-03521901tu10-hemlock,Extreme Cashmere X,N.35 BANDANA SCIARPA A TRIANGOLO,Sciarpe,150.00,150.00,,,1,https://www.biffi.com/products/n-35-bandana-sciarpa-a-triangolo-03521901tu10-hemlock
-sciarpa-in-alpaca-lm06206wa0022-p199,Maison Kitsuné,SCIARPA IN ALPACA,Sciarpe,200.00,200.00,,TU,1,https://www.biffi.com/products/sciarpa-in-alpaca-lm06206wa0022-p199
+sciarpa-in-alpaca-lm06206wa0022-p199,Maison Kitsuné,SCIARPA IN ALPACA,Sciarpe,200.00,200.00,,,1,https://www.biffi.com/products/sciarpa-in-alpaca-lm06206wa0022-p199
 berretto-in-lana-a-coste-hardworkinghat-cherry,Howlin,BERRETTO IN LANA A COSTE,Cappelli,75.00,75.00,,,1,https://www.biffi.com/products/berretto-in-lana-a-coste-hardworkinghat-cherry
 cappello-fedora-in-feltro-con-ricami-gup02719-p00273335552,Golden Goose,CAPPELLO FEDORA IN FELTRO CON RICAMI,Cappelli,650.00,650.00,,M,3,https://www.biffi.com/products/cappello-fedora-in-feltro-con-ricami-gup02719-p00273335552
 berretto-in-maglia-a-trecce-kirunak10-799,After Label,BERRETTO IN MAGLIA A TRECCE,Cappelli,54.00,54.00,,,1,https://www.biffi.com/products/berretto-in-maglia-a-trecce-kirunak10-799
@@ -2918,7 +2918,7 @@ sneakers-medalist-low-in-pelle-laminata-suede-aulw-yb02,Autry,SNEAKERS MEDALIST 
 medalist-low-sneakrs-in-pelle-e-suede-effetto-cocco-aulw-cj01,Autry,MEDALIST LOW SNEAKRS IN PELLE E SUEDE EFFETTO COCCO,Sneakers,220.00,220.00,,,7,https://www.biffi.com/products/medalist-low-sneakrs-in-pelle-e-suede-effetto-cocco-aulw-cj01
 sneakers-medalist-low-in-pelle-aulw-wb01,Autry,SNEAKERS MEDALIST LOW IN PELLE,Sneakers,185.00,185.00,,36|37,7,https://www.biffi.com/products/sneakers-medalist-low-in-pelle-aulw-wb01
 giacca-in-lana-asimmetrica-grj016051-1,Comme Des Garçons,GIACCA IN LANA ASIMMETRICA,Giacche,1661.00,1661.00,,,2,https://www.biffi.com/products/giacca-in-lana-asimmetrica-grj016051-1
-sneakers-medalist-low-in-suede-laminato-e-pelle-aulw-yb01,Autry,SNEAKERS MEDALIST LOW IN SUEDE LAMINATO E PELLE,Sneakers,210.00,210.00,,37,7,https://www.biffi.com/products/sneakers-medalist-low-in-suede-laminato-e-pelle-aulw-yb01
+sneakers-medalist-low-in-suede-laminato-e-pelle-aulw-yb01,Autry,SNEAKERS MEDALIST LOW IN SUEDE LAMINATO E PELLE,Sneakers,210.00,210.00,,,7,https://www.biffi.com/products/sneakers-medalist-low-in-suede-laminato-e-pelle-aulw-yb01
 sneakers-medalist-low-in-pelle-aulw-ls18,Autry,SNEAKERS MEDALIST LOW IN PELLE,Sneakers,180.00,180.00,,,7,https://www.biffi.com/products/sneakers-medalist-low-in-pelle-aulw-ls18
 borsa-a-spalla-scarf-bag-in-viscosa-stampata-2620115154184-352,Dries Van Noten,BORSA A SPALLA SCARF BAG IN VISCOSA STAMPATA,Borse a spalla,575.00,575.00,,,1,https://www.biffi.com/products/borsa-a-spalla-scarf-bag-in-viscosa-stampata-2620115154184-352
 borsa-a-spalla-scarf-bag-in-viscosa-stampata-2620115144185-202,Dries Van Noten,BORSA A SPALLA SCARF BAG IN VISCOSA STAMPATA,Borse a spalla,675.00,675.00,,,1,https://www.biffi.com/products/borsa-a-spalla-scarf-bag-in-viscosa-stampata-2620115144185-202
@@ -3199,7 +3199,7 @@ borsa-la-pochette-bambino-baw00477ac10c05-8jk,Jacquemus,BORSA LA POCHETTE BAMBIN
 borsone-richmond-large-in-nylon-idrorepellente-i037001-33hxx,Carhartt WIP,"BORSONE ""RICHMOND LARGE"" IN NYLON IDROREPELLENTE",Borsoni e Valigie,169.00,169.00,,,1,https://www.biffi.com/products/borsone-richmond-large-in-nylon-idrorepellente-i037001-33hxx
 sneakers-medalist-low-in-pelle-e-suede-aulm-ft17,Autry,SNEAKERS MEDALIST LOW IN PELLE E SUEDE,Sneakers,195.00,195.00,,,7,https://www.biffi.com/products/sneakers-medalist-low-in-pelle-e-suede-aulm-ft17
 sneakers-hyperway-mesh-suede-hylm-um23,Autry,SNEAKERS HYPERWAY MESH & SUEDE,Sneakers,195.00,195.00,,,7,https://www.biffi.com/products/sneakers-hyperway-mesh-suede-hylm-um23
-maglione-girocollo-a-righe-m1ra009-w0327892,Paul Smith,MAGLIONE GIROCOLLO A RIGHE,Maglieria,625.00,625.00,,S|M,4,https://www.biffi.com/products/maglione-girocollo-a-righe-m1ra009-w0327892
+maglione-girocollo-a-righe-m1ra009-w0327892,Paul Smith,MAGLIONE GIROCOLLO A RIGHE,Maglieria,625.00,625.00,,L|S|M,4,https://www.biffi.com/products/maglione-girocollo-a-righe-m1ra009-w0327892
 sneakers-racer-80-argento-r7426slwls-si00010,Pro Keds,SNEAKERS RACER 80 ARGENTO,Sneakers,180.00,180.00,,37|38|39|40|41,5,https://www.biffi.com/products/sneakers-racer-80-argento-r7426slwls-si00010
 giacca-prentis-liner-polyester-pile-i035696-00exx,Carhartt WIP,GIACCA PRENTIS LINER POLYESTER PILE,Giacche,169.00,169.00,,,4,https://www.biffi.com/products/giacca-prentis-liner-polyester-pile-i035696-00exx
 sneakers-u204l-u204lcma-lightzincblue,New Balance,SNEAKERS U204L,Sneakers,130.00,130.00,,"6|4|5|5,5|7|7,5|8",10,https://www.biffi.com/products/sneakers-u204l-u204lcma-lightzincblue
@@ -3270,7 +3270,7 @@ stivaletti-stitched-7-plus-con-ricami-l42832lbllbl-mxw6matchocolate,Mexicana Boo
 sneakers-v-90-vd2021061-whiteblack,Veja,SNEAKERS V-90,Sneakers,165.00,165.00,,,8,https://www.biffi.com/products/sneakers-v-90-vd2021061-whiteblack
 stivaletti-maris-in-pelle-snake-a11ab0735006006226-hazelnut,Aeyde,STIVALETTI MARIS IN PELLE SNAKE,Stivali,545.00,545.00,,40,6,https://www.biffi.com/products/stivaletti-maris-in-pelle-snake-a11ab0735006006226-hazelnut
 sneakers-medalist-low-in-pelle-e-nabuk-aulm-ne18,Autry,SNEAKERS MEDALIST LOW IN PELLE E NABUK,Sneakers,195.00,195.00,,,7,https://www.biffi.com/products/sneakers-medalist-low-in-pelle-e-nabuk-aulm-ne18
-stivaletti-aguila-mex-10-con-ricami-l32785024l9964-mxw6matblackranchero,Mexicana Boots,STIVALETTI AGUILA MEX 10 CON RICAMI,Stivali,535.00,535.00,,36|40|37|41,6,https://www.biffi.com/products/stivaletti-aguila-mex-10-con-ricami-l32785024l9964-mxw6matblackranchero
+stivaletti-aguila-mex-10-con-ricami-l32785024l9964-mxw6matblackranchero,Mexicana Boots,STIVALETTI AGUILA MEX 10 CON RICAMI,Stivali,535.00,535.00,,36|38|37|40|41,6,https://www.biffi.com/products/stivaletti-aguila-mex-10-con-ricami-l32785024l9964-mxw6matblackranchero
 xt-6-l49306600-blackcoffee,Salomon,XT-6,Sneakers,180.00,180.00,,,9,https://www.biffi.com/products/xt-6-l49306600-blackcoffee
 sabot-tasman-ii-1174470-stormygrey,Ugg,SABOT TASMAN II,Mocassini e Slippers,140.00,140.00,,,7,https://www.biffi.com/products/sabot-tasman-ii-1174470-stormygrey
 stivaletti-women-s-original-chelsea-wfs2078rma-darkolive,Hunter,STIVALETTI WOMEN'S ORIGINAL CHELSEA,Stivali,142.00,142.00,,"36|37|40,5",5,https://www.biffi.com/products/stivaletti-women-s-original-chelsea-wfs2078rma-darkolive
@@ -3297,7 +3297,7 @@ blazer-con-spalle-strutturate-7nfg0h59-u73w5,7 For All Mankind,BLAZER CON SPALLE
 zaino-journeyman-fmbag0066-w0200260,Filson,ZAINO JOURNEYMAN,Zaini,400.00,400.00,,,1,https://www.biffi.com/products/zaino-journeyman-fmbag0066-w0200260
 cappotto-monopetto-in-pura-lana-a-quadri-oo802-wo220165,Alberto Biani,CAPPOTTO MONOPETTO IN PURA LANA A QUADRI,Cappotti,1480.00,1480.00,,38|42|44|46,6,https://www.biffi.com/products/cappotto-monopetto-in-pura-lana-a-quadri-oo802-wo220165
 sneakers-medalist-low-pelle-e-suede-aulm-ft19,Autry,SNEAKERS MEDALIST LOW PELLE E SUEDE,Sneakers,195.00,195.00,,,7,https://www.biffi.com/products/sneakers-medalist-low-pelle-e-suede-aulm-ft19
-stivaletti-aguila-mex-10-con-ricami-l32785724l9964-mxw6matgoldenbrown,Mexicana Boots,STIVALETTI AGUILA MEX 10 CON RICAMI,Stivali,535.00,535.00,,"37|37,5|39|40",6,https://www.biffi.com/products/stivaletti-aguila-mex-10-con-ricami-l32785724l9964-mxw6matgoldenbrown
+stivaletti-aguila-mex-10-con-ricami-l32785724l9964-mxw6matgoldenbrown,Mexicana Boots,STIVALETTI AGUILA MEX 10 CON RICAMI,Stivali,535.00,535.00,,"37|37,5|40",6,https://www.biffi.com/products/stivaletti-aguila-mex-10-con-ricami-l32785724l9964-mxw6matgoldenbrown
 borsa-duffle-small-tin-cloth-in-cotone-cerato-e-pelle-fmlug0028-w0200240,Filson,BORSA DUFFLE SMALL TIN CLOTH IN COTONE CERATO E PELLE,Borse a spalla,350.00,350.00,,,1,https://www.biffi.com/products/borsa-duffle-small-tin-cloth-in-cotone-cerato-e-pelle-fmlug0028-w0200240
 pantalone-in-crepe-stretch-pa19666e2-h88,Elisabetta Franchi,PANTALONE IN CRÊPE STRETCH,Pantaloni,360.00,360.00,,42|46,6,https://www.biffi.com/products/pantalone-in-crepe-stretch-pa19666e2-h88
 foulard-quadrato-in-seta-434p25687001-tan,Ralph Lauren Collection,FOULARD QUADRATO IN SETA,Sciarpe,350.00,350.00,,,1,https://www.biffi.com/products/foulard-quadrato-in-seta-434p25687001-tan
@@ -3309,7 +3309,7 @@ stivali-a-gambale-alto-fantasia-17-con-ricami-l395474l9964-mxw6matred,Mexicana B
 grande-shopper-shcbh11hu0tp125-z3238,Plan C,GRANDE SHOPPER,Borse a mano,190.00,190.00,,,1,https://www.biffi.com/products/grande-shopper-shcbh11hu0tp125-z3238
 pantalone-effetto-pelle-pa22567e2-110,Elisabetta Franchi,PANTALONE EFFETTO PELLE,Pantaloni,390.00,390.00,,,4,https://www.biffi.com/products/pantalone-effetto-pelle-pa22567e2-110
 sneaker-ibrida-mary-jane-snzw021302-p7928zo285,Marni,SNEAKER IBRIDA MARY JANE,Sneakers,495.00,495.00,,36|37|38|41,7,https://www.biffi.com/products/sneaker-ibrida-mary-jane-snzw021302-p7928zo285
-mocassini-classici-will-in-pelle-7001560-903,Sebago,"MOCASSINI CLASSICI ""WILL"" IN PELLE",Mocassini e Slippers,240.00,240.00,,"7|7,5|8|10",8,https://www.biffi.com/products/mocassini-classici-will-in-pelle-7001560-903
+mocassini-classici-will-in-pelle-7001560-903,Sebago,"MOCASSINI CLASSICI ""WILL"" IN PELLE",Mocassini e Slippers,240.00,240.00,,7|8|10,8,https://www.biffi.com/products/mocassini-classici-will-in-pelle-7001560-903
 zaino-journeyman-fmbag0066-w0200308,Filson,ZAINO JOURNEYMAN,Zaini,400.00,400.00,,,1,https://www.biffi.com/products/zaino-journeyman-fmbag0066-w0200308
 giacca-smoking-doppiopetto-d420445-liliuxy26013,Parosh,GIACCA SMOKING DOPPIOPETTO,Giacche,754.00,754.00,,S|M|L,6,https://www.biffi.com/products/giacca-smoking-doppiopetto-d420445-liliuxy26013
 sneakers-medalist-low-pelle-e-suede-aulm-ls17,Autry,SNEAKERS MEDALIST LOW PELLE E SUEDE,Sneakers,180.00,180.00,,,7,https://www.biffi.com/products/sneakers-medalist-low-pelle-e-suede-aulm-ls17
@@ -3439,7 +3439,7 @@ bramans-bomber-1a0003059876-74s,Moncler Grenoble,BRAMANS BOMBER,Cappotti,1700.00
 maglietta-fruit-co-fofw26tt04012-6362,Found,MAGLIETTA FRUIT CO,T-Shirt,100.00,100.00,,L,3,https://www.biffi.com/products/maglietta-fruit-co-fofw26tt04012-6362
 gilet-trapuntato-imbottito-jimmy-paaioh32109-kae,A.P.C.,GILET TRAPUNTATO IMBOTTITO JIMMY,Giacche,350.00,350.00,,M|L,3,https://www.biffi.com/products/gilet-trapuntato-imbottito-jimmy-paaioh32109-kae
 pelliccia-sintetica-con-cappuccio-fofw26ho01680-0036,Found,PELLICCIA SINTETICA CON CAPPUCCIO,Giacche,335.00,335.00,,,2,https://www.biffi.com/products/pelliccia-sintetica-con-cappuccio-fofw26ho01680-0036
-blazer-monopetto-n1302e-fa00510790,Boglioli,BLAZER MONOPETTO,Giacche,930.00,930.00,,52|54|56,5,https://www.biffi.com/products/blazer-monopetto-n1302e-fa00510790
+blazer-monopetto-n1302e-fa00510790,Boglioli,BLAZER MONOPETTO,Giacche,930.00,930.00,,52|56,5,https://www.biffi.com/products/blazer-monopetto-n1302e-fa00510790
 maglietta-faded-horses-trot-fofw26tt03012-6332,Found,MAGLIETTA FADED HORSES TROT,T-Shirt,100.00,100.00,,,3,https://www.biffi.com/products/maglietta-faded-horses-trot-fofw26tt03012-6332
 maglione-in-pile-motivo-plaid-fofw26ve01679-8442,Found,MAGLIONE IN PILE MOTIVO PLAID,Giacche,310.00,310.00,,,3,https://www.biffi.com/products/maglione-in-pile-motivo-plaid-fofw26ve01679-8442
 giacca-reversibile-jack-st-warm-k6128vw-db6,K-Way,GIACCA REVERSIBILE JACK ST WARM,Giacche,280.00,280.00,,,4,https://www.biffi.com/products/giacca-reversibile-jack-st-warm-k6128vw-db6
@@ -3503,7 +3503,7 @@ sciarpa-marka-in-mista-lana-con-motivo-jacquard-2620222114742-359,Dries Van Note
 blouson-bolser-csu5612-0444170,Barena,BLOUSON BOLSER,Cappotti,900.00,900.00,,48,3,https://www.biffi.com/products/blouson-bolser-csu5612-0444170
 pullover-girocollo-710974148004-charcoalheather,Polo Ralph Lauren,PULLOVER GIROCOLLO,Maglieria,245.00,245.00,,L|S|XL,5,https://www.biffi.com/products/pullover-girocollo-710974148004-charcoalheather
 cappotto-doppio-petto-con-collo-in-ecopelliccia-2092f1354-charcoalblonde,Simone Rocha,CAPPOTTO DOPPIO PETTO CON COLLO IN ECOPELLICCIA,Cappotti,1675.00,1675.00,,,2,https://www.biffi.com/products/cappotto-doppio-petto-con-collo-in-ecopelliccia-2092f1354-charcoalblonde
-felpa-girocollo-red-ami-de-coeur-bfusw035730-001,Ami Paris,FELPA GIROCOLLO RED AMI DE COEUR,Felpe,240.00,240.00,,S,5,https://www.biffi.com/products/felpa-girocollo-red-ami-de-coeur-bfusw035730-001
+felpa-girocollo-red-ami-de-coeur-bfusw035730-001,Ami Paris,FELPA GIROCOLLO RED AMI DE COEUR,Felpe,240.00,240.00,,,5,https://www.biffi.com/products/felpa-girocollo-red-ami-de-coeur-bfusw035730-001
 napoli-smoking-sfnj15a01-070001n5712,Tagliatore,NAPOLI SMOKING,Abiti,980.00,980.00,,46|48,6,https://www.biffi.com/products/napoli-smoking-sfnj15a01-070001n5712
 giacca-grizzly-in-cashmere-effetto-muccato-w47010jh-crebrs,Guest In Residence,GIACCA GRIZZLY IN CASHMERE EFFETTO MUCCATO,Maglieria,1110.00,1110.00,,,2,https://www.biffi.com/products/giacca-grizzly-in-cashmere-effetto-muccato-w47010jh-crebrs
 camicia-estelle-in-mussola-tlw04027t0161lntp-t0028,TheLatest,CAMICIA ESTELLE IN MUSSOLA,Camicie e Bluse,390.00,390.00,,S,3,https://www.biffi.com/products/camicia-estelle-in-mussola-tlw04027t0161lntp-t0028
@@ -3560,7 +3560,7 @@ giacca-cardigan-con-zip-8g0003489bi4-061,Moncler,GIACCA CARDIGAN CON ZIP,Maglier
 overshirt-visal-cashmere-osu5300-0491170,Barena,OVERSHIRT VISAL CASHMERE,Giacche,1300.00,1300.00,,50,3,https://www.biffi.com/products/overshirt-visal-cashmere-osu5300-0491170
 foulard-in-cashmere-grizzly-cowhide-wild-rag-a28910jl-crebrs,Guest In Residence,FOULARD IN CASHMERE GRIZZLY COWHIDE WILD RAG,Sciarpe,290.00,290.00,,,1,https://www.biffi.com/products/foulard-in-cashmere-grizzly-cowhide-wild-rag-a28910jl-crebrs
 sneakers-wave-prophecy-ls-sport-d1ga2511-08,Mizuno,SNEAKERS WAVE PROPHECY LS SPORT,Sneakers,240.00,240.00,,"7,5|8|8,5|9|9,5|10|10,5",8,https://www.biffi.com/products/sneakers-wave-prophecy-ls-sport-d1ga2511-08
-giacca-journi-in-ecopelliccia-66775-948585110,Stand Studio,GIACCA JOURNI IN ECOPELLICCIA,Cappotti,429.00,429.00,,34|38,4,https://www.biffi.com/products/giacca-journi-in-ecopelliccia-66775-948585110
+giacca-journi-in-ecopelliccia-66775-948585110,Stand Studio,GIACCA JOURNI IN ECOPELLICCIA,Cappotti,429.00,429.00,,34,4,https://www.biffi.com/products/giacca-journi-in-ecopelliccia-66775-948585110
 borsa-shopping-piccola-in-pelle-scamosciata-xbwdbka0200p3a-b208,Tod's,BORSA SHOPPING PICCOLA IN PELLE SCAMOSCIATA,Borse a spalla,2200.00,2200.00,,,1,https://www.biffi.com/products/borsa-shopping-piccola-in-pelle-scamosciata-xbwdbka0200p3a-b208
 gonna-trapuntata-2d00001597yf-276,Moncler Grenoble,GONNA TRAPUNTATA,Gonne,1550.00,1550.00,,,3,https://www.biffi.com/products/gonna-trapuntata-2d00001597yf-276
 borsa-falabella-mini-tote-eco-shiny-dotted-chamois-371223-w90564111,Stella McCartney,BORSA FALABELLA MINI TOTE ECO SHINY DOTTED CHAMOIS,Borse a spalla,995.00,995.00,,,1,https://www.biffi.com/products/borsa-falabella-mini-tote-eco-shiny-dotted-chamois-371223-w90564111
@@ -3618,7 +3618,7 @@ borsa-tote-market-016018000-suedemute,Maeden,BORSA TOTE MARKET,Borse a spalla,63
 sciarpa-in-maglia-off-race-nsc2038av-lightbrown,Pas Normal Studios,SCIARPA IN MAGLIA OFF-RACE,Sciarpe,120.00,120.00,,TU,1,https://www.biffi.com/products/sciarpa-in-maglia-off-race-nsc2038av-lightbrown
 zaino-gizy-k4112xw-677,K-Way,ZAINO GIZY,Zaini,120.00,120.00,,,1,https://www.biffi.com/products/zaino-gizy-k4112xw-677
 cappotto-doppiopetto-in-lana-melange-con-collo-in-paillettes-cscag53dr1tw047-men98,Plan C,CAPPOTTO DOPPIOPETTO IN LANA MELANGE CON COLLO IN PAILLETTES,Cappotti,1900.00,1900.00,,38,2,https://www.biffi.com/products/cappotto-doppiopetto-in-lana-melange-con-collo-in-paillettes-cscag53dr1tw047-men98
-giacca-cropped-in-pelle-silky-hew09131pl008tp-c0081,Haikure,GIACCA CROPPED IN PELLE SILKY,Giacche,889.00,889.00,,S,2,https://www.biffi.com/products/giacca-cropped-in-pelle-silky-hew09131pl008tp-c0081
+giacca-cropped-in-pelle-silky-hew09131pl008tp-c0081,Haikure,GIACCA CROPPED IN PELLE SILKY,Giacche,889.00,889.00,,,2,https://www.biffi.com/products/giacca-cropped-in-pelle-silky-hew09131pl008tp-c0081
 basco-b80002dim30-3138,Borsalino,BASCO,Cappelli,95.00,95.00,,TU,1,https://www.biffi.com/products/basco-b80002dim30-3138
 sciarpa-a-quadri-con-patch-ami-de-coeur-usf699aw0059-a252,Ami Paris,SCIARPA A QUADRI CON PATCH AMI DE CŒUR,Sciarpe,180.00,180.00,,TU,1,https://www.biffi.com/products/sciarpa-a-quadri-con-patch-ami-de-coeur-usf699aw0059-a252
 berretto-a-maglia-xxl-ubo012ak0022-044,Ami Paris,BERRETTO A MAGLIA XXL,Cappelli,250.00,250.00,,TU,1,https://www.biffi.com/products/berretto-a-maglia-xxl-ubo012ak0022-044
@@ -3915,7 +3915,7 @@ pantaloni-ampi-con-pinces-4232-820,Sunflower,PANTALONI AMPI CON PINCES,Pantaloni
 cappellino-in-lana-rfcmac742a-005509am92,C.P. Company,CAPPELLINO IN LANA,Cappelli,140.00,140.00,,,1,https://www.biffi.com/products/cappellino-in-lana-rfcmac742a-005509am92
 cardigan-in-maglia-con-motivi-floreali-in-pizzo-aw26150cgr-grey,Self-Portrait,CARDIGAN IN MAGLIA CON MOTIVI FLOREALI IN PIZZO,Maglieria,410.00,410.00,,,4,https://www.biffi.com/products/cardigan-in-maglia-con-motivi-floreali-in-pizzo-aw26150cgr-grey
 lenti-da-neve-ski-goggles-k81353w-c07,K-Way,LENTI DA NEVE SKI GOGGLES,Maschere da sci,160.00,160.00,,,1,https://www.biffi.com/products/lenti-da-neve-ski-goggles-k81353w-c07
-jeans-bonnie-vintage-blue-hew03330df106l0964-l0964,Haikure,JEANS BONNIE VINTAGE BLUE,Jeans,325.00,325.00,,25|26|28|29,7,https://www.biffi.com/products/jeans-bonnie-vintage-blue-hew03330df106l0964-l0964
+jeans-bonnie-vintage-blue-hew03330df106l0964-l0964,Haikure,JEANS BONNIE VINTAGE BLUE,Jeans,325.00,325.00,,26|28|29,7,https://www.biffi.com/products/jeans-bonnie-vintage-blue-hew03330df106l0964-l0964
 borsa-a-cestino-in-satin-pf26312g-green,Self-Portrait,BORSA A CESTINO IN SATIN,Borse a mano,300.00,300.00,,TU,1,https://www.biffi.com/products/borsa-a-cestino-in-satin-pf26312g-green
 cardigan-in-maglia-con-zip-mk68b66e2-ev9,Elisabetta Franchi,CARDIGAN IN MAGLIA CON ZIP,Giacche,590.00,590.00,,38,5,https://www.biffi.com/products/cardigan-in-maglia-con-zip-mk68b66e2-ev9
 pantalone-candiano-in-velluto-a-coste-pad5750-2790170,Barena,PANTALONI CANDIANO IN VELLUTO A COSTE,Pantaloni,290.00,290.00,,,4,https://www.biffi.com/products/pantalone-candiano-in-velluto-a-coste-pad5750-2790170
@@ -3996,7 +3996,7 @@ blusa-in-misto-seta-con-scollatura-morbida-e-profonda-31103304-02,Federica Tosi,
 portafoglio-sa3100hl-red,Comme Des Garçons Play,PORTAFOGLIO,Portafogli,176.00,176.00,,TU,1,https://www.biffi.com/products/portafoglio-sa3100hl-red
 cappellino-in-lana-rfcmac742a-005509a888,C.P. Company,CAPPELLINO IN LANA,Cappelli,140.00,140.00,,,1,https://www.biffi.com/products/cappellino-in-lana-rfcmac742a-005509a888
 pullover-girocollo-710974148502-pinehather,Polo Ralph Lauren,PULLOVER GIROCOLLO,Maglieria,245.00,245.00,,S,5,https://www.biffi.com/products/pullover-girocollo-710974148502-pinehather
-pantaloni-in-velluto-a-costine-covs01z00cl1-pg810155,PT01,PANTALONI IN VELLUTO A COSTINE,Pantaloni,295.00,295.00,,50|52|54,6,https://www.biffi.com/products/pantaloni-in-velluto-a-costine-covs01z00cl1-pg810155
+pantaloni-in-velluto-a-costine-covs01z00cl1-pg810155,PT01,PANTALONI IN VELLUTO A COSTINE,Pantaloni,295.00,295.00,,48|50|52|54,6,https://www.biffi.com/products/pantaloni-in-velluto-a-costine-covs01z00cl1-pg810155
 bomber-in-lana-con-davantino-2622086012600-038,Sportmax,BOMBER IN LANA CON DAVANTINO,Cappotti,650.00,650.00,,,4,https://www.biffi.com/products/bomber-in-lana-con-davantino-2622086012600-038
 felpa-con-capuccio-e-zip-in-jersey-scuba-claude-cjh001-scje001030,Meta Campania,FELPA CON CAPUCCIO E ZIP IN JERSEY SCUBA CLAUDE,Felpe,790.00,790.00,,S|M,3,https://www.biffi.com/products/felpa-con-capuccio-e-zip-in-jersey-scuba-claude-cjh001-scje001030
 giacca-liddesdale-quilted-nylon-mqu0240-ol71,Barbour,GIACCA LIDDESDALE QUILTED NYLON,Giacche,245.00,245.00,,,5,https://www.biffi.com/products/giacca-liddesdale-quilted-nylon-mqu0240-ol71
@@ -4050,7 +4050,7 @@ maglione-master-shaker-girocollo-2620212364755-5,Dries Van Noten,MAGLIONE MASTER
 t-shirt-gros-grain-tsw00550aj00029-850,Jacquemus,T-SHIRT GROS GRAIN,T-Shirt,170.00,170.00,,,5,https://www.biffi.com/products/t-shirt-gros-grain-tsw00550aj00029-850
 maglietta-le-tshirt-gros-grain-tsm00133aj00226-850,Jacquemus,MAGLIETTA LE TSHIRT GROS GRAIN,T-Shirt,170.00,170.00,,,5,https://www.biffi.com/products/maglietta-le-tshirt-gros-grain-tsm00133aj00226-850
 cardigan-in-lana-marino-m-k-2620212214707-900,Dries Van Noten,CARDIGAN IN LANA MARINO M.K.,Maglieria,745.00,745.00,,,4,https://www.biffi.com/products/cardigan-in-lana-marino-m-k-2620212214707-900
-echoes-of-the-bandana-cardigan-lwhb064e26kni007-4672,Alanui,ECHOES OF THE BANDANA CARDIGAN,Maglieria,3950.00,3950.00,,S,3,https://www.biffi.com/products/echoes-of-the-bandana-cardigan-lwhb064e26kni007-4672
+echoes-of-the-bandana-cardigan-lwhb064e26kni007-4672,Alanui,ECHOES OF THE BANDANA CARDIGAN,Maglieria,3950.00,3950.00,,,3,https://www.biffi.com/products/echoes-of-the-bandana-cardigan-lwhb064e26kni007-4672
 maglietta-blue-tab-relaxed-001lj-0003,Levi Strauss & Co.,MAGLIETTA BLUE TAB RELAXED,T-Shirt,59.00,59.00,,S,4,https://www.biffi.com/products/maglietta-blue-tab-relaxed-001lj-0003
 stivaletti-in-pelle-con-tacco-scultureo-2620117110136-704,Dries Van Noten,STIVALETTI IN PELLE CON TACCO SCULTUREO,Stivali,1095.00,1095.00,,36|37|38|40|41,7,https://www.biffi.com/products/stivaletti-in-pelle-con-tacco-scultureo-2620117110136-704
 cardigan-scollo-a-v-ami-de-coeur-ukc367018-154,Ami Paris,CARDIGAN SCOLLO A V AMI DE COEUR,Maglieria,450.00,450.00,,,4,https://www.biffi.com/products/cardigan-scollo-a-v-ami-de-coeur-ukc367018-154
@@ -4102,7 +4102,7 @@ sabot-otzo-calf-hair-1180345-black,Ugg,SABOT OTZO CALF HAIR,Mocassini e Slippers
 giacca-cerata-cottingham-lwx1577-re91,Barbour,GIACCA CERATA COTTINGHAM,Giacche,510.00,510.00,,,5,https://www.biffi.com/products/giacca-cerata-cottingham-lwx1577-re91
 stivaletti-chelsea-in-pelle-2561-7547,Common Projects,STIVALETTI CHELSEA IN PELLE,Stivali,658.00,658.00,,40,7,https://www.biffi.com/products/stivaletti-chelsea-in-pelle-2561-7547
 la-pochette-rond-carre-baw00356ac10c05-8jk,Jacquemus,LA POCHETTE ROND CARRE,Borse a mano,1250.00,1250.00,,,1,https://www.biffi.com/products/la-pochette-rond-carre-baw00356ac10c05-8jk
-maglia-oversize-in-con-colletto-polo-c345367-096,Barrie,MAGLIA OVERSIZE IN CON COLLETTO POLO,Maglieria,1590.00,1590.00,,XS|S|M,4,https://www.biffi.com/products/maglia-oversize-in-con-colletto-polo-c345367-096
+maglia-oversize-in-con-colletto-polo-c345367-096,Barrie,MAGLIA OVERSIZE IN CON COLLETTO POLO,Maglieria,1590.00,1590.00,,XS|M,4,https://www.biffi.com/products/maglia-oversize-in-con-colletto-polo-c345367-096
 classic-micro-cavallino-1180417-caribou,Ugg,CLASSIC MICRO CAVALLINO,Stivali,165.00,165.00,,5|6|7|9,7,https://www.biffi.com/products/classic-micro-cavallino-1180417-caribou
 borsa-le-petit-turismo-baw00416ac03a03-490,Jacquemus,BORSA LE PETIT TURISMO,Borse a mano,990.00,990.00,,TU,1,https://www.biffi.com/products/borsa-le-petit-turismo-baw00416ac03a03-490
 stivaletti-ultra-mini-bailey-bow-1185491-black,Ugg,STIVALETTI ULTRA MINI BAILEY BOW,Stivali,210.00,210.00,,,7,https://www.biffi.com/products/stivaletti-ultra-mini-bailey-bow-1185491-black
@@ -4169,7 +4169,7 @@ zaino-richiudibile-5745975211-010,And Wander,ZAINO RICHIUDIBILE,Zaini,155.00,155
 gonna-asimmetrica-dk0030-pg1978764,JW Anderson,GONNA ASIMMETRICA,Gonne,790.00,790.00,,6|8,3,https://www.biffi.com/products/gonna-asimmetrica-dk0030-pg1978764
 classic-ultra-mini-platform-1135092-sand,Ugg,CLASSIC ULTRA MINI PLATFORM,Stivali,190.00,190.00,,9|10,7,https://www.biffi.com/products/classic-ultra-mini-platform-1135092-sand
 jeans-ribcage-flare-h226-med-indigo-worn-in-0083r-0001,Levi Strauss & Co.,JEANS RIBCAGE FLARE H226 MED INDIGO WORN IN,Jeans,130.00,130.00,,24|26|27|29|30,8,https://www.biffi.com/products/jeans-ribcage-flare-h226-med-indigo-worn-in-0083r-0001
-cardigan-in-lana-merino-e-seta-con-applicazioni-kmk13tb0647-blackrosemulti,Simone Rocha,CARDIGAN IN LANA MERINO E SETA CON APPLICAZIONI,Maglieria,715.00,715.00,,XS,4,https://www.biffi.com/products/cardigan-in-lana-merino-e-seta-con-applicazioni-kmk13tb0647-blackrosemulti
+cardigan-in-lana-merino-e-seta-con-applicazioni-kmk13tb0647-blackrosemulti,Simone Rocha,CARDIGAN IN LANA MERINO E SETA CON APPLICAZIONI,Maglieria,715.00,715.00,,,4,https://www.biffi.com/products/cardigan-in-lana-merino-e-seta-con-applicazioni-kmk13tb0647-blackrosemulti
 cappello-in-maglia-di-lana-a-trecce-3b00031n0403-999,Moncler,CAPPELLO IN MAGLIA DI LANA A TRECCE,Cappelli,260.00,260.00,,,1,https://www.biffi.com/products/cappello-in-maglia-di-lana-a-trecce-3b00031n0403-999
 cappello-ballard-watch-fmacc0186-y0003600,Filson,CAPPELLO BALLARD WATCH,Cappelli,58.00,58.00,,TU,1,https://www.biffi.com/products/cappello-ballard-watch-fmacc0186-y0003600
 blusa-con-maniche-a-sbuffo-valliant-0991tf261-pefl,Zimmermann,BLUSA CON MANICHE A SBUFFO VALLIANT,Camicie e Bluse,750.00,750.00,,0|1|2,3,https://www.biffi.com/products/blusa-con-maniche-a-sbuffo-valliant-0991tf261-pefl
@@ -4194,7 +4194,7 @@ borsa-falabella-mini-bag-alter-suede-371223-wp05434000,Stella McCartney,BORSA FA
 aloe-camicia-in-seta-a-maniche-lunghe-aloescml11190-519339101,Pierre-Louis Mascia,ALOE CAMICIA IN SETA A MANICHE LUNGHE,Camicie e Bluse,565.00,565.00,,M|L|XL,5,https://www.biffi.com/products/aloe-camicia-in-seta-a-maniche-lunghe-aloescml11190-519339101
 sneakers-bethcoin-8503-8503,Premiata,SNEAKERS BETHCOIN 8503,Sneakers,260.00,260.00,,,6,https://www.biffi.com/products/sneakers-bethcoin-8503-8503
 jeans-ribcage-full-length-recrafted-med-indigo-worn-in-0083v-0000,Levi Strauss & Co.,JEANS RIBCAGE FULL LENGTH RECRAFTED MED INDIGO WORN IN,Jeans,140.00,140.00,,26|27|28|29|30,8,https://www.biffi.com/products/jeans-ribcage-full-length-recrafted-med-indigo-worn-in-0083v-0000
-pantalone-slim-fit-18s100-4611e827,Incotex,PANTALONE SLIM FIT,Pantaloni,280.00,280.00,,30|32|33|34,7,https://www.biffi.com/products/pantalone-slim-fit-18s100-4611e827
+pantalone-slim-fit-18s100-4611e827,Incotex,PANTALONE SLIM FIT,Pantaloni,280.00,280.00,,30|32|33,7,https://www.biffi.com/products/pantalone-slim-fit-18s100-4611e827
 sabot-tasman-ii-1174671-chestnut,Ugg,SABOT TASMAN II,Mocassini e Slippers,140.00,140.00,,,7,https://www.biffi.com/products/sabot-tasman-ii-1174671-chestnut
 sciarpa-color-block-m1a150t-w21376,Paul Smith,SCIARPA COLOR BLOCK,Sciarpe,140.00,140.00,,,1,https://www.biffi.com/products/sciarpa-color-block-m1a150t-w21376
 jeans-the-half-pipe-flood-cuff-fray-11846515-sys,Mother,JEANS THE HALF PIPE FLOOD CUFF FRAY,Jeans,409.00,409.00,,,7,https://www.biffi.com/products/jeans-the-half-pipe-flood-cuff-fray-11846515-sys
@@ -4227,7 +4227,7 @@ sciarpa-in-seta-aloeuw-aloeuwsw065x120lmf-518893101,Pierre-Louis Mascia,SCIARPA 
 borsa-le-grand-bambino-in-pelle-baw00007bc01a01-850,Jacquemus,BORSA LE GRAND BAMBINO IN PELLE,Borse a spalla,820.00,820.00,,,1,https://www.biffi.com/products/borsa-le-grand-bambino-in-pelle-baw00007bc01a01-850
 camicia-valiant-relaxed-9676tf261-nap,Zimmermann,CAMICIA VALIANT RELAXED,Camicie e Bluse,795.00,795.00,,0|1,4,https://www.biffi.com/products/camicia-valiant-relaxed-9676tf261-nap
 sciarpa-in-seta-e-cashmere-aloewon-aloewon065x190d-518917101,Pierre-Louis Mascia,SCIARPA IN SETA E CASHMERE ALOEWON,Sciarpe,295.00,295.00,,TU,1,https://www.biffi.com/products/sciarpa-in-seta-e-cashmere-aloewon-aloewon065x190d-518917101
-sovracamicia-a-quadri-1002172-528,Les Deux,SOVRACAMICIA A QUADRI,Camicie e Bluse,119.00,119.00,,,4,https://www.biffi.com/products/sovracamicia-a-quadri-1002172-528
+sovracamicia-a-quadri-1002172-528,Les Deux,SOVRACAMICIA A QUADRI,Camicie e Bluse,119.00,119.00,,M,4,https://www.biffi.com/products/sovracamicia-a-quadri-1002172-528
 jeans-bethany-vintage-black-hew03296df119l0938-l0938,Haikure,JEANS BETHANY VINTAGE BLACK,Jeans,295.00,295.00,,24|26|28|29,7,https://www.biffi.com/products/jeans-bethany-vintage-black-hew03296df119l0938-l0938
 cappellino-47-reserve-distressed-fos902306-7di,Oakley,CAPPELLINO '47 RESERVE DISTRESSED,Cappelli,70.00,70.00,,,1,https://www.biffi.com/products/cappellino-47-reserve-distressed-fos902306-7di
 maglione-girocollo-morbido-1002193-685,Les Deux,MAGLIONE GIROCOLLO MORBIDO,Maglieria,179.00,179.00,,,5,https://www.biffi.com/products/maglione-girocollo-morbido-1002193-685
@@ -4262,7 +4262,7 @@ sabot-tasman-ii-1174671-dustedcocoa,Ugg,SABOT TASMAN II,Mocassini e Slippers,140
 adizero-evo-sl-zip-up-m-ki4796-ftwwht,Adidas Originals,ADIZERO EVO SL ZIP-UP M,Sneakers,170.00,170.00,,"4|4,5|5|5,5|6|6,5|7",9,https://www.biffi.com/products/adizero-evo-sl-zip-up-m-ki4796-ftwwht
 giacca-svasata-in-ecopelliccia-116552100-100,Rotate,GIACCA SVASATA IN ECOPELLICCIA,Cappotti,600.00,600.00,,,3,https://www.biffi.com/products/giacca-svasata-in-ecopelliccia-116552100-100
 sciarpa-kanadas-in-misto-seta-kanadas065x200d-518913102,Pierre-Louis Mascia,SCIARPA KANADAS  IN MISTO SETA,Sciarpe,415.00,415.00,,,1,https://www.biffi.com/products/sciarpa-kanadas-in-misto-seta-kanadas065x200d-518913102
-cardigan-girocollo-black-emblem-axn023051-2,Comme Des Garçons Play,CARDIGAN GIROCOLLO BLACK EMBLEM,Maglieria,303.00,303.00,,,4,https://www.biffi.com/products/cardigan-girocollo-black-emblem-axn023051-2
+cardigan-girocollo-black-emblem-axn023051-2,Comme Des Garçons Play,CARDIGAN GIROCOLLO BLACK EMBLEM,Maglieria,303.00,303.00,,XS,4,https://www.biffi.com/products/cardigan-girocollo-black-emblem-axn023051-2
 cappello-mika-jersey-m1a383mk-w33776,Paul Smith,CAPPELLO MIKA JERSEY,Cappelli,125.00,125.00,,,1,https://www.biffi.com/products/cappello-mika-jersey-m1a383mk-w33776
 h669-chelsea-gambale-lana-hxw6690fx90bye-s610,Hogan,H669 CHELSEA GAMBALE LANA,Sneakers,550.00,550.00,,"36|37|37,5|39,5",10,https://www.biffi.com/products/h669-chelsea-gambale-lana-hxw6690fx90bye-s610
 sovracamicia-boucle-1002251-669,Les Deux,SOVRACAMICIA BOUCLÉ,Giacche,179.00,179.00,,,4,https://www.biffi.com/products/sovracamicia-boucle-1002251-669
@@ -4336,9 +4336,9 @@ maglietta-work-pocket-i037015-02xx,Carhartt WIP,MAGLIETTA WORK POCKET,T-Shirt,45
 giacca-og-active-winter-dearborn-canvas-i032238-3tg02,Carhartt WIP,GIACCA OG ACTIVE WINTER 'DEARBORN' CANVAS,Giacche,209.00,209.00,,,4,https://www.biffi.com/products/giacca-og-active-winter-dearborn-canvas-i032238-3tg02
 borsone-duffel-base-camp-xs-nf0a52ss-xe71,The North Face,BORSONE DUFFEL BASE CAMP - XS,Borsoni e Valigie,125.00,125.00,,,1,https://www.biffi.com/products/borsone-duffel-base-camp-xs-nf0a52ss-xe71
 maglia-girocollo-a-maniche-lunghe-710954589004-poloblack,Polo Ralph Lauren,MAGLIA GIROCOLLO A MANICHE LUNGHE,Maglieria,205.00,205.00,,,5,https://www.biffi.com/products/maglia-girocollo-a-maniche-lunghe-710954589004-poloblack
-maglia-girocollo-a-maniche-lunghe-710954589002-hunternavy,Polo Ralph Lauren,MAGLIA GIROCOLLO A MANICHE LUNGHE,Maglieria,205.00,205.00,,,5,https://www.biffi.com/products/maglia-girocollo-a-maniche-lunghe-710954589002-hunternavy
+maglia-girocollo-a-maniche-lunghe-710954589002-hunternavy,Polo Ralph Lauren,MAGLIA GIROCOLLO A MANICHE LUNGHE,Maglieria,205.00,205.00,,L,5,https://www.biffi.com/products/maglia-girocollo-a-maniche-lunghe-710954589002-hunternavy
 canotta-my-dad-is-a-rockstar-6j0484-3sqb159000,Stella McCartney,CANOTTA 'MY DAD IS A ROCKSTAR',T-Shirt,250.00,250.00,,S|M,4,https://www.biffi.com/products/canotta-my-dad-is-a-rockstar-6j0484-3sqb159000
-maglia-dolcevita-in-pura-lana-2621366302600-003,Max Mara,MAGLIA DOLCEVITA IN PURA LANA,Maglieria,298.00,298.00,,XS|S|M|L,5,https://www.biffi.com/products/maglia-dolcevita-in-pura-lana-2621366302600-003
+maglia-dolcevita-in-pura-lana-2621366302600-003,Max Mara,MAGLIA DOLCEVITA IN PURA LANA,Maglieria,298.00,298.00,,S|XS|M|L,5,https://www.biffi.com/products/maglia-dolcevita-in-pura-lana-2621366302600-003
 cardigan-5100047s00a3-v0020,Stone Island,CARDIGAN,Maglieria,520.00,520.00,,,1,https://www.biffi.com/products/cardigan-5100047s00a3-v0020
 giacca-4100037s0a23-v0029,Stone Island,GIACCA,Cappotti,990.00,990.00,,,1,https://www.biffi.com/products/giacca-4100037s0a23-v0029
 maglia-5100072s00a3-v0020,Stone Island,MAGLIA,Maglieria,370.00,370.00,,,5,https://www.biffi.com/products/maglia-5100072s00a3-v0020
@@ -4377,7 +4377,7 @@ cardigan-corto-a-trecce-211972104501-docksideblue,Polo Ralph Lauren,CARDIGAN COR
 pullover-a-collo-alto-211888686006-collectioncamel,Polo Ralph Lauren,PULLOVER A COLLO ALTO,Maglieria,265.00,265.00,,,4,https://www.biffi.com/products/pullover-a-collo-alto-211888686006-collectioncamel
 mini-abito-smanicato-2622226081600-001,Sportmax,MINI ABITO SMANICATO,Abiti,390.00,390.00,,38|40|42,4,https://www.biffi.com/products/mini-abito-smanicato-2622226081600-001
 pullover-a-trecce-girocollo-211a91216013-damsonmelange,Polo Ralph Lauren,PULLOVER A TRECCE GIROCOLLO,Maglieria,235.00,235.00,,,4,https://www.biffi.com/products/pullover-a-trecce-girocollo-211a91216013-damsonmelange
-mocassini-dan-7001530-902,Sebago,MOCASSINI DAN,Mocassini e Slippers,240.00,240.00,,7|10,9,https://www.biffi.com/products/mocassini-dan-7001530-902
+mocassini-dan-7001530-902,Sebago,MOCASSINI DAN,Mocassini e Slippers,240.00,240.00,,10,9,https://www.biffi.com/products/mocassini-dan-7001530-902
 pullover-a-collo-alto-211888686007-hunternavy,Polo Ralph Lauren,PULLOVER A COLLO ALTO,Maglieria,265.00,265.00,,M,4,https://www.biffi.com/products/pullover-a-collo-alto-211888686007-hunternavy
 felpa-con-cappuccio-in-stile-bomber-2608681-601,Sacai,FELPA CON CAPPUCCIO IN STILE BOMBER,Felpe,995.00,995.00,,1|2|3,4,https://www.biffi.com/products/felpa-con-cappuccio-in-stile-bomber-2608681-601
 smanicato-in-pile-bowes-lgi0228-cr11,Barbour,SMANICATO IN PILE BOWES,Giacche,210.00,210.00,,,5,https://www.biffi.com/products/smanicato-in-pile-bowes-lgi0228-cr11
@@ -4400,11 +4400,11 @@ sneakers-cloudtilt-3we1005-4846,On Running,SNEAKERS CLOUDTILT,Sneakers,170.00,17
 felpa-in-sponge-sweat-e-nylon-twill-con-cappuccio-2608680-601,Sacai,FELPA IN SPONGE SWEAT E NYLON TWILL CON CAPPUCCIO,Felpe,885.00,885.00,,1|2|3,4,https://www.biffi.com/products/felpa-in-sponge-sweat-e-nylon-twill-con-cappuccio-2608680-601
 cappello-in-lana-pm06112kt1022-0413,Maison Kitsuné,BERRETTO FOX HEAD LARGE,Cappelli,100.00,100.00,,,1,https://www.biffi.com/products/cappello-in-lana-pm06112kt1022-0413
 dan-lug-mocassini-7002ij0-902,Sebago,DAN LUG MOCASSINI,Mocassini e Slippers,230.00,230.00,,"6|6,5|7,5|8,5|9|10",9,https://www.biffi.com/products/dan-lug-mocassini-7002ij0-902
-maglione-girocollo-raglan-l4k113t-102,Drumohr,MAGLIONE GIROCOLLO RAGLAN,Maglieria,490.00,490.00,,M|L,5,https://www.biffi.com/products/maglione-girocollo-raglan-l4k113t-102
+maglione-girocollo-raglan-l4k113t-102,Drumohr,MAGLIONE GIROCOLLO RAGLAN,Maglieria,490.00,490.00,,XS|M|L,5,https://www.biffi.com/products/maglione-girocollo-raglan-l4k113t-102
 pantaloni-slim-fit-in-doppia-tela-di-lana-2621136112600-003,Max Mara,PANTALONI SLIM FIT IN DOPPIA TELA DI LANA,Pantaloni,498.00,498.00,,38|40|42|44|46,6,https://www.biffi.com/products/pantaloni-slim-fit-in-doppia-tela-di-lana-2621136112600-003
 giacca-winter-drifter-in-cotone-cerato-mwx2600-sg51,Barbour International,GIACCA WINTER DRIFTER IN COTONE CERATO,Giacche,540.00,540.00,,L,5,https://www.biffi.com/products/giacca-winter-drifter-in-cotone-cerato-mwx2600-sg51
 grand-foulard-cocktail-in-seta-acu00874aw00263-1ay,Jacquemus,GRAND FOULARD COCKTAIL IN SETA,Sciarpe,250.00,250.00,,,1,https://www.biffi.com/products/grand-foulard-cocktail-in-seta-acu00874aw00263-1ay
-pantaloni-ricky-in-velluto-a-coste-cohswh08027-bae,A.P.C.,PANTALONI RICKY IN VELLUTO A COSTE,Pantaloni,290.00,290.00,,46|50,4,https://www.biffi.com/products/pantaloni-ricky-in-velluto-a-coste-cohswh08027-bae
+pantaloni-ricky-in-velluto-a-coste-cohswh08027-bae,A.P.C.,PANTALONI RICKY IN VELLUTO A COSTE,Pantaloni,290.00,290.00,,50,4,https://www.biffi.com/products/pantaloni-ricky-in-velluto-a-coste-cohswh08027-bae
 samba-jane-w-kk2502-silvmt,Adidas Originals,SAMBA JANE W,Ballerine,90.00,90.00,,"4,5|5,5",9,https://www.biffi.com/products/samba-jane-w-kk2502-silvmt
 gonna-a-matita-midi-in-satin-strutturato-ricamato-pf26s90150924027-smokeyblue,Erdem,GONNA A MATITA MIDI IN SATIN STRUTTURATO RICAMATO,Gonne,1795.00,1795.00,,8,3,https://www.biffi.com/products/gonna-a-matita-midi-in-satin-strutturato-ricamato-pf26s90150924027-smokeyblue
 sneakers-cloudvista-3-3mg3004-1043,On Running,SNEAKERS CLOUDVISTA 3,Sneakers,170.00,170.00,,9|10,9,https://www.biffi.com/products/sneakers-cloudvista-3-3mg3004-1043
@@ -4428,7 +4428,7 @@ felpa-girocollo-con-colletto-polo-211b17785001-darkvintage,Polo Ralph Lauren,FEL
 felpa-a-girocollo-con-colletto-polo-211b17785002-warmwhite,Polo Ralph Lauren,FELPA A GIROCOLLO CON COLLETTO POLO,Felpe,195.00,195.00,,,4,https://www.biffi.com/products/felpa-a-girocollo-con-colletto-polo-211b17785002-warmwhite
 sciarpa-scozzese-in-lana-con-frange-449959354019-creammulti,Polo Ralph Lauren,SCIARPA SCOZZESE IN LANA CON FRANGE,Sciarpe,145.00,145.00,,,1,https://www.biffi.com/products/sciarpa-scozzese-in-lana-con-frange-449959354019-creammulti
 sneakers-clifton-11-1176572-wblc,Hoka,SNEAKERS CLIFTON 11,Sneakers,160.00,160.00,,,9,https://www.biffi.com/products/sneakers-clifton-11-1176572-wblc
-polacchino-alto-scamosciato-xxw84l0ju70re0-s808,Tod's,POLACCHINO ALTO SCAMOSCIATO,Stivali,890.00,890.00,,"37|37,5|38",8,https://www.biffi.com/products/polacchino-alto-scamosciato-xxw84l0ju70re0-s808
+polacchino-alto-scamosciato-xxw84l0ju70re0-s808,Tod's,POLACCHINO ALTO SCAMOSCIATO,Stivali,890.00,890.00,,37|38,8,https://www.biffi.com/products/polacchino-alto-scamosciato-xxw84l0ju70re0-s808
 scarpe-les-slingbacks-poisson-fow00223ac32m01-9fh,Jacquemus,SCARPE LES SLINGBACKS POISSON,Scarpe con Tacco,790.00,790.00,,,7,https://www.biffi.com/products/scarpe-les-slingbacks-poisson-fow00223ac32m01-9fh
 cappellino-da-baseball-710980231502-branchbrown,Polo Ralph Lauren,CAPPELLINO DA BASEBALL,Cappelli,85.00,85.00,,,1,https://www.biffi.com/products/cappellino-da-baseball-710980231502-branchbrown
 cappotto-lungo-doppiopetto-2626016012600-013,Max Mara Studio,CAPPOTTO LUNGO DOPPIOPETTO,Cappotti,949.00,949.00,,,4,https://www.biffi.com/products/cappotto-lungo-doppiopetto-2626016012600-013
@@ -4446,7 +4446,7 @@ basco-in-panno-di-lana-con-pom-pom-b80006ppdim29-m230,Borsalino,BASCO IN PANNO D
 cappello-angelina-cloche-in-eco-cashmere-130389p-m190,Borsalino,CAPPELLO ANGELINA CLOCHE IN ECO-CASHMERE,Cappelli,180.00,180.00,,,1,https://www.biffi.com/products/cappello-angelina-cloche-in-eco-cashmere-130389p-m190
 sneakers-japan-decon-w-kj5016-earstr,Adidas Originals,SNEAKERS JAPAN DECON W,Sneakers,130.00,130.00,,,10,https://www.biffi.com/products/sneakers-japan-decon-w-kj5016-earstr
 giacca-olimpia-2621046012600-001,Max Mara,GIACCA OLIMPIA,Giacche,1150.00,1150.00,,,4,https://www.biffi.com/products/giacca-olimpia-2621046012600-001
-sneakers-1906a-m1906ad-silvermetallic,New Balance,SNEAKERS 1906A,Sneakers,160.00,160.00,,8,10,https://www.biffi.com/products/sneakers-1906a-m1906ad-silvermetallic
+sneakers-1906a-m1906ad-silvermetallic,New Balance,SNEAKERS 1906A,Sneakers,160.00,160.00,,,10,https://www.biffi.com/products/sneakers-1906a-m1906ad-silvermetallic
 orecchini-les-boucles-homard-jww00808aot4062-280,Jacquemus,ORECCHINI LES BOUCLES HOMARD,Gioielli,420.00,420.00,,TU,1,https://www.biffi.com/products/orecchini-les-boucles-homard-jww00808aot4062-280
 foulard-tulipe-in-seta-acu00867aw00263-3dq,Jacquemus,FOULARD TULIPE IN SETA,Sciarpe,190.00,190.00,,,1,https://www.biffi.com/products/foulard-tulipe-in-seta-acu00867aw00263-3dq
 cintura-lace-in-pelle-washed-con-lavorazione-floreale-gwa00807-a00088435987,Golden Goose,CINTURA LACE IN PELLE WASHED CON LAVORAZIONE FLOREALE,Cinture,290.00,290.00,,70|75|80|85|90|95,7,https://www.biffi.com/products/cintura-lace-in-pelle-washed-con-lavorazione-floreale-gwa00807-a00088435987
@@ -4476,7 +4476,7 @@ foulard-pampille-in-seta-acu00871aw00263-3fm,Jacquemus,FOULARD PAMPILLE IN SETA,
 sneakers-u2000-u2000eta-castelrock,New Balance,SNEAKERS U2000,Sneakers,180.00,180.00,,"8|8,5|9|9,5|10|12",9,https://www.biffi.com/products/sneakers-u2000-u2000eta-castelrock
 sneakers-medalist-low-in-pelle-e-lurex-aulw-sw01,Autry,SNEAKERS MEDALIST LOW IN PELLE E LUREX,Sneakers,190.00,190.00,,,7,https://www.biffi.com/products/sneakers-medalist-low-in-pelle-e-lurex-aulw-sw01
 2620217000132-402,Dries Van Noten,SUEDE SNEAKERS,Sneakers,445.00,445.00,,,7,https://www.biffi.com/products/2620217000132-402
-mafate-speed-2-ts-1171891-glctc,Hoka,MAFATE SPEED 2 TS,Sneakers,180.00,180.00,,42|42 2/3|43 1/3,9,https://www.biffi.com/products/mafate-speed-2-ts-1171891-glctc
+mafate-speed-2-ts-1171891-glctc,Hoka,MAFATE SPEED 2 TS,Sneakers,180.00,180.00,,42 2/3|43 1/3,9,https://www.biffi.com/products/mafate-speed-2-ts-1171891-glctc
 cloudvista-3-waterproof-sneakers-3wg3021-2675,On Running,CLOUDVISTA 3 WATERPROOF SNEAKERS,Sneakers,190.00,190.00,,"5,5|7|8|8,5",9,https://www.biffi.com/products/cloudvista-3-waterproof-sneakers-3wg3021-2675
 sneakers-bondi-9-1162012-bblc,Hoka,SNEAKERS BONDI 9,Sneakers,180.00,180.00,,36 2/3,8,https://www.biffi.com/products/sneakers-bondi-9-1162012-bblc
 anello-smaltato-con-cristalli-e-perline-gm230ip-rosa,Moi Même Milano,ANELLO SMALTATO CON CRISTALLI E PERLINE,Gioielli,145.00,145.00,,,4,https://www.biffi.com/products/anello-smaltato-con-cristalli-e-perline-gm230ip-rosa
@@ -4515,7 +4515,7 @@ t-shirt-double-layered-jt0335-pg2029722,JW Anderson,T-SHIRT DOUBLE-LAYERED,T-Shi
 adizero-evo-sl-zip-up-m-kh9623-white,Adidas Originals,ADIZERO EVO SL ZIP-UP M,Sneakers,170.00,170.00,,"7,5|8|8,5|9|9,5|10|10,5|11",10,https://www.biffi.com/products/adizero-evo-sl-zip-up-m-kh9623-white
 super-star-sneakers-cocco-gmf01002-f00876115993,Golden Goose,SUPER STAR SNEAKERS COCCO,Sneakers,520.00,520.00,,41|44,7,https://www.biffi.com/products/super-star-sneakers-cocco-gmf01002-f00876115993
 suede-sneakers-2620217000126-712,Dries Van Noten,SUEDE SNEAKERS,Sneakers,445.00,445.00,,43|41|42,6,https://www.biffi.com/products/suede-sneakers-2620217000126-712
-sofia-pump-vitello-royale-g22375-70ricvitroyale,Gianvito Rossi,SOFIA PUMP VITELLO ROYALE,Scarpe con Tacco,790.00,790.00,,"36,5|37|38,5",9,https://www.biffi.com/products/sofia-pump-vitello-royale-g22375-70ricvitroyale
+sofia-pump-vitello-royale-g22375-70ricvitroyale,Gianvito Rossi,SOFIA PUMP VITELLO ROYALE,Scarpe con Tacco,790.00,790.00,,"36,5|38,5",9,https://www.biffi.com/products/sofia-pump-vitello-royale-g22375-70ricvitroyale
 gonna-plissettata-sk0213-pg2022001,JW Anderson,GONNA PLISSETTATA,Gonne,1350.00,1350.00,,6|8,3,https://www.biffi.com/products/gonna-plissettata-sk0213-pg2022001
 decollete-sling-lyon-rete-camoscio-g95602-95riclrmblack,Gianvito Rossi,DÉCOLLETÉ SLING LYON RETE CAMOSCIO,Scarpe con Tacco,950.00,950.00,,"38|38,5|39",7,https://www.biffi.com/products/decollete-sling-lyon-rete-camoscio-g95602-95riclrmblack
 borsa-knot-lock-817191-v08z02250,Bottega Veneta,BORSA KNOT LOCK,Borse a spalla,3099.20,3099.20,,,1,https://www.biffi.com/products/borsa-knot-lock-817191-v08z02250
@@ -4612,7 +4612,7 @@ mini-abito-rose-116651100-100,Rotate,MINI ABITO ROSE,Abiti,320.00,320.00,,,5,htt
 abito-a-trapezio-in-crepe-116621100-100,Rotate,ABITO A TRAPEZIO IN CREPE,Abiti,350.00,350.00,,36,4,https://www.biffi.com/products/abito-a-trapezio-in-crepe-116621100-100
 t-shirt-emblem-cuore-rosso-axt118051-1,Comme Des Garçons Play,T-SHIRT EMBLEM CUORE ROSSO,T-Shirt,88.00,88.00,,,6,https://www.biffi.com/products/t-shirt-emblem-cuore-rosso-axt118051-1
 abito-mini-a-maniche-lunghe-con-motivo-a-fiori-1166621667-1667,Rotate,ABITO MINI A MANICHE LUNGHE CON MOTIVO A FIORI,Abiti,260.00,260.00,,,4,https://www.biffi.com/products/abito-mini-a-maniche-lunghe-con-motivo-a-fiori-1166621667-1667
-gonna-in-mesh-con-motivi-floreali-1166701667-1667,Rotate,GONNA IN MESH CON MOTIVI FLOREALI,Gonne,340.00,340.00,,,5,https://www.biffi.com/products/gonna-in-mesh-con-motivi-floreali-1166701667-1667
+gonna-in-mesh-con-motivi-floreali-1166701667-1667,Rotate,GONNA IN MESH CON MOTIVI FLOREALI,Gonne,340.00,340.00,,38,5,https://www.biffi.com/products/gonna-in-mesh-con-motivi-floreali-1166701667-1667
 leather-heart-bag-1170101667-1667,Rotate,LEATHER HEART BAG,Borse a mano,320.00,320.00,,TU,1,https://www.biffi.com/products/leather-heart-bag-1170101667-1667
 bonnet-in-cashmere-con-ricami-comk11b0667-blackjet,Simone Rocha,BONNET IN CASHMERE CON RICAMI,Cappelli,270.00,270.00,,,1,https://www.biffi.com/products/bonnet-in-cashmere-con-ricami-comk11b0667-blackjet
 borsa-h01x-hobo-mini-kbw01xs0100th1-b999,Hogan,BORSA H01X HOBO MINI,Borse a spalla,490.00,490.00,,TU,1,https://www.biffi.com/products/borsa-h01x-hobo-mini-kbw01xs0100th1-b999
@@ -4652,7 +4652,7 @@ borsa-apa-2-manici-mini-xbwapafl100qri-b999,Tod's,BORSA APA 2 MANICI MINI,Borse 
 maglione-girocollo-spazzolato-dread-nero,Original Vintage,MAGLIONE GIROCOLLO SPAZZOLATO,Maglieria,185.00,185.00,,M|L,4,https://www.biffi.com/products/maglione-girocollo-spazzolato-dread-nero
 cardigan-imbottito-9b50800a9340-777,Moncler,CARDIGAN IMBOTTITO,Giacche,1050.00,1050.00,,,5,https://www.biffi.com/products/cardigan-imbottito-9b50800a9340-777
 berretto-3b70500a9342-742,Moncler,BERRETTO,Cappelli,210.00,210.00,,,1,https://www.biffi.com/products/berretto-3b70500a9342-742
-cardigan-in-lana-merino-e-seta-con-ricamo-kmk13tb20647-lightgreypearlclear,Simone Rocha,CARDIGAN IN LANA MERINO E SETA CON RICAMO,Maglieria,955.00,955.00,,XS|S,3,https://www.biffi.com/products/cardigan-in-lana-merino-e-seta-con-ricamo-kmk13tb20647-lightgreypearlclear
+cardigan-in-lana-merino-e-seta-con-ricamo-kmk13tb20647-lightgreypearlclear,Simone Rocha,CARDIGAN IN LANA MERINO E SETA CON RICAMO,Maglieria,955.00,955.00,,S,3,https://www.biffi.com/products/cardigan-in-lana-merino-e-seta-con-ricamo-kmk13tb20647-lightgreypearlclear
 sneakers-unisex-740-u740mu2-greysilver,New Balance,SNEAKERS UNISEX 740,Sneakers,120.00,120.00,,4,10,https://www.biffi.com/products/sneakers-unisex-740-u740mu2-greysilver
 maglione-leyla-con-dettaglio-in-pizzo-leyla-charcoalivory,Loulou de Saison,MAGLIONE LEYLA CON DETTAGLIO IN PIZZO,Maglieria,390.00,390.00,,,5,https://www.biffi.com/products/maglione-leyla-con-dettaglio-in-pizzo-leyla-charcoalivory
 borsa-apa-2-manici-media-con-pendente-xbwapaf9300xbl-246f,Tod's,BORSA APA 2 MANICI MEDIA CON PENDENTE,Borse a spalla,1500.00,1500.00,,,1,https://www.biffi.com/products/borsa-apa-2-manici-media-con-pendente-xbwapaf9300xbl-246f
@@ -4685,7 +4685,7 @@ borsa-large-con-doppio-nastro-e-rosette-bag222b0761-blackjet,Simone Rocha,BORSA 
 n-170-cardigan-chou-17009801fe02-felt,Extreme Cashmere X,N.170 CARDIGAN CHOU,Maglieria,575.00,575.00,,,1,https://www.biffi.com/products/n-170-cardigan-chou-17009801fe02-felt
 sneakers-moerund-8564,Premiata,SNEAKERS MOERUND,Sneakers,270.00,270.00,,36|37|38|39,6,https://www.biffi.com/products/sneakers-moerund-8564
 maglione-girocollo-mezzo-lupetto-l5w113tl-225,Drumohr,MAGLIONE GIROCOLLO MEZZO LUPETTO,Maglieria,210.00,210.00,,XS|L,5,https://www.biffi.com/products/maglione-girocollo-mezzo-lupetto-l5w113tl-225
-giacca-doppiopetto-neil-neil-navymelange,Loulou de Saison,GIACCA DOPPIOPETTO NEIL,Cappotti,750.00,750.00,,34|38,4,https://www.biffi.com/products/giacca-doppiopetto-neil-neil-navymelange
+giacca-doppiopetto-neil-neil-navymelange,Loulou de Saison,GIACCA DOPPIOPETTO NEIL,Cappotti,750.00,750.00,,38|34,4,https://www.biffi.com/products/giacca-doppiopetto-neil-neil-navymelange
 borsa-vera-pxcdhf61902-kad,A.P.C.,BORSA VERA,Borse a spalla,550.00,550.00,,TU,1,https://www.biffi.com/products/borsa-vera-pxcdhf61902-kad
 cardigan-gajola-knu5696-0505270,Barena,CARDIGAN GAJOLA,Maglieria,470.00,470.00,,L,4,https://www.biffi.com/products/cardigan-gajola-knu5696-0505270
 sneakers-abzorb-2000-u20004po-linen,New Balance,SNEAKERS ABZORB 2000,Sneakers,180.00,180.00,,"4|5|5,5|6|7|8",10,https://www.biffi.com/products/sneakers-abzorb-2000-u20004po-linen
@@ -4748,7 +4748,7 @@ cardigan-in-lana-imbottito-9b00024m1131-999,Moncler,CARDIGAN IN LANA IMBOTTITO,M
 zeppe-gemma-ankle-boot-od47028a-24060999,Odissì,ZEPPE GEMMA ANKLE BOOT,Stivali,565.00,565.00,,36|37|38|40,7,https://www.biffi.com/products/zeppe-gemma-ankle-boot-od47028a-24060999
 sneakers-progrid-omni-9-s101245-1014,Saucony,SNEAKERS PROGRID OMNI 9,Sneakers,160.00,160.00,,,7,https://www.biffi.com/products/sneakers-progrid-omni-9-s101245-1014
 piumino-leggero-corto-ripiegabile-lans-1a1010053048-21n,Moncler,PIUMINO LEGGERO CORTO RIPIEGABILE LANS,Giacche,960.00,960.00,,,4,https://www.biffi.com/products/piumino-leggero-corto-ripiegabile-lans-1a1010053048-21n
-scarponcino-milly-lisse-2329-13,Paraboot,SCARPONCINO MILLY LISSE,Mocassini e Slippers,515.00,515.00,,"41|41,5|42,5",10,https://www.biffi.com/products/scarponcino-milly-lisse-2329-13
+scarponcino-milly-lisse-2329-13,Paraboot,SCARPONCINO MILLY LISSE,Mocassini e Slippers,515.00,515.00,,"41,5|42,5",10,https://www.biffi.com/products/scarponcino-milly-lisse-2329-13
 mocassino-michael-poil-vache-1866-63,Paraboot,MOCASSINO 'MICHAEL POIL VACHE',Mocassini e Slippers,540.00,540.00,,"40|41,5|42|42,5|43|45",10,https://www.biffi.com/products/mocassino-michael-poil-vache-1866-63
 berretto-con-risvolto-e-logo-box-tnf-nf0a8che-jk31,The North Face,BERRETTO CON RISVOLTO E LOGO BOX TNF,Cappelli,33.00,33.00,,,1,https://www.biffi.com/products/berretto-con-risvolto-e-logo-box-tnf-nf0a8che-jk31
 cardigan-in-maglia-di-lana-fisherman-2604128m-233,Sacai,CARDIGAN IN MAGLIA DI LANA FISHERMAN,Maglieria,1435.00,1435.00,,,3,https://www.biffi.com/products/cardigan-in-maglia-di-lana-fisherman-2604128m-233
@@ -4879,7 +4879,7 @@ n-167-maglia-girocollo-please-goat-16720901tu01-goat,Extreme Cashmere X,N.167 MA
 borsa-beaded-small-bulb-hb0781-fa0530800,JW Anderson,BORSA BEADED SMALL BULB,Borse a spalla,550.00,550.00,,,1,https://www.biffi.com/products/borsa-beaded-small-bulb-hb0781-fa0530800
 stivaletti-ultra-mini-classic-1116109-black,Ugg,STIVALETTI ULTRA MINI CLASSIC,Stivali,180.00,180.00,,5|8,7,https://www.biffi.com/products/stivaletti-ultra-mini-classic-1116109-black
 tasman-ii-nubuck-1175070-darkchestnut,Ugg,TASMAN II NUBUCK,Mocassini e Slippers,145.00,145.00,,,7,https://www.biffi.com/products/tasman-ii-nubuck-1175070-darkchestnut
-jeans-low-loose-med-indigo-worn-in-a5566-0064,Levi Strauss & Co.,JEANS LOW LOOSE MED INDIGO WORN IN,Jeans,120.00,120.00,,28,8,https://www.biffi.com/products/jeans-low-loose-med-indigo-worn-in-a5566-0064
+jeans-low-loose-med-indigo-worn-in-a5566-0064,Levi Strauss & Co.,JEANS LOW LOOSE MED INDIGO WORN IN,Jeans,120.00,120.00,,,8,https://www.biffi.com/products/jeans-low-loose-med-indigo-worn-in-a5566-0064
 camicia-e-dalida-flanella-misto-lana-tlwe4021w0234abtp-t0012,TheLatest,CAMICIA E-DALIDA FLANELLA MISTO LANA,Camicie e Bluse,355.00,355.00,,,3,https://www.biffi.com/products/camicia-e-dalida-flanella-misto-lana-tlwe4021w0234abtp-t0012
 polo-in-cotone-8a7030084556-999,Moncler,POLO IN COTONE,T-Shirt,290.00,290.00,,,5,https://www.biffi.com/products/polo-in-cotone-8a7030084556-999
 ballerina-zora-bassa-1178111-chestnut,Ugg,BALLERINA ZORA BASSA,Ballerine,155.00,155.00,,,7,https://www.biffi.com/products/ballerina-zora-bassa-1178111-chestnut
@@ -4917,12 +4917,12 @@ n-491-maglia-scollo-a-v-pearl-49121701tu01-midnight,Extreme Cashmere X,N.491 MAG
 jeans-the-roller-sneak-104151611-spf-1,Mother,JEANS 'THE ROLLER SNEAK',Jeans,138.40,346.00,0.60,,8,https://www.biffi.com/products/jeans-the-roller-sneak-104151611-spf-1
 scarpe-xa-pro-3d-gore-tex-l49214300-blackblack,Salomon,SCARPE XA PRO 3D GORE-TEX,Sneakers,160.00,160.00,,"4,5|5|6|7,5|8|9|9,5",14,https://www.biffi.com/products/scarpe-xa-pro-3d-gore-tex-l49214300-blackblack
 pantaloni-in-twill-bg05-40004466,Briglia 1949,PANTALONI IN TWILL,Pantaloni,165.00,165.00,,46|48|52|54,6,https://www.biffi.com/products/pantaloni-in-twill-bg05-40004466
-h704-chelseaverifica-se-chelsea-o-polacchini-hxm7040gf00hg0-s808,Hogan,STIVALETTO H704 CHELSEA,Stivali,490.00,490.00,,"7|7,5|8|10",10,https://www.biffi.com/products/h704-chelseaverifica-se-chelsea-o-polacchini-hxm7040gf00hg0-s808
+h704-chelseaverifica-se-chelsea-o-polacchini-hxm7040gf00hg0-s808,Hogan,STIVALETTO H704 CHELSEA,Stivali,490.00,490.00,,"7|7,5|8",10,https://www.biffi.com/products/h704-chelseaverifica-se-chelsea-o-polacchini-hxm7040gf00hg0-s808
 31w43054dr1142-marlin,3X1,JEANS FLIP MARLIN,Jeans,118.00,295.00,0.60,26|28|29,8,https://www.biffi.com/products/31w43054dr1142-marlin
 camicetta-floreale-2608528-001,Sacai,CAMICETTA FLOREALE,Camicie e Bluse,288.00,720.00,0.60,,3,https://www.biffi.com/products/camicetta-floreale-2608528-001
 pantaloni-a-gamba-dritta-in-cady-cc844-ac002820,Alberto Biani,PANTALONI A GAMBA DRITTA IN CADY,Pantaloni,186.00,465.00,0.60,38|42|44|46,7,https://www.biffi.com/products/pantaloni-a-gamba-dritta-in-cady-cc844-ac002820
 pantaloni-a-gamba-dritta-cc891-co030876,Alberto Biani,PANTALONI A GAMBA DRITTA,Pantaloni,210.00,525.00,0.60,42|46,6,https://www.biffi.com/products/pantaloni-a-gamba-dritta-cc891-co030876
-trench-in-drill-di-cotone-e-denim-naw6252375l-gb11033,Fay,TRENCH IN DRILL DI COTONE E DENIM,Cappotti,399.20,998.00,0.60,L,4,https://www.biffi.com/products/trench-in-drill-di-cotone-e-denim-naw6252375l-gb11033
+trench-in-drill-di-cotone-e-denim-naw6252375l-gb11033,Fay,TRENCH IN DRILL DI COTONE E DENIM,Cappotti,399.20,998.00,0.60,,4,https://www.biffi.com/products/trench-in-drill-di-cotone-e-denim-naw6252375l-gb11033
 pantaloni-brandon-smithfield-i033746-895f,Carhartt WIP,PANTALONI BRANDON SMITHFIELD,Jeans,51.60,129.00,0.60,,4,https://www.biffi.com/products/pantaloni-brandon-smithfield-i033746-895f
 pantalone-denim-stampato-wqp903100-1,Junya Watanabe,PANTALONE DENIM STAMPATO,Jeans,322.00,805.00,0.60,M,4,https://www.biffi.com/products/pantalone-denim-stampato-wqp903100-1
 giacca-denim-stampata-wqj922100-1,Junya Watanabe,GIACCA DENIM STAMPATA,Giacche,474.00,1185.00,0.60,M|L,3,https://www.biffi.com/products/giacca-denim-stampata-wqj922100-1
@@ -7323,7 +7323,7 @@ ballerina-strascico-mw8525-p052666,Marsèll,BALLERINA STRASCICO,Ballerine,238.00
 giacca-di-lino-decostruita-br-alvin403-corda,Original Vintage,GIACCA DI LINO DECOSTRUITA,Giacche,124.00,310.00,0.60,,4,https://www.biffi.com/products/giacca-di-lino-decostruita-br-alvin403-corda
 giacca-monopetto-br-ermes407-blu,Original Vintage,GIACCA MONOPETTO,Giacche,144.00,360.00,0.60,,5,https://www.biffi.com/products/giacca-monopetto-br-ermes407-blu
 camicia-in-jersey-royce-bianco,Original Vintage,CAMICIA IN JERSEY,Camicie e Bluse,64.00,160.00,0.60,,4,https://www.biffi.com/products/camicia-in-jersey-royce-bianco
-ballerina-strascico-br-mw8525-p015454,Marsèll,BALLERINA STRASCICO,Ballerine,238.00,595.00,0.60,36,7,https://www.biffi.com/products/ballerina-strascico-br-mw8525-p015454
+ballerina-strascico-br-mw8525-p015454,Marsèll,BALLERINA STRASCICO,Ballerine,238.00,595.00,0.60,,7,https://www.biffi.com/products/ballerina-strascico-br-mw8525-p015454
 polo-in-jersey-herman-bianco,Original Vintage,POLO IN JERSEY,T-Shirt,56.00,140.00,0.60,,4,https://www.biffi.com/products/polo-in-jersey-herman-bianco
 sovracamicia-in-lino-ralf403-ink,Original Vintage,SOVRACAMICIA IN LINO,Giacche,124.00,310.00,0.60,,4,https://www.biffi.com/products/sovracamicia-in-lino-ralf403-ink
 pantaloni-chino-flin407-blu,Original Vintage,PANTALONI CHINO,Pantaloni,96.00,240.00,0.60,,5,https://www.biffi.com/products/pantaloni-chino-flin407-blu
@@ -8333,7 +8333,7 @@ maglia-cristine-br-2026022-il,Lisa Yang,MAGLIA CRISTINE,T-Shirt,116.00,290.00,0.
 camicia-a-fiori-br-211664427001-harborislandblue,Polo Ralph Lauren,CAMICIA OXFORD IN COTONE,Camicie e Bluse,66.00,165.00,0.60,,5,https://www.biffi.com/products/camicia-a-fiori-br-211664427001-harborislandblue
 anello-br-anmv0146a0-p652700c56,Marni,ANELLO,Gioielli,118.00,295.00,0.60,,1,https://www.biffi.com/products/anello-br-anmv0146a0-p652700c56
 felpa-con-zip-intera-br-211971699502-newirisblue,Polo Ralph Lauren,FELPA CON ZIP INTERA,Felpe,78.00,195.00,0.60,,4,https://www.biffi.com/products/felpa-con-zip-intera-br-211971699502-newirisblue
-genevra-t-shirt-br-2026311-ot,Lisa Yang,GENEVRA T-SHIRT,T-Shirt,168.00,280.00,0.40,2,4,https://www.biffi.com/products/genevra-t-shirt-br-2026311-ot
+genevra-t-shirt-br-2026311-ot,Lisa Yang,GENEVRA T-SHIRT,T-Shirt,168.00,280.00,0.40,,4,https://www.biffi.com/products/genevra-t-shirt-br-2026311-ot
 maglia-caisa-br-2026027-el,Lisa Yang,MAGLIA CAISA,Maglieria,140.00,350.00,0.60,0,3,https://www.biffi.com/products/maglia-caisa-br-2026027-el
 denim-mini-dress-br-rs26812sbl-blue,Self-Portrait,DENIM MINI DRESS,Abiti,144.00,360.00,0.60,,4,https://www.biffi.com/products/denim-mini-dress-br-rs26812sbl-blue
 maglione-br-rs26185tgr-grey,Self-Portrait,MAGLIONE,Maglieria,154.00,385.00,0.60,,4,https://www.biffi.com/products/maglione-br-rs26185tgr-grey
@@ -8650,11 +8650,11 @@ cappello-martigny-4022100-cr,Lisa Yang,CAPPELLO MARTIGNY,Cappelli,170.00,170.00,
 lwx1333-sg51,Barbour,GIACCA CATTON WAX,Giacche,560.00,560.00,,,5,https://www.biffi.com/products/lwx1333-sg51
 berretto-d1k750-797,Drumohr,BERRETTO IN CASHMERE,Cappelli,140.00,140.00,,,2,https://www.biffi.com/products/berretto-d1k750-797
 berretto-in-lana-brice-cardigan-k2132hw-k89,K-Way,BERRETTO IN LANA BRICE CARDIGAN,Cappelli,50.00,50.00,,,2,https://www.biffi.com/products/berretto-in-lana-brice-cardigan-k2132hw-k89
-pantaloni-bg05-40000246,Briglia 1949,PANTALONI,Pantaloni,160.00,160.00,,46|48|50|54,6,https://www.biffi.com/products/pantaloni-bg05-40000246
+pantaloni-bg05-40000246,Briglia 1949,PANTALONI,Pantaloni,160.00,160.00,,46|50|54,6,https://www.biffi.com/products/pantaloni-bg05-40000246
 cloudmonster-1-sneakers-3mf3074-1200,On Running,CLOUDMONSTER 1 SNEAKERS,Sneakers,180.00,180.00,,"8|8,5|9|10|10,5|11",9,https://www.biffi.com/products/cloudmonster-1-sneakers-3mf3074-1200
-pantaloni-bg05-4000270,Briglia 1949,PANTALONI,Pantaloni,160.00,160.00,,46|50|52|54,6,https://www.biffi.com/products/pantaloni-bg05-4000270
+pantaloni-bg05-4000270,Briglia 1949,PANTALONI,Pantaloni,160.00,160.00,,52|46|50|54,6,https://www.biffi.com/products/pantaloni-bg05-4000270
 pantaloni-in-twill-bg05-40004411,Briglia 1949,PANTALONI IN TWILL,Pantaloni,165.00,165.00,,46|48|50|52|54,6,https://www.biffi.com/products/pantaloni-in-twill-bg05-40004411
-pantaloni-bg05-4000253,Briglia 1949,PANTALONI,Pantaloni,160.00,160.00,,46|48|54,6,https://www.biffi.com/products/pantaloni-bg05-4000253
+pantaloni-bg05-4000253,Briglia 1949,PANTALONI,Pantaloni,160.00,160.00,,50|46|48|54,6,https://www.biffi.com/products/pantaloni-bg05-4000253
 cloudzone-sneakers-3mf1008-4315,On Running,CLOUDZONE SNEAKERS,Sneakers,150.00,150.00,,,9,https://www.biffi.com/products/cloudzone-sneakers-3mf1008-4315
 sneakers-cloudtilt-3we1005-0264,On Running,SNEAKERS CLOUDTILT,Sneakers,170.00,170.00,,,9,https://www.biffi.com/products/sneakers-cloudtilt-3we1005-0264
 jeans-568-loose-straight-29037-0160,Levi Strauss & Co.,JEANS 568 LOOSE STRAIGHT,Jeans,120.00,120.00,,36,7,https://www.biffi.com/products/jeans-568-loose-straight-29037-0160
@@ -8689,7 +8689,7 @@ rabanne-xk-link-collana-20hbb0015-met077p040-1,Rabanne,XK LINK COLLANA,Gioielli,
 rabanne-xl-link-double-hoop-orecchini-20hbb0024-met083p040-1,Rabanne,XL LINK DOUBLE HOOP ORECCHINI,Gioielli,320.00,320.00,,,1,https://www.biffi.com/products/rabanne-xl-link-double-hoop-orecchini-20hbb0024-met083p040-1
 1906-sneakers-m1906rer-whitesilver,New Balance,1906 SNEAKERS,Sneakers,160.00,160.00,,9,11,https://www.biffi.com/products/1906-sneakers-m1906rer-whitesilver
 astri-balaclava-4025302-cr,Lisa Yang,ASTRI BALACLAVA,Cappelli,220.00,220.00,,,1,https://www.biffi.com/products/astri-balaclava-4025302-cr
-pantaloni-jeans-a-gamba-curva-utility-4218b1355-tanpearlclear,Simone Rocha,PANTALONI JEANS A GAMBA CURVA UTILITY,Jeans,630.00,630.00,,6,3,https://www.biffi.com/products/pantaloni-jeans-a-gamba-curva-utility-4218b1355-tanpearlclear
+pantaloni-jeans-a-gamba-curva-utility-4218b1355-tanpearlclear,Simone Rocha,PANTALONI JEANS A GAMBA CURVA UTILITY,Jeans,630.00,630.00,,,3,https://www.biffi.com/products/pantaloni-jeans-a-gamba-curva-utility-4218b1355-tanpearlclear
 felpa-oversize-girocollo-con-logo-gup02711-p00263760513,Golden Goose,FELPA OVERSIZE GIROCOLLO CON LOGO,Felpe,370.00,370.00,,XXS|XS|S|M|L,6,https://www.biffi.com/products/felpa-oversize-girocollo-con-logo-gup02711-p00263760513
 borsa-tracolla-flap-s-fl13cc-brn,Hidesins,BORSA TRACOLLA FLAP S,Borse a mano,405.00,405.00,,TU,1,https://www.biffi.com/products/borsa-tracolla-flap-s-fl13cc-brn
 maglia-girocollo-mila-201726-azu,Lisa Yang,MAGLIA GIROCOLLO MILA,Maglieria,460.00,460.00,,00,4,https://www.biffi.com/products/maglia-girocollo-mila-201726-azu
@@ -8808,9 +8808,9 @@ gonna-ease-cashmere-stretch-2-26-38817401tu08-raven,Extreme Cashmere X,GONNA EAS
 1906-sneakerss-m1906ree-vermetallic,New Balance,1906 SNEAKERSS,Sneakers,160.00,160.00,,"4,5|5|5,5|6|6,5|7|7,5|8",10,https://www.biffi.com/products/1906-sneakerss-m1906ree-vermetallic
 top-senza-maniche-con-dettaglio-fiocco-54891362-deepred,Simone Rocha,TOP SENZA MANICHE CON DETTAGLIO FIOCCO,Top,955.00,955.00,,8,2,https://www.biffi.com/products/top-senza-maniche-con-dettaglio-fiocco-54891362-deepred
 maglietta-regular-fox-head-pm00107kj7026-p100,Maison Kitsuné,MAGLIETTA REGULAR FOX HEAD,T-Shirt,90.00,90.00,,,5,https://www.biffi.com/products/maglietta-regular-fox-head-pm00107kj7026-p100
-giacca-in-lana-e-cashmere-gima0335k0-utwa5000m40,Marni,GIACCA IN LANA E CASHMERE,Giacche,2200.00,2200.00,,40|42,3,https://www.biffi.com/products/giacca-in-lana-e-cashmere-gima0335k0-utwa5000m40
+giacca-in-lana-e-cashmere-gima0335k0-utwa5000m40,Marni,GIACCA IN LANA E CASHMERE,Giacche,2200.00,2200.00,,40,3,https://www.biffi.com/products/giacca-in-lana-e-cashmere-gima0335k0-utwa5000m40
 pantalone-velluto-1sa100-4687b402,Incotex,PANTALONE VELLUTO,Pantaloni,285.00,285.00,,30|31|33|34|38,8,https://www.biffi.com/products/pantalone-velluto-1sa100-4687b402
-pantaloni-cargo-in-cotone-nf0a8j6t-jk31,The North Face,PANTALONI CARGO IN COTONE,Pantaloni,100.00,100.00,,30|34,4,https://www.biffi.com/products/pantaloni-cargo-in-cotone-nf0a8j6t-jk31
+pantaloni-cargo-in-cotone-nf0a8j6t-jk31,The North Face,PANTALONI CARGO IN COTONE,Pantaloni,100.00,100.00,,30,4,https://www.biffi.com/products/pantaloni-cargo-in-cotone-nf0a8j6t-jk31
 body-tricot-bk03s66e2-193,Elisabetta Franchi,BODY TRICOT,Top,440.00,440.00,,38,5,https://www.biffi.com/products/body-tricot-bk03s66e2-193
 piumino-avenue-in-misto-cotone-m2261ab,Our Legacy,PIUMINO AVENUE IN MISTO COTONE,Giacche,930.00,930.00,,,4,https://www.biffi.com/products/piumino-avenue-in-misto-cotone-m2261ab
 blackwell-mwx0928-sg51,Barbour International,BLACKWELL,Giacche,525.00,525.00,,M,5,https://www.biffi.com/products/blackwell-mwx0928-sg51
@@ -8952,12 +8952,12 @@ mocassino-boat-in-pelle-stropicciata-gwf00883-f00831855381,Golden Goose,MOCASSIN
 giacca-scultorea-faux-fur-6182f1262-blackbrown,Simone Rocha,GIACCA SCULTOREA FAUX FUR,Giacche,1675.00,1675.00,,8,2,https://www.biffi.com/products/giacca-scultorea-faux-fur-6182f1262-blackbrown
 sneaker-f3054003-darkblueoffwhite,Axel Arigato,SNEAKER,Sneakers,255.00,255.00,,,7,https://www.biffi.com/products/sneaker-f3054003-darkblueoffwhite
 maglione-dolcevita-in-lana-l5w114tl-690,Drumohr,MAGLIONE DOLCEVITA IN LANA,Maglieria,225.00,225.00,,M|L,5,https://www.biffi.com/products/maglione-dolcevita-in-lana-l5w114tl-690
-maglione-dolcevita-in-lana-l5w114tl-125,Drumohr,MAGLIONE DOLCEVITA IN LANA,Maglieria,225.00,225.00,,XS|S,5,https://www.biffi.com/products/maglione-dolcevita-in-lana-l5w114tl-125
+maglione-dolcevita-in-lana-l5w114tl-125,Drumohr,MAGLIONE DOLCEVITA IN LANA,Maglieria,225.00,225.00,,XS,5,https://www.biffi.com/products/maglione-dolcevita-in-lana-l5w114tl-125
 felpa-girocollo-710766772004-andoverheather,Polo Ralph Lauren,FELPA GIROCOLLO,Felpe,185.00,185.00,,,5,https://www.biffi.com/products/felpa-girocollo-710766772004-andoverheather
 giacca-bomber-a002ru-v6oe01010,Bottega Veneta,GIACCA BOMBER,Giacche,2900.00,2900.00,,,4,https://www.biffi.com/products/giacca-bomber-a002ru-v6oe01010
 scarpe-cornaro-gomma-di26fwcom-f03n006tan,Diemme,SCARPE CORNARO GOMMA,Sneakers,479.00,479.00,,42|44,7,https://www.biffi.com/products/scarpe-cornaro-gomma-di26fwcom-f03n006tan
 borsa-tim-shopping-mini-xbwtima0100wka-b208,Tod's,BORSA TIM SHOPPING MINI,Borse a mano,1700.00,1700.00,,,1,https://www.biffi.com/products/borsa-tim-shopping-mini-xbwtima0100wka-b208
-maglione-dolcevita-in-lana-l5w114tl-790,Drumohr,MAGLIONE DOLCEVITA IN LANA,Maglieria,225.00,225.00,,XS,5,https://www.biffi.com/products/maglione-dolcevita-in-lana-l5w114tl-790
+maglione-dolcevita-in-lana-l5w114tl-790,Drumohr,MAGLIONE DOLCEVITA IN LANA,Maglieria,225.00,225.00,,M|XS,5,https://www.biffi.com/products/maglione-dolcevita-in-lana-l5w114tl-790
 scarpe-cornaro-di26fwcom-f02s018nut,Diemme,SCARPE CORNARO,Sneakers,449.00,449.00,,42|43,7,https://www.biffi.com/products/scarpe-cornaro-di26fwcom-f02s018nut
 mocassino-in-pelle-2621317100503-900,Dries Van Noten,MOCASSINO IN PELLE,Mocassini e Slippers,795.00,795.00,,36|37|38|39|40|41,7,https://www.biffi.com/products/mocassino-in-pelle-2621317100503-900
 curtis-jeans-in-turmoil-a648b-1279trnl,Agolde,CURTIS JEANS IN TURMOIL,Jeans,329.00,329.00,,29|30|31|32|33|34,7,https://www.biffi.com/products/curtis-jeans-in-turmoil-a648b-1279trnl
@@ -8983,7 +8983,7 @@ mocassini-naples-1031701-carafe,Birkenstock,MOCASSINI NAPLES,Sandali,160.00,160.
 sneaker-xt-6-l47444800-gray,Salomon,SNEAKER XT - 6,Sneakers,180.00,180.00,,,9,https://www.biffi.com/products/sneaker-xt-6-l47444800-gray
 scarpe-sofia-sling-vitello-g95605-95ricvitroyale,Gianvito Rossi,SCARPE SOFIA SLING VITELLO,Scarpe con Tacco,850.00,850.00,,"36|38|38,5|39|39,5|40",11,https://www.biffi.com/products/scarpe-sofia-sling-vitello-g95605-95ricvitroyale
 dice-slip-on-f2307001-blackwhite,Axel Arigato,DICE SLIP ON,Sneakers,255.00,255.00,,,7,https://www.biffi.com/products/dice-slip-on-f2307001-blackwhite
-felpa-con-cappuccio-710766778006-andoverheather,Polo Ralph Lauren,FELPA CON CAPPUCCIO,Felpe,195.00,195.00,,XL,5,https://www.biffi.com/products/felpa-con-cappuccio-710766778006-andoverheather
+felpa-con-cappuccio-710766778006-andoverheather,Polo Ralph Lauren,FELPA CON CAPPUCCIO,Felpe,195.00,195.00,,,5,https://www.biffi.com/products/felpa-con-cappuccio-710766778006-andoverheather
 maglia-a-maniche-lunghe-710766772003-cruisenavy,Polo Ralph Lauren,MAGLIA A MANICHE LUNGHE,Felpe,185.00,185.00,,,5,https://www.biffi.com/products/maglia-a-maniche-lunghe-710766772003-cruisenavy
 felpa-con-zip-710813297004-cruisenavy,Polo Ralph Lauren,FELPA CON ZIP,Felpe,200.00,200.00,,,5,https://www.biffi.com/products/felpa-con-zip-710813297004-cruisenavy
 borsa-in-suede-apa-sacca-micro-xbwapael000xbl-6l69,Tod's,BORSA IN SUEDE APA SACCA MICRO,Borse a mano,1200.00,1200.00,,,1,https://www.biffi.com/products/borsa-in-suede-apa-sacca-micro-xbwapael000xbl-6l69
@@ -9583,7 +9583,7 @@ piccola-borsa-tote-in-nylon-2601098s-531,Sacai,PICCOLA BORSA TOTE IN NYLON,Borse
 t-shirt-con-logo-gros-grain-tsm00133aj00226-100,Jacquemus,T-SHIRT CON LOGO GROS GRAIN,T-Shirt,68.00,170.00,0.60,,5,https://www.biffi.com/products/t-shirt-con-logo-gros-grain-tsm00133aj00226-100
 cardigan-in-maglia-e-nylon-br-2608309-233,Sacai,CARDIGAN IN MAGLIA E NYLON,Maglieria,486.00,1215.00,0.60,,3,https://www.biffi.com/products/cardigan-in-maglia-e-nylon-br-2608309-233
 felpa-zip-e-cappuccio-2608343-233,Sacai,FELPA ZIP E CAPPUCCIO,Felpe,354.00,885.00,0.60,,4,https://www.biffi.com/products/felpa-zip-e-cappuccio-2608343-233
-felpa-girocollo-cotone-e-nylon-scm326-212,Sacai,FELPA GIROCOLLO COTONE E NYLON,Felpe,238.00,595.00,0.60,3,4,https://www.biffi.com/products/felpa-girocollo-cotone-e-nylon-scm326-212
+felpa-girocollo-cotone-e-nylon-scm326-212,Sacai,FELPA GIROCOLLO COTONE E NYLON,Felpe,238.00,595.00,0.60,,4,https://www.biffi.com/products/felpa-girocollo-cotone-e-nylon-scm326-212
 portafoglio-tri-fold-con-moschettone-br-2601109s-001,Sacai,PORTAFOGLIO TRI-FOLD CON MOSCHETTONE,Portachiavi,222.00,555.00,0.60,TU,1,https://www.biffi.com/products/portafoglio-tri-fold-con-moschettone-br-2601109s-001
 jeans-in-denim-lavorato-dt0126-pg1933433,JW Anderson,JEANS IN DENIM LAVORATO,Jeans,236.00,590.00,0.60,,6,https://www.biffi.com/products/jeans-in-denim-lavorato-dt0126-pg1933433
 borsa-loafer-piccola-hb0762-la0383999,JW Anderson,BORSA LOAFER PICCOLA,Borse a spalla,500.00,1250.00,0.60,,1,https://www.biffi.com/products/borsa-loafer-piccola-hb0762-la0383999
@@ -9742,7 +9742,7 @@ parka-corto-in-cotone-serin-1a00028599md-836,Moncler,PARKA CORTO IN COTONE SERIN
 piumino-corto-abbadia-1a001405963v-999,Moncler,PIUMINO CORTO ABBADIA,Cappotti,1190.00,1190.00,,,6,https://www.biffi.com/products/piumino-corto-abbadia-1a001405963v-999
 hailey-blazer-290p18222001-porcini,Ralph Lauren Collection,HAILEY BLAZER,Giacche,2300.00,2300.00,,,4,https://www.biffi.com/products/hailey-blazer-290p18222001-porcini
 piumino-corto-niveole-jacket-1a00031597eu-999,Moncler,PIUMINO CORTO NIVEOLE JACKET,Cappotti,1590.00,1590.00,,,6,https://www.biffi.com/products/piumino-corto-niveole-jacket-1a00031597eu-999
-maglione-oversize-girocollo-2604069m-605,Sacai,MAGLIONE OVERSIZE GIROCOLLO,Maglieria,940.00,940.00,,1|2,17,https://www.biffi.com/products/maglione-oversize-girocollo-2604069m-605
+maglione-oversize-girocollo-2604069m-605,Sacai,MAGLIONE OVERSIZE GIROCOLLO,Maglieria,940.00,940.00,,1,17,https://www.biffi.com/products/maglione-oversize-girocollo-2604069m-605
 stivaletto-chelsea-gomma-74l-xxw74l0jk20re0-s808,Tod's,STIVALETTO CHELSEA GOMMA 74L,Stivali,790.00,790.00,,,10,https://www.biffi.com/products/stivaletto-chelsea-gomma-74l-xxw74l0jk20re0-s808
 maglia-ruth-a-maniche-corte-ruth-redmelange,Loulou de Saison,MAGLIA RUTH A MANICHE CORTE,Maglieria,330.00,330.00,,,5,https://www.biffi.com/products/maglia-ruth-a-maniche-corte-ruth-redmelange
 borsa-lotus-mini-tote-h2056-726358,Khaite,BORSA LOTUS MINI TOTE,Borse a spalla,2290.00,2290.00,,,1,https://www.biffi.com/products/borsa-lotus-mini-tote-h2056-726358
@@ -9791,7 +9791,7 @@ running-marathon-sneakers-gmf01071-f00833350857,Golden Goose,RUNNING MARATHON SN
 super-star-sabot-shearling-gwf00110-f00712610224,Golden Goose,SUPER STAR SABOT SHEARLING,Sneakers,630.00,630.00,,,6,https://www.biffi.com/products/super-star-sabot-shearling-gwf00110-f00712610224
 borsa-campana-piccola-854248-v5zz03783,Bottega Veneta,BORSA CAMPANA PICCOLA,Borse a mano,3800.00,3800.00,,,1,https://www.biffi.com/products/borsa-campana-piccola-854248-v5zz03783
 piumino-corto-verith-1a00004599q0-780,Moncler,PIUMINO CORTO VERITH,Cappotti,1400.00,1400.00,,,6,https://www.biffi.com/products/piumino-corto-verith-1a00004599q0-780
-super-star-sneakers-gmf00102-f00872883408,Golden Goose,SUPER STAR SNEAKERS,Sneakers,520.00,520.00,,,8,https://www.biffi.com/products/super-star-sneakers-gmf00102-f00872883408
+super-star-sneakers-gmf00102-f00872883408,Golden Goose,SUPER STAR SNEAKERS,Sneakers,520.00,520.00,,43,8,https://www.biffi.com/products/super-star-sneakers-gmf00102-f00872883408
 pantaloni-sibilla-velvet-pier-hew03376gf184px-t0247,Haikure,PANTALONI SIBILLA VELVET PIER,Pantaloni,295.00,295.00,,25|26|28,7,https://www.biffi.com/products/pantaloni-sibilla-velvet-pier-hew03376gf184px-t0247
 pantaloni-caperdoni-ds26wi09-bc006gs91sz,Missoni,PANTALONI CAPERDONI,Pantaloni,1391.00,1391.00,,,3,https://www.biffi.com/products/pantaloni-caperdoni-ds26wi09-bc006gs91sz
 borsa-notturno-843893-v5zz42588,Bottega Veneta,BORSA NOTTURNO,Borse a spalla,2100.00,2100.00,,,1,https://www.biffi.com/products/borsa-notturno-843893-v5zz42588
@@ -9806,7 +9806,7 @@ ball-star-sneakers-cocco-gmf00117-f00873515985,Golden Goose,BALL STAR SNEAKERS C
 decollete-cari-snake-print-a11pu0667073030226-moss,Aeyde,DECOLLETÉ CARI SNAKE PRINT,Scarpe con Tacco,345.00,345.00,,,6,https://www.biffi.com/products/decollete-cari-snake-print-a11pu0667073030226-moss
 borsa-gmt-sacca-mini-metal-dots-in-suede-xbwgmte0100oco-c823,Tod's,BORSA GMT SACCA MINI METAL DOTS IN SUEDE,Borse a spalla,1300.00,1300.00,,TU,1,https://www.biffi.com/products/borsa-gmt-sacca-mini-metal-dots-in-suede-xbwgmte0100oco-c823
 giacca-in-nylon-twill-2608582-601,Sacai,GIACCA IN NYLON TWILL,Giacche,1435.00,1435.00,,1|3,4,https://www.biffi.com/products/giacca-in-nylon-twill-2608582-601
-h669-chelsea-gambale-lana-hxw6690fx90hg0-c424,Hogan,H669 CHELSEA GAMBALE LANA,Sneakers,550.00,550.00,,"36,5|37|37,5",10,https://www.biffi.com/products/h669-chelsea-gambale-lana-hxw6690fx90hg0-c424
+h669-chelsea-gambale-lana-hxw6690fx90hg0-c424,Hogan,H669 CHELSEA GAMBALE LANA,Sneakers,550.00,550.00,,"37,5|36,5|37",10,https://www.biffi.com/products/h669-chelsea-gambale-lana-hxw6690fx90hg0-c424
 gonna-midi-poppy-cotton-jacquard-pf26s1390082001-camel,Erdem,GONNA MIDI POPPY COTTON JACQUARD,Gonne,1395.00,1395.00,,8,4,https://www.biffi.com/products/gonna-midi-poppy-cotton-jacquard-pf26s1390082001-camel
 giacca-corta-con-cappuccio-2f00002599mw-778,Moncler,GIACCA CORTA CON CAPPUCCIO,Giacche,750.00,750.00,,,4,https://www.biffi.com/products/giacca-corta-con-cappuccio-2f00002599mw-778
 dice-lo-sneakers-f1697006-beigelightgrey,Axel Arigato,DICE LO SNEAKERS,Sneakers,245.00,245.00,,41,6,https://www.biffi.com/products/dice-lo-sneakers-f1697006-beigelightgrey
@@ -10012,9 +10012,9 @@ borsa-h01x-hobo-verticale-kbw01xs0200th1-b999,Hogan,BORSA H01X HOBO VERTICALE,Bo
 felpa-con-cappuccio-polo-bear-211b17799001-warmwhite,Polo Ralph Lauren,FELPA CON CAPPUCCIO POLO BEAR,Felpe,295.00,295.00,,,4,https://www.biffi.com/products/felpa-con-cappuccio-polo-bear-211b17799001-warmwhite
 borsa-la-passeggiata-small-top-handle-250wah00058-lbt070aa002,The Attico,BORSA 'LA PASSEGGIATA SMALL' TOP HANDLE,Borse a spalla,1350.00,1350.00,,,1,https://www.biffi.com/products/borsa-la-passeggiata-small-top-handle-250wah00058-lbt070aa002
 soul-star-sneakers-gmf00464-f00504911629,Golden Goose,SOUL-STAR SNEAKERS,Sneakers,395.00,395.00,,40|41|42|43|45,8,https://www.biffi.com/products/soul-star-sneakers-gmf00464-f00504911629
-sneakers-hogan-hyperlight-allacciato-h-hxm5630fr30s9g-0fab,Hogan,SNEAKERS HOGAN HYPERLIGHT ALLACCIATO H,Sneakers,450.00,450.00,,7|10|11,10,https://www.biffi.com/products/sneakers-hogan-hyperlight-allacciato-h-hxm5630fr30s9g-0fab
+sneakers-hogan-hyperlight-allacciato-h-hxm5630fr30s9g-0fab,Hogan,SNEAKERS HOGAN HYPERLIGHT ALLACCIATO H,Sneakers,450.00,450.00,,9|7|10|11,10,https://www.biffi.com/products/sneakers-hogan-hyperlight-allacciato-h-hxm5630fr30s9g-0fab
 ballerine-stella-slipper-steleabla-black,Le Monde Béryl,BALLERINE STELLA SLIPPER,Ballerine,505.00,505.00,,36,7,https://www.biffi.com/products/ballerine-stella-slipper-steleabla-black
-maglia-tricot-mk05b66e2-ev9,Elisabetta Franchi,MAGLIA TRICOT,Maglieria,350.00,350.00,,44,5,https://www.biffi.com/products/maglia-tricot-mk05b66e2-ev9
+maglia-tricot-mk05b66e2-ev9,Elisabetta Franchi,MAGLIA TRICOT,Maglieria,350.00,350.00,,,5,https://www.biffi.com/products/maglia-tricot-mk05b66e2-ev9
 pantaloni-the-anchor-pant-2011238-lemo,Frame,PANTALONI THE ANCHOR PANT,Jeans,335.00,335.00,,,9,https://www.biffi.com/products/pantaloni-the-anchor-pant-2011238-lemo
 maglia-tricot-mk05b66e2-110,Elisabetta Franchi,MAGLIA TRICOT,Maglieria,350.00,350.00,,,6,https://www.biffi.com/products/maglia-tricot-mk05b66e2-110
 super-star-sneakers-gwf00101-f00874612526,Golden Goose,SUPER STAR SNEAKERS,Sneakers,520.00,520.00,,,7,https://www.biffi.com/products/super-star-sneakers-gwf00101-f00874612526
@@ -10034,7 +10034,7 @@ sneakers-hogan-hyperlight-allacciato-h-hxm5630fr30s9g-739z,Hogan,SNEAKERS HOGAN 
 sneakers-h668-slip-on-hxm6680fw606rn-c424,Hogan,SNEAKERS H668 SLIP ON,Sneakers,420.00,420.00,,"8|9|10|10,5",10,https://www.biffi.com/products/sneakers-h668-slip-on-hxm6680fw606rn-c424
 sneakers-h668-allacciato-h-banda-hxm6680fz00vgm-548s,Hogan,SNEAKERS H668 ALLACCIATO H BANDA,Sneakers,420.00,420.00,,"8,5|9|9,5|10|11",10,https://www.biffi.com/products/sneakers-h668-allacciato-h-banda-hxm6680fz00vgm-548s
 borsa-madison-876648-v6jg01671,Bottega Veneta,BORSA MADISON,Borse a spalla,4100.00,4100.00,,,1,https://www.biffi.com/products/borsa-madison-876648-v6jg01671
-sneakers-h669-allacciato-h-hxw6690fr30u5w-0cp3,Hogan,SNEAKERS H669 ALLACCIATO H,Sneakers,470.00,470.00,,"37,5|38|38,5|40|41",11,https://www.biffi.com/products/sneakers-h669-allacciato-h-hxw6690fr30u5w-0cp3
+sneakers-h669-allacciato-h-hxw6690fr30u5w-0cp3,Hogan,SNEAKERS H669 ALLACCIATO H,Sneakers,470.00,470.00,,"38|38,5|40|41",11,https://www.biffi.com/products/sneakers-h669-allacciato-h-hxw6690fr30u5w-0cp3
 floor01-ballerina-flat-261wsh00871-lbt040aa773,The Attico,'FLOOR01' BALLERINA FLAT,Ballerine,590.00,590.00,,"36,5|37|37,5|38|40",9,https://www.biffi.com/products/floor01-ballerina-flat-261wsh00871-lbt040aa773
 h700-mocassino-hxw7000fv50bye-s610,Hogan,H700 MOCASSINO,Mocassini e Slippers,450.00,450.00,,36|37|39,8,https://www.biffi.com/products/h700-mocassino-hxw7000fv50bye-s610
 borsa-h01x-hobo-verticale-kbw01xs0200ugm-s410,Hogan,BORSA H01X HOBO VERTICALE,Borse a spalla,620.00,620.00,,TU,1,https://www.biffi.com/products/borsa-h01x-hobo-verticale-kbw01xs0200ugm-s410
@@ -10217,7 +10217,7 @@ borsa-andiamo-piccola-766014-vcpp12272,Bottega Veneta,BORSA  ANDIAMO PICCOLA,Bor
 borsa-knot-lock-817191-v08z02190,Bottega Veneta,BORSA KNOT LOCK,Borse a spalla,3300.00,3300.00,,TU,1,https://www.biffi.com/products/borsa-knot-lock-817191-v08z02190
 borsa-piccola-andiamo-766014-v5zz11672,Bottega Veneta,BORSA PICCOLA ANDIAMO,Borse a mano,4100.00,4100.00,,,1,https://www.biffi.com/products/borsa-piccola-andiamo-766014-v5zz11672
 cappello-bucket-in-nylon-twill-2601174s-531,Sacai,CAPPELLO BUCKET IN NYLON TWILL,Cappelli,330.00,330.00,,1,3,https://www.biffi.com/products/cappello-bucket-in-nylon-twill-2601174s-531
-stivali-in-pelle-kalila-s10054901-black,Alohas,STIVALI IN PELLE KALILA,Stivali,280.00,280.00,,36|38|39|41,7,https://www.biffi.com/products/stivali-in-pelle-kalila-s10054901-black
+stivali-in-pelle-kalila-s10054901-black,Alohas,STIVALI IN PELLE KALILA,Stivali,280.00,280.00,,36|39|41,7,https://www.biffi.com/products/stivali-in-pelle-kalila-s10054901-black
 borsa-tote-tiny-falabella-alter-suede-391698-wp05434000,Stella McCartney,BORSA TOTE TINY FALABELLA ALTER SUEDE,Borse a spalla,975.00,975.00,,TU,1,https://www.biffi.com/products/borsa-tote-tiny-falabella-alter-suede-391698-wp05434000
 stivale-in-pelle-scamosciata-kalila-s10117302-suedebrown,Alohas,STIVALE IN PELLE SCAMOSCIATA KALILA,Stivali,300.00,300.00,,36|38|39,7,https://www.biffi.com/products/stivale-in-pelle-scamosciata-kalila-s10117302-suedebrown
 stivale-in-pelle-effetto-vintage-sajan-s10055001-black,Alohas,STIVALE IN PELLE EFFETTO VINTAGE SAJAN,Stivali,280.00,280.00,,,7,https://www.biffi.com/products/stivale-in-pelle-effetto-vintage-sajan-s10055001-black
@@ -10228,7 +10228,7 @@ jeans-gamba-larga-873088-v6sl04300,Bottega Veneta,JEANS GAMBA LARGA,Jeans,1000.0
 ball-star-sneakers-gmf00117-f00377110283,Golden Goose,BALL STAR SNEAKERS,Sneakers,485.00,485.00,,,8,https://www.biffi.com/products/ball-star-sneakers-gmf00117-f00377110283
 borsa-grace-piccola-pxbmwf61413-gae,A.P.C.,BORSA GRACE PICCOLA,Borse a spalla,680.00,680.00,,,1,https://www.biffi.com/products/borsa-grace-piccola-pxbmwf61413-gae
 jeans-le-slim-palazzo-lsp814-hnym,Frame,JEANS LE SLIM PALAZZO,Jeans,325.00,325.00,,24|25,10,https://www.biffi.com/products/jeans-le-slim-palazzo-lsp814-hnym
-jeans-the-saturday-1025728-shll,Frame,JEANS THE SATURDAY,Jeans,335.00,335.00,,26|27|28|29|30,9,https://www.biffi.com/products/jeans-the-saturday-1025728-shll
+jeans-the-saturday-1025728-shll,Frame,JEANS THE SATURDAY,Jeans,335.00,335.00,,26|27|29|30,9,https://www.biffi.com/products/jeans-the-saturday-1025728-shll
 moncler-piumino-montcla-1b56900c0300-999,Moncler,PIUMINO MONTCLA,Cappotti,1670.00,1670.00,,,5,https://www.biffi.com/products/moncler-piumino-montcla-1b56900c0300-999
 hereu-soller-sport-mocassini-wfsosp-black,Hereu,SOLLER SPORT MOCASSINI,Mocassini e Slippers,196.00,490.00,0.60,,7,https://www.biffi.com/products/hereu-soller-sport-mocassini-wfsosp-black
 loulou-de-saison-kaia-lds-cardigan-kaialds-ivory,Loulou de Saison,KAIA LDS CARDIGAN,Maglieria,196.00,490.00,0.60,,4,https://www.biffi.com/products/loulou-de-saison-kaia-lds-cardigan-kaialds-ivory
@@ -10464,7 +10464,7 @@ abito-lungo-a-sottoveste-in-paillettes-116139265-265,Rotate,ABITO LUNGO A SOTTOV
 maglietta-classica-con-stampa-pf26jts00115-black,Casablanca,MAGLIETTA CLASSICA CON STAMPA,T-Shirt,250.00,250.00,,,5,https://www.biffi.com/products/maglietta-classica-con-stampa-pf26jts00115-black
 camicia-tyers-i036807-3trxx,Carhartt WIP,CAMICIA TYERS,Camicie e Bluse,99.00,99.00,,L|S,4,https://www.biffi.com/products/camicia-tyers-i036807-3trxx
 felpa-con-cappuccio-painter-i036913-47ej,Carhartt WIP,FELPA CON CAPPUCCIO PAINTER,Felpe,159.00,159.00,,S,4,https://www.biffi.com/products/felpa-con-cappuccio-painter-i036913-47ej
-t-shirt-in-maglia-scollo-a-v-cvmd0170s0-ufz415fln60,Marni,T-SHIRT IN MAGLIA SCOLLO A V,Maglieria,795.00,795.00,,40|42,3,https://www.biffi.com/products/t-shirt-in-maglia-scollo-a-v-cvmd0170s0-ufz415fln60
+t-shirt-in-maglia-scollo-a-v-cvmd0170s0-ufz415fln60,Marni,T-SHIRT IN MAGLIA SCOLLO A V,Maglieria,795.00,795.00,,40,3,https://www.biffi.com/products/t-shirt-in-maglia-scollo-a-v-cvmd0170s0-ufz415fln60
 circular-t-shirt-jt0307-pg1936241-1,JW Anderson,CIRCULAR T-SHIRT,T-Shirt,150.00,150.00,,S|M|L,4,https://www.biffi.com/products/circular-t-shirt-jt0307-pg1936241-1
 gonna-a-pieghe-goma0851a2-utp81600v89,Marni,GONNA A PIEGHE,Gonne,950.00,950.00,,,3,https://www.biffi.com/products/gonna-a-pieghe-goma0851a2-utp81600v89
 maxi-abito-svasato-in-pizzo-1162692694-2694,Rotate,MAXI ABITO SVASATO IN PIZZO,Abiti,350.00,350.00,,36,5,https://www.biffi.com/products/maxi-abito-svasato-in-pizzo-1162692694-2694
@@ -10938,7 +10938,7 @@ cintura-br-0935-blu,Alberto Luti,CINTURA,Cinture,120.00,120.00,,85|90|105,5,http
 cintura-br-0935-moro,Alberto Luti,CINTURA,Cinture,120.00,120.00,,,5,https://www.biffi.com/products/cintura-br-0935-moro
 cintura-br-02235-moro,Alberto Luti,CINTURA,Cinture,120.00,120.00,,,5,https://www.biffi.com/products/cintura-br-02235-moro
 cintura-br-0935-bruciato,Alberto Luti,CINTURA,Cinture,120.00,120.00,,,5,https://www.biffi.com/products/cintura-br-0935-bruciato
-cintura-br-0535-moro,Alberto Luti,CINTURA,Cinture,120.00,120.00,,85,6,https://www.biffi.com/products/cintura-br-0535-moro
+cintura-br-0535-moro,Alberto Luti,CINTURA,Cinture,120.00,120.00,,85|100,6,https://www.biffi.com/products/cintura-br-0535-moro
 cintura-br-02235-nero,Alberto Luti,CINTURA,Cinture,120.00,120.00,,,5,https://www.biffi.com/products/cintura-br-02235-nero
 cintura-0535-nero,Alberto Luti,CINTURA,Cinture,120.00,120.00,,,6,https://www.biffi.com/products/cintura-0535-nero
 felpa-a-strati-con-cappuccio-scw231-212,Sacai,FELPA A STRATI CON CAPPUCCIO,Felpe,795.00,795.00,,,4,https://www.biffi.com/products/felpa-a-strati-con-cappuccio-scw231-212
@@ -11175,7 +11175,7 @@ goes-botanical-maglia-collo-alto-lana-extra-fine-142-3346,Goes Botanical,MAGLIA 
 meta-campania-merino-polo-lfp001-mmwo001ff3,Meta Campania,MERINO POLO,Maglieria,440.00,1100.00,0.60,S|M,3,https://www.biffi.com/products/meta-campania-merino-polo-lfp001-mmwo001ff3
 meta-campania-cashmere-polo-smp002-wsws002313,Meta Campania,CASHMERE POLO,T-Shirt,440.00,1100.00,0.60,S|M,3,https://www.biffi.com/products/meta-campania-cashmere-polo-smp002-wsws002313
 goes-botanical-maglia-collo-alto-in-lana-extrafine-142-nero,Goes Botanical,MAGLIA COLLO ALTO IN LANA EXTRAFINE,Maglieria,134.00,335.00,0.60,,5,https://www.biffi.com/products/goes-botanical-maglia-collo-alto-in-lana-extrafine-142-nero
-junya-watanabe-giacca-in-pelle-sintetica-jpj005051-1,Junya Watanabe,GIACCA IN PELLE SINTETICA,Giacche,772.00,1930.00,0.60,,3,https://www.biffi.com/products/junya-watanabe-giacca-in-pelle-sintetica-jpj005051-1
+junya-watanabe-giacca-in-pelle-sintetica-jpj005051-1,Junya Watanabe,GIACCA IN PELLE SINTETICA,Giacche,772.00,1930.00,0.60,S,3,https://www.biffi.com/products/junya-watanabe-giacca-in-pelle-sintetica-jpj005051-1
 polo-ralph-lauren-427961946003-cuoio,Polo Ralph Lauren,PORTAFOGLIO E BORSA CON CATENA IN PELLE POLO ID,Borse a spalla,138.00,345.00,0.60,,1,https://www.biffi.com/products/polo-ralph-lauren-427961946003-cuoio
 jacquemus-la-pochette-rond-carre-baw00356ac27l14-480,Jacquemus,LA POCHETTE ROND CARRE,Borse a mano,340.00,850.00,0.60,,1,https://www.biffi.com/products/jacquemus-la-pochette-rond-carre-baw00356ac27l14-480
 drole-de-monsieur-cappello-da-baseball-br-br-permcp151-co138bl,Drôle De Monsieur,CAPPELLO DA BASEBALL,Cappelli,30.00,75.00,0.60,,1,https://www.biffi.com/products/drole-de-monsieur-cappello-da-baseball-br-br-permcp151-co138bl

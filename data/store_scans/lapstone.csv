@@ -1,4 +1,14 @@
 handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,url
+jordan-14-retro-chartreuse-td,RELEASE 1/14,"JORDAN 14 RETRO ""CHARTREUSE"" (TD)",FOOTWEAR,80.00,80.00,,,1,https://www.lapstoneandhammer.com/products/jordan-14-retro-chartreuse-td
+jordan-14-retro-chartreuse-ps,RELEASE 1/14,"JORDAN 14 RETRO ""CHARTREUSE"" (PS)",FOOTWEAR,95.00,95.00,,,1,https://www.lapstoneandhammer.com/products/jordan-14-retro-chartreuse-ps
+air-jordan-14-retro-chartreuse-gs,RELEASE 1/14,"AIR JORDAN 14 RETRO ""CHARTREUSE"" (GS)",FOOTWEAR,155.00,155.00,,,1,https://www.lapstoneandhammer.com/products/air-jordan-14-retro-chartreuse-gs
+air-jordan-14-retro-chartreuse,RELEASE 1/14,"AIR JORDAN 14 RETRO ""CHARTREUSE""",FOOTWEAR,215.00,215.00,,,1,https://www.lapstoneandhammer.com/products/air-jordan-14-retro-chartreuse
+iz3884_001,JORDAN,"AIR JORDAN 14 LOW ""BLACK PACK""",APPAREL,245.00,245.00,,4.5|5|5.5|6|6.5|7.5|8|8.5|9,20,https://www.lapstoneandhammer.com/products/iz3884_001
+l2s15q100020-s0474_v005g,STONE ISLAND,Q100020 ULTRALIGHT NYLON STRETCH-TC - MILITARY GREEN,APPAREL,915.00,915.00,,M|L|XL|2XL,4,https://www.lapstoneandhammer.com/products/l2s15q100020-s0474_v005g
+l2s15q100006-s0b22_v0078,STONE ISLAND,Q100006 SOFT-SHELL-R_E.DYE® TECHNOLOGY BOMBER - COAL GREY,APPAREL,895.00,915.00,0.02,M|L|XL|2XL,4,https://www.lapstoneandhammer.com/products/l2s15q100006-s0b22_v0078
+l2s152100026-s0057_v015g,STONE ISLAND,SS T-SHIRT - MILITARY GREEN,APPAREL,250.00,250.00,,M|L|XL|2XL,4,https://www.lapstoneandhammer.com/products/l2s152100026-s0057_v015g
+l2s155100055-s02a3_v0m94,STONE ISLAND,LOOSE FIT CREWNECK SWEATER - BISCUIT MELANGE,APPAREL,595.00,595.00,,XL|2XL,4,https://www.lapstoneandhammer.com/products/l2s155100055-s02a3_v0m94
+384665_108,JORDAN,"AIR JORDAN 6 RETRO (GS) ""OREO""",FOOTWEAR,155.00,155.00,,4.5Y|5.5Y|6Y,7,https://www.lapstoneandhammer.com/products/384665_108
 192ho256211f_charcoal-heather,FEAR OF GOD ESSENTIALS,EMBOSSED ESSENTIALS CLASSIC HOODIE - CHARCOAL HEATHER,APPAREL,150.00,150.00,,XL|2XL,6,https://www.lapstoneandhammer.com/products/192ho256211f_charcoal-heather
 192sp266912f_seal,FEAR OF GOD ESSENTIALS,PROPERTY LOUNGE  HALF ZIP HOODIE - SEAL,APPAREL,185.00,185.00,,L,7,https://www.lapstoneandhammer.com/products/192sp266912f_seal
 130sp258041f_timber,FEAR OF GOD ESSENTIALS,VINTAGE SWEATPANT - TIMBER,APPAREL,110.00,110.00,,M,6,https://www.lapstoneandhammer.com/products/130sp258041f_timber
@@ -14,8 +24,8 @@ dw-6900sp26-6cr_pearl,G-SHOCK,"Sneaker Politics x G-Shock DW6900SP26-6 ""OYSTER"
 2604lip1000_black,AKOMI,LEATHER LIPUTA LOW - BLACK,FOOTWEAR,295.00,295.00,,5|6|7|8|9|10|11|12|13,9,https://www.lapstoneandhammer.com/products/2604lip1000_black
 2604lip1001_black-black-black,AKOMI,"LEATHER LIPUTA LOW ""TRIPLE BLACK""",FOOTWEAR,295.00,295.00,,6|7|8|9|10|11|12|13,9,https://www.lapstoneandhammer.com/products/2604lip1001_black-black-black
 2604lip1002_white-black,AKOMI,SNAKESKIN LIPUTA LOW - BLACK / WHITE,FOOTWEAR,295.00,295.00,,7|8|9|10|11|12|13,7,https://www.lapstoneandhammer.com/products/2604lip1002_white-black
-ix8479_010,JORDAN,"AIR JORDAN 8 RETRO ""KNICKS""",FOOTWEAR,215.00,215.00,,8|8.5|9|9.5|10|10.5|11|11.5|12|13,14,https://www.lapstoneandhammer.com/products/ix8479_010
-l49212400_capioca-spellbound,SALOMON,XT-6 - TAPIOCA / SPELLBOUND,FOOTWEAR,185.00,185.00,,6|6.5|7.5|8|8.5|9|9.5|10,14,https://www.lapstoneandhammer.com/products/l49212400_capioca-spellbound
+ix8479_010,JORDAN,"AIR JORDAN 8 RETRO ""KNICKS""",FOOTWEAR,215.00,215.00,,,14,https://www.lapstoneandhammer.com/products/ix8479_010
+l49212400_capioca-spellbound,SALOMON,XT-6 - TAPIOCA / SPELLBOUND,FOOTWEAR,185.00,185.00,,6|6.5|7.5|8|9|9.5|10,14,https://www.lapstoneandhammer.com/products/l49212400_capioca-spellbound
 air-force-1-mid-07-a5-enigma-stone,RELEASE 1/1,"AIR FORCE 1 MID '07 A5 ""ENIGMA STONE""",FOOTWEAR,150.00,150.00,,,1,https://www.lapstoneandhammer.com/products/air-force-1-mid-07-a5-enigma-stone
 tb0a2nrwama_medium-brown-camo,TIMBERLAND,WATERPROOF FIELD BOOT W/GTX - BROWN FULL-GRAIN / CAMO,FOOTWEAR,200.00,230.00,0.13,8|8.5|9|9.5|10|10.5|11|11.5|12|13,10,https://www.lapstoneandhammer.com/products/tb0a2nrwama_medium-brown-camo
 1144032_san,UGG,WMNS LOWMEL - SAND,FOOTWEAR,150.00,150.00,,5|6|7|8|9|10,7,https://www.lapstoneandhammer.com/products/1144032_san
@@ -83,7 +93,7 @@ l49215400_black-cloudburst,SALOMON,XT-6 GTX - BLACK / CLOUDBURST,FOOTWEAR,200.00
 l49212200_white-excalibur,SALOMON,XT-6 - WHITE / EXCALIBUR,FOOTWEAR,185.00,185.00,,6.5|7|8,10,https://www.lapstoneandhammer.com/products/l49212200_white-excalibur
 l49211400_lunar-rock-silver,SALOMON,XT-6 - LUNAR ROCK / SILVER / WHITE,FOOTWEAR,185.00,185.00,,8.5|9|9.5|13,9,https://www.lapstoneandhammer.com/products/l49211400_lunar-rock-silver
 l49213200_peat-icecle-lime,SALOMON,XT-6 - PEAT / ICICLE / LIME CREAM,FOOTWEAR,185.00,185.00,,8.5|9|9.5|10|11|11.5|13,11,https://www.lapstoneandhammer.com/products/l49213200_peat-icecle-lime
-l49211100_spellbound-blue,SALOMON,XT-6 - SPELLBOUND / MARITIME BLUE,FOOTWEAR,185.00,185.00,,8|9|9.5,9,https://www.lapstoneandhammer.com/products/l49211100_spellbound-blue
+l49211100_spellbound-blue,SALOMON,XT-6 - SPELLBOUND / MARITIME BLUE,FOOTWEAR,185.00,185.00,,8|9,9,https://www.lapstoneandhammer.com/products/l49211100_spellbound-blue
 378038_900,JORDAN,"AIR JORDAN 11 RETRO (GS) ""SPACE JAM""",FOOTWEAR,190.00,190.00,,,7,https://www.lapstoneandhammer.com/products/378038_900
 u993mo_morel-timberwolf,NEW BALANCE,"993 MADE IN USA ""MOREL""",FOOTWEAR,200.00,200.00,,5|5.5|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,17,https://www.lapstoneandhammer.com/products/u993mo_morel-timberwolf
 l45404900_castelrock-black,SALOMON,XT-6 PROTECTIVE - CASTLEROCK / BLACK,FOOTWEAR,190.00,190.00,,5|5.5|6|6.5|7|7.5|8|8.5|9,14,https://www.lapstoneandhammer.com/products/l45404900_castelrock-black
@@ -119,7 +129,7 @@ kk4861_blue-grey-black,ADIDAS,"HANDBALL SPEZIAL ""DENIM PONY HAIR"" - LEGACY BLU
 hq0537_black-black-iron,ADIDAS,ADISTAR XLG 2.0 (PS) - CORE BLACK / IRON METALLIC,FOOTWEAR,85.00,85.00,,11C|12C|13C|2Y|2.5Y|3Y,8,https://www.lapstoneandhammer.com/products/hq0537_black-black-iron
 kj2725_white-black-red,ADIDAS,ADISTAR CONTROL 5 - OFF WHITE / CORE BLACK / TEAM VICTORY RED,FOOTWEAR,70.00,120.00,0.42,5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,16,https://www.lapstoneandhammer.com/products/kj2725_white-black-red
 6012791_004,UNDER ARMOUR,UA EXPLOR TRAIL - BLACK / ANTHRACITE / SUMMIT WHITE,FOOTWEAR,160.00,160.00,,6|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,13,https://www.lapstoneandhammer.com/products/6012791_004
-6012791_110,UNDER ARMOUR,UA EXPLOR TRAIL - SUMMIT WHITE / BLACK / MOD GREY,FOOTWEAR,160.00,160.00,,7|7.5|8|9|9.5|10|10.5|11|13,10,https://www.lapstoneandhammer.com/products/6012791_110
+6012791_110,UNDER ARMOUR,UA EXPLOR TRAIL - SUMMIT WHITE / BLACK / MOD GREY,FOOTWEAR,160.00,160.00,,7|7.5|8|9|9.5|10|10.5|11,10,https://www.lapstoneandhammer.com/products/6012791_110
 6010417_008,UNDER ARMOUR,UA EXPLOR TRAIL WATERPROOF - ULTIMATE ORANGE / CASTLEROCK / SOLAR ORANGE,FOOTWEAR,180.00,180.00,,8|8.5|9|9.5|10|10.5|11|12|13,10,https://www.lapstoneandhammer.com/products/6010417_008
 6010417_001,UNDER ARMOUR,UA EXPLOR TRAIL WATERPROOF - BLACK / CASTLEROCK / WHITE,FOOTWEAR,180.00,180.00,,8.5|9|9.5|10|10.5|11|11.5|13,9,https://www.lapstoneandhammer.com/products/6010417_001
 6009582_001,UNDER ARMOUR,UA CLOUDSTRIKE PANTS - BLACK / WHITE,APPAREL,100.00,100.00,,S|M|L|XL,4,https://www.lapstoneandhammer.com/products/6009582_001
@@ -180,7 +190,7 @@ kj8370_silver-grey-white,ADIDAS,WMNS TAEKWONDO MEI BALLET - SILVER METALLIC,FOOT
 02-dfth_black,MEEK MILL,MEEK MILL DON'T FOLLOW THE HEATHENS TEE - BLACK,APPAREL,50.00,50.00,,S|M|L|XL|2XL,7,https://www.lapstoneandhammer.com/products/02-dfth_black
 03-dfth_black,MEEK MILL,MEEK MILL DON'T FOLLOW THE HEATHENS HOODIE - BLACK,APPAREL,95.00,95.00,,S|M|L|XL|2XL,6,https://www.lapstoneandhammer.com/products/03-dfth_black
 ir1944_102,NIKE,AIR MAX 95 BIG BUBBLE QS - SAIL / TOTAL ORANGE / SPORT GREEN,FOOTWEAR,200.00,200.00,,6|6.5|7|7.5|8|8.5|14,15,https://www.lapstoneandhammer.com/products/ir1944_102
-iv7693_001,NIKE,GOADOME LOW FOAM SP “TRIPLE BLACK”,FOOTWEAR,200.00,200.00,,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11.5|12|14,15,https://www.lapstoneandhammer.com/products/iv7693_001
+iv7693_001,NIKE,GOADOME LOW FOAM SP “TRIPLE BLACK”,FOOTWEAR,200.00,200.00,,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11.5|12,15,https://www.lapstoneandhammer.com/products/iv7693_001
 iq5365_001,NIKE,"AIR BAKIN HIGH SP ""BLACK""",FOOTWEAR,170.00,170.00,,8|8.5|9.5|10|11|12,12,https://www.lapstoneandhammer.com/products/iq5365_001
 l41086600_black-black-phantom,SALOMON,XT-6 - BLACK / BLACK / PHANTOM,FOOTWEAR,200.00,200.00,,6.5|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,17,https://www.lapstoneandhammer.com/products/l41086600_black-black-phantom
 i020175_hortensia-heather,CARHARTT WIP,ACRYLIC WATCH HAT - HORTENSIA HEATHER,ACCESSORIES,35.00,35.00,,O/S,1,https://www.lapstoneandhammer.com/products/i020175_hortensia-heather
@@ -207,7 +217,7 @@ iq3506_010,NIKE,NIKE X NBA 76ERS SPECTER DRI-FIT SWINGMAN SHORTS - BLACK / MULTI
 iu4563_010,NIKE,NIKE X NBA 76ERS SPECTER STANDARD ISSUE GAME JACKET - UNIVERSITY RED / BLACK,APPAREL,165.00,165.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/iu4563_010
 io7416_010,NIKE,NIKE X NBA 76ERS SPECTER L/S TEE - BLACK,APPAREL,55.00,55.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/io7416_010
 iu4953_010,NIKE,NIKE X NBA 76ERS 'SPECTER EDITION' THERMA-FIT OPEN HEM PANTS - BLACK,APPAREL,105.00,105.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/iu4953_010
-iu4991_010,NIKE,NIKE X NBA 76ERS SPECTER THERMA-FIT PULLOVER HOODIE - BLACK,APPAREL,115.00,115.00,,S|M|L,5,https://www.lapstoneandhammer.com/products/iu4991_010
+iu4991_010,NIKE,NIKE X NBA 76ERS SPECTER THERMA-FIT PULLOVER HOODIE - BLACK,APPAREL,115.00,115.00,,S|M,5,https://www.lapstoneandhammer.com/products/iu4991_010
 ix4880_001,JORDAN,"JORDAN 4 RETRO OG (TD) ""BRED""",FOOTWEAR,90.00,90.00,,6C,7,https://www.lapstoneandhammer.com/products/ix4880_001
 ix4879_001,JORDAN,"JORDAN 4 RETRO OG (PS) ""BRED""",FOOTWEAR,105.00,105.00,,13C|1Y|2Y|3Y,8,https://www.lapstoneandhammer.com/products/ix4879_001
 ix4857_001,JORDAN,"AIR JORDAN 4 RETRO OG (GS) ""BRED""",FOOTWEAR,165.00,165.00,,4Y|4.5Y,7,https://www.lapstoneandhammer.com/products/ix4857_001
@@ -243,7 +253,7 @@ htg260175_bone,HONOR THE GIFT,#88 JACQUARD BUCKET HAT - BONE,ACCESSORIES,42.00,8
 htg260168_black,HONOR THE GIFT,FLOWERS BEADED JACKET - BLACK,APPAREL,164.00,329.00,0.50,,5,https://www.lapstoneandhammer.com/products/htg260168_black
 htg260164_black,HONOR THE GIFT,NOT ALLOWED HOODIE - BLACK,APPAREL,84.00,169.00,0.50,S|M|XL|2XL|3XL,6,https://www.lapstoneandhammer.com/products/htg260164_black
 htg260160_black,HONOR THE GIFT,RUNNING SHIT SINCE 1988 ZIP HOODIE - BLACK,APPAREL,99.00,199.00,0.50,S|M|L|XL|2XL|3XL,6,https://www.lapstoneandhammer.com/products/htg260160_black
-htg260145_natural,HONOR THE GIFT,MIND MAZE CAMP - NATURAL,APPAREL,94.00,189.00,0.50,S|XL|2XL,5,https://www.lapstoneandhammer.com/products/htg260145_natural
+htg260145_natural,HONOR THE GIFT,MIND MAZE CAMP - NATURAL,APPAREL,94.00,189.00,0.50,XL|2XL,5,https://www.lapstoneandhammer.com/products/htg260145_natural
 htg260127_natural,HONOR THE GIFT,MIND MAZE SHORT - NATURAL,APPAREL,69.00,139.00,0.50,,4,https://www.lapstoneandhammer.com/products/htg260127_natural
 htg260118_bone,HONOR THE GIFT,WAVY KNIT PANT - BONE,APPAREL,69.00,139.00,0.50,XL,4,https://www.lapstoneandhammer.com/products/htg260118_bone
 htg260116_black,HONOR THE GIFT,NOT ALLOWED SWEATS - BLACK,APPAREL,74.00,149.00,0.50,M,4,https://www.lapstoneandhammer.com/products/htg260116_black
@@ -413,7 +423,7 @@ kz6581_solar-green-black,ADIDAS,"SP5DER X ADIDAS ADIZERO F50 ""SOLAR GREEN""",FO
 1152410t_san,UGG,TODDLER LOWMEL - SAND,FOOTWEAR,100.00,100.00,,5C|6C|7C|8C|9C|10C|11C|12C,8,https://www.lapstoneandhammer.com/products/1152410t_san
 1187370k_tan,UGG,KIDS LOWMEL SPOTTED - TAN,FOOTWEAR,120.00,120.00,,13C|1Y|4Y|5Y|6Y,7,https://www.lapstoneandhammer.com/products/1187370k_tan
 1187370t_tan,UGG,TODDLER LOWMEL SPOTTED - TAN,FOOTWEAR,105.00,105.00,,6C|7C|8C|9C|10C|11C|12C,8,https://www.lapstoneandhammer.com/products/1187370t_tan
-1152410k_che,UGG,KIDS LOWMEL - CHESTNUT,FOOTWEAR,115.00,115.00,,13C|1Y|3Y|4Y|5Y|6Y,8,https://www.lapstoneandhammer.com/products/1152410k_che
+1152410k_che,UGG,KIDS LOWMEL - CHESTNUT,FOOTWEAR,115.00,115.00,,13C|1Y|4Y|5Y|6Y,8,https://www.lapstoneandhammer.com/products/1152410k_che
 1152410k_san,UGG,KIDS LOWMEL - SAND,FOOTWEAR,115.00,115.00,,13C|1Y|2Y|3Y|4Y|5Y|6Y,7,https://www.lapstoneandhammer.com/products/1152410k_san
 2202261010_black-tropical-ocean,COLUMBIA,BUGABOOT 1.0 - BLACK / TROPICAL OCEAN,FOOTWEAR,250.00,250.00,,7|8|9|10|11|12|13,8,https://www.lapstoneandhammer.com/products/2202261010_black-tropical-ocean
 ih0914_010,NIKE,UNION X NIKE MEN'S JACKET - BLACK / UNIVERSITY GOLD,APPAREL,400.00,400.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/ih0914_010
@@ -525,7 +535,7 @@ kk2809_khaki-pony,ADIDAS,"WALES BONNER X ADIDAS BW ARMY ""KHAKI PONY""",FOOTWEAR
 kk2813_black-pony,ADIDAS,"WALES BONNER X ADIDAS BW ARMY ""BLACK PONY""",FOOTWEAR,120.00,200.00,0.40,4|4.5|5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10,18,https://www.lapstoneandhammer.com/products/kk2813_black-pony
 kk0733_wonder-white-brown-g,ADIDAS,"WALES BONNER X ADIDAS KARINTHA CROC ""DARK BROWN""",FOOTWEAR,220.00,220.00,,4|4.5|5|5.5|6|6.5|7|7.5|8|8.5|9.5|10|10.5|11,18,https://www.lapstoneandhammer.com/products/kk0733_wonder-white-brown-g
 kk0735_green-night-blue,ADIDAS,"WALES BONNER X ADIDAS GAZELLE SUEDE CROC ""GREEN NIGHT""",FOOTWEAR,154.00,220.00,0.30,4|4.5|5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11,18,https://www.lapstoneandhammer.com/products/kk0735_green-night-blue
-vn000e8vbml_floral-rivets,VANS,"LX OLD SKOOL 36 ""FLORAL RIVETS"" - BLACK / MULTI",FOOTWEAR,140.00,140.00,,5|5.5|7.5|8|8.5|9|9.5|10|10.5|11|12|13,16,https://www.lapstoneandhammer.com/products/vn000e8vbml_floral-rivets
+vn000e8vbml_floral-rivets,VANS,"LX OLD SKOOL 36 ""FLORAL RIVETS"" - BLACK / MULTI",FOOTWEAR,140.00,140.00,,5|5.5|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,16,https://www.lapstoneandhammer.com/products/vn000e8vbml_floral-rivets
 s57ws0561-p7573_white,MAISON MARGIELA,FUTURE LOW TOP - WHITE,FOOTWEAR,1150.00,1150.00,,41|42|43|44|45|46,6,https://www.lapstoneandhammer.com/products/s57ws0561-p7573_white
 i036275_snake-camo-leaf,CARHARTT WIP,S/S SNAKE CAMO SHIRT - SNAKE CAMO / LEAF,APPAREL,79.00,158.00,0.50,,5,https://www.lapstoneandhammer.com/products/i036275_snake-camo-leaf
 i036504_cozy-purple,CARHARTT WIP,BRANDON SHORT - COZY PURPLE,APPAREL,67.00,135.00,0.50,S|M|XL,4,https://www.lapstoneandhammer.com/products/i036504_cozy-purple
@@ -542,7 +552,7 @@ io8766_800,NIKE,"NIGO X J-HOPE X NIKE AIR FORCE 1 '01 ""BURNT SUNRISE""",FOOTWEA
 1204a170_021,ASICS,GEL-1130 (PS) - GRAPHITE GREY / EDAMAME GREEN,FOOTWEAR,85.00,85.00,,10C|11C|12C|13C|1Y|1.5Y|2Y|2.5Y|3Y,9,https://www.lapstoneandhammer.com/products/1204a170_021
 1204a169_106,ASICS,GEL-1130 (GS) - CREAM / POND,FOOTWEAR,95.00,95.00,,4Y|4.5Y|5Y|5.5Y|6Y|6.5Y|7Y,7,https://www.lapstoneandhammer.com/products/1204a169_106
 1204a169_021,ASICS,GEL-1130 (GS) - GRAPHITE GREY / EDAMAME GREEN,FOOTWEAR,95.00,95.00,,4Y|4.5Y|5Y|5.5Y|6Y|6.5Y|7Y,7,https://www.lapstoneandhammer.com/products/1204a169_021
-1203a383_604,ASICS,GEL-NYC - BEET JUICE / SEAL GREY,FOOTWEAR,90.00,150.00,0.40,6|7|8|9|9.5|11|11.5,16,https://www.lapstoneandhammer.com/products/1203a383_604
+1203a383_604,ASICS,GEL-NYC - BEET JUICE / SEAL GREY,FOOTWEAR,90.00,150.00,0.40,6|7|9|9.5|11|11.5,16,https://www.lapstoneandhammer.com/products/1203a383_604
 1203a383_304,ASICS,GEL-NYC - EVERGLADE / LIGHT SAGE,FOOTWEAR,90.00,150.00,0.40,5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|14,17,https://www.lapstoneandhammer.com/products/1203a383_304
 1203a609_002,ASICS,GEL-1130 - BLACK / BLACK,FOOTWEAR,100.00,110.00,0.09,5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,17,https://www.lapstoneandhammer.com/products/1203a609_002
 1203a609_118,ASICS,GEL-1130 - WHITE / MIDNIGHT,FOOTWEAR,110.00,110.00,,5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,16,https://www.lapstoneandhammer.com/products/1203a609_118
@@ -585,7 +595,7 @@ iq8401_010,JORDAN,JORDAN X NOMARHYTHM PANTS - BLACK / WHITE,APPAREL,150.00,150.0
 iq8399_010,JORDAN,JORDAN X NOMARHYTHM BOMBER JACKET - BLACK / WHITE / UNIVERSITY RED,APPAREL,350.00,350.00,,S|M,5,https://www.lapstoneandhammer.com/products/iq8399_010
 iq8408_010,JORDAN,JORDAN X NOMARHYTHM CAP - BLACK / UNIVERSITY RED,ACCESSORIES,75.00,75.00,,Default Title,1,https://www.lapstoneandhammer.com/products/iq8408_010
 iv4517_700,NIKE,"AIR MAX GOADOME LOW ""SULFUR CROC""",FOOTWEAR,175.00,175.00,,8|11.5,15,https://www.lapstoneandhammer.com/products/iv4517_700
-iv4517_001,NIKE,"AIR MAX GOADOME LOW ""BLACK CROC""",FOOTWEAR,175.00,175.00,,6.5|7,15,https://www.lapstoneandhammer.com/products/iv4517_001
+iv4517_001,NIKE,"AIR MAX GOADOME LOW ""BLACK CROC""",FOOTWEAR,175.00,175.00,,6|6.5|7|7.5|8|8.5|9.5|10|10.5|11|12,15,https://www.lapstoneandhammer.com/products/iv4517_001
 iv4517_600,NIKE,"AIR MAX GOADOME LOW ""NEO PINK CROC""",FOOTWEAR,175.00,175.00,,8.5|9|9.5|10|10.5|11|11.5,15,https://www.lapstoneandhammer.com/products/iv4517_600
 iq8407_010,JORDAN,JORDAN X NOMARHYTHM BANDANA - BLACK / UNIVERSITY RED,ACCESSORIES,50.00,50.00,,Default Title,1,https://www.lapstoneandhammer.com/products/iq8407_010
 iq8396_010,JORDAN,JORDAN X NOMARHYTHM TWISTED S/S JERSEY - BLACK / UNIVERSITY RED,APPAREL,200.00,200.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/iq8396_010
@@ -641,7 +651,7 @@ kk5026_burnt-sienna-charcoa,ADIDAS,BW ARMY - BURNT SIENNA / CHARCOAL,FOOTWEAR,12
 0oo9522_corten,OAKLEY,JAYLEN BROWN X OAKLEY HIGHLAND - CORTEN / PRIZM RUBY,ACCESSORIES,213.00,213.00,,Default Title,1,https://www.lapstoneandhammer.com/products/0oo9522_corten
 kj7448_chal-blue-black-blac,ADIDAS,"WMNS SAMBA OG ""COW PRINT""",FOOTWEAR,75.00,110.00,0.32,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|12|13.5|14.5,17,https://www.lapstoneandhammer.com/products/kj7448_chal-blue-black-blac
 ki8140_beige-wht-carboard,ADIDAS,WMNS SAMBA OG - MAGIC BEIGE / CREAM WHITE,FOOTWEAR,65.00,110.00,0.41,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13|13.5|14.5,19,https://www.lapstoneandhammer.com/products/ki8140_beige-wht-carboard
-kj7447_desert-vanilla-mauve,ADIDAS,"WMNS SAMBA OG ""DEER PRINT""",FOOTWEAR,65.00,110.00,0.41,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13.5|14.5,17,https://www.lapstoneandhammer.com/products/kj7447_desert-vanilla-mauve
+kj7447_desert-vanilla-mauve,ADIDAS,"WMNS SAMBA OG ""DEER PRINT""",FOOTWEAR,65.00,110.00,0.41,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13.5|14.5,17,https://www.lapstoneandhammer.com/products/kj7447_desert-vanilla-mauve
 ki8139_brown-maroon,ADIDAS,WMNS SAMBA OG - BROWN / WARM VANILLA,FOOTWEAR,65.00,110.00,0.41,6|7|8.5|9|9.5|10.5|12|13.5,18,https://www.lapstoneandhammer.com/products/ki8139_brown-maroon
 hm8288_001,NIKE,"WMNS AIR RIFT ""OFF NOIR""",FOOTWEAR,125.00,125.00,,6|7|8|9,6,https://www.lapstoneandhammer.com/products/hm8288_001
 hm8288_002,NIKE,"WMNS AIR RIFT ""PURE PLATINUM""",FOOTWEAR,125.00,125.00,,6|7|8|9,6,https://www.lapstoneandhammer.com/products/hm8288_002
@@ -777,7 +787,7 @@ rw00286_0135,FEAR OF GOD ESSENTIALS,PANELLED LOUNGE PANT - SEAL HEATHER / IRON G
 rw00286_0032,FEAR OF GOD ESSENTIALS,PANELLED LOUNGE PANT - IRON GREY / SEAL HEATHER,APPAREL,155.00,155.00,,M|L|2XL,7,https://www.lapstoneandhammer.com/products/rw00286_0032
 001tem301006m_white-blue,A BATHING APE,ABC CAMO SIDE BIG APE HEAD TEE - WHITE / BLUE,APPAREL,125.00,125.00,,L|XL|3XL,6,https://www.lapstoneandhammer.com/products/001tem301006m_white-blue
 rw00283_0134,FEAR OF GOD ESSENTIALS,CROPPED RELAXED PANELLED HOODIE - VANILLA HEATHER / SEAL,APPAREL,160.00,160.00,,L|XL|3XL,7,https://www.lapstoneandhammer.com/products/rw00283_0134
-rw00283_0135,FEAR OF GOD ESSENTIALS,CROPPED RELAXED PANELLED HOODIE - SEAL HEATHER/ IRON GREY,APPAREL,160.00,160.00,,3XL,7,https://www.lapstoneandhammer.com/products/rw00283_0135
+rw00283_0135,FEAR OF GOD ESSENTIALS,CROPPED RELAXED PANELLED HOODIE - SEAL HEATHER/ IRON GREY,APPAREL,160.00,160.00,,,7,https://www.lapstoneandhammer.com/products/rw00283_0135
 rw00280_0031,FEAR OF GOD ESSENTIALS,MERCH LONG SLEEVE TEE - VINTAGE BLACK,APPAREL,95.00,95.00,,XS|S|M|L|2XL,7,https://www.lapstoneandhammer.com/products/rw00280_0031
 rw00279_0121,FEAR OF GOD ESSENTIALS,SPORT MESH MERCH TEE - MOSS,APPAREL,85.00,85.00,,XS|S|M|L|XL|2XL|3XL,7,https://www.lapstoneandhammer.com/products/rw00279_0121
 rw00278_0031,FEAR OF GOD ESSENTIALS,SPORT MESH MERCH TEE - VINTAGE BLACK,APPAREL,85.00,85.00,,XS|S|M|L|XL|2XL|3XL,7,https://www.lapstoneandhammer.com/products/rw00278_0031
@@ -790,9 +800,8 @@ rw00269_0032,FEAR OF GOD ESSENTIALS,MERCH TEE - IRONY GREY,APPAREL,90.00,90.00,,
 001sgm301003m_blue,A BATHING APE,ABC CAMO SHARK MINI BAG - BLUE,ACCESSORIES,145.00,145.00,,,1,https://www.lapstoneandhammer.com/products/001sgm301003m_blue
 001srm301313m_green,A BATHING APE,MEGA ABC CAMO MESH SHIRT - GREEN,APPAREL,335.00,335.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/001srm301313m_green
 001spm301002m_green,A BATHING APE,CAMO PATCHWORK SHORTS - GREEN,APPAREL,275.00,345.00,0.20,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/001spm301002m_green
-850000_103,JORDAN,"JORDAN 12 RETRO (TD) ""IDOLS BECOME RIVALS""",FOOTWEAR,80.00,80.00,,,6,https://www.lapstoneandhammer.com/products/850000_103
-151186_103,JORDAN,"JORDAN 12 RETRO (PS) ""IDOLS BECOME RIVALS""",FOOTWEAR,95.00,95.00,,,9,https://www.lapstoneandhammer.com/products/151186_103
-153265_103,JORDAN,"AIR JORDAN 12 RETRO (GS) ""IDOLS BECOME RIVALS""",FOOTWEAR,155.00,155.00,,,7,https://www.lapstoneandhammer.com/products/153265_103
+850000_103,JORDAN,"JORDAN 12 RETRO (TD) ""IDOLS BECOME RIVALS""",FOOTWEAR,80.00,80.00,,8C|10C,6,https://www.lapstoneandhammer.com/products/850000_103
+151186_103,JORDAN,"JORDAN 12 RETRO (PS) ""IDOLS BECOME RIVALS""",FOOTWEAR,95.00,95.00,,11C|11.5C|1Y|1.5Y|2Y|2.5Y|3Y,9,https://www.lapstoneandhammer.com/products/151186_103
 ct8013_103,JORDAN,"AIR JORDAN 12 RETRO ""IDOLS BECOME RIVALS""",FOOTWEAR,215.00,215.00,,7.5|8|8.5|9|9.5|10|10.5|11|11.5|12,14,https://www.lapstoneandhammer.com/products/ct8013_103
 1027693_antique-white,BIRKENSTOCK,WMNS BOSTON SUEDE SFB NARROW - ANTIQUE WHITE,FOOTWEAR,160.00,160.00,,36,6,https://www.lapstoneandhammer.com/products/1027693_antique-white
 001ltm301311m_black,A BATHING APE,STA STRIPE PATTERN JACQUARD RELAXED FIT - BLACK,FOOTWEAR,275.00,275.00,,S|M|L|XL,5,https://www.lapstoneandhammer.com/products/001ltm301311m_black
@@ -882,9 +891,9 @@ jp6143_white-black-gum,ADIDAS,WMNS SAMBA LONG TONGUE -  CREAM WHITE / CORE BLACK
 kj1248_suplier-colour-coffe,ADIDAS,"HANDBALL SPEZIAL ""HARRIS TWEED"" - SUPPLIER COLOUR / AURORA COFFEE",FOOTWEAR,160.00,160.00,,,11,https://www.lapstoneandhammer.com/products/kj1248_suplier-colour-coffe
 js3508_black-metallic-red,ADIDAS,"ANTHONY EDWARDS 2 ""CORE BLACK""",FOOTWEAR,130.00,130.00,,,12,https://www.lapstoneandhammer.com/products/js3508_black-metallic-red
 1203a537_108,ASICS,GEL-KAYANO 14 - WHITE / LIME GREEN,FOOTWEAR,150.00,150.00,,4.5|5|5.5,19,https://www.lapstoneandhammer.com/products/1203a537_108
-fd2598_601,JORDAN,"JORDAN 1 RETRO HIGH OG (TD) ""NAILS & GRAILS""",FOOTWEAR,40.00,70.00,0.43,5C,6,https://www.lapstoneandhammer.com/products/fd2598_601
-fd2596_601,JORDAN,"WMNS AIR JORDAN 1 RETRO HI OG ""NAILS & GRAILS""",FOOTWEAR,90.00,185.00,0.51,6|6.5|7|7.5|8|8.5|9,10,https://www.lapstoneandhammer.com/products/fd2596_601
-fd2597_601,JORDAN,"JORDAN 1 RETRO HIGH OG (PS) ""NAILS & GRAILS""",FOOTWEAR,45.00,85.00,0.47,13C,8,https://www.lapstoneandhammer.com/products/fd2597_601
+fd2598_601,JORDAN,"JORDAN 1 RETRO HIGH OG (TD) ""NAILS & GRAILS""",FOOTWEAR,40.00,70.00,0.43,5C|6C|8C,6,https://www.lapstoneandhammer.com/products/fd2598_601
+fd2596_601,JORDAN,"WMNS AIR JORDAN 1 RETRO HI OG ""NAILS & GRAILS""",FOOTWEAR,90.00,185.00,0.51,6|6.5|7|7.5|8|8.5|9|9.5|11,10,https://www.lapstoneandhammer.com/products/fd2596_601
+fd2597_601,JORDAN,"JORDAN 1 RETRO HIGH OG (PS) ""NAILS & GRAILS""",FOOTWEAR,45.00,85.00,0.47,13C|1Y|1.5Y|2.5Y,8,https://www.lapstoneandhammer.com/products/fd2597_601
 io4884_001,NIKE,"WMNS AIR RIFT ""PONY HAIR"" - BLACK",FOOTWEAR,135.00,135.00,,6|7|8,5,https://www.lapstoneandhammer.com/products/io4884_001
 io4556_201,NIKE,"BALTORO QS ""LIGHT BRITISH TAN""",FOOTWEAR,145.00,145.00,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|14,15,https://www.lapstoneandhammer.com/products/io4556_201
 ib0018_103,NIKE,"KOBE X NIKE AIR FORCE LOW ""ARMORY BLUE""",FOOTWEAR,130.00,130.00,,8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,11,https://www.lapstoneandhammer.com/products/ib0018_103
@@ -1009,7 +1018,7 @@ dimesu2625blk_black-washed,DIME,CURSIVE DENIM WORKER CAP - BLACK,ACCESSORIES,40.
 l49237000_walnut-valnut,SALOMON,XT-WHISPER VOID - WALNUT / WALNUT,FOOTWEAR,130.00,165.00,0.21,5|5.5|6|6.5|7|7.5|8|9|9.5|10|10.5|11,16,https://www.lapstoneandhammer.com/products/l49237000_walnut-valnut
 0rb3927_001-33,RAY-BAN,A$AP ROCKY X RAY-BAN RB3927 - GOLD / BROWN,ACCESSORIES,202.00,202.00,,Default Title,1,https://www.lapstoneandhammer.com/products/0rb3927_001-33
 io2075_100,JORDAN,"JORDAN 3 RETRO (TD) ""PLAY YOUR WAY""",FOOTWEAR,80.00,80.00,,5C|7C|8C|9C|10C,6,https://www.lapstoneandhammer.com/products/io2075_100
-io2074_100,JORDAN,"JORDAN 3 RETRO (PS) ""PLAY YOUR WAY""",FOOTWEAR,95.00,95.00,,12C|13C|1Y|1.5Y|2Y|2.5Y|3Y,8,https://www.lapstoneandhammer.com/products/io2074_100
+io2074_100,JORDAN,"JORDAN 3 RETRO (PS) ""PLAY YOUR WAY""",FOOTWEAR,95.00,95.00,,11C|12C|13C|1Y|1.5Y|2Y|2.5Y|3Y,8,https://www.lapstoneandhammer.com/products/io2074_100
 io2076_100-1,JORDAN,"AIR JORDAN 3 RETRO (GS) ""PLAY YOUR WAY""",FOOTWEAR,155.00,155.00,,4Y|4.5Y|5Y|5.5Y|6Y|6.5Y|7Y,7,https://www.lapstoneandhammer.com/products/io2076_100-1
 im4409_001,NIKE,"KD 6 ""METEOROLOGY""",FOOTWEAR,135.00,135.00,,8|8.5|10.5|11|11.5|12|13,12,https://www.lapstoneandhammer.com/products/im4409_001
 im5125_400,NIKE,"LEBRON 23 ""HARDWOOD CLASSICS""",FOOTWEAR,210.00,210.00,,11|11.5,8,https://www.lapstoneandhammer.com/products/im5125_400
@@ -1033,7 +1042,7 @@ iq8006_100,NIKE,WMNS AIR RIFT 2 - SUMMIT WHITE / SWAN,FOOTWEAR,125.00,125.00,,5|
 1000581d047_black-ebony-silver,BROOKS,ADRENALINE GTS 10 - BLACK / EBONY / SILVER,FOOTWEAR,170.00,170.00,,5.5|6|6.5|9,15,https://www.lapstoneandhammer.com/products/1000581d047_black-ebony-silver
 1000581d154_coconur-milksilver,BROOKS,ADRENALINE GTS 10 - COCNUT MILK / BLUE LOLITE / SILVER,FOOTWEAR,170.00,170.00,,5|5.5|6|7|7.5|8|13,16,https://www.lapstoneandhammer.com/products/1000581d154_coconur-milksilver
 1000581d159_coconut-milk-smoke,BROOKS,ADRENALINE GTS 10 - WHITE / COCONUT MILK / SMOKE,FOOTWEAR,170.00,170.00,,5|5.5|6.5|7|7.5,7,https://www.lapstoneandhammer.com/products/1000581d159_coconut-milk-smoke
-kh8484_black-black-black,ADIDAS,BW ARMY - CORE BLACK,FOOTWEAR,120.00,120.00,,12,10,https://www.lapstoneandhammer.com/products/kh8484_black-black-black
+kh8484_black-black-black,ADIDAS,BW ARMY - CORE BLACK,FOOTWEAR,120.00,120.00,,,10,https://www.lapstoneandhammer.com/products/kh8484_black-black-black
 kk2713_halo-blush,ADIDAS,BW ARMY - HALO BLUSH / GUM,FOOTWEAR,70.00,120.00,0.42,5|6|7|7.5|8|8.5|10|11.5,16,https://www.lapstoneandhammer.com/products/kk2713_halo-blush
 kk2711_cinder-gum,ADIDAS,BW ARMY - CINDER / GUM,FOOTWEAR,120.00,120.00,,12|13,11,https://www.lapstoneandhammer.com/products/kk2711_cinder-gum
 vn000d9wrpk_cardigan-brown-pink,VANS,"LX CLASSIC SLIP-ON 98 ""CARDIGAN"" - BROWN / PINK",FOOTWEAR,110.00,110.00,,5|9|9.5|10|10.5|11|12|13,16,https://www.lapstoneandhammer.com/products/vn000d9wrpk_cardigan-brown-pink
@@ -1256,7 +1265,7 @@ ih3582_001,NIKE,"KD 6 ""NIGHT VISION""",FOOTWEAR,135.00,135.00,,8|10.5|11|11.5|1
 rhps26ha01124_black-white-red,RHUDE,REGATTA CLUB HAT - BLACK / RED,ACCESSORIES,250.00,250.00,,,1,https://www.lapstoneandhammer.com/products/rhps26ha01124_black-white-red
 rhps26dp02012_isla-indigo,RHUDE,RELAXED TRAXEDO DENIM - ISLA INDIGO,APPAREL,387.00,775.00,0.50,34|36|38,3,https://www.lapstoneandhammer.com/products/rhps26dp02012_isla-indigo
 rhps26sh01107_black-red-white,RHUDE,MOONLIGHT LOGO SHORT - BLACK / RED / WHITE,APPAREL,250.00,500.00,0.50,M,3,https://www.lapstoneandhammer.com/products/rhps26sh01107_black-red-white
-rhps26sh01108_multi-white,RHUDE,RHUDE REGATTA CLUB HAWAIIAN SWIM SHORT - MULTI / WHITE,APPAREL,232.00,465.00,0.50,S|L|XL,4,https://www.lapstoneandhammer.com/products/rhps26sh01108_multi-white
+rhps26sh01108_multi-white,RHUDE,RHUDE REGATTA CLUB HAWAIIAN SWIM SHORT - MULTI / WHITE,APPAREL,232.00,465.00,0.50,S|L,4,https://www.lapstoneandhammer.com/products/rhps26sh01108_multi-white
 rhps26sh02016_red,RHUDE,BAGGY MESH COLLEGIATE LOGO SHORTS - RED,APPAREL,250.00,500.00,0.50,M|L|XL,4,https://www.lapstoneandhammer.com/products/rhps26sh02016_red
 rhfw25ho03012_forest-green-white,RHUDE,THOUSAND PALMS HOODIE - VINTAGE FOREST GREEN /  WHITE,APPAREL,493.00,705.00,0.30,2XL,5,https://www.lapstoneandhammer.com/products/rhfw25ho03012_forest-green-white
 rhfw25ho04012_blk-red-yellow,RHUDE,MESA STALLION HOODIE - VINTAGE BLACK,APPAREL,493.00,705.00,0.30,L|XL|2XL,5,https://www.lapstoneandhammer.com/products/rhfw25ho04012_blk-red-yellow
@@ -1267,7 +1276,7 @@ ir2173_001,NIKE,"AIR MAX GOADOME LOW SP ""WEAR-AWAY BLACK""",FOOTWEAR,200.00,200
 1203a609_402,ASICS,GEL-1130 - SLATE BLUE / WHITE,FOOTWEAR,110.00,110.00,,8|8.5|9|9.5|10|10.5|11|11.5|12|13,10,https://www.lapstoneandhammer.com/products/1203a609_402
 1203a275_121,ASICS,GT-2160 - WHITE / RASPBERRY,FOOTWEAR,60.00,135.00,0.56,5|5.5|6|7.5|8.5|9|9.5|10|10.5|11|11.5|12|13,17,https://www.lapstoneandhammer.com/products/1203a275_121
 1203a275_006,ASICS,GT-2160 - BLACK / LIME ZEST,FOOTWEAR,60.00,135.00,0.56,5.5|6|7|8|10|10.5|11|11.5,17,https://www.lapstoneandhammer.com/products/1203a275_006
-1203a537_002,ASICS,GEL-KAYANO 14 - BLACK / CREAM,FOOTWEAR,165.00,165.00,,9|12,17,https://www.lapstoneandhammer.com/products/1203a537_002
+1203a537_002,ASICS,GEL-KAYANO 14 - BLACK / CREAM,FOOTWEAR,165.00,165.00,,9,17,https://www.lapstoneandhammer.com/products/1203a537_002
 1203a537_118,ASICS,GEL-KAYANO 14 - CREAM / COCOA POWDER,FOOTWEAR,165.00,165.00,,5.5|7.5|9.5|10.5|11|11.5,16,https://www.lapstoneandhammer.com/products/1203a537_118
 ii4367_480,NIKE,NSW CLUB GOALIE JERSEY - GAME ROYAL / PINKSICLE,APPAREL,80.00,80.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/ii4367_480
 ii4367_084,NIKE,NSW CLUB GOALIE JERSEY - SMOKE GREY / BLACK,APPAREL,80.00,80.00,,S|M|L|XL|2XL,5,https://www.lapstoneandhammer.com/products/ii4367_084
@@ -1324,7 +1333,7 @@ m2002rdo_eclipse,NEW BALANCE,"2002R ""PROTECTION PACK"" - ECLIPSE",FOOTWEAR,160.
 m2002rst_grey-silver,NEW BALANCE,2002R - Steel / Lead / Orca,FOOTWEAR,140.00,140.00,,,19,https://www.lapstoneandhammer.com/products/m2002rst_grey-silver
 m2002rxq_coffe-sandstone,NEW BALANCE,2002RX GORE-TEX - BLACK COFFEE / SANDSTONE,FOOTWEAR,150.00,180.00,0.17,10|10.5,12,https://www.lapstoneandhammer.com/products/m2002rxq_coffe-sandstone
 fq3952_010,JORDAN,JORDAN SPIZIKE LOW (TD) - BLACK / WHITE,FOOTWEAR,35.00,60.00,0.42,5C|6C|7C|8C|9C|10C,6,https://www.lapstoneandhammer.com/products/fq3952_010
-fq3951_010,JORDAN,JORDAN SPIZIKE LOW (PS) - BLACK / WHITE,FOOTWEAR,45.00,80.00,0.44,11C|12C|13C|1Y|1.5Y|2Y|2.5Y|3Y,8,https://www.lapstoneandhammer.com/products/fq3951_010
+fq3951_010,JORDAN,JORDAN SPIZIKE LOW (PS) - BLACK / WHITE,FOOTWEAR,45.00,80.00,0.44,11C|12C|13C|1Y|2Y|2.5Y|3Y,8,https://www.lapstoneandhammer.com/products/fq3951_010
 fd4116_001,NIKE,CALM SLIDE - BLACK,FOOTWEAR,55.00,55.00,,6|7|8|13,8,https://www.lapstoneandhammer.com/products/fd4116_001
 dx4816_100,NIKE,WMNS CALM SLIDE - SAIL,FOOTWEAR,50.00,50.00,,9,5,https://www.lapstoneandhammer.com/products/dx4816_100
 1203a537_200,ASICS,GEL-KAYANO 14 - BIRCH / PURE SILVER,FOOTWEAR,150.00,150.00,,,19,https://www.lapstoneandhammer.com/products/1203a537_200
@@ -1431,7 +1440,7 @@ ss26-tee-21_brown,KIDSUPER,STARS TEE - BROWN,APPAREL,42.00,85.00,0.51,S|M|L,5,ht
 ss26-tee-13_plum,KIDSUPER,STUDDED EYE TEE - PLUM,APPAREL,42.00,85.00,0.51,2XL,5,https://www.lapstoneandhammer.com/products/ss26-tee-13_plum
 ss26-tee-12_black,KIDSUPER,JUMPING THE STARS TEE - BLACK,APPAREL,85.00,85.00,,,5,https://www.lapstoneandhammer.com/products/ss26-tee-12_black
 ss26-tee-04_heavy-wash,KIDSUPER,FACE CAMO S/S TEE - HEAVY WASH,APPAREL,55.00,110.00,0.50,XL,5,https://www.lapstoneandhammer.com/products/ss26-tee-04_heavy-wash
-ss26-tee-01_green,KIDSUPER,FACE CAMO L/S TEE - GREEN,APPAREL,67.00,135.00,0.50,L|XL,5,https://www.lapstoneandhammer.com/products/ss26-tee-01_green
+ss26-tee-01_green,KIDSUPER,FACE CAMO L/S TEE - GREEN,APPAREL,67.00,135.00,0.50,L,5,https://www.lapstoneandhammer.com/products/ss26-tee-01_green
 ss26-hd-01_dark-green,KIDSUPER,FACE CAMO HOODIE - DARK GREEN,APPAREL,150.00,295.00,0.49,,5,https://www.lapstoneandhammer.com/products/ss26-hd-01_dark-green
 ss26-swpt-02_green,KIDSUPER,STARS PATCHWORK SWEATPANT - GREEN,APPAREL,145.00,295.00,0.51,S|M|L|XL,4,https://www.lapstoneandhammer.com/products/ss26-swpt-02_green
 ir7317_300,NIKE,ACG ULTRAFLY TRAIL SP - DUTCH GREEN / BARELY VOLT,FOOTWEAR,250.00,250.00,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,13,https://www.lapstoneandhammer.com/products/ir7317_300
@@ -1490,7 +1499,7 @@ ib4210_100,NIKE,TOTAL 90 DRI-FIT SOCCER JERSEY - WHITE / ITALY BLUE,APPAREL,80.0
 311090_103,NIKE,"AIR MAX UPTEMPO ""LAKERS""",FOOTWEAR,170.00,170.00,,8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13,13,https://www.lapstoneandhammer.com/products/311090_103
 im0582_700,NIKE,"NIKE X KOBE AIR FORCE 1 LOW PROTRO ""SIEMPRE HERMANOS""",FOOTWEAR,150.00,150.00,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11.5|12|13|14,15,https://www.lapstoneandhammer.com/products/im0582_700
 ib0018_005,NIKE,"KOBE X NIKE AIR FORCE LOW ""STEAM""",FOOTWEAR,120.00,120.00,,8.5|9|9.5|10|11|11.5|12|13|14,11,https://www.lapstoneandhammer.com/products/ib0018_005
-p26oa003_powder-blue,PLEASURES,OASIS X PLEASURES FOREVER TRACK JACKET - POWDER BLUE,APPAREL,77.00,155.00,0.50,M|XL,5,https://www.lapstoneandhammer.com/products/p26oa003_powder-blue
+p26oa003_powder-blue,PLEASURES,OASIS X PLEASURES FOREVER TRACK JACKET - POWDER BLUE,APPAREL,77.00,155.00,0.50,XL,5,https://www.lapstoneandhammer.com/products/p26oa003_powder-blue
 p26oa002_faded-black,PLEASURES,DEFINITELY HEAVYWEIGHT T-SHIRT - FADED BLACK,APPAREL,35.00,70.00,0.50,XL,5,https://www.lapstoneandhammer.com/products/p26oa002_faded-black
 p26oa007_navy,PLEASURES,OASIS X PLEASURES QUESTION MARK T-SHIRT - NAVY,APPAREL,50.00,50.00,,,5,https://www.lapstoneandhammer.com/products/p26oa007_navy
 p26oa008_faded-black,PLEASURES,OASIS X PLEASURES NORDIQUE T-SHIRT - FADED BLACK,APPAREL,50.00,50.00,,,5,https://www.lapstoneandhammer.com/products/p26oa008_faded-black
@@ -1504,7 +1513,7 @@ l47446000_black-black-phantom,SALOMON,XT PU.RE ADVANCED - BLACK / PHANTOM,FOOTWE
 l47858800_sedona-sage-silver,SALOMON,XT PU.RE ADVANCED - SEDONA SAGE / SILVER,FOOTWEAR,150.00,220.00,0.32,5|6|7.5|10.5|11|12,13,https://www.lapstoneandhammer.com/products/l47858800_sedona-sage-silver
 l47766600_black-black-silver,SALOMON,ACS + OG - BLACK / BLACK,FOOTWEAR,100.00,160.00,0.38,4|7,18,https://www.lapstoneandhammer.com/products/l47766600_black-black-silver
 1204a169_001,ASICS,GEL-1130 (GS) - BLACK / PURE SILVER,FOOTWEAR,95.00,95.00,,4Y|4.5Y|5Y|5.5Y|6Y|6.5Y|7Y,8,https://www.lapstoneandhammer.com/products/1204a169_001
-1201a906_001,ASICS,GEL-1130 - BLACK / PURE SILVER,FOOTWEAR,120.00,120.00,,4|5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,19,https://www.lapstoneandhammer.com/products/1201a906_001
+1201a906_001,ASICS,GEL-1130 - BLACK / PURE SILVER,FOOTWEAR,120.00,120.00,,4|5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,19,https://www.lapstoneandhammer.com/products/1201a906_001
 l47863800_tea-tea-peat,SALOMON,XT-6 GTX - TEA / TEA,FOOTWEAR,200.00,200.00,,,17,https://www.lapstoneandhammer.com/products/l47863800_tea-tea-peat
 l49100400_walnut-peat-butterfl,SALOMON,XT-WHISPER - WALNUT / PEAT,FOOTWEAR,145.00,145.00,,9.5,7,https://www.lapstoneandhammer.com/products/l49100400_walnut-peat-butterfl
 l47866300_rock-alloe-silver,SALOMON,XT-4 OG - ROCK / ALLOY / SILVER,FOOTWEAR,190.00,190.00,,4|4.5|8.5,17,https://www.lapstoneandhammer.com/products/l47866300_rock-alloe-silver
@@ -1605,7 +1614,7 @@ avs261o21_hazard-orange,AVIREX,SCRIPT NAPPA LEATHER HOODIE - HAZARD ORANGE,APPAR
 avs26io25_tofu,AVIREX,ICON JACKET - TOFU,APPAREL,1498.00,1498.00,,M|3XL,5,https://www.lapstoneandhammer.com/products/avs26io25_tofu
 s70739-10_silver-purple,SAUCONY,PROGRID OMNI 9 - SILVER / PURPLE,FOOTWEAR,150.00,150.00,,,11,https://www.lapstoneandhammer.com/products/s70739-10_silver-purple
 s70739-30_pink-purple,SAUCONY,PROGRID OMNI 9 - PINK / PURPLE,FOOTWEAR,150.00,150.00,,,17,https://www.lapstoneandhammer.com/products/s70739-30_pink-purple
-s70704-19_red-grey,SAUCONY,"PROGRID TRIUMPH 4 ""PHILLY LOVE""",FOOTWEAR,50.00,150.00,0.67,4|5|5.5|6|6.5|7|10|11.5,19,https://www.lapstoneandhammer.com/products/s70704-19_red-grey
+s70704-19_red-grey,SAUCONY,"PROGRID TRIUMPH 4 ""PHILLY LOVE""",FOOTWEAR,50.00,150.00,0.67,4|5|5.5|6|6.5|7|10|12,19,https://www.lapstoneandhammer.com/products/s70704-19_red-grey
 flat-fee-15,lapstoneandhammer.com,FLAT FEE 15,,130.00,,,Default Title,1,https://www.lapstoneandhammer.com/products/flat-fee-15
 flat-fee-10,lapstoneandhammer.com,FLAT FEE 10,,120.00,,,Default Title,1,https://www.lapstoneandhammer.com/products/flat-fee-10
 l47875400_lyberty-dynasty-gree,SALOMON,XT-WHISPER VOID - LIBERTY / ASTRAL AURA / DYNASTY GREEN,FOOTWEAR,120.00,160.00,0.25,4.5|5,18,https://www.lapstoneandhammer.com/products/l47875400_lyberty-dynasty-gree
@@ -1764,7 +1773,7 @@ ss25-crdkpshrl07_blue,ADVISORY BOARD CRYSTALS,HYPERLIGHTWEIGHT RIPSTOP JORT - BL
 abc-ss25-wccprl33_green-camo-print,ADVISORY BOARD CRYSTALS,CAMOUFLAGED FIELD PANT - GREEN CAMO PRINT,APPAREL,220.00,220.00,,,4,https://www.lapstoneandhammer.com/products/abc-ss25-wccprl33_green-camo-print
 ib6830_002,NIKE,"AIR MAX 95 BIG BUBBLE SE ""TOTAL 90"" - METALLIC SILVER",FOOTWEAR,200.00,200.00,,8|8.5|9|9.5|10.5|11.5|12,10,https://www.lapstoneandhammer.com/products/ib6830_002
 u190663v_silver-black-fire,NEW BALANCE,1906L - SILVER METALLIC / BLACK,FOOTWEAR,80.00,160.00,0.50,11,14,https://www.lapstoneandhammer.com/products/u190663v_silver-black-fire
-hq2592_105,NIKE,PEGASUS PREMIUM - WHITE / VOLT / BLACK,FOOTWEAR,220.00,220.00,,9|10|10.5|11|11.5|12|13,10,https://www.lapstoneandhammer.com/products/hq2592_105
+hq2592_105,NIKE,PEGASUS PREMIUM - WHITE / VOLT / BLACK,FOOTWEAR,220.00,220.00,,9|10.5|11|11.5|12|13,10,https://www.lapstoneandhammer.com/products/hq2592_105
 hq2592_005,NIKE,PEGASUS PREMIUM - BLACK / METALLIC SILVER,FOOTWEAR,220.00,220.00,,8|8.5|9|9.5|10.5|11.5|12|13|14,11,https://www.lapstoneandhammer.com/products/hq2592_005
 bw-hendrix-hoodie-02_brown,BARRIERS,VOODOO CHILD HOODIE - BROWN,APPAREL,300.00,300.00,,L|2XL|3XL,6,https://www.lapstoneandhammer.com/products/bw-hendrix-hoodie-02_brown
 bw-hendrix-pant-02_brown,BARRIERS,EZY RYDER SWEATPANTS - BROWN,APPAREL,275.00,275.00,,S|M|L|XL,5,https://www.lapstoneandhammer.com/products/bw-hendrix-pant-02_brown
@@ -2523,7 +2532,7 @@ fq7937_003,JORDAN,JORDAN 4 RM (TD) - BLACK / VARSITY RED / GORGE GREEN,FOOTWEAR,
 u997bk_black,NEW BALANCE,"997 MADE IN USA ""BLACK""",FOOTWEAR,190.00,190.00,,8.5,15,https://www.lapstoneandhammer.com/products/u997bk_black
 u1906rcn_arid-stone-silver,NEW BALANCE,1906R - ARID STONE / METALLIC SILVER,FOOTWEAR,155.00,155.00,,9|10.5,12,https://www.lapstoneandhammer.com/products/u1906rcn_arid-stone-silver
 1203a827_101,ASICS,GEL-KAYANO 12.1 - CREAM / STILLWATER,ACCESSORIES,170.00,170.00,,,17,https://www.lapstoneandhammer.com/products/1203a827_101
-u1906rcr_silver-water-green,NEW BALANCE,1906R - SILVER METALLIC / STILLWATER,FOOTWEAR,50.00,155.00,0.68,10.5|11,17,https://www.lapstoneandhammer.com/products/u1906rcr_silver-water-green
+u1906rcr_silver-water-green,NEW BALANCE,1906R - SILVER METALLIC / STILLWATER,FOOTWEAR,50.00,155.00,0.68,,17,https://www.lapstoneandhammer.com/products/u1906rcr_silver-water-green
 u1906rcu_eclipse-pink-cement,NEW BALANCE,1906R - ECLIPSE / PINK TAFFY,FOOTWEAR,120.00,155.00,0.23,10|10.5|12|13,17,https://www.lapstoneandhammer.com/products/u1906rcu_eclipse-pink-cement
 ih5074_010,NIKE,"AIR MAX UPTEMPO `95 ""NY VS. NY""",FOOTWEAR,170.00,170.00,,8.5,11,https://www.lapstoneandhammer.com/products/ih5074_010
 fn3216_370,NIKE,NIKE DRAWSTRING CARGO CAMP SHORTS- JADE HORIZON,APPAREL,85.00,85.00,,M,3,https://www.lapstoneandhammer.com/products/fn3216_370
@@ -2539,7 +2548,7 @@ abc-ss25-t001rl11_black,ADVISORY BOARD CRYSTALS,CONSPIRACY SHORT SLEEVE TEE - BL
 1203a607_107,ASICS,GEL-DS TRAINER 14 - CREAM / TERRACOTTA,FOOTWEAR,50.00,120.00,0.58,10|10.5|11,16,https://www.lapstoneandhammer.com/products/1203a607_107
 1203a607_103,ASICS,GEL-DS TRAINER 14 - WHITE / ASICS BLUE,FOOTWEAR,50.00,120.00,0.58,5|5.5|6|11,17,https://www.lapstoneandhammer.com/products/1203a607_103
 1203a607_021,ASICS,GEL-DS TRAINER 14 - GRAPHITE GREY / FERN,FOOTWEAR,50.00,120.00,0.58,5.5|6|7.5|11,16,https://www.lapstoneandhammer.com/products/1203a607_021
-jr0022_white-navy-white,ADIDAS,"CLOT BY EDISON CHEN X ADIDAS STAN SMITH ""BEADED""",FOOTWEAR,80.00,160.00,0.50,8|9|9.5|10|11,9,https://www.lapstoneandhammer.com/products/jr0022_white-navy-white
+jr0022_white-navy-white,ADIDAS,"CLOT BY EDISON CHEN X ADIDAS STAN SMITH ""BEADED""",FOOTWEAR,80.00,160.00,0.50,8|9|10|11,9,https://www.lapstoneandhammer.com/products/jr0022_white-navy-white
 1203a609_105,ASICS,GEL-1130 - WHITE / GREEN APPLE,FOOTWEAR,100.00,100.00,,5|10|10.5,17,https://www.lapstoneandhammer.com/products/1203a609_105
 dz5485_106,JORDAN,"AIR JORDAN 1 RETRO HIGH OG ""BLACK TOE""",FOOTWEAR,180.00,180.00,,18,17,https://www.lapstoneandhammer.com/products/dz5485_106
 fd1413_106,JORDAN,"JORDAN 1 RETRO HIGH OG (TD) ""BLACK TOE""",FOOTWEAR,70.00,70.00,,5C,9,https://www.lapstoneandhammer.com/products/fd1413_106

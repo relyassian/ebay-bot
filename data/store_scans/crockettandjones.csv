@@ -1,13 +1,13 @@
 handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,url
-arden-dark-brown-burnished-calf,Crockett & Jones,Arden Dark Brown Burnished Calf,Oxford,495.00,615.00,0.20,7|7.5|8|8.5|9,9,https://www.crockettandjones.com/products/arden-dark-brown-burnished-calf
-romsey-black-hatch-grain-sides,Crockett & Jones,Romsey Black Hatch Grain Sides,Loafer,475.00,585.00,0.19,7|7.5|8|8.5|9|9.5|10|10.5|11|12,10,https://www.crockettandjones.com/products/romsey-black-hatch-grain-sides
+arden-dark-brown-burnished-calf,Crockett & Jones,Arden Dark Brown Burnished Calf,Oxford,495.00,615.00,0.20,,9,https://www.crockettandjones.com/products/arden-dark-brown-burnished-calf
+romsey-black-hatch-grain-sides,Crockett & Jones,Romsey Black Hatch Grain Sides,Loafer,475.00,585.00,0.19,7.5|8|8.5|9|9.5|10|10.5|11|12,10,https://www.crockettandjones.com/products/romsey-black-hatch-grain-sides
 romsey-chestnut-hatch-grain-sides,Crockett & Jones,Romsey Chestnut Hatch Grain Sides,Loafer,475.00,585.00,0.19,7|7.5|8|8.5|9|9.5|11|12,11,https://www.crockettandjones.com/products/romsey-chestnut-hatch-grain-sides
 chelsea-5-navy-scotch-grain,Crockett & Jones,Chelsea 5 Navy Scotch Grain,Boot,495.00,635.00,0.22,7.5|8|8.5|9|9.5|10.5|11,9,https://www.crockettandjones.com/products/chelsea-5-navy-scotch-grain
-swansea-ivywood-burnished-calf,Crockett & Jones,Swansea Ivywood Burnished Calf,Derby,510.00,650.00,0.22,8|8.5|9|9.5|10.5,7,https://www.crockettandjones.com/products/swansea-ivywood-burnished-calf
-highbury-black-patent,Crockett & Jones,Highbury 2 Black Patent,Derby,895.00,,,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|12|13,14,https://www.crockettandjones.com/products/highbury-black-patent
+swansea-ivywood-burnished-calf,Crockett & Jones,Swansea Ivywood Burnished Calf,Derby,510.00,650.00,0.22,8|9|9.5|10.5,7,https://www.crockettandjones.com/products/swansea-ivywood-burnished-calf
+highbury-black-patent,Crockett & Jones,Highbury 2 Black Patent,Derby,895.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|12|13,14,https://www.crockettandjones.com/products/highbury-black-patent
 alex-black-calf-suede,Crockett & Jones,Alex Black Calf Suede,Oxford,895.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5,14,https://www.crockettandjones.com/products/alex-black-calf-suede
 monkton-3-black-calf,Crockett & Jones,Monkton 3 Black Calf,Monk Strap,635.00,,,6|7|7.5|8|8.5|9|9.5|10|10.5|11|12,11,https://www.crockettandjones.com/products/monkton-3-black-calf
-elise-black-cavalry-calf,Crockett & Jones,Elise Black Cavalry Calf,Loafer,560.00,,,4|4.5|5|5.5|6|6.5|7,8,https://www.crockettandjones.com/products/elise-black-cavalry-calf
+elise-black-cavalry-calf,Crockett & Jones,Elise Black Cavalry Calf,Loafer,560.00,,,4.5|5|5.5|6|6.5|7,8,https://www.crockettandjones.com/products/elise-black-cavalry-calf
 margie-2-black-roughout-suede,Crockett & Jones,Margie 2 Black Rough-Out Suede,Boot,540.00,,,3.5|4|4.5|5|5.5|6.5|7|7.5,9,https://www.crockettandjones.com/products/margie-2-black-roughout-suede
 pearl-black-wax-calf,Crockett & Jones,Pearl Black Wax Calf,Loafer,600.00,,,3.5|5|5.5|6|6.5|7.5,9,https://www.crockettandjones.com/products/pearl-black-wax-calf
 monkton-3-burgundy-burnished-calf,Crockett & Jones,Monkton 3 Burgundy Burnished Calf,Monk Strap,635.00,,,7.5|8|8.5|9|9.5|10|10.5,9,https://www.crockettandjones.com/products/monkton-3-burgundy-burnished-calf
@@ -96,7 +96,7 @@ elise-chocolate-calf-suede,Crockett & Jones,Elise Chocolate Calf Suede,Loafer,60
 elgin-seaweed-suede,Crockett & Jones,Elgin Seaweed Suede,Boot,560.00,,,6|7|7.5|8|8.5|9|9.5|10|10.5|11,10,https://www.crockettandjones.com/products/elgin-seaweed-suede
 dover-dark-brown-wax-calf,Crockett & Jones,Dover Dark Brown Wax Calf,Derby,615.00,,,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|12,12,https://www.crockettandjones.com/products/dover-dark-brown-wax-calf
 dover-dark-brown-suede,Crockett & Jones,Dover Dark Brown Suede,Derby,545.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11,9,https://www.crockettandjones.com/products/dover-dark-brown-suede
-chepstow-2-dark-brown-suede,Crockett & Jones,Chepstow 2 Dark Brown Suede,Boot,535.00,,,7|8.5|9|9.5|10|11|12,10,https://www.crockettandjones.com/products/chepstow-2-dark-brown-suede
+chepstow-2-dark-brown-suede,Crockett & Jones,Chepstow 2 Dark Brown Suede,Boot,535.00,,,7|8.5|9|9.5|10|12,10,https://www.crockettandjones.com/products/chepstow-2-dark-brown-suede
 chelsea-5-dark-brown-rough-out-suede-g,Crockett & Jones,Chelsea 5 Dark Brown Rough-Out Suede (G Fitting),Boot,550.00,,,8|8.5|10.5,17,https://www.crockettandjones.com/products/chelsea-5-dark-brown-rough-out-suede-g
 boston-black-calf-g,Crockett & Jones,Boston Black Calf (G Fitting),Loafer,615.00,,,8|8.5|9|9.5|10|11,17,https://www.crockettandjones.com/products/boston-black-calf-g
 boston-2-green-rough-out-suede,Crockett & Jones,Boston 2 Green Rough-Out Suede,Loafer,525.00,,,8|8.5|9|10|10.5|11,9,https://www.crockettandjones.com/products/boston-2-green-rough-out-suede
@@ -106,12 +106,12 @@ argyll-black-wax-calf,Crockett & Jones,Argyll Black Wax Calf,Boot,675.00,,,7.5|8
 amy-tan-cavalry-calf,Crockett & Jones,Amy Tan Cavalry Calf,Discontinued,350.00,550.00,0.36,,8,https://www.crockettandjones.com/products/amy-tan-cavalry-calf
 lily-tan-cavalry-calf,Crockett & Jones,Lily Tan Cavalry Calf,Discontinued,350.00,540.00,0.35,,8,https://www.crockettandjones.com/products/lily-tan-cavalry-calf
 hardwick-tan-golf-grain,Crockett & Jones,Hardwick Tan Golf Grain,Discontinued,575.00,520.00,,,9,https://www.crockettandjones.com/products/hardwick-tan-golf-grain
-richmond-2-navy-pebblegrain,Crockett & Jones,Richmond 2 Navy Pebble Grain,Loafer,415.00,555.00,0.25,7.5|9.5|10|10.5|11,9,https://www.crockettandjones.com/products/richmond-2-navy-pebblegrain
+richmond-2-navy-pebblegrain,Crockett & Jones,Richmond 2 Navy Pebble Grain,Loafer,415.00,555.00,0.25,9.5|10.5,9,https://www.crockettandjones.com/products/richmond-2-navy-pebblegrain
 richmond-2-truffle-angus-grain,Crockett & Jones,Richmond 2 Truffle Angus Grain,Discontinued,555.00,,,,10,https://www.crockettandjones.com/products/richmond-2-truffle-angus-grain
 richmond-2-camel-suede,Crockett & Jones,Richmond 2 Camel Suede,Loafer,350.00,475.00,0.26,9|10,10,https://www.crockettandjones.com/products/richmond-2-camel-suede
 harvard-2-chestnut-soft-grain,Crockett & Jones,Harvard 2 Chestnut Soft Grain,Discontinued,555.00,,,,10,https://www.crockettandjones.com/products/harvard-2-chestnut-soft-grain
 cranton-camel-suede,Crockett & Jones,Cranton Camel Suede,Boot,375.00,525.00,0.29,,11,https://www.crockettandjones.com/products/cranton-camel-suede
-chepstow-sand-roughout-suede,Crockett & Jones,Chepstow Sand Rough-Out Suede,Boot,375.00,515.00,0.27,7.5|8.5|9|10|10.5,9,https://www.crockettandjones.com/products/chepstow-sand-roughout-suede
+chepstow-sand-roughout-suede,Crockett & Jones,Chepstow Sand Rough-Out Suede,Boot,375.00,515.00,0.27,8.5|9|10|10.5,9,https://www.crockettandjones.com/products/chepstow-sand-roughout-suede
 latimer-camel-suede,Crockett & Jones,Latimer Camel Suede,Discontinued,515.00,,,,8,https://www.crockettandjones.com/products/latimer-camel-suede
 boston-2-slate-suede,Crockett & Jones,Boston 2 Slate Suede,Discontinued,515.00,,,,17,https://www.crockettandjones.com/products/boston-2-slate-suede
 boston-2-dark-oak-suede,Crockett & Jones,Boston 2 Dark Oak Suede,Discontinued,515.00,,,,17,https://www.crockettandjones.com/products/boston-2-dark-oak-suede
@@ -184,7 +184,7 @@ leather-billfold-wallet-black-willow-grain,Crockett & Jones,Billfold Wallet Blac
 leather-billfold-wallet-black-rough-out-suede,Crockett & Jones,Billfold Wallet Black Rough-Out Suede,Wallet,230.00,,,Default Title,1,https://www.crockettandjones.com/products/leather-billfold-wallet-black-rough-out-suede
 leather-billfold-wallet-black-calf,Crockett & Jones,Billfold Wallet Black Calf,Wallet,230.00,515.00,0.55,Default Title,1,https://www.crockettandjones.com/products/leather-billfold-wallet-black-calf
 boot-socks-green-and-slate-2-pair-gift,Crockett & Jones,Boot Socks - 2 Pair Gift Box - Green & Grey,Socks,45.00,,,,3,https://www.crockettandjones.com/products/boot-socks-green-and-slate-2-pair-gift
-highbury-2-dark-brown-calf-suede,Crockett & Jones,Highbury 2 Dark Brown Calf Suede,Derby,850.00,,,6|8|8.5|9|9.5|10|10.5,13,https://www.crockettandjones.com/products/highbury-2-dark-brown-calf-suede
+highbury-2-dark-brown-calf-suede,Crockett & Jones,Highbury 2 Dark Brown Calf Suede,Derby,850.00,,,6|8|8.5|9.5|10|10.5,13,https://www.crockettandjones.com/products/highbury-2-dark-brown-calf-suede
 bond-coat-of-arms-black-velvet,Crockett & Jones,Bond Coat of Arms Black Velvet,Velvet Slipper,495.00,,,6|6.5|7|7.5|8.5|9|9.5|10|10.5|11|11.5,13,https://www.crockettandjones.com/products/bond-coat-of-arms-black-velvet
 polishing-cloth,Crockett & Jones,Polishing Cloth,Accessory,8.00,,,Default Title,1,https://www.crockettandjones.com/products/polishing-cloth
 simply-active-crew-socks,Crockett & Jones,Simply Active Crew Socks - White,Discontinued,20.00,,,,3,https://www.crockettandjones.com/products/simply-active-crew-socks
@@ -211,8 +211,8 @@ westgate-2-dark-brown-burnished-calf,Crockett & Jones,Westgate 2 Dark Brown Burn
 sussex-chestnut-antique-calf,Crockett & Jones,Sussex Chestnut Antique Calf,Derby,790.00,,,7|7.5|8|8.5|9|9.5|10|10.5,9,https://www.crockettandjones.com/products/sussex-chestnut-antique-calf
 lanark-5-darkbrown-hatchgrain-cordovan,Crockett & Jones,Lanark 5 Dark Brown Hatch Grain Cordovan,Derby,725.00,895.00,0.19,9|9.5,9,https://www.crockettandjones.com/products/lanark-5-darkbrown-hatchgrain-cordovan
 kelso-dark-brown-suede,Crockett & Jones,Kelso Dark Brown Suede,Boot,470.00,575.00,0.18,8|8.5|9.5,9,https://www.crockettandjones.com/products/kelso-dark-brown-suede
-islay-green-rough-out-suede,Crockett & Jones,Islay Green Rough-Out Suede,Boot,495.00,600.00,0.18,8|8.5|9|9.5|10|10.5,9,https://www.crockettandjones.com/products/islay-green-rough-out-suede
-goodwood-dark-oak-suede,Crockett & Jones,Goodwood Dark Oak Suede,Oxford,415.00,515.00,0.19,7|7.5|8|8.5|9|9.5|10|11,11,https://www.crockettandjones.com/products/goodwood-dark-oak-suede
+islay-green-rough-out-suede,Crockett & Jones,Islay Green Rough-Out Suede,Boot,495.00,600.00,0.18,8|8.5|10|10.5,9,https://www.crockettandjones.com/products/islay-green-rough-out-suede
+goodwood-dark-oak-suede,Crockett & Jones,Goodwood Dark Oak Suede,Oxford,415.00,515.00,0.19,7|7.5|8|8.5|9|9.5|11,11,https://www.crockettandjones.com/products/goodwood-dark-oak-suede
 goodwood-black-calf,Crockett & Jones,Goodwood Black Calf,Oxford,625.00,,,6|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5,11,https://www.crockettandjones.com/products/goodwood-black-calf
 elgin-dark-brown-suede,Crockett & Jones,Elgin Dark Brown Suede,Boot,560.00,,,6|7|7.5|8|8.5|9|9.5|10|11|12,11,https://www.crockettandjones.com/products/elgin-dark-brown-suede
 donegal-2-walnut-hatchgrain,Crockett & Jones,Donegal 2 Walnut Hatch Grain,Boot,495.00,630.00,0.21,6.5|7|7.5|8.5|9|9.5,11,https://www.crockettandjones.com/products/donegal-2-walnut-hatchgrain
@@ -222,7 +222,7 @@ chepstow-2-mushroom-suede,Crockett & Jones,Chepstow 2 Mushroom Suede,Discontinue
 chepstow-2-espresso-calf-suede,Crockett & Jones,Chepstow 2 Espresso Calf Suede,Discontinued,575.00,,,,9,https://www.crockettandjones.com/products/chepstow-2-espresso-calf-suede
 cardigan-5-walnut-hatch-grain,Crockett & Jones,Cardigan 5 Walnut Hatch Grain,Derby,475.00,595.00,0.20,8|8.5|9,9,https://www.crockettandjones.com/products/cardigan-5-walnut-hatch-grain
 cardigan-5-natural-rough-out-suede,Crockett & Jones,Cardigan 5 Natural Rough-Out Suede,Discontinued,530.00,,,,9,https://www.crockettandjones.com/products/cardigan-5-natural-rough-out-suede
-ascott-2-burgundy-cordovan,Crockett & Jones,Ascott 2 Burgundy Cordovan,Derby,895.00,,,6|7|7.5|8|8.5|9|9.5|10|11|12,11,https://www.crockettandjones.com/products/ascott-2-burgundy-cordovan
+ascott-2-burgundy-cordovan,Crockett & Jones,Ascott 2 Burgundy Cordovan,Derby,895.00,,,6|7|7.5|8|8.5|9|9.5|10|12,11,https://www.crockettandjones.com/products/ascott-2-burgundy-cordovan
 shoe-brush-sanded-beech-medium-natural,Crockett & Jones,Shoe Brush Sanded Beech Medium (Natural),Accessory,23.00,,,Default Title,1,https://www.crockettandjones.com/products/shoe-brush-sanded-beech-medium-natural
 shoe-brush-sanded-beech-medium-black,Crockett & Jones,Shoe Brush Sanded Beech Medium (Black),Accessory,23.00,,,Default Title,1,https://www.crockettandjones.com/products/shoe-brush-sanded-beech-medium-black
 shoe-brush-sanded-beech-small-natural,Crockett & Jones,Shoe Brush Sanded Beech Small (Natural),Accessory,18.00,,,Default Title,1,https://www.crockettandjones.com/products/shoe-brush-sanded-beech-small-natural
@@ -293,7 +293,7 @@ boston-black-suede,Crockett & Jones,Boston Black Suede,Loafer,525.00,,,6|6.5|7|7
 boston-black-calf,Crockett & Jones,Boston Black Calf (City Sole),Loafer,615.00,,,6|7.5|8|8.5|9.5|10|10.5|11|12,12,https://www.crockettandjones.com/products/boston-black-calf
 repair-re-finishing,Crockett & Jones,Repair Re-finishing,Refurbishment,50.00,,,Default Title,1,https://www.crockettandjones.com/products/repair-re-finishing
 repair-minor-job,Crockett & Jones,Repair Minor,Refurbishment,25.00,,,Default Title,1,https://www.crockettandjones.com/products/repair-minor-job
-nice-tobacco-calf-suede,Crockett & Jones,Nice Tobacco Calf Suede,Loafer,450.00,565.00,0.20,6|7.5|12,13,https://www.crockettandjones.com/products/nice-tobacco-calf-suede
+nice-tobacco-calf-suede,Crockett & Jones,Nice Tobacco Calf Suede,Loafer,450.00,565.00,0.20,6|12,13,https://www.crockettandjones.com/products/nice-tobacco-calf-suede
 nice-dark-brown-milled-calf,Crockett & Jones,Nice Dark Brown Milled Calf,Loafer,510.00,610.00,0.16,6|7|8|8.5|9|9.5|11,11,https://www.crockettandjones.com/products/nice-dark-brown-milled-calf
 harvard-2-snuff-suede,Crockett & Jones,Harvard 2 Snuff Suede,Loafer,495.00,,,6|7|7.5|8|8.5|9|9.5|10|10.5|11.5,13,https://www.crockettandjones.com/products/harvard-2-snuff-suede
 harvard-2-khaki-suede,Crockett & Jones,Harvard 2 Khaki Suede,Loafer,495.00,,,7|7.5|8|8.5|9|9.5|10|10.5,9,https://www.crockettandjones.com/products/harvard-2-khaki-suede
@@ -359,7 +359,7 @@ ripon-darkbrown-calf,Crockett & Jones,Ripon Dark Brown Burnished Calf,Derby,625.
 ripon-black-calf,Crockett & Jones,Ripon Black Calf,Derby,625.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11,9,https://www.crockettandjones.com/products/ripon-black-calf
 perth-coffee-calf-darkbrown-grain,Crockett & Jones,Perth Coffee Antique Calf & Dark Brown Willow Grain,Discontinued,850.00,,,,11,https://www.crockettandjones.com/products/perth-coffee-calf-darkbrown-grain
 molton-black-roughoutsuede,Crockett & Jones,Molton Black Rough-Out Suede,Boot,535.00,,,6|6.5|7|8|8.5|9|9.5|10|11,12,https://www.crockettandjones.com/products/molton-black-roughoutsuede
-lowndes-4-darkbrown-calf,Crockett & Jones,Lowndes 4 Dark Brown Burnished Calf,Monk Strap,535.00,635.00,0.16,9.5|10|11|12,11,https://www.crockettandjones.com/products/lowndes-4-darkbrown-calf
+lowndes-4-darkbrown-calf,Crockett & Jones,Lowndes 4 Dark Brown Burnished Calf,Monk Strap,535.00,635.00,0.16,10|11|12,11,https://www.crockettandjones.com/products/lowndes-4-darkbrown-calf
 indiana-darkbrown-roughoutsuede,Crockett & Jones,Indiana Dark Brown Rough-Out Suede,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/indiana-darkbrown-roughoutsuede
 glencoe-darkbrown-scotch-grain,Crockett & Jones,Glencoe Dark Brown Scotch Grain,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/glencoe-darkbrown-scotch-grain
 denver-darkbrown-roughoutsuede,Crockett & Jones,Denver Dark Brown Rough-Out Suede,Derby,545.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|12,13,https://www.crockettandjones.com/products/denver-darkbrown-roughoutsuede
@@ -486,7 +486,7 @@ black-cordovan-belt,Crockett & Jones,Belt Black Cordovan,Belt,325.00,,,"32""|34"
 dark-brown-woven-calf-belt,Crockett & Jones,Belt Dark Brown Woven Calf,Belt,220.00,,,"32""|34""|36""|40""|42""",6,https://www.crockettandjones.com/products/dark-brown-woven-calf-belt
 tan-scotch-grain-belt,Crockett & Jones,Belt Tan Scotch Grain,Belt,160.00,,,"32""|34""|36""|38""|40""|44""",7,https://www.crockettandjones.com/products/tan-scotch-grain-belt
 black-scotch-grain-belt,Crockett & Jones,Belt Black Scotch Grain,Belt,160.00,,,"32""|34""|36""|38""|40""|42""",6,https://www.crockettandjones.com/products/black-scotch-grain-belt
-dark-brown-country-calf-belt,Crockett & Jones,Belt Dark Brown Country Calf,Belt,160.00,,,"32""|34""|36""|38""|40""|42""|44""|46""",8,https://www.crockettandjones.com/products/dark-brown-country-calf-belt
+dark-brown-country-calf-belt,Crockett & Jones,Belt Dark Brown Country Calf,Belt,160.00,,,"32""|34""|36""|38""|42""|44""|46""",8,https://www.crockettandjones.com/products/dark-brown-country-calf-belt
 polo-brown-suede-belt,Crockett & Jones,Belt Polo Brown Suede,Discontinued,130.00,,,,6,https://www.crockettandjones.com/products/polo-brown-suede-belt
 navy-suede-belt,Crockett & Jones,Belt Navy Suede,Belt,140.00,,,"32""|34""|36""|38""|40""|42""|44""",7,https://www.crockettandjones.com/products/navy-suede-belt
 dark-brown-calf-belt,Crockett & Jones,Belt Dark Brown Burnished Calf,Belt,170.00,,,"32""|34""|36""|38""|40""|42""|46""",8,https://www.crockettandjones.com/products/dark-brown-calf-belt
@@ -537,7 +537,7 @@ sandhurst-darkbrown-scotch-grain,Crockett & Jones,Sandhurst Dark Brown Scotch Gr
 aldershot-darkbrown-scotch-grain,Crockett & Jones,Aldershot Dark Brown Scotch Grain & Dark Brown Rough-Out Suede,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/aldershot-darkbrown-scotch-grain
 shannon-darkbrown-suede,Crockett & Jones,Shannon Dark Brown Suede,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/shannon-darkbrown-suede
 ross-fawn-suede,Crockett & Jones,Ross Fawn Suede & Dark Brown Suede Collar,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/ross-fawn-suede
-henley-3-darkbrown-cavalry-calf,Crockett & Jones,Henley 3 Dark Brown Cavalry Calf,Loafer,465.00,565.00,0.18,6.5|7.5|8|8.5|9|11.5,12,https://www.crockettandjones.com/products/henley-3-darkbrown-cavalry-calf
+henley-3-darkbrown-cavalry-calf,Crockett & Jones,Henley 3 Dark Brown Cavalry Calf,Loafer,465.00,565.00,0.18,6.5|7.5|8|9|11.5,12,https://www.crockettandjones.com/products/henley-3-darkbrown-cavalry-calf
 whitby-darkbrown-cavalry-calf,Crockett & Jones,Whitby Dark Brown Cavalry Calf,Discontinued,500.00,,,,12,https://www.crockettandjones.com/products/whitby-darkbrown-cavalry-calf
 kew-darkbrown-willow-grain,Crockett & Jones,Kew Dark Brown Willow Grain,Boot,570.00,700.00,0.19,10.5|11|12,13,https://www.crockettandjones.com/products/kew-darkbrown-willow-grain
 lawrence-2-chestnut-calf,Crockett & Jones,Lawrence 2 Chestnut Antique Calf,Monk Strap,1025.00,,,7.5|8|8.5|9|10.5|12,10,https://www.crockettandjones.com/products/lawrence-2-chestnut-calf
@@ -569,7 +569,7 @@ kensington-black-wovencalf,Crockett & Jones,Kensington Black Woven Calf,Disconti
 kensington-tan-wovencalf,Crockett & Jones,Kensington Tan Woven Calf,Loafer,610.00,,,6.5|7|7.5|8|8.5|9|9.5|10.5|12,12,https://www.crockettandjones.com/products/kensington-tan-wovencalf
 richmond-2-snuff-suede,Crockett & Jones,Richmond 2 Snuff Suede,Discontinued,500.00,,,,12,https://www.crockettandjones.com/products/richmond-2-snuff-suede
 richmond-2-tan-calf,Crockett & Jones,Richmond 2 Tan Wax Calf,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/richmond-2-tan-calf
-cadogan-darkbrown-suede,Crockett & Jones,Cadogan Dark Brown Calf Suede,Loafer,550.00,690.00,0.20,7.5|8.5|9,9,https://www.crockettandjones.com/products/cadogan-darkbrown-suede
+cadogan-darkbrown-suede,Crockett & Jones,Cadogan Dark Brown Calf Suede,Loafer,550.00,690.00,0.20,8.5|9,9,https://www.crockettandjones.com/products/cadogan-darkbrown-suede
 lanark-3-esquire-edit,Crockett & Jones,Lanark 3 Black Rough-Out Suede,Discontinued,500.00,,,,15,https://www.crockettandjones.com/products/lanark-3-esquire-edit
 turner-140th-anniversary-collection,Crockett & Jones,Turner Tan Antique Calf & Tan Willow Grain,Discontinued,500.00,,,,15,https://www.crockettandjones.com/products/turner-140th-anniversary-collection
 perry-140th-anniversary-collection,Crockett & Jones,Perry Black Calf & Black Willow Grain,Discontinued,500.00,,,,15,https://www.crockettandjones.com/products/perry-140th-anniversary-collection
@@ -584,10 +584,10 @@ pembroke-whisky-cordovan,Crockett & Jones,Pembroke Whisky Cordovan,Derby,925.00,
 pembroke-darkbrown-cordovan,Crockett & Jones,Pembroke Dark Brown Cordovan,Discontinued,875.00,,,,9,https://www.crockettandjones.com/products/pembroke-darkbrown-cordovan
 pembroke-burgundy-cordovan,Crockett & Jones,Pembroke Burgundy Cordovan,Derby,895.00,,,8|9|10|10.5|11,11,https://www.crockettandjones.com/products/pembroke-burgundy-cordovan
 pembroke-black-cordovan,Crockett & Jones,Pembroke Black Cordovan,Discontinued,500.00,,,,9,https://www.crockettandjones.com/products/pembroke-black-cordovan
-ross-chocolate-hurricane-hide,Crockett & Jones,Ross Chocolate Hurricane Hide & Earth Green Suede Collar,Boot,560.00,685.00,0.18,6|7.5|8|9|9.5|10.5|11|11.5,13,https://www.crockettandjones.com/products/ross-chocolate-hurricane-hide
+ross-chocolate-hurricane-hide,Crockett & Jones,Ross Chocolate Hurricane Hide & Earth Green Suede Collar,Boot,560.00,685.00,0.18,6|7.5|8|9.5|10.5|11|11.5,13,https://www.crockettandjones.com/products/ross-chocolate-hurricane-hide
 cottesmore-darkbrown-suede,Crockett & Jones,Cottesmore Dark Brown Suede,Discontinued,500.00,,,,12,https://www.crockettandjones.com/products/cottesmore-darkbrown-suede
 chelsea-11-darkbrown-scotch-grain,Crockett & Jones,Chelsea 11 Dark Brown Scotch Grain,Boot,635.00,,,6|7|7.5|8|8.5|9|9.5|10|11,11,https://www.crockettandjones.com/products/chelsea-11-darkbrown-scotch-grain
-kensington-black-calf,Crockett & Jones,Kensington Black Calf,Loafer,520.00,610.00,0.15,6|7|7.5|8|9|9.5|10.5|11,11,https://www.crockettandjones.com/products/kensington-black-calf
+kensington-black-calf,Crockett & Jones,Kensington Black Calf,Loafer,520.00,610.00,0.15,6|7|8|9|9.5|10.5|11,11,https://www.crockettandjones.com/products/kensington-black-calf
 westgate-2-darkbrown-suede,Crockett & Jones,Westgate 2 Dark Brown Calf Suede,Oxford,605.00,,,7|7.5|8|8.5|9|9.5|10|11|12,11,https://www.crockettandjones.com/products/westgate-2-darkbrown-suede
 westgate-2-tan-calf,Crockett & Jones,Westgate 2 Tan Burnished Calf,Oxford,635.00,,,7|7.5|8|8.5|10,9,https://www.crockettandjones.com/products/westgate-2-tan-calf
 westgate-2-black-calf,Crockett & Jones,Westgate 2 Black Calf,Oxford,635.00,,,7|7.5|9|9.5|10.5|11,9,https://www.crockettandjones.com/products/westgate-2-black-calf
@@ -606,8 +606,8 @@ julia-ecru-calf,Crockett & Jones,Julia Ecru Calf,Discontinued,500.00,,,,1,https:
 henley-2-tan-calf,Crockett & Jones,Henley 2 Tan Burnished Calf,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/henley-2-tan-calf
 camden-snuff-suede,Crockett & Jones,Camden Snuff Suede,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/camden-snuff-suede
 camden-ocean-suede,Crockett & Jones,Camden Ocean Suede,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/camden-ocean-suede
-cadogan-black-willow-grain,Crockett & Jones,Cadogan Black Willow Grain,Loafer,550.00,690.00,0.20,7|7.5|8|8.5|9|9.5|10|10.5|11,9,https://www.crockettandjones.com/products/cadogan-black-willow-grain
-cadogan-darkbrown-willow-grain,Crockett & Jones,Cadogan Dark Brown Willow Grain,Loafer,550.00,690.00,0.20,7.5|8|8.5|9|10|11,8,https://www.crockettandjones.com/products/cadogan-darkbrown-willow-grain
+cadogan-black-willow-grain,Crockett & Jones,Cadogan Black Willow Grain,Loafer,550.00,690.00,0.20,7|8|8.5|9|9.5|10|10.5|11,9,https://www.crockettandjones.com/products/cadogan-black-willow-grain
+cadogan-darkbrown-willow-grain,Crockett & Jones,Cadogan Dark Brown Willow Grain,Loafer,550.00,690.00,0.20,7.5|8|8.5|9|11,8,https://www.crockettandjones.com/products/cadogan-darkbrown-willow-grain
 balfour-darkbrown-willow-grain,Crockett & Jones,Balfour Dark Brown Willow Grain,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/balfour-darkbrown-willow-grain
 lanark-3-the-black-editions,Crockett & Jones,Lanark 3 Black Cavalry Calf,Derby,575.00,,,6|7|7.5|8|8.5|9|9.5|10|11|12,11,https://www.crockettandjones.com/products/lanark-3-the-black-editions
 chelsea-11-the-black-editions,Crockett & Jones,Chelsea 11 Black Scotch Grain,Boot,635.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|11.5,13,https://www.crockettandjones.com/products/chelsea-11-the-black-editions
@@ -646,7 +646,7 @@ grace-2-tan-scotch-grain,Crockett & Jones,Grace 2 Tan Scotch Grain,Boot,460.00,6
 grace-2-black-scotch-grain,Crockett & Jones,Grace 2 Black Calf & Black Scotch Grain,Boot,460.00,605.00,0.24,4|5.5|6,7,https://www.crockettandjones.com/products/grace-2-black-scotch-grain
 ella-darkbrown-roughout,Crockett & Jones,Ella Dark Brown Rough-Out Suede,Discontinued,500.00,,,,9,https://www.crockettandjones.com/products/ella-darkbrown-roughout
 swindon-black-calf-g,Crockett & Jones,Swindon Black Calf,Discontinued,500.00,,,,1,https://www.crockettandjones.com/products/swindon-black-calf-g
-sydney-darkbrown-suede-city,Crockett & Jones,Sydney Dark Brown Suede,Loafer,525.00,,,6|7|7.5|8|8.5|9|9.5|10|10.5|11|12,13,https://www.crockettandjones.com/products/sydney-darkbrown-suede-city
+sydney-darkbrown-suede-city,Crockett & Jones,Sydney Dark Brown Suede,Loafer,525.00,,,6|7|7.5|8|8.5|9|10|10.5|11|12,13,https://www.crockettandjones.com/products/sydney-darkbrown-suede-city
 montpellier-tan-calf,Crockett & Jones,Montpellier 2 Tan Antique Calf,Monk Strap,620.00,780.00,0.21,7.5|8|8.5|9|9.5|10.5|11|11.5,10,https://www.crockettandjones.com/products/montpellier-tan-calf
 coniston-darkbrown-roughout,Crockett & Jones,Coniston Dark Brown Rough-Out Suede,Boot,575.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,15,https://www.crockettandjones.com/products/coniston-darkbrown-roughout
 chelsea-8-darkbrown-suede-city-g,Crockett & Jones,Chelsea 8 Dark Brown Suede (G Fitting),Discontinued,550.00,,,,11,https://www.crockettandjones.com/products/chelsea-8-darkbrown-suede-city-g
@@ -654,7 +654,7 @@ westbourne-darkbrown-suede-city,Crockett & Jones,Westbourne Dark Brown Calf Sued
 sydney-darkbrown-calf-city,Crockett & Jones,Sydney Dark Brown Burnished Calf (City Sole),Loafer,615.00,,,6|6.5|7|8|8.5|9|10|11|11.5,13,https://www.crockettandjones.com/products/sydney-darkbrown-calf-city
 sydney-black-calf-city,Crockett & Jones,Sydney Black Calf (City Sole),Loafer,615.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|11|11.5|12,13,https://www.crockettandjones.com/products/sydney-black-calf-city
 holly-black-wax-calf,Crockett & Jones,Holly Black Wax Calf,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/holly-black-wax-calf
-hallam-black-calf-city,Crockett & Jones,Hallam Black Calf (City Sole),Oxford,595.00,,,6|7|7.5|8|8.5|9|10|10.5|11|11.5|12,13,https://www.crockettandjones.com/products/hallam-black-calf-city
+hallam-black-calf-city,Crockett & Jones,Hallam Black Calf (City Sole),Oxford,595.00,,,6|7|8|8.5|9|10|10.5|11|11.5|12,13,https://www.crockettandjones.com/products/hallam-black-calf-city
 dorset-2-tan-calf,Crockett & Jones,Dorset 2 Tan Burnished Calf,Discontinued,500.00,,,,10,https://www.crockettandjones.com/products/dorset-2-tan-calf
 coniston-darkbrown-scotch-grain,Crockett & Jones,Coniston Dark Brown Scotch Grain,Boot,650.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13,15,https://www.crockettandjones.com/products/coniston-darkbrown-scotch-grain
 chelsea-8-black-calf-city,Crockett & Jones,Chelsea 8 Black Calf,Boot,660.00,,,6|6.5|7|8|8.5|9.5|10|10.5|11|11.5,13,https://www.crockettandjones.com/products/chelsea-8-black-calf-city
@@ -689,7 +689,7 @@ monkton-chestnut-calf,Crockett & Jones,Monkton Chestnut Burnished Calf,Discontin
 cavendish-polobrown-suede,Crockett & Jones,Cavendish Polo Brown Calf Suede,Loafer,605.00,,,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|12,11,https://www.crockettandjones.com/products/cavendish-polobrown-suede
 boston-burgundy-cavalry-calf,Crockett & Jones,Boston Burgundy Cavalry Calf,Loafer,560.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|11|12,13,https://www.crockettandjones.com/products/boston-burgundy-cavalry-calf
 boston-black-cavalry-calf,Crockett & Jones,Boston Black Cavalry Calf,Loafer,560.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13,16,https://www.crockettandjones.com/products/boston-black-cavalry-calf
-harvard-2-darkbrown-suede,Crockett & Jones,Harvard 2 Dark Brown Suede,Loafer,495.00,,,6|7|7.5|8|8.5|10|10.5|11.5|12,14,https://www.crockettandjones.com/products/harvard-2-darkbrown-suede
+harvard-2-darkbrown-suede,Crockett & Jones,Harvard 2 Dark Brown Suede,Loafer,495.00,,,7|7.5|8|8.5|10|10.5|11.5|12,14,https://www.crockettandjones.com/products/harvard-2-darkbrown-suede
 grantham-2-darkbrown-calf,Crockett & Jones,Grantham 2 Dark Brown Burnished Calf,Loafer,615.00,,,7.5|8|8.5|9|10|10.5|11,9,https://www.crockettandjones.com/products/grantham-2-darkbrown-calf
 grantham-2-black-calf,Crockett & Jones,Grantham 2 Black Calf,Loafer,615.00,,,7|7.5|8|8.5|9|10|11,9,https://www.crockettandjones.com/products/grantham-2-black-calf
 langham-2-black-calf,Crockett & Jones,Langham 2 Black Calf,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/langham-2-black-calf
@@ -716,10 +716,10 @@ newquay-darkbrown-suede-city,Crockett & Jones,Newquay Dark Brown Suede,Discontin
 hoxton-black-calf,Crockett & Jones,Hoxton Black Calf,Discontinued,500.00,,,,9,https://www.crockettandjones.com/products/hoxton-black-calf
 norwich-darkbrown-calf,Crockett & Jones,Norwich Dark Brown Burnished Calf,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/norwich-darkbrown-calf
 ashdown-black-country-calf,Crockett & Jones,Ashdown Black Country Calf,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/ashdown-black-country-calf
-bradford-black-calf-g,Crockett & Jones,Bradford Black Calf (G Fitting),Derby,625.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|12,13,https://www.crockettandjones.com/products/bradford-black-calf-g
+bradford-black-calf-g,Crockett & Jones,Bradford Black Calf (G Fitting),Derby,625.00,,,6|6.5|7|8|8.5|9|9.5|10|10.5|12,13,https://www.crockettandjones.com/products/bradford-black-calf-g
 bradford-black-cordovan,Crockett & Jones,Bradford Black Cordovan,Discontinued,500.00,,,,9,https://www.crockettandjones.com/products/bradford-black-cordovan
 chelsea-5-black-roughout,Crockett & Jones,Chelsea 5 Black Rough-Out Suede,Boot,550.00,,,7|7.5|8|8.5|9|10,9,https://www.crockettandjones.com/products/chelsea-5-black-roughout
-chelsea-8-black-suede,Crockett & Jones,Chelsea 8 Black Suede,Boot,550.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11,9,https://www.crockettandjones.com/products/chelsea-8-black-suede
+chelsea-8-black-suede,Crockett & Jones,Chelsea 8 Black Suede,Boot,550.00,,,7|7.5|8|8.5|9|9.5|10|11,9,https://www.crockettandjones.com/products/chelsea-8-black-suede
 bonnie-darkbrown-calf-suede,Crockett & Jones,Bonnie Dark Brown Calf Suede,Boot,615.00,,,3|3.5|4|4.5|5|5.5|6|7|7.5,11,https://www.crockettandjones.com/products/bonnie-darkbrown-calf-suede
 dorset-black-calf,Crockett & Jones,Dorset 2 Black Calf,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/dorset-black-calf
 swindon-darkbrown-calf,Crockett & Jones,Swindon Dark Brown Burnished Calf,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/swindon-darkbrown-calf
@@ -730,12 +730,12 @@ velvet-slipper-navy-mens,Crockett & Jones,Plain Albert Navy Velvet (Mens),Velvet
 belgrave-black-calf,Crockett & Jones,Belgrave Black Calf,Oxford,620.00,770.00,0.19,7|7.5|8.5|9|10|11,9,https://www.crockettandjones.com/products/belgrave-black-calf
 belgrave-chestnut-calf,Crockett & Jones,Belgrave Chestnut Antique Calf,Oxford,620.00,770.00,0.19,6|6.5|7|7.5|8|8.5|9|9.5|10|11|12,13,https://www.crockettandjones.com/products/belgrave-chestnut-calf
 fairford-black-calf,Crockett & Jones,Fairford Black Calf,Discontinued,500.00,,,,10,https://www.crockettandjones.com/products/fairford-black-calf
-wembley-black-calf,Crockett & Jones,Wembley Black Calf,Oxford,495.00,595.00,0.17,6|7|7.5|8|8.5|9|9.5|10|11|12,11,https://www.crockettandjones.com/products/wembley-black-calf
+wembley-black-calf,Crockett & Jones,Wembley Black Calf,Oxford,495.00,595.00,0.17,6|7|7.5|8|8.5|9|10|11|12,11,https://www.crockettandjones.com/products/wembley-black-calf
 edgware-black-calf-city,Crockett & Jones,Edgware Black Calf (City Sole),Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/edgware-black-calf-city
 cora-ivory-calf,Crockett & Jones,Cora Ivory Calf,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/cora-ivory-calf
 harrogate-darkbrown-country-calf,Crockett & Jones,Harrogate Dark Brown Country Calf Grain,Discontinued,500.00,,,,12,https://www.crockettandjones.com/products/harrogate-darkbrown-country-calf
 ruby-black-calf,Crockett & Jones,Ruby Black Calf,Monk Strap,415.00,555.00,0.25,3.5|7,9,https://www.crockettandjones.com/products/ruby-black-calf
-cavendish-burgundy-cordovan,Crockett & Jones,Cavendish Burgundy Cordovan,Loafer,875.00,,,6|7|9|11|11.5|12,13,https://www.crockettandjones.com/products/cavendish-burgundy-cordovan
+cavendish-burgundy-cordovan,Crockett & Jones,Cavendish Burgundy Cordovan,Loafer,875.00,,,6|9|11|11.5|12,13,https://www.crockettandjones.com/products/cavendish-burgundy-cordovan
 harvard-darkbrown-cordovan,Crockett & Jones,Harvard Dark Brown Cordovan,Loafer,825.00,,,6.5|8.5|10|11.5|12,13,https://www.crockettandjones.com/products/harvard-darkbrown-cordovan
 sophie-black-boned-calf,Crockett & Jones,Sophie 2 Black Boned Calf,Loafer,460.00,575.00,0.20,4|5.5|6.5|7,7,https://www.crockettandjones.com/products/sophie-black-boned-calf
 chukka-snuff-suede-d,Crockett & Jones,Chukka Snuff Suede,Discontinued,475.00,,,,9,https://www.crockettandjones.com/products/chukka-snuff-suede-d
@@ -796,26 +796,26 @@ teign-navy-suede,Crockett & Jones,Teign Navy Suede,Loafer,350.00,475.00,0.26,8|1
 sydney-darkbrown-calf,Crockett & Jones,Sydney Dark Brown Burnished Calf,Loafer,615.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|11|11.5|12|12.5|13,15,https://www.crockettandjones.com/products/sydney-darkbrown-calf
 sydney-black-calf,Crockett & Jones,Sydney Black Calf,Loafer,615.00,,,5|6|7|8|8.5|9|9.5|10|10.5|11|11.5|12|13,15,https://www.crockettandjones.com/products/sydney-black-calf
 sophie-chestnut-calf,Crockett & Jones,Sophie 2 Chestnut Burnished Calf,Loafer,495.00,615.00,0.20,4|4.5|5.5|6.5|8,9,https://www.crockettandjones.com/products/sophie-chestnut-calf
-coniston-tan-scotch-grain,Crockett & Jones,Coniston Tan Scotch Grain,Boot,650.00,,,5|6|6.5|7.5|8|8.5|9|9.5|10|10.5|11|12|12.5|13,17,https://www.crockettandjones.com/products/coniston-tan-scotch-grain
+coniston-tan-scotch-grain,Crockett & Jones,Coniston Tan Scotch Grain,Boot,650.00,,,5|6.5|7.5|8|8.5|9|9.5|10|10.5|11|12|12.5|13,17,https://www.crockettandjones.com/products/coniston-tan-scotch-grain
 camberley-black-calf,Crockett & Jones,Camberley Black Calf,Monk Strap,670.00,,,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12,13,https://www.crockettandjones.com/products/camberley-black-calf
-islay-darkbrown-scotch-grain,Crockett & Jones,Islay Dark Brown Scotch Grain,Boot,685.00,,,6|6.5|7|7.5|8|8.5|11|11.5,14,https://www.crockettandjones.com/products/islay-darkbrown-scotch-grain
+islay-darkbrown-scotch-grain,Crockett & Jones,Islay Dark Brown Scotch Grain,Boot,685.00,,,6|6.5|7|7.5|8|8.5|11,14,https://www.crockettandjones.com/products/islay-darkbrown-scotch-grain
 tetbury-darkbrown-wax-calf,Crockett & Jones,Tetbury Dark Brown Wax Calf,Boot,495.00,595.00,0.17,6|7|10.5|11,11,https://www.crockettandjones.com/products/tetbury-darkbrown-wax-calf
 tetbury-black-wax-calf,Crockett & Jones,Tetbury Black Wax Calf,Boot,595.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|11|11.5,13,https://www.crockettandjones.com/products/tetbury-black-wax-calf
 tetbury-darkbrown-suede,Crockett & Jones,Tetbury Dark Brown Suede,Boot,525.00,,,6|6.5|7|8|8.5|9|9.5|10|10.5|11.5,13,https://www.crockettandjones.com/products/tetbury-darkbrown-suede
 barnwell-tan-scotch-grain,Crockett & Jones,Barnwell 2 Tan Scotch Grain,Discontinued,500.00,,,,12,https://www.crockettandjones.com/products/barnwell-tan-scotch-grain
 swansea-darkbrown-calf,Crockett & Jones,Swansea Dark Brown Burnished Calf,Discontinued,500.00,,,,13,https://www.crockettandjones.com/products/swansea-darkbrown-calf
 swansea-black-calf,Crockett & Jones,Swansea Black Calf,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/swansea-black-calf
-pembroke-darkbrown-scotch-grain,Crockett & Jones,Pembroke Dark Brown Scotch Grain,Derby,625.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10.5|11.5|12,13,https://www.crockettandjones.com/products/pembroke-darkbrown-scotch-grain
+pembroke-darkbrown-scotch-grain,Crockett & Jones,Pembroke Dark Brown Scotch Grain,Derby,625.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10.5|11.5,13,https://www.crockettandjones.com/products/pembroke-darkbrown-scotch-grain
 pembroke-tan-scotch-grain,Crockett & Jones,Pembroke Tan Scotch Grain,Derby,625.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13,15,https://www.crockettandjones.com/products/pembroke-tan-scotch-grain
 bradford-darkbrown-cordovan,Crockett & Jones,Bradford Dark Brown Cordovan,Discontinued,825.00,,,,10,https://www.crockettandjones.com/products/bradford-darkbrown-cordovan
-chelsea-5-darkbrown-roughout,Crockett & Jones,Chelsea 5 Dark Brown Rough-Out Suede,Boot,550.00,,,6|6.5|7|7.5|11,13,https://www.crockettandjones.com/products/chelsea-5-darkbrown-roughout
+chelsea-5-darkbrown-roughout,Crockett & Jones,Chelsea 5 Dark Brown Rough-Out Suede,Boot,550.00,,,6.5|7|7.5|11,13,https://www.crockettandjones.com/products/chelsea-5-darkbrown-roughout
 chelsea-5-darkbrown-wax-calf,Crockett & Jones,Chelsea 5 Dark Brown Wax Calf,Boot,635.00,,,6.5|11.5,13,https://www.crockettandjones.com/products/chelsea-5-darkbrown-wax-calf
 bonnie-black-calf,Crockett & Jones,Bonnie Black Calf,Boot,640.00,,,3|3.5|4|4.5|5|5.5|6|7|7.5|8,11,https://www.crockettandjones.com/products/bonnie-black-calf
 velvet-slipper-bees,Crockett & Jones,Bees Navy Velvet,Velvet Slipper,410.00,,,4|4.5|5|5.5|6|6.5|7|7.5|8,10,https://www.crockettandjones.com/products/velvet-slipper-bees
 ruby-chesnut-calf,Crockett & Jones,Ruby Chestnut Burnished Calf,Discontinued,555.00,,,,9,https://www.crockettandjones.com/products/ruby-chesnut-calf
 velvet-slipper-skull-crossbones,Crockett & Jones,Skull & Crossbones Navy Velvet,Velvet Slipper,410.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12,13,https://www.crockettandjones.com/products/velvet-slipper-skull-crossbones
 monkton-darkbrown-suede,Crockett & Jones,Monkton Dark Brown Calf Suede,Monk Strap,605.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12,13,https://www.crockettandjones.com/products/monkton-darkbrown-suede
-grasmere-tan-scotch-grain,Crockett & Jones,Grasmere Tan Scotch Grain,Derby,495.00,625.00,0.21,7|7.5|8.5|9,10,https://www.crockettandjones.com/products/grasmere-tan-scotch-grain
+grasmere-tan-scotch-grain,Crockett & Jones,Grasmere Tan Scotch Grain,Derby,495.00,625.00,0.21,7|8.5|9,10,https://www.crockettandjones.com/products/grasmere-tan-scotch-grain
 cavendish-darkbrown-calf,Crockett & Jones,Cavendish Dark Brown Burnished Calf,Loafer,625.00,,,5.5|6|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13,17,https://www.crockettandjones.com/products/cavendish-darkbrown-calf
 charlton-chestnut-calf,Crockett & Jones,Charlton Chestnut Calf & Dark Brown Suede,Discontinued,500.00,,,,11,https://www.crockettandjones.com/products/charlton-chestnut-calf
 winston-chestnut-calf,Crockett & Jones,Winston Chestnut Antique Calf,Discontinued,500.00,,,,10,https://www.crockettandjones.com/products/winston-chestnut-calf

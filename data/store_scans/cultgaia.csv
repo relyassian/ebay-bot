@@ -1,4 +1,5 @@
 handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,url
+tuyen-gown-gold,CULT GAIA,TUYEN GOWN - GOLD,CLOTHING,3598.00,3598.00,,0|2|4|6|8|10|12,7,https://www.cultgaia.com/products/tuyen-gown-gold
 chii-midi-dress-rosemary,CULT GAIA,CHII MIDI DRESS - ROSEMARY,CLOTHING,898.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/chii-midi-dress-rosemary
 chii-midi-dress-off-white,CULT GAIA,CHII MIDI DRESS - OFF WHITE,CLOTHING,898.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/chii-midi-dress-off-white
 florah-bag-antique-brass,CULT GAIA,FLORAH CLUTCH - ANTIQUE BRASS,BAGS,3598.00,3598.00,,One Size,1,https://www.cultgaia.com/products/florah-bag-antique-brass
@@ -22,10 +23,10 @@ hera-shoulder-tierra,CULT GAIA,HERA NANO RHINESTONE SHOULDER BAG - TIERRA,BAGS,4
 ashika-gown-black,CULT GAIA,ASHIKA GOWN - BLACK,CLOTHING,998.00,998.00,,0|2|6,8,https://www.cultgaia.com/products/ashika-gown-black
 gift-wrap-set-dusty-rose,CULT GAIA,GIFT WRAP - DUSTY ROSE,GIFT WRAP,20.00,20.00,,One Size,1,https://www.cultgaia.com/products/gift-wrap-set-dusty-rose
 azariah-shoulder-black,CULT GAIA,AZARIAH SHOULDER BAG - BLACK,BAGS,568.00,568.00,,One Size,1,https://www.cultgaia.com/products/azariah-shoulder-black
-cg-bratziez-sasha-chive,CULT GAIA,CG X BRATZIEZ SASHA - CHIVE,BRATZIEZ,128.00,,,,1,https://www.cultgaia.com/products/cg-bratziez-sasha-chive
+cg-bratziez-sasha-chive,CULT GAIA,CG X BRATZIEZ SASHA - CHIVE,BRATZIEZ,128.00,,,One Size,1,https://www.cultgaia.com/products/cg-bratziez-sasha-chive
 cg-bratziez-jade-warm-haze,CULT GAIA,CG X BRATZIEZ JADE - WARM HAZE,BRATZIEZ,128.00,,,,1,https://www.cultgaia.com/products/cg-bratziez-jade-warm-haze
 cg-bratziez-cloe-dark-java,CULT GAIA,CG X BRATZIEZ CLOE - DARK JAVA,BRATZIEZ,128.00,,,One Size,1,https://www.cultgaia.com/products/cg-bratziez-cloe-dark-java
-cg-bratziez-yasmin-winter-plum,CULT GAIA,CG X BRATZIEZ YASMIN - WINTER PLUM,BRATZIEZ,128.00,,,,1,https://www.cultgaia.com/products/cg-bratziez-yasmin-winter-plum
+cg-bratziez-yasmin-winter-plum,CULT GAIA,CG X BRATZIEZ YASMIN - WINTER PLUM,BRATZIEZ,128.00,,,One Size,1,https://www.cultgaia.com/products/cg-bratziez-yasmin-winter-plum
 adaline-gown-chianti,CULT GAIA,ADALINE GOWN - CHIANTI,CLOTHING,2598.00,2598.00,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/adaline-gown-chianti
 campbell-jacket-chianti,CULT GAIA,CAMPBELL JACKET - CHIANTI,CLOTHING,1598.00,1598.00,,XXS/XS|S/M|L/XL,3,https://www.cultgaia.com/products/campbell-jacket-chianti
 katja-knit-dress-chive,CULT GAIA,KATJA KNIT DRESS - CHIVE,KNITWEAR,1298.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/katja-knit-dress-chive
@@ -91,7 +92,7 @@ tacoma-puffer-jacket-midnight-blue,CULT GAIA,TACOMA PUFFER JACKET - MIDNIGHT BLU
 shiloh-knit-pant-black,CULT GAIA,SHILOH KNIT PANT - BLACK,KNITWEAR,598.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/shiloh-knit-pant-black
 portillo-turtleneck-black,CULT GAIA,PORTILLO TURTLENECK - BLACK,KNITWEAR,298.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/portillo-turtleneck-black
 palmer-knit-top-black,CULT GAIA,PALMER KNIT TOP - BLACK,KNITWEAR,698.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/palmer-knit-top-black
-orsana-knit-dress-java,CULT GAIA,ORSANA KNIT DRESS - JAVA,KNITWEAR,698.00,,,XXS|XS|S|M|XL,6,https://www.cultgaia.com/products/orsana-knit-dress-java
+orsana-knit-dress-java,CULT GAIA,ORSANA KNIT DRESS - JAVA,KNITWEAR,698.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/orsana-knit-dress-java
 nuva-knit-sweater-charcoal,CULT GAIA,NUVA KNIT SWEATER - CHARCOAL,KNITWEAR,458.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/nuva-knit-sweater-charcoal
 nali-knit-cardigan-sunbeam,CULT GAIA,NALI KNIT CARDIGAN - SUNBEAM,KNITWEAR,498.00,,,XXS|XS|S|M|L,6,https://www.cultgaia.com/products/nali-knit-cardigan-sunbeam
 nali-knit-cardigan-otter,CULT GAIA,NALI KNIT CARDIGAN - OTTER,KNITWEAR,498.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/nali-knit-cardigan-otter
@@ -108,7 +109,7 @@ brunella-outerwear-oatmeal,CULT GAIA,BRUNELLA COAT - OATMEAL,CLOTHING,898.00,,,X
 bormio-jumpsuit-java,CULT GAIA,BORMIO JUMPSUIT - JAVA,CLOTHING,698.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/bormio-jumpsuit-java
 balaclava-and-mittens-charcoal,CULT GAIA,BALACLAVA AND MITTENS - CHARCOAL,ACCESSORIES,298.00,,,One Size,1,https://www.cultgaia.com/products/balaclava-and-mittens-charcoal
 apres-boot-luwak,CULT GAIA,APRES BOOT - LUWAK,SHOES,798.00,,,36|37|38|39|40|41|42,15,https://www.cultgaia.com/products/apres-boot-luwak
-anber-pant-midnight-blue,CULT GAIA,ANBER PANT - MIDNIGHT BLUE,CLOTHING,498.00,,,24|25|26|27|28|29|30,10,https://www.cultgaia.com/products/anber-pant-midnight-blue
+anber-pant-midnight-blue,CULT GAIA,ANBER PANT - MIDNIGHT BLUE,CLOTHING,498.00,,,24|25|26|27|28|29|30|32,10,https://www.cultgaia.com/products/anber-pant-midnight-blue
 alden-knit-dress-rosemary,CULT GAIA,ALDEN KNIT DRESS - ROSEMARY,KNITWEAR,498.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/alden-knit-dress-rosemary
 alden-knit-dress-off-white,CULT GAIA,ALDEN KNIT DRESS - OFF WHITE,KNITWEAR,498.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/alden-knit-dress-off-white
 alden-knit-dress-black,CULT GAIA,ALDEN KNIT DRESS - BLACK,KNITWEAR,498.00,,,XXS|XS|S|M|XL,6,https://www.cultgaia.com/products/alden-knit-dress-black
@@ -139,7 +140,7 @@ arcadia-earring-brushed-brass,CULT GAIA,ARCADIA EARRING - BRUSHED BRASS,JEWELRY,
 andie-knit-top-black,CULT GAIA,ANDIE KNIT TOP - BLACK,KNITWEAR,358.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/andie-knit-top-black
 ami-mini-ring-tigers-eye,CULT GAIA,AMI MINI RING - TIGERS EYE,JEWELRY,198.00,,,One Size,1,https://www.cultgaia.com/products/ami-mini-ring-tigers-eye
 aressia-gown-deep-lagoon,CULT GAIA,ARESSIA GOWN - DEEP LAGOON,CLOTHING,1998.00,,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/aressia-gown-deep-lagoon
-aressia-gown-bordeaux,CULT GAIA,ARESSIA GOWN - BORDEAUX,CLOTHING,1998.00,,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/aressia-gown-bordeaux
+aressia-gown-bordeaux,CULT GAIA,ARESSIA GOWN - BORDEAUX,CLOTHING,1998.00,,,00|0|2|4|6|8|10,8,https://www.cultgaia.com/products/aressia-gown-bordeaux
 averis-top-deep-lagoon,CULT GAIA,AVERIS TOP - DEEP LAGOON,CLOTHING,1198.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/averis-top-deep-lagoon
 audra-dress-bordeaux,CULT GAIA,AUDRA DRESS - BORDEAUX,CLOTHING,1598.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/audra-dress-bordeaux
 atum-earring-brushed-brass,CULT GAIA,ATUM EARRING - BRUSHED BRASS,JEWELRY,228.00,,,One Size,1,https://www.cultgaia.com/products/atum-earring-brushed-brass
@@ -316,7 +317,7 @@ ava-dress-black,CULT GAIA,AVA KNIT DRESS - BLACK,KNITWEAR,458.00,458.00,,XL,6,ht
 cypress-dress-off-white,CULT GAIA,CYPRESS KNIT DRESS - OFF WHITE,KNITWEAR,518.00,698.00,0.26,XXS|XS,6,https://www.cultgaia.com/products/cypress-dress-off-white
 florabelle-dress-cool-mint,CULT GAIA,FLORABELLE DRESS - COOL MINT,CLOTHING,2248.00,2998.00,0.25,XXS|S|M|L,6,https://www.cultgaia.com/products/florabelle-dress-cool-mint
 taksu-pant-wren,CULT GAIA,TAKSU PANT - WREN,CLOTHING,698.00,698.00,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/taksu-pant-wren
-anetta-dress-honey-gold,CULT GAIA,ANETTA GOWN - HONEY GOLD,CLOTHING,998.00,998.00,,L|XL,6,https://www.cultgaia.com/products/anetta-dress-honey-gold
+anetta-dress-honey-gold,CULT GAIA,ANETTA GOWN - HONEY GOLD,CLOTHING,998.00,998.00,,S|L|XL,6,https://www.cultgaia.com/products/anetta-dress-honey-gold
 amaran-dress-black,CULT GAIA,AMARAN DRESS - BLACK,CLOTHING,1298.00,1298.00,,10|12,8,https://www.cultgaia.com/products/amaran-dress-black
 batista-dress-winter-plum,CULT GAIA,BATISTA KNIT DRESS - WINTER PLUM,KNITWEAR,1598.00,1598.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/batista-dress-winter-plum
 batista-dress-black,CULT GAIA,BATISTA KNIT DRESS - BLACK,KNITWEAR,1598.00,1598.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/batista-dress-black
@@ -345,7 +346,7 @@ bellora-top-bordeaux,CULT GAIA,BELLORA TOP - BORDEAUX,CLOTHING,698.00,,,00|0|2|4
 bebe-dress-archer,CULT GAIA,BEBE DRESS - ARCHER,CLOTHING,1598.00,,,XXS|XS|S|M|XL,6,https://www.cultgaia.com/products/bebe-dress-archer
 brealis-gown-black,CULT GAIA,BREALIS GOWN - BLACK,CLOTHING,2298.00,,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/brealis-gown-black
 carlotta-dress-off-white,CULT GAIA,CARLOTTA KNIT DRESS - OFF WHITE,KNITWEAR,798.00,,,S|M|L|XL,6,https://www.cultgaia.com/products/carlotta-dress-off-white
-carletta-dress-bordeaux,CULT GAIA,CARLETTA DRESS - BORDEAUX,CLOTHING,898.00,,,2|4|6|8|10|12,8,https://www.cultgaia.com/products/carletta-dress-bordeaux
+carletta-dress-bordeaux,CULT GAIA,CARLETTA DRESS - BORDEAUX,CLOTHING,898.00,,,0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/carletta-dress-bordeaux
 chantelle-skirt-bordeaux,CULT GAIA,CHANTELLE SKIRT - BORDEAUX,CLOTHING,598.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/chantelle-skirt-bordeaux
 cerith-top-black,CULT GAIA,CERITH TOP - BLACK,CLOTHING,698.00,,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/cerith-top-black
 eliseo-dress-merlot,CULT GAIA,ELISEO DRESS - MERLOT,CLOTHING,798.00,,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/eliseo-dress-merlot
@@ -364,7 +365,7 @@ nautilus-pant-black,CULT GAIA,NAUTILUS PANT - BLACK,CLOTHING,698.00,,,00|0|2|4|6
 pipper-pant-lark,CULT GAIA,PIPPER KNIT PANT - LARK,KNITWEAR,498.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/pipper-pant-lark
 ottavia-dress-bordeaux,CULT GAIA,OTTAVIA KNIT DRESS - BORDEAUX,KNITWEAR,598.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/ottavia-dress-bordeaux
 sara-pant-bordeaux,CULT GAIA,SARA SILK PANT - BORDEAUX,CLOTHING,698.00,,,XS|S|M|L|XL,6,https://www.cultgaia.com/products/sara-pant-bordeaux
-prismae-gown-bloom-multi,CULT GAIA,PRISMAE GOWN - BLOOM MULTI,CLOTHING,2998.00,,,00|2|4|6|8,8,https://www.cultgaia.com/products/prismae-gown-bloom-multi
+prismae-gown-bloom-multi,CULT GAIA,PRISMAE GOWN - BLOOM MULTI,CLOTHING,2998.00,,,00|2|4|6|8|10,8,https://www.cultgaia.com/products/prismae-gown-bloom-multi
 talla-dress-black,CULT GAIA,TALLA DRESS - BLACK,CLOTHING,998.00,,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/talla-dress-black
 shea-pant-black,CULT GAIA,SHEA PANT - BLACK,CLOTHING,698.00,,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/shea-pant-black
 tansy-top-black,CULT GAIA,TANSY TOP - BLACK,CLOTHING,598.00,,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/tansy-top-black
@@ -469,7 +470,7 @@ paulette-top-sparrow,CULT GAIA,PAULETTE TOP - SPARROW,KNITWEAR,398.00,398.00,,XS
 keziah-skirt-black,CULT GAIA,KEZIAH KNIT SKIRT - BLACK,KNITWEAR,1298.00,1298.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/keziah-skirt-black
 robby-jacket-black,CULT GAIA,ROBBY JACKET - BLACK,MENS,898.00,898.00,,XS|S|M|L|XL|XXL,6,https://www.cultgaia.com/products/robby-jacket-black
 matthew-jacket-wren,CULT GAIA,MATTHEW LEATHER JACKET - WREN,MENS,1598.00,1598.00,,XS|S|M|L|XL|XXL,6,https://www.cultgaia.com/products/matthew-jacket-wren
-jarvis-jacket-faded-python,CULT GAIA,JARVIS JACKET - FADED PYTHON,CLOTHING,998.00,998.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/jarvis-jacket-faded-python
+jarvis-jacket-faded-python,CULT GAIA,JARVIS JACKET - FADED PYTHON,CLOTHING,998.00,998.00,,XXS|XS|M|L|XL,6,https://www.cultgaia.com/products/jarvis-jacket-faded-python
 eli-jacket-wren,CULT GAIA,ELI LEATHER COAT - WREN,CLOTHING,2598.00,2598.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/eli-jacket-wren
 denny-low-rise-short-faded-python,CULT GAIA,DENNY LOW RISE SHORT - FADED PYTHON,CLOTHING,498.00,498.00,,6|8|10|12,8,https://www.cultgaia.com/products/denny-low-rise-short-faded-python
 denny-low-rise-short-black-multi,CULT GAIA,DENNY LOW RISE SHORT - BLACK MULTI,CLOTHING,498.00,498.00,,00|2|6|8|10|12,8,https://www.cultgaia.com/products/denny-low-rise-short-black-multi
@@ -492,7 +493,7 @@ kadia-dress-quail,CULT GAIA,KADIA KNIT DRESS - QUAIL,KNITWEAR,598.00,598.00,,L,6
 dionea-top-faded-python,CULT GAIA,DIONEA TOP - FADED PYTHON,CLOTHING,498.00,498.00,,XS|S|M|L|XL,6,https://www.cultgaia.com/products/dionea-top-faded-python
 bryar-outerwear-sparrow,CULT GAIA,BRYAR COAT - SPARROW,CLOTHING,1598.00,1598.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/bryar-outerwear-sparrow
 alice-top-lark,CULT GAIA,ALICE KNIT TOP - LARK,KNITWEAR,328.00,328.00,,XXS|XS|S|M|L|XL|XXL,7,https://www.cultgaia.com/products/alice-top-lark
-wusza-outwear-wren,CULT GAIA,WUSZA JACKET - WREN,CLOTHING,1198.00,1198.00,,XS|S|M|L|XL,6,https://www.cultgaia.com/products/wusza-outwear-wren
+wusza-outwear-wren,CULT GAIA,WUSZA JACKET - WREN,CLOTHING,1198.00,1198.00,,S|M|L|XL,6,https://www.cultgaia.com/products/wusza-outwear-wren
 ryan-top-off-white,CULT GAIA,RYAN SHIRT - OFF WHITE,MENS,698.00,698.00,,XS|S|M|L|XL|XXL,6,https://www.cultgaia.com/products/ryan-top-off-white
 heath-jacket-wren,CULT GAIA,HEATH JACKET - WREN,MENS,798.00,798.00,,XS|S|M|L|XL|XXL,6,https://www.cultgaia.com/products/heath-jacket-wren
 benicio-pant-wren,CULT GAIA,BENICIO PANT - WREN,MENS,698.00,698.00,,28|30|32|34|36|38|40|42,8,https://www.cultgaia.com/products/benicio-pant-wren
@@ -529,7 +530,7 @@ amyra-jacket-thrush,CULT GAIA,AMYRA JACKET - QUAIL,CLOTHING,698.00,698.00,,M|L|X
 sydney-pant-indigo-khaki,CULT GAIA,SYDNEY PANT - INDIGO KHAKI,CLOTHING,598.00,598.00,,24|25|26|27|28|29|30|31|32,10,https://www.cultgaia.com/products/sydney-pant-indigo-khaki
 sue-top-dark-brown,CULT GAIA,SUE TOP - DARK BROWN,CLOTHING,458.00,458.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/sue-top-dark-brown
 sue-top-chive,CULT GAIA,SUE TOP - CHIVE,CLOTHING,458.00,458.00,,XS|S|L|XL,6,https://www.cultgaia.com/products/sue-top-chive
-rupi-short-black,CULT GAIA,RUPI SHORT - BLACK,CLOTHING,598.00,598.00,,00|0|2|4|6|8,8,https://www.cultgaia.com/products/rupi-short-black
+rupi-short-black,CULT GAIA,RUPI SHORT - BLACK,CLOTHING,598.00,598.00,,00|0|2|4|8,8,https://www.cultgaia.com/products/rupi-short-black
 reena-outerwear-dark-brown,CULT GAIA,REENA JACKET - DARK BROWN,CLOTHING,698.00,698.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/reena-outerwear-dark-brown
 reena-outerwear-chive,CULT GAIA,REENA JACKET - CHIVE,CLOTHING,698.00,698.00,,XS|S|M|L|XL,6,https://www.cultgaia.com/products/reena-outerwear-chive
 maira-jacket-black,CULT GAIA,MAIRA BLAZER - BLACK,CLOTHING,698.00,698.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/maira-jacket-black
@@ -542,9 +543,9 @@ azalea-top-chive,CULT GAIA,AZALEA TOP - CHIVE,KNITWEAR,298.00,298.00,,XXS|XS|S|M
 cecily-top-off-white,CULT GAIA,CECILY TOP - OFF WHITE,CLOTHING,598.00,598.00,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/cecily-top-off-white
 cecily-dress-black,CULT GAIA,CECILY DRESS - BLACK,CLOTHING,998.00,998.00,,0|2|6|8|10|12,7,https://www.cultgaia.com/products/cecily-dress-black
 ashika-dress-rosemary,CULT GAIA,ASHIKA GOWN - ROSEMARY,CLOTHING,998.00,998.00,,0|2|4,8,https://www.cultgaia.com/products/ashika-dress-rosemary
-monica-dress-winter-plum,CULT GAIA,MONICA DRESS - WINTER PLUM,CLOTHING,1298.00,1298.00,,XXS,6,https://www.cultgaia.com/products/monica-dress-winter-plum
+monica-dress-winter-plum,CULT GAIA,MONICA DRESS - WINTER PLUM,CLOTHING,1298.00,1298.00,,XXS|M,6,https://www.cultgaia.com/products/monica-dress-winter-plum
 joslyn-boot-java,CULT GAIA,JOSLYN BOOT - JAVA,SHOES,518.00,698.00,0.26,36|38|38.5|39|41,15,https://www.cultgaia.com/products/joslyn-boot-java
-dante-boot-espresso,CULT GAIA,DANTE BOOT - ESPRESSO,SHOES,518.00,698.00,0.26,,15,https://www.cultgaia.com/products/dante-boot-espresso
+dante-boot-espresso,CULT GAIA,DANTE BOOT - ESPRESSO,SHOES,518.00,698.00,0.26,39,15,https://www.cultgaia.com/products/dante-boot-espresso
 joslyn-boot-black,CULT GAIA,JOSLYN BOOT - BLACK,SHOES,518.00,698.00,0.26,36|38|38.5|39|39.5|40|41,15,https://www.cultgaia.com/products/joslyn-boot-black
 vail-boot-saddle,CULT GAIA,VAIL BOOT - SADDLE,SHOES,448.00,598.00,0.25,37|37.5|38|38.5|39|39.5|40|41|42,15,https://www.cultgaia.com/products/vail-boot-saddle
 catriona-boot-black,CULT GAIA,CATRIONA BOOT - BLACK,SHOES,668.00,898.00,0.26,36|36.5|37|37.5|38|38.5|39|39.5|40|40.5|41|42,15,https://www.cultgaia.com/products/catriona-boot-black
@@ -553,7 +554,7 @@ dahlia-shoulder-off-white,CULT GAIA,DAHLIA SHOULDER BAG - OFF WHITE,BAGS,458.00,
 cami-top-winter-plum,CULT GAIA,CAMI TOP - WINTER PLUM,CLOTHING,498.00,498.00,,XXS|XS|M,6,https://www.cultgaia.com/products/cami-top-winter-plum
 taraji-top-winter-plum,CULT GAIA,TARAJI TOP - WINTER PLUM,CLOTHING,1198.00,1198.00,,M|L|XL,6,https://www.cultgaia.com/products/taraji-top-winter-plum
 chantel-skirt-winter-plum,CULT GAIA,CHANTEL SKIRT - WINTER PLUM,CLOTHING,598.00,598.00,,XS|S|L,6,https://www.cultgaia.com/products/chantel-skirt-winter-plum
-ashika-dress-warm-haze,CULT GAIA,ASHIKA DRESS - WARM HAZE,CLOTHING,998.00,998.00,,00|0|4|6|12,8,https://www.cultgaia.com/products/ashika-dress-warm-haze
+ashika-dress-warm-haze,CULT GAIA,ASHIKA DRESS - WARM HAZE,CLOTHING,998.00,998.00,,00|0|4|6|8|12,8,https://www.cultgaia.com/products/ashika-dress-warm-haze
 nymeria-gown-coastal,CULT GAIA,NYMERIA GOWN - COASTAL,CLOTHING,1398.00,1398.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/nymeria-gown-coastal
 deniz-top-off-white,CULT GAIA,DENIZ KNIT TOP - OFF WHITE,KNITWEAR,298.00,298.00,,M|L|XL,6,https://www.cultgaia.com/products/deniz-top-off-white
 solene-mini-bag-natural-shearling,CULT GAIA,SOLENE MINI BAG - NATURAL SHEARLING,BAGS,498.00,498.00,,One Size,1,https://www.cultgaia.com/products/solene-mini-bag-natural-shearling
@@ -814,7 +815,7 @@ lusia-top-off-white,CULT GAIA,LUSIA TOP - OFF WHITE,CLOTHING,598.00,598.00,,XXS|
 macelyn-gown-strawberry,CULT GAIA,MACELYN GOWN - STRAWBERRY,CLOTHING,1198.00,1198.00,,00|0|2|4|6|8|10,8,https://www.cultgaia.com/products/macelyn-gown-strawberry
 maia-dress-off-white,CULT GAIA,MAIA KNIT DRESS - OFF WHITE,KNITWEAR,598.00,598.00,,XXS|M|L,6,https://www.cultgaia.com/products/maia-dress-off-white
 macie-gown-black,CULT GAIA,MACIE GOWN - BLACK,CLOTHING,998.00,998.00,,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/macie-gown-black
-marsa-dress-black,CULT GAIA,MARSA DRESS - BLACK,CLOTHING,698.00,698.00,,4|6|8|10|12,8,https://www.cultgaia.com/products/marsa-dress-black
+marsa-dress-black,CULT GAIA,MARSA DRESS - BLACK,CLOTHING,698.00,698.00,,2|4|6|8|10|12,8,https://www.cultgaia.com/products/marsa-dress-black
 maia-dress-tangelo,CULT GAIA,MAIA KNIT DRESS - TANGELO,KNITWEAR,448.00,598.00,0.25,XXS|XS,6,https://www.cultgaia.com/products/maia-dress-tangelo
 mellie-dress-tide,CULT GAIA,MELLIE DRESS - TIDE,CLOTHING,1298.00,1298.00,,XXS|M|L|XL,6,https://www.cultgaia.com/products/mellie-dress-tide
 marsa-dress-tide,CULT GAIA,MARSA DRESS - TIDE,CLOTHING,698.00,698.00,,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/marsa-dress-tide
@@ -1252,7 +1253,7 @@ sara-pant-deep-lake,CULT GAIA,SARA PANT - DEEP LAKE,CLOTHING,698.00,698.00,,XXS|
 rhett-top-large-saddle-stripe,CULT GAIA,RHETT TOP - LARGE SADDLE STRIPE,CLOTHING,378.00,498.00,0.24,0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/rhett-top-large-saddle-stripe
 olya-top-large-saddle-stripe,CULT GAIA,OLYA KNIT TOP - LARGE SADDLE STRIPE,KNITWEAR,298.00,398.00,0.25,XS|S|M|L|XL,6,https://www.cultgaia.com/products/olya-top-large-saddle-stripe
 nelson-dress-large-saddle-stripe,CULT GAIA,NELSON KNIT DRESS - LARGE SADDLE STRIPE,KNITWEAR,368.00,498.00,0.26,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/nelson-dress-large-saddle-stripe
-maja-pant-80s-blue,CULT GAIA,MAJA PANT - 80S BLUE,CLOTHING,598.00,598.00,,27|28|29|31|32,10,https://www.cultgaia.com/products/maja-pant-80s-blue
+maja-pant-80s-blue,CULT GAIA,MAJA PANT - 80S BLUE,CLOTHING,598.00,598.00,,25|27|28|29|31|32,10,https://www.cultgaia.com/products/maja-pant-80s-blue
 maeva-bikini-top-black,CULT GAIA,MAEVA BIKINI TOP - BLACK,SWIM,218.00,298.00,0.27,XXS|XS|S|M,6,https://www.cultgaia.com/products/maeva-bikini-top-black
 maeva-bikini-bottom-black,CULT GAIA,MAEVA BIKINI BOTTOM - BLACK,SWIM,148.00,198.00,0.25,XXS|XS|S|M|XL,6,https://www.cultgaia.com/products/maeva-bikini-bottom-black
 kaliluna-pant-large-saddle-stripe,CULT GAIA,KALILUNA PANT - LARGE SADDLE STRIPE,CLOTHING,458.00,598.00,0.23,0|2|4|6|8,8,https://www.cultgaia.com/products/kaliluna-pant-large-saddle-stripe
@@ -1303,7 +1304,7 @@ aria-sandal-cervino,CULT GAIA,ARIA SANDAL - CERVINO,SHOES,428.00,558.00,0.23,35|
 aviva-dress-black,CULT GAIA,AVIVA GOWN - BLACK,CLOTHING,1198.00,1598.00,0.25,00|0|2|4|8,8,https://www.cultgaia.com/products/aviva-dress-black
 baylee-dress-black,CULT GAIA,BAYLEE KNIT DRESS - BLACK,KNITWEAR,598.00,798.00,0.25,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/baylee-dress-black
 baylee-dress-breeze,CULT GAIA,BAYLEE KNIT DRESS - BREEZE,KNITWEAR,598.00,798.00,0.25,XS|S|M|L|XL,6,https://www.cultgaia.com/products/baylee-dress-breeze
-cami-top-small-dot-deep-lake,CULT GAIA,CAMI TOP - SMALL DOT DEEP LAKE,CLOTHING,498.00,498.00,,XXS|XS,6,https://www.cultgaia.com/products/cami-top-small-dot-deep-lake
+cami-top-small-dot-deep-lake,CULT GAIA,CAMI TOP - SMALL DOT DEEP LAKE,CLOTHING,498.00,498.00,,XXS|XS|S,6,https://www.cultgaia.com/products/cami-top-small-dot-deep-lake
 cala-dress-deep-lake,CULT GAIA,CALA KNIT DRESS - DEEP LAKE,KNITWEAR,448.00,598.00,0.25,XXS|XS|S|M|L|XL,6,https://www.cultgaia.com/products/cala-dress-deep-lake
 camilla-sandal-black,CULT GAIA,CAMILLA SANDAL - BLACK,SHOES,518.00,698.00,0.26,35|35.5|36|36.5|37|37.5|38|38.5|39|40|40.5|41|42,15,https://www.cultgaia.com/products/camilla-sandal-black
 carla-dress-black,CULT GAIA,CARLA DRESS - BLACK,CLOTHING,568.00,758.00,0.25,00|0|2|4|6|8|10|12,8,https://www.cultgaia.com/products/carla-dress-black
@@ -1445,7 +1446,7 @@ kazia-nano-crossbody-rosemary,CULT GAIA,KAZIA NANO CROSSBODY BAG - ROSEMARY,BAGS
 suni-choker-brushed-brass,CULT GAIA,SUNI CHOKER - BRUSHED BRASS,JEWELRY,398.00,398.00,,One Size,1,https://www.cultgaia.com/products/suni-choker-brushed-brass
 rue-earring-brushed-brass,CULT GAIA,RUE EARRING - BRUSHED BRASS,JEWELRY,248.00,248.00,,One Size,1,https://www.cultgaia.com/products/rue-earring-brushed-brass
 soriah-sandal-antique-white,CULT GAIA,SORIAH SANDAL - ANTIQUE WHITE,SHOES,498.00,498.00,,36|37|37.5|38|38.5|39|39.5|40|41|42,15,https://www.cultgaia.com/products/soriah-sandal-antique-white
-riti-dress-bubble,CULT GAIA,RITI DRESS - BUBBLE,CLOTHING,798.00,798.00,,00|6|8|10|12,8,https://www.cultgaia.com/products/riti-dress-bubble
+riti-dress-bubble,CULT GAIA,RITI DRESS - BUBBLE,CLOTHING,798.00,798.00,,00|4|6|8|10|12,8,https://www.cultgaia.com/products/riti-dress-bubble
 anima-dress-deep-lake,CULT GAIA,ANIMA DRESS - DEEP LAKE,CLOTHING,998.00,998.00,,00,8,https://www.cultgaia.com/products/anima-dress-deep-lake
 tayla-knit-top-black,CULT GAIA,TAYLA KNIT TOP - BLACK,KNITWEAR,368.00,498.00,0.26,S|L,4,https://www.cultgaia.com/products/tayla-knit-top-black
 soriah-sandal-brass,CULT GAIA,SORIAH SANDAL - BRASS,SHOES,498.00,498.00,,35|36|37|37.5|38|38.5|39|39.5|40|41|42,15,https://www.cultgaia.com/products/soriah-sandal-brass
@@ -1569,7 +1570,7 @@ noor-eau-de-parfum,CULT GAIA,NOOR EAU DE PARFUM,FRAGRANCE,228.00,228.00,,One Siz
 mast-eau-de-parfum,CULT GAIA,MAST EAU DE PARFUM,FRAGRANCE,228.00,228.00,,One Size,1,https://www.cultgaia.com/products/mast-eau-de-parfum
 cult-gaia-eau-de-parfum-discovery-set,CULT GAIA,EAU DE PARFUM DISCOVERY SET,FRAGRANCE,28.00,28.00,,One Size,1,https://www.cultgaia.com/products/cult-gaia-eau-de-parfum-discovery-set
 erin-earring-brushed-brass,CULT GAIA,ERIN EARRING - BRUSHED BRASS,JEWELRY,228.00,228.00,,One Size,1,https://www.cultgaia.com/products/erin-earring-brushed-brass
-abril-gown-black,CULT GAIA,ABRIL GOWN - BLACK,CLOTHING,1198.00,1198.00,,00|0|2|6|8|10,8,https://www.cultgaia.com/products/abril-gown-black
+abril-gown-black,CULT GAIA,ABRIL GOWN - BLACK,CLOTHING,1198.00,1198.00,,00|0|2|8|10,8,https://www.cultgaia.com/products/abril-gown-black
 sunella-sandal-gold,CULT GAIA,SUNELLA SANDAL - GOLD,SHOES,598.00,598.00,,35|35.5|36|37|37.5|38|38.5|39|39.5|40|41|42,15,https://www.cultgaia.com/products/sunella-sandal-gold
 shira-earring-shiny-brass,CULT GAIA,SHIRA EARRING - SHINY BRASS,JEWELRY,148.00,198.00,0.25,One Size,1,https://www.cultgaia.com/products/shira-earring-shiny-brass
 crawford-knit-top-black,CULT GAIA,CRAWFORD KNIT TOP - BLACK,KNITWEAR,168.00,228.00,0.26,XS|S|M|L|XL,6,https://www.cultgaia.com/products/crawford-knit-top-black

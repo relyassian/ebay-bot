@@ -1,4 +1,5 @@
 handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,url
+nike-ovolo-2-0-pl,NIKE,NIKE OVOLO 2.0 PL,SNEAKERS,190.00,,,5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12,15,https://www.a-ma-maniere.com/products/nike-ovolo-2-0-pl
 a-few-good-kids-nike-air-force-1,NIKE,A FEW GOOD KIDS NIKE AIR FORCE 1,SNEAKERS,150.00,,,6|6.5,15,https://www.a-ma-maniere.com/products/a-few-good-kids-nike-air-force-1
 air-jordan-8-retro-1,JORDAN BRAND,AIR JORDAN 8 RETRO,SNEAKERS,215.00,,,8|8.5|9|9.5|10|10.5|11|11.5|12|13|14|15,12,https://www.a-ma-maniere.com/products/air-jordan-8-retro-1
 junya-watanabe-man-custom-patchwork-denim-jacket-indigo-mix,JUNYA WATANABE MAN,CUSTOM PATCHWORK DENIM JACKET,JACKETS,1810.00,,,M|L|XL,3,https://www.a-ma-maniere.com/products/junya-watanabe-man-custom-patchwork-denim-jacket-indigo-mix
@@ -18,9 +19,6 @@ timberland-x-frgmnt-6-in-boot-1,TIMBERLAND,TIMBERLAND X FRGMNT 6 IN BOOT,BOOTS,2
 timberland-x-frgmnt-6-in-boot,TIMBERLAND,TIMBERLAND X FRGMNT 6 IN BOOT,BOOTS,250.00,,,5|5.5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,17,https://www.a-ma-maniere.com/products/timberland-x-frgmnt-6-in-boot
 nike-tech-x-lil-yachty-fleece-shorts-blue,NIKE,NIKE TECH X LIL YACHTY FLEECE SHORTS,SHORTS,150.00,,,S|M|L,5,https://www.a-ma-maniere.com/products/nike-tech-x-lil-yachty-fleece-shorts-blue
 nike-tech-x-lil-yachty-full-zip-jacket-blue,NIKE,NIKE TECH X LIL YACHTY FULL-ZIP JACKET,JACKETS,200.00,,,S|M|L,5,https://www.a-ma-maniere.com/products/nike-tech-x-lil-yachty-full-zip-jacket-blue
-vans-x-lil-uzi-vert-lx-authentic-44,VANS,VANS X LIL UZI VERT LX AUTHENTIC 44,SNEAKERS,100.00,,,,17,https://www.a-ma-maniere.com/products/vans-x-lil-uzi-vert-lx-authentic-44
-vans-x-lil-uzi-vert-lx-old-skool-36,VANS,VANS X LIL UZI VERT LX OLD SKOOL 36,SNEAKERS,110.00,,,,17,https://www.a-ma-maniere.com/products/vans-x-lil-uzi-vert-lx-old-skool-36
-lil-yachty-x-nike-air-force-1-mid,NIKE,LIL YACHTY X NIKE AIR FORCE 1 MID,SNEAKERS,140.00,,,,15,https://www.a-ma-maniere.com/products/lil-yachty-x-nike-air-force-1-mid
 action-bronson-new-balance-2811,NEW BALANCE,ACTION BRONSON NEW BALANCE 2811,SNEAKERS,180.00,,,8|8.5|9|9.5,9,https://www.a-ma-maniere.com/products/action-bronson-new-balance-2811
 strada-giga,PDF,PDF STRADA GIGA,BOOTS,597.00,,,42|44|45|46,5,https://www.a-ma-maniere.com/products/strada-giga
 strada-low-pelle,PDF,PDF STRADA LOW PELLE,BOOTS,443.00,,,,5,https://www.a-ma-maniere.com/products/strada-low-pelle
@@ -83,7 +81,7 @@ sock-slip-on,LEMAIRE,LEMAIRE SOCK SLIP ON,SLIPPER,990.00,,,42|44|45,4,https://ww
 ac-wn-shoe000078,ACNE STUDIOS,SUEDE LACE-UP SHOES,SNEAKERS,700.00,,,37|39|40,5,https://www.a-ma-maniere.com/products/ac-wn-shoe000078
 air-max-95-big-bubble-sail-metallic-silver-total-orange-invoice,NIKE,"AIR MAX 95 BIG BUBBLE ""7-ELEVEN""",SNEAKERS,200.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|14,15,https://www.a-ma-maniere.com/products/air-max-95-big-bubble-sail-metallic-silver-total-orange-invoice
 nike-goadome-low-foam,NIKE,NIKE GOADOME LOW FOAM,SNEAKERS,200.00,,,7|7.5|8|8.5|10|10.5|11.5|12|14,13,https://www.a-ma-maniere.com/products/nike-goadome-low-foam
-nike-air-bakin-high-sp,NIKE,NIKE AIR BAKIN HIGH SP,SNEAKERS,170.00,,,8|8.5|9|9.5|10|10.5|11|11.5|12,11,https://www.a-ma-maniere.com/products/nike-air-bakin-high-sp
+nike-air-bakin-high-sp,NIKE,NIKE AIR BAKIN HIGH SP,SNEAKERS,170.00,,,8|8.5|9|9.5|10|10.5|11|11.5,11,https://www.a-ma-maniere.com/products/nike-air-bakin-high-sp
 suede-lace-up-shoes,ACNE STUDIOS,SUEDE LACE-UP SHOES,SNEAKERS,700.00,,,36|37,5,https://www.a-ma-maniere.com/products/suede-lace-up-shoes
 song-for-the-mute-hakama-pant-black,SONG FOR THE MUTE,HAKAMA PANT,PANTS,595.00,,,S|M|XL,4,https://www.a-ma-maniere.com/products/song-for-the-mute-hakama-pant-black
 song-for-the-mute-artificial-boy-scout-relaxed-hoodie-light-blue,SONG FOR THE MUTE,"""ARTIFICIAL BOY SCOUT"" RELAXED HOODIE",HOODIES,595.00,,,S|M|XL|2X,5,https://www.a-ma-maniere.com/products/song-for-the-mute-artificial-boy-scout-relaxed-hoodie-light-blue
@@ -192,9 +190,9 @@ new-balance-x-twg-smu-950,NEW BALANCE,NEW BALANCE X TWG SMU 950,SNEAKERS,120.00,
 vans-lx-old-skool-36-pearlized-1,VANS,"VANS LX OLD SKOOL 36 ""PEARLIZED""",SNEAKERS,130.00,,,4.5|5.5|7.5|9.5|10|10.5|11|11.5|12|13,18,https://www.a-ma-maniere.com/products/vans-lx-old-skool-36-pearlized-1
 adidas-dnd-bw-run-harlems-best,ADIDAS,ADIDAS DND BW RUN HARLEM'S BEST,SNEAKERS,120.00,,,4|4.5|5|6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11.5|12|13|14,19,https://www.a-ma-maniere.com/products/adidas-dnd-bw-run-harlems-best
 vans-lx-old-skool-36-pearlized,VANS,"VANS LX OLD SKOOL 36 ""PEARLIZED""",SNEAKERS,130.00,,,,18,https://www.a-ma-maniere.com/products/vans-lx-old-skool-36-pearlized
-new-era-x-amm-5950-amm-2014-ns-navy-white,NEW ERA,AMM 5950 FITTED,HATS,60.00,,,7 1/8|7 1/4|7 3/8|7 7/8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-amm-2014-ns-navy-white
+new-era-x-amm-5950-amm-2014-ns-navy-white,NEW ERA,AMM 5950 FITTED,HATS,60.00,,,7 1/8|7 1/4|7 3/8|7 5/8|7 7/8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-amm-2014-ns-navy-white
 new-era-x-amm-5950-amm-2014-orchid,NEW ERA,AMM 5950 FITTED,HATS,60.00,,,7|7 1/8|7 1/4|7 3/4|7 7/8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-amm-2014-orchid
-new-era-x-amm-5950-amm-2014-gold-white,NEW ERA,AMM 5950 FITTED,HATS,60.00,,,7 1/8|7 1/2|7 5/8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-amm-2014-gold-white
+new-era-x-amm-5950-amm-2014-gold-white,NEW ERA,AMM 5950 FITTED,HATS,60.00,,,7 1/8|7 5/8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-amm-2014-gold-white
 new-era-x-amm-5950-amm-2014-red-white,NEW ERA,AMM 2014 5950 FITTED,HATS,60.00,,,7 1/8|7 1/4|7 3/8|7 3/4|7 7/8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-amm-2014-red-white
 new-era-x-amm-5950-amm-2014-fitted-dark-brown,NEW ERA,AMM 5950 FITTED,HATS,60.00,,,7 1/8|7 1/4|7 3/8|7 1/2|7 3/4|7 7/8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-amm-2014-fitted-dark-brown
 new-era-amm-a-logo-fitted-green-grey,NEW ERA,AMM 5950 FITTED,HATS,60.00,,,7 1/8|7 1/4|7 3/8|7 5/8|7 3/4|7 7/8,9,https://www.a-ma-maniere.com/products/new-era-amm-a-logo-fitted-green-grey
@@ -331,9 +329,9 @@ vintage-sneaks-14,RICK OWENS,VINTAGE SNEAKS,SNEAKERS,1145.00,,,,6,https://www.a-
 jumbolace-low-sneaks-5,RICK OWENS,JUMBOLACE LOW SNEAKS,SNEAKERS,1110.00,,,44|45|46,6,https://www.a-ma-maniere.com/products/jumbolace-low-sneaks-5
 jumbolace-low-sneaks-4,RICK OWENS,JUMBOLACE LOW SNEAKS,SNEAKERS,1165.00,,,41|42|45,5,https://www.a-ma-maniere.com/products/jumbolace-low-sneaks-4
 jumbolace-low-sneaks-3,RICK OWENS,JUMBOLACE LOW SNEAKS,SNEAKERS,1110.00,,,45,5,https://www.a-ma-maniere.com/products/jumbolace-low-sneaks-3
-tower-sneaks,RICK OWENS DRK SHDW,TOWER SNEAKS,SNEAKERS,1090.00,,,41|42|45,8,https://www.a-ma-maniere.com/products/tower-sneaks
-vintage-sneaks-16,RICK OWENS DRK SHDW,VINTAGE SNEAKS,SNEAKERS,795.00,,,,9,https://www.a-ma-maniere.com/products/vintage-sneaks-16
-jumbolace-low-sneaks-7,RICK OWENS DRK SHDW,JUMBOLACE LOW SNEAKS,SNEAKERS,740.00,,,,9,https://www.a-ma-maniere.com/products/jumbolace-low-sneaks-7
+tower-sneaks,RICK OWENS DRK SHDW,TOWER SNEAKS,SNEAKERS,1090.00,,,41|42|43|45,8,https://www.a-ma-maniere.com/products/tower-sneaks
+vintage-sneaks-16,RICK OWENS DRK SHDW,VINTAGE SNEAKS,SNEAKERS,795.00,,,43,9,https://www.a-ma-maniere.com/products/vintage-sneaks-16
+jumbolace-low-sneaks-7,RICK OWENS DRK SHDW,JUMBOLACE LOW SNEAKS,SNEAKERS,740.00,,,43,9,https://www.a-ma-maniere.com/products/jumbolace-low-sneaks-7
 jumbolace-low-sneaks-6,RICK OWENS DRK SHDW,JUMBOLACE LOW SNEAKS,SNEAKERS,740.00,,,,9,https://www.a-ma-maniere.com/products/jumbolace-low-sneaks-6
 bape-sta-6-m2-1,BAPE,BAPE STA #6 M2,SNEAKERS,345.00,,,8|8.5|9|9.5|10|12|13,8,https://www.a-ma-maniere.com/products/bape-sta-6-m2-1
 bape-sta-6-m2,A Bathing Ape,BAPE STA #6 M2,SNEAKERS,345.00,,,8|8.5|9|9.5|10|11|12|13,8,https://www.a-ma-maniere.com/products/bape-sta-6-m2
@@ -430,7 +428,7 @@ adidas-dnd-bw-run-nyfw-sample-sale,ADIDAS,ADIDAS DND BW RUN,SNEAKERS,120.00,,,4.
 adidas-dnd-f50-sala,ADIDAS,ADIDAS DND F50 SALA,SNEAKERS,140.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,18,https://www.a-ma-maniere.com/products/adidas-dnd-f50-sala
 adidas-dnd-japan-square-toe,ADIDAS,WOMEN'S ADIDAS DND JAPAN SQUARE TOE,SNEAKERS,160.00,,,5.5W|6W|6.5W|7W|7.5W|8W|8.5W|9W|9.5W|10W|10.5W|11W|11.5W|12W|13W,17,https://www.a-ma-maniere.com/products/adidas-dnd-japan-square-toe
 adidas-dnd-japan-square-toe-1,ADIDAS,WOMEN'S ADIDAS DND JAPAN SQUARE TOE,SNEAKERS,160.00,,,5.5W|6W|6.5W|7W|7.5W|8W|8.5W|9W|9.5W|10W|10.5W|11W|11.5W|12W|13W,17,https://www.a-ma-maniere.com/products/adidas-dnd-japan-square-toe-1
-human-made-graphic-t-shirt-black,HUMAN MADE,GRAPHIC T-SHIRT,T-SHIRTS,125.00,,,S|M|L|XL|2X,5,https://www.a-ma-maniere.com/products/human-made-graphic-t-shirt-black
+human-made-graphic-t-shirt-black,HUMAN MADE,GRAPHIC T-SHIRT,T-SHIRTS,125.00,,,S|M|L|XL,5,https://www.a-ma-maniere.com/products/human-made-graphic-t-shirt-black
 oakley-x-kiko-kostadinov-ellipse-kk-brown,OAKLEY,OAKLEY X KIKO KOSTADINOV ELLIPSE KK,SUNGLASSES,359.00,,,OS,1,https://www.a-ma-maniere.com/products/oakley-x-kiko-kostadinov-ellipse-kk-brown
 oakley-x-kiko-kostadinov-ellipse-kk-multi,OAKLEY,OAKLEY X KIKO KOSTADINOV ELLIPSE KK,SUNGLASSES,359.00,,,OS,1,https://www.a-ma-maniere.com/products/oakley-x-kiko-kostadinov-ellipse-kk-multi
 loewe-short-parka-olive,LOEWE,SHORT PARKA,PARKAS,2900.00,,,54,3,https://www.a-ma-maniere.com/products/loewe-short-parka-olive
@@ -734,7 +732,7 @@ sacai-graphic-t-shirt-green,SACAI,GRAPHIC T-SHIRT,T-SHIRTS,230.00,,,3,4,https://
 human-made-graphic-t-shirt-white-5,HUMAN MADE,GRAPHIC T-SHIRT,T-SHIRTS,130.00,,,L,5,https://www.a-ma-maniere.com/products/human-made-graphic-t-shirt-white-5
 human-made-graphic-t-shirt-black-4,HUMAN MADE,GRAPHIC T-SHIRT,T-SHIRTS,130.00,,,M|L|3X,5,https://www.a-ma-maniere.com/products/human-made-graphic-t-shirt-black-4
 human-made-graphic-t-shirt-black-3,HUMAN MADE,GRAPHIC T-SHIRT,T-SHIRTS,130.00,,,2X|3X,5,https://www.a-ma-maniere.com/products/human-made-graphic-t-shirt-black-3
-992-pink-chalk,NEW BALANCE,"992 ""PINK CHALK""",SNEAKERS,200.00,,,,16,https://www.a-ma-maniere.com/products/992-pink-chalk
+992-pink-chalk,NEW BALANCE,"992 ""PINK CHALK""",SNEAKERS,200.00,,,5|5.5|6|6.5|7|8|8.5|9|9.5|10|10.5|11|11.5|12,16,https://www.a-ma-maniere.com/products/992-pink-chalk
 new-balance-1890-linen,NEW BALANCE,"NEW BALANCE 1890 ""LINEN""",SNEAKERS,180.00,,,8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,17,https://www.a-ma-maniere.com/products/new-balance-1890-linen
 ray-ban-rb-meta-2-0-wayfarer-black-clear,RAY-BAN,RB META 2.0 WAYFARER,sunglasses,379.00,,,,1,https://www.a-ma-maniere.com/products/ray-ban-rb-meta-2-0-wayfarer-black-clear
 ray-ban-blk-meta-wayfarer,RAY-BAN,META WAYFARER,sunglasses,329.00,,,OS,1,https://www.a-ma-maniere.com/products/ray-ban-blk-meta-wayfarer
@@ -890,7 +888,7 @@ enfants-riches-deprimes-they-broke-me-hockey-jersey-sweater-black-stone,ENFANTS 
 enfants-riches-deprimes-jack-serbian-fantasy-tee-cream-black,ENFANTS RICHES DEPRIMES,JACK SERBIAN FANTASY TEE,T-SHIRTS,1250.00,,,,4,https://www.a-ma-maniere.com/products/enfants-riches-deprimes-jack-serbian-fantasy-tee-cream-black
 enfants-riches-deprimes-mother-child-jacket-light-grey-black,ENFANTS RICHES DEPRIMES,MOTHER/CHILD JACKET,JACKETS,5500.00,,,M|L|2X,3,https://www.a-ma-maniere.com/products/enfants-riches-deprimes-mother-child-jacket-light-grey-black
 vintage-sneaker-1,RICK OWENS MAINLINE,VINTAGE SNEAKER,SNEAKERS,1050.00,,,,7,https://www.a-ma-maniere.com/products/vintage-sneaker-1
-new-era-x-amm-5950-a-logo-hat-royal-scarlet,NEW ERA,A MA MANIÉRE 5950 A LOGO HAT,HATS,60.00,,,7|7 1/8|7 1/4|7 3/8|7 1/2|7 5/8|7 3/4|7 7/8|8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-a-logo-hat-royal-scarlet
+new-era-x-amm-5950-a-logo-hat-royal-scarlet,NEW ERA,A MA MANIÉRE 5950 A LOGO HAT,HATS,60.00,,,7|7 1/8|7 1/4|7 3/8|7 1/2|7 3/4|7 7/8|8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-a-logo-hat-royal-scarlet
 new-era-x-amm-5950-a-logo-hat-navy-snow-scarlet,NEW ERA,A MA MANIÉRE  5950 A LOGO HAT,HATS,60.00,,,7|7 1/8|7 1/4|7 5/8|7 7/8|8,9,https://www.a-ma-maniere.com/products/new-era-x-amm-5950-a-logo-hat-navy-snow-scarlet
 entire-studios-slem-jeans-river-wash,ENTIRE STUDIOS,SLEM JEANS,DENIM JEANS,245.00,490.00,0.50,S|M|L|XL,4,https://www.a-ma-maniere.com/products/entire-studios-slem-jeans-river-wash
 secnd-slf-all-star-field-day-lounge-pant-black,SECNDSLF,ALL STAR FIELD DAY LOUNGE PANT,PANTS,375.00,750.00,0.50,L|XL|2X,5,https://www.a-ma-maniere.com/products/secnd-slf-all-star-field-day-lounge-pant-black
@@ -1280,7 +1278,7 @@ air-jordan-14-retro-black-white-university-blue,JORDAN BRAND,"AIR JORDAN 14 RETR
 pw-adizero-evo-sl,ADIDAS,ADIZERO EVO SL BY PHARRELL WILLIAMS,SNEAKERS,160.00,,,4|4.5|5|5.5|6|6.5|7|7.5|8|9|9.5|10|11|11.5,19,https://www.a-ma-maniere.com/products/pw-adizero-evo-sl
 cdg-homme-double-check-shirt-brown,CDG HOMME,DOUBLE CHECK SHIRT,SHIRTS,249.00,,,S|L,3,https://www.a-ma-maniere.com/products/cdg-homme-double-check-shirt-brown
 lx-classic-slip-on-98-pearlized-indigo,VANS VAULT,LX CLASSIC SLIP-ON 98 PEARLIZED INDIGO,SNEAKERS,110.00,,,4.5|5|6|6.5|7|7.5,16,https://www.a-ma-maniere.com/products/lx-classic-slip-on-98-pearlized-indigo
-satoshi-nakamoto-realtree-camo-enduro-real-tree-camo,SATOSHI NAKAMOTO,REALTREE CAMO ENDURO,PANTS,1300.00,,,30|32|34,4,https://www.a-ma-maniere.com/products/satoshi-nakamoto-realtree-camo-enduro-real-tree-camo
+satoshi-nakamoto-realtree-camo-enduro-real-tree-camo,SATOSHI NAKAMOTO,REALTREE CAMO ENDURO,PANTS,1300.00,,,32|34,4,https://www.a-ma-maniere.com/products/satoshi-nakamoto-realtree-camo-enduro-real-tree-camo
 satoshi-nakamoto-necklace-hoodie-washed-black,SATOSHI NAKAMOTO,NECKLACE HOODIE,HOODIES,1250.00,,,,3,https://www.a-ma-maniere.com/products/satoshi-nakamoto-necklace-hoodie-washed-black
 paly-saint-natalie-wood-hat-green,PALY,SAINT NATALIE WOOD HAT,HATS,295.00,,,,1,https://www.a-ma-maniere.com/products/paly-saint-natalie-wood-hat-green
 air-jordan-13-true-red-chicago,JORDAN BRAND,"AIR JORDAN 13 ""TRUE RED CHICAGO""",SNEAKERS,215.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13,14,https://www.a-ma-maniere.com/products/air-jordan-13-true-red-chicago
@@ -1348,7 +1346,7 @@ loewe-leather-overshirt-black,LOEWE,LEATHER OVERSHIRT,OVERSHIRTS,4950.00,,,50|54
 gallery-dept-thomas-dress-pant-flare-black,GALLERY DEPT.,THOMAS DRESS PANT FLARE,DRESS PANTS,797.00,,,50|52,3,https://www.a-ma-maniere.com/products/gallery-dept-thomas-dress-pant-flare-black
 gallery-dept-platoon-painter-shorts-military-green,GALLERY DEPT.,PLATOON PAINTER SHORTS,SHORTS,398.00,795.00,0.50,34|40,6,https://www.a-ma-maniere.com/products/gallery-dept-platoon-painter-shorts-military-green
 gallery-dept-french-logo-lux-long-sleeve-tee-black,GALLERY DEPT.,FRENCH LOGO LUX LONG SLEEVE TEE,T-SHIRTS,198.00,395.00,0.50,XS|S|M|L|2X,6,https://www.a-ma-maniere.com/products/gallery-dept-french-logo-lux-long-sleeve-tee-black
-gallery-dept-ptg-tee-white,GALLERY DEPT.,PTG TEE,T-SHIRTS,148.00,295.00,0.50,XL,5,https://www.a-ma-maniere.com/products/gallery-dept-ptg-tee-white
+gallery-dept-ptg-tee-white,GALLERY DEPT.,PTG TEE,T-SHIRTS,148.00,295.00,0.50,,5,https://www.a-ma-maniere.com/products/gallery-dept-ptg-tee-white
 gallery-dept-french-logo-lux-long-sleeve-tee-washed-cream,GALLERY DEPT.,FRENCH LOGO LUX LONG SLEEVE TEE,T-SHIRTS,198.00,395.00,0.50,S|2X,5,https://www.a-ma-maniere.com/products/gallery-dept-french-logo-lux-long-sleeve-tee-washed-cream
 saint-michael-x-bape-shark-zip-up-hoodie-camo,SAINT MICHAEL,BAPE SHARK ZIP-UP HOODIE,HOODIES,905.00,,,,3,https://www.a-ma-maniere.com/products/saint-michael-x-bape-shark-zip-up-hoodie-camo
 adidem-asterisks-waxed-two-tone-denim-rust-wash,ADIDEM ASTERISKS,WAXED TWO-TONE DENIM,DENIM JEANS,250.00,,,S|M|L|XL|2X,5,https://www.a-ma-maniere.com/products/adidem-asterisks-waxed-two-tone-denim-rust-wash
@@ -3022,7 +3020,7 @@ comme-des-garcons-homme-cap-1,COMME DES GARÇONS HOMME,KNIT CAP,hats,151.00,215.
 gallery-dept-chino-flares,GALLERY DEPT,FLARED CHINO PANT,pants,1295.00,,,30,6,https://www.a-ma-maniere.com/products/gallery-dept-chino-flares
 gallery-dept-gym-tee,GALLERY DEPT,GYM TEE,t-shirt,250.00,,,,5,https://www.a-ma-maniere.com/products/gallery-dept-gym-tee
 moncler-x-rick-owens-jumbo-sweater,MONCLER,RICK OWENS JUMBO SWEATER,knit,560.00,800.00,0.30,S|M|L,3,https://www.a-ma-maniere.com/products/moncler-x-rick-owens-jumbo-sweater
-moncler-x-rick-owens-felpa-jumbo-crewneck,MONCLER,RICK OWENS FELPA JUMBO CREWNECK,sweatshirt,431.00,615.00,0.30,S|M|L,3,https://www.a-ma-maniere.com/products/moncler-x-rick-owens-felpa-jumbo-crewneck
+moncler-x-rick-owens-felpa-jumbo-crewneck,MONCLER,RICK OWENS FELPA JUMBO CREWNECK,sweatshirt,431.00,615.00,0.30,S|M,3,https://www.a-ma-maniere.com/products/moncler-x-rick-owens-felpa-jumbo-crewneck
 moncler-x-rick-owens-woven-outershirt-1,MONCLER,RICK OWENS WOVEN OUTERSHIRT,jackets,1187.00,1695.00,0.30,44|46|48,3,https://www.a-ma-maniere.com/products/moncler-x-rick-owens-woven-outershirt-1
 moncler-x-rick-owens-hooded-cyclopic-coat,MONCLER,RICK OWENS HOODED CYCLOPIC COAT,jacket,1887.00,2695.00,0.30,1,3,https://www.a-ma-maniere.com/products/moncler-x-rick-owens-hooded-cyclopic-coat
 moncler-x-rick-owens-megapenta-flight-jacket,MONCLER,RICK OWENS MEGAPENTA FLIGHT JACKET,Jacket,1600.00,2285.00,0.30,2,3,https://www.a-ma-maniere.com/products/moncler-x-rick-owens-megapenta-flight-jacket

@@ -12,7 +12,7 @@ handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,ur
 1140367-classic-pique-polo-off-white,Radial,CLASSIC PIQUE POLO,WOVENS,90.00,,,,5,https://www.stussy.com/products/1140367-classic-pique-polo-off-white
 118624-double-faced-zip-hoodie-navy,Radial,DOUBLE FACED ZIP HOODIE,FLEECE,160.00,,,S|M|XL|XXL,6,https://www.stussy.com/products/118624-double-faced-zip-hoodie-navy
 118624-double-faced-zip-hoodie-black,Radial,DOUBLE FACED ZIP HOODIE,FLEECE,160.00,,,S|M|XXL,6,https://www.stussy.com/products/118624-double-faced-zip-hoodie-black
-118624-double-faced-zip-hoodie-ash-heather,Radial,DOUBLE FACED ZIP HOODIE,FLEECE,160.00,,,XL|XXL,6,https://www.stussy.com/products/118624-double-faced-zip-hoodie-ash-heather
+118624-double-faced-zip-hoodie-ash-heather,Radial,DOUBLE FACED ZIP HOODIE,FLEECE,160.00,,,L|XL|XXL,6,https://www.stussy.com/products/118624-double-faced-zip-hoodie-ash-heather
 1321270-varsity-s-skullcap-maroon,Radial,VARSITY S SKULLCAP,Headwear,50.00,,,ONE SIZE,1,https://www.stussy.com/products/1321270-varsity-s-skullcap-maroon
 1321270-varsity-s-skullcap-black,Radial,VARSITY S SKULLCAP,Headwear,50.00,,,ONE SIZE,1,https://www.stussy.com/products/1321270-varsity-s-skullcap-black
 1321249-basic-boonie-hat-grey,Radial,BASIC BOONIE HAT,HEADWEAR,55.00,,,S/M,2,https://www.stussy.com/products/1321249-basic-boonie-hat-grey
@@ -33,7 +33,7 @@ handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,ur
 1311061-chenille-s-snapback-cap-natural,Radial,CHENILLE S SNAPBACK CAP,HEADWEAR,50.00,,,ONE SIZE,1,https://www.stussy.com/products/1311061-chenille-s-snapback-cap-natural
 1311061-chenille-s-snapback-cap-brown,Radial,CHENILLE S SNAPBACK CAP,HEADWEAR,50.00,,,ONE SIZE,1,https://www.stussy.com/products/1311061-chenille-s-snapback-cap-brown
 138767-8-ball-keychain-black,Radial,8 BALL KEYCHAIN,ACCESSORIES,15.00,,,ONE SIZE,1,https://www.stussy.com/products/138767-8-ball-keychain-black
-44106200-stussy-dr-martens-7735-boot-desert-brown,Radial,STÜSSY & DR. MARTENS 7735 BOOT,Footwear,230.00,,,US 4|US 5|US 6|US 7|US 7.5|US 12|US 13,12,https://www.stussy.com/products/44106200-stussy-dr-martens-7735-boot-desert-brown
+44106200-stussy-dr-martens-7735-boot-desert-brown,Radial,STÜSSY & DR. MARTENS 7735 BOOT,Footwear,230.00,,,US 4|US 5|US 7|US 7.5|US 12|US 13,12,https://www.stussy.com/products/44106200-stussy-dr-martens-7735-boot-desert-brown
 44105200-stussy-dr-martens-7735-boot-umber-brown,Radial,STÜSSY & DR. MARTENS 7735 BOOT,Footwear,230.00,,,US 4|US 13,12,https://www.stussy.com/products/44105200-stussy-dr-martens-7735-boot-umber-brown
 43080001-stussy-dr-martens-7735-boot-black,Radial,STÜSSY & DR. MARTENS 7735 BOOT,Footwear,230.00,,,US 4|US 5|US 11|US 12|US 13,12,https://www.stussy.com/products/43080001-stussy-dr-martens-7735-boot-black
 112345-sport-short-red-orange,Radial,SPORT SHORT,BOTTOMS,80.00,,,S|M|L|XL,6,https://www.stussy.com/products/112345-sport-short-red-orange
@@ -86,7 +86,7 @@ srj001051-cdg-coaches-jacket-black,Stüssy,CDG COACHES JACKET,OUTERWEAR,210.00,,
 1311217-mid-depth-tough-gear-trucker-black,Radial,TOUGH GEAR TRUCKER,HEADWEAR,50.00,,,ONE SIZE,1,https://www.stussy.com/products/1311217-mid-depth-tough-gear-trucker-black
 1311198-new-era-9twenty-stussy-sport-strapback-khaki,Radial,9TWENTY STÜSSY SPORT CAP,HEADWEAR,50.00,,,ONE SIZE,1,https://www.stussy.com/products/1311198-new-era-9twenty-stussy-sport-strapback-khaki
 338436-kaweco-pen-black,Radial,KAWECO PEN,ACCESSORIES,75.00,,,ONE SIZE,1,https://www.stussy.com/products/338436-kaweco-pen-black
-1122510-boxer-briefs-3-pack-black,Radial,BOXER BRIEFS 3 PACK,ACCESSORIES,38.00,,,XL,5,https://www.stussy.com/products/1122510-boxer-briefs-3-pack-black
+1122510-boxer-briefs-3-pack-black,Radial,BOXER BRIEFS 3 PACK,ACCESSORIES,38.00,,,XL,6,https://www.stussy.com/products/1122510-boxer-briefs-3-pack-black
 338430-mechanix-gloves-black,Radial,MECHANIX GLOVES,ACCESSORIES,35.00,,,,4,https://www.stussy.com/products/338430-mechanix-gloves-black
 1905210-triple-crown-tee-rock,Radial,TRIPLE CROWN TEE,Tops,45.00,,,S|M|L|XL,6,https://www.stussy.com/products/1905210-triple-crown-tee-rock
 1905210-triple-crown-tee-natural,Radial,TRIPLE CROWN TEE,Tops,45.00,,,S|M|L|XL|XXL,6,https://www.stussy.com/products/1905210-triple-crown-tee-natural
@@ -207,7 +207,7 @@ srj001051-cdg-coaches-jacket-black,Stüssy,CDG COACHES JACKET,OUTERWEAR,210.00,,
 1905214-stock-link-tee-blue,Radial,STOCK LINK TEE,Tops,50.00,,,,6,https://www.stussy.com/products/1905214-stock-link-tee-blue
 1905214-stock-link-tee-olive,Radial,STOCK LINK TEE,Tops,50.00,,,S|M|L|XL|XXL,6,https://www.stussy.com/products/1905214-stock-link-tee-olive
 1905214-stock-link-tee-white,Radial,STOCK LINK TEE,Tops,50.00,,,S|M|L|XL|XXL,6,https://www.stussy.com/products/1905214-stock-link-tee-white
-1905215-stand-firm-tee-faded-black,Radial,STAND FIRM TEE,Tops,45.00,,,M|L|XL,6,https://www.stussy.com/products/1905215-stand-firm-tee-faded-black
+1905215-stand-firm-tee-faded-black,Radial,STAND FIRM TEE,Tops,45.00,,,L|XL,6,https://www.stussy.com/products/1905215-stand-firm-tee-faded-black
 117319-brushed-cashmere-quarter-zip-burgundy,Radial,BRUSHED CASHMERE QUARTER ZIP,SWEATERS,245.00,,,XS|S|M|XXL,6,https://www.stussy.com/products/117319-brushed-cashmere-quarter-zip-burgundy
 117319-brushed-cashmere-quarter-zip-black,Radial,BRUSHED CASHMERE QUARTER ZIP,SWEATERS,245.00,,,S|L|XL|XXL,6,https://www.stussy.com/products/117319-brushed-cashmere-quarter-zip-black
 1905215-stand-firm-tee-marigold,Radial,STAND FIRM TEE,Tops,45.00,,,S|L|XXL,6,https://www.stussy.com/products/1905215-stand-firm-tee-marigold
@@ -281,7 +281,7 @@ wsa4267lb-our-legacy-lace-up-boot-desert,Stüssy,OUR LEGACY LACE UP BOOT,FOOTWEA
 117312-wave-knit-sweater-black,Radial,WAVE KNIT SWEATER,SWEATERS,150.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/117312-wave-knit-sweater-black
 117299-two-tone-raglan-sweater-natural,Radial,TWO TONE RAGLAN SWEATER,SWEATERS,160.00,,,XS|XXL,6,https://www.stussy.com/products/117299-two-tone-raglan-sweater-natural
 117299-two-tone-raglan-sweater-black,Radial,TWO TONE RAGLAN SWEATER,SWEATERS,160.00,,,,6,https://www.stussy.com/products/117299-two-tone-raglan-sweater-black
-116809-straight-jean-overdyed-sand,Radial,STRAIGHT JEAN OVERDYED,BOTTOMS,160.00,,,26|28|36|38,7,https://www.stussy.com/products/116809-straight-jean-overdyed-sand
+116809-straight-jean-overdyed-sand,Radial,STRAIGHT JEAN OVERDYED,BOTTOMS,160.00,,,26|28|36,7,https://www.stussy.com/products/116809-straight-jean-overdyed-sand
 338451-leslie-sunglasses-matte-black-black-lens,Radial,LESLIE SUNGLASSES,Accessories,200.00,,,ONE SIZE,1,https://www.stussy.com/products/338451-leslie-sunglasses-matte-black-black-lens
 116801-new-classic-jean-overdyed-sand,Radial,NEW CLASSIC JEAN OVERDYED,BOTTOMS,160.00,,,26|28|30|38,7,https://www.stussy.com/products/116801-new-classic-jean-overdyed-sand
 338451-leslie-sunglasses-frost-grey-mirror-lens,Radial,LESLIE SUNGLASSES,Accessories,200.00,,,ONE SIZE,1,https://www.stussy.com/products/338451-leslie-sunglasses-frost-grey-mirror-lens
@@ -302,7 +302,7 @@ wsa4267lb-our-legacy-lace-up-boot-desert,Stüssy,OUR LEGACY LACE UP BOOT,FOOTWEA
 118634-fleece-zip-hoodie-brown,Radial,FLEECE ZIP HOODIE,FLEECE,140.00,,,XS|S,6,https://www.stussy.com/products/118634-fleece-zip-hoodie-brown
 118634-fleece-zip-hoodie-black,Radial,FLEECE ZIP HOODIE,FLEECE,140.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/118634-fleece-zip-hoodie-black
 115947-nyco-collared-work-jacket-sand,Radial,NYCO COLLARED WORK JACKET,OUTERWEAR,245.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/115947-nyco-collared-work-jacket-sand
-116812-fleece-pant-grey-heather,Radial,FLEECE PANT,FLEECE,110.00,,,XXL,6,https://www.stussy.com/products/116812-fleece-pant-grey-heather
+116812-fleece-pant-grey-heather,Radial,FLEECE PANT,FLEECE,110.00,,,,6,https://www.stussy.com/products/116812-fleece-pant-grey-heather
 115947-nyco-collared-work-jacket-green,Radial,NYCO COLLARED WORK JACKET,OUTERWEAR,245.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/115947-nyco-collared-work-jacket-green
 116812-fleece-pant-brown,Radial,FLEECE PANT,FLEECE,110.00,,,XS|S|XXL,6,https://www.stussy.com/products/116812-fleece-pant-brown
 118633-fleece-hoodie-grey-heather,Radial,FLEECE HOODIE,FLEECE,130.00,,,XS|S|M|XL|XXL,6,https://www.stussy.com/products/118633-fleece-hoodie-grey-heather
@@ -400,7 +400,7 @@ wrb901100-junya-button-down-shirt-pink,Stüssy,JUNYA BUTTON DOWN SHIRT,TOPS,725.
 115945-ripstop-work-jacket-black,Radial,RIPSTOP WORK JACKET,OUTERWEAR,245.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/115945-ripstop-work-jacket-black
 115902-lightweight-mock-jacket-ocean,Radial,LIGHTWEIGHT MOCK JACKET,OUTERWEAR,185.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/115902-lightweight-mock-jacket-ocean
 115958-touring-jacket-black,Radial,TOURING JACKET,OUTERWEAR,395.00,,,XS|S|M|L|XL,6,https://www.stussy.com/products/115958-touring-jacket-black
-115945-ripstop-work-jacket-woodland-camo,Radial,RIPSTOP WORK JACKET,OUTERWEAR,245.00,,,S|M|L|XL,6,https://www.stussy.com/products/115945-ripstop-work-jacket-woodland-camo
+115945-ripstop-work-jacket-woodland-camo,Radial,RIPSTOP WORK JACKET,OUTERWEAR,245.00,,,S|M|L,6,https://www.stussy.com/products/115945-ripstop-work-jacket-woodland-camo
 115964-coastline-hooded-jacket-iris,Radial,COASTLINE HOODED JACKET,OUTERWEAR,245.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/115964-coastline-hooded-jacket-iris
 115964-coastline-hooded-jacket-black,Radial,COASTLINE HOODED JACKET,OUTERWEAR,245.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/115964-coastline-hooded-jacket-black
 115968-wool-varsity-jacket-black,Radial,WOOL VARSITY JACKET,OUTERWEAR,600.00,,,XS|S|M|L,6,https://www.stussy.com/products/115968-wool-varsity-jacket-black
@@ -514,7 +514,7 @@ wrb901100-junya-button-down-shirt-pink,Stüssy,JUNYA BUTTON DOWN SHIRT,TOPS,725.
 116672-new-classic-jean-denim-raw-black-contrast-stitch,Radial,NEW CLASSIC JEAN DENIM,BOTTOMS,160.00,,,26|28|32|38,7,https://www.stussy.com/products/116672-new-classic-jean-denim-raw-black-contrast-stitch
 116752-straight-jean-denim-raw-black-contrast-stitch,Radial,STRAIGHT JEAN DENIM,BOTTOMS,160.00,,,26|28|30|32,7,https://www.stussy.com/products/116752-straight-jean-denim-raw-black-contrast-stitch
 116759-new-classic-jean-denim-dark-wash-indigo,Radial,NEW CLASSIC JEAN DENIM,BOTTOMS,160.00,,,28|30,7,https://www.stussy.com/products/116759-new-classic-jean-denim-dark-wash-indigo
-116759-new-classic-jean-denim-light-wash-indigo,Radial,NEW CLASSIC JEAN DENIM,BOTTOMS,160.00,,,26|28|30|32|38,7,https://www.stussy.com/products/116759-new-classic-jean-denim-light-wash-indigo
+116759-new-classic-jean-denim-light-wash-indigo,Radial,NEW CLASSIC JEAN DENIM,BOTTOMS,160.00,,,26|28|30|32,7,https://www.stussy.com/products/116759-new-classic-jean-denim-light-wash-indigo
 116761-big-ol-jean-denim-dark-wash-indigo,Radial,BIG OL' JEAN DENIM,BOTTOMS,160.00,,,28|30|32,7,https://www.stussy.com/products/116761-big-ol-jean-denim-dark-wash-indigo
 116761-big-ol-jean-denim-light-wash-indigo,Radial,BIG OL' JEAN DENIM,BOTTOMS,160.00,,,26|28|30|32,7,https://www.stussy.com/products/116761-big-ol-jean-denim-light-wash-indigo
 116763-straight-jean-denim-dark-wash-indigo,Radial,STRAIGHT JEAN DENIM,BOTTOMS,160.00,,,26|28|30|36,7,https://www.stussy.com/products/116763-straight-jean-denim-dark-wash-indigo
@@ -580,7 +580,7 @@ wrb901100-junya-button-down-shirt-pink,Stüssy,JUNYA BUTTON DOWN SHIRT,TOPS,725.
 1140364-garment-dyed-ss-tee-green,Radial,GARMENT DYED SS TEE,TEES,50.00,,,,5,https://www.stussy.com/products/1140364-garment-dyed-ss-tee-green
 1140364-garment-dyed-ss-tee-dust-blue,Radial,GARMENT DYED SS TEE,TEES,50.00,,,S|M|L|XL|XXL,6,https://www.stussy.com/products/1140364-garment-dyed-ss-tee-dust-blue
 1140333-lazy-ls-tee-vintage-navy,Radial,LAZY LS TEE,TEES,60.00,,,XL|XXL,6,https://www.stussy.com/products/1140333-lazy-ls-tee-vintage-navy
-1140333-lazy-ls-tee-vintage-black,Radial,LAZY LS TEE,TEES,60.00,,,XS|S|M|L|XL|XXL,6,https://www.stussy.com/products/1140333-lazy-ls-tee-vintage-black
+1140333-lazy-ls-tee-vintage-black,Radial,LAZY LS TEE,TEES,60.00,,,S|M|L|XL|XXL,6,https://www.stussy.com/products/1140333-lazy-ls-tee-vintage-black
 1140283-lazy-tee-sport-blue,Radial,LAZY TEE,TEES,50.00,,,M|L|XL|XXL,6,https://www.stussy.com/products/1140283-lazy-tee-sport-blue
 1140283-lazy-tee-light-olive,Radial,LAZY TEE,TEES,50.00,,,M|L|XL|XXL,6,https://www.stussy.com/products/1140283-lazy-tee-light-olive
 1140356-basic-stussy-thermal-orange,Radial,BASIC STÜSSY THERMAL,KNIT/JERSEY,80.00,,,,6,https://www.stussy.com/products/1140356-basic-stussy-thermal-orange
@@ -608,7 +608,7 @@ wrb901100-junya-button-down-shirt-pink,Stüssy,JUNYA BUTTON DOWN SHIRT,TOPS,725.
 139026-thor-storage-bin-53l-yellow,Radial,THOR STORAGE BIN 53L,ACCESSORIES,95.00,,,ONE SIZE,1,https://www.stussy.com/products/139026-thor-storage-bin-53l-yellow
 139025-thor-storage-round-bin-23l-yellow,Radial,THOR STORAGE ROUND BIN 23L,ACCESSORIES,75.00,,,ONE SIZE,1,https://www.stussy.com/products/139025-thor-storage-round-bin-23l-yellow
 138960-ss-link-twist-carabiner-brushed-nickel,Radial,SS LINK TWIST CARABINER,ACCESSORIES,65.00,,,,1,https://www.stussy.com/products/138960-ss-link-twist-carabiner-brushed-nickel
-11403550-tees-3-pack-multi,Radial,TEES 3 PACK,ACCESSORIES,38.00,,,XL|XXL,5,https://www.stussy.com/products/11403550-tees-3-pack-multi
+11403550-tees-3-pack-multi,Radial,TEES 3 PACK,ACCESSORIES,38.00,,,XL|XXL,6,https://www.stussy.com/products/11403550-tees-3-pack-multi
 113174-triangle-bikini-top-navy-plaid,Radial,TRIANGLE BIKINI TOP,WOMENS,58.00,,,M|L,5,https://www.stussy.com/products/113174-triangle-bikini-top-navy-plaid
 1311213-low-profile-beach-roots-trucker-tan,Radial,SURFMAN TRUCKER,HEADWEAR,50.00,,,,1,https://www.stussy.com/products/1311213-low-profile-beach-roots-trucker-tan
 1311213-surfman-trucker-black,Radial,SURFMAN TRUCKER,HEADWEAR,50.00,,,ONE SIZE,1,https://www.stussy.com/products/1311213-surfman-trucker-black
@@ -813,7 +813,7 @@ wrb901100-junya-button-down-shirt-pink,Stüssy,JUNYA BUTTON DOWN SHIRT,TOPS,725.
 1975001-basic-stussy-zip-hoodie-black-black,Radial,BASIC STÜSSY ZIP HOODIE,BASIC STUSSY,150.00,,,,5,https://www.stussy.com/products/1975001-basic-stussy-zip-hoodie-black-black
 1995000-basic-stussy-ls-tee-lemon,Radial,BASIC STÜSSY LS TEE,BASIC STUSSY,55.00,,,,5,https://www.stussy.com/products/1995000-basic-stussy-ls-tee-lemon
 1905000-basic-stussy-tee-khaki,Radial,BASIC STÜSSY TEE,BASIC STUSSY,45.00,,,,6,https://www.stussy.com/products/1905000-basic-stussy-tee-khaki
-116761-big-ol-jean-denim-indigo-stone-wash,Radial,BIG OL' JEAN DENIM,BOTTOMS,160.00,,,28|30|32|34,7,https://www.stussy.com/products/116761-big-ol-jean-denim-indigo-stone-wash
+116761-big-ol-jean-denim-indigo-stone-wash,Radial,BIG OL' JEAN DENIM,BOTTOMS,160.00,,,28|30|34,7,https://www.stussy.com/products/116761-big-ol-jean-denim-indigo-stone-wash
 112354-big-ol-short-denim-indigo-stone-wash,Radial,BIG OL' SHORT DENIM,BOTTOMS,125.00,,,26|28|36|38,7,https://www.stussy.com/products/112354-big-ol-short-denim-indigo-stone-wash
 1140356-basic-stussy-thermal-leopard,Radial,BASIC STÜSSY THERMAL,KNIT/JERSEY,80.00,,,,6,https://www.stussy.com/products/1140356-basic-stussy-thermal-leopard
 1140356-basic-stussy-thermal-dust-blue,Radial,BASIC STÜSSY THERMAL,KNIT/JERSEY,80.00,,,,6,https://www.stussy.com/products/1140356-basic-stussy-thermal-dust-blue

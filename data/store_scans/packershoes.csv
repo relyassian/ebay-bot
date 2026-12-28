@@ -1,12 +1,11 @@
 handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,url
-kobe-6-protro-coals,NIKE,"KOBE 6 PROTRO ""COALS""",FOOTWEAR,190.00,,,,14,https://packershoes.com/products/kobe-6-protro-coals
 air-jordan-8-retro-knicks,JORDAN,"AIR JORDAN 8 RETRO ""KNICKS""",FOOTWEAR,215.00,,,8|8.5|9|9.5|10|10.5|11|11.5|12|12.5|13|14|15,15,https://packershoes.com/products/air-jordan-8-retro-knicks
 gel-1137,ASICS,GEL-1130,FOOTWEAR,110.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,14,https://packershoes.com/products/gel-1137
 air-jordan-4-retro-rust-pink-thunder,JORDAN,"WMNS AIR JORDAN 4 RETRO ""RUST PINK THUNDER""",FOOTWEAR,220.00,,,W6.5|W7|W7.5|W8|W8.5|W9|W9.5|W10.5|W11|W11.5|W12,13,https://packershoes.com/products/air-jordan-4-retro-rust-pink-thunder
 air-foamposite-pro-dr-doom,NIKE,"AIR FOAMPOSITE PRO ""DR DOOM""",FOOTWEAR,240.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,14,https://packershoes.com/products/air-foamposite-pro-dr-doom
 gel-1139,ASICS,GEL-1130,FOOTWEAR,110.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,14,https://packershoes.com/products/gel-1139
 gel-kayano-12-7,ASICS,GEL-KAYANO 12.1,FOOTWEAR,180.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/gel-kayano-12-7
-gel-kayano-12-6,ASICS,GEL-KAYANO 12.1,FOOTWEAR,180.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/gel-kayano-12-6
+gel-kayano-12-6,ASICS,GEL-KAYANO 12.1,FOOTWEAR,180.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11.5|12|13,12,https://packershoes.com/products/gel-kayano-12-6
 gel-nyc-17,ASICS,GEL-NYC,FOOTWEAR,150.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/gel-nyc-17
 gel-nyc-16,ASICS,GEL-NYC,FOOTWEAR,150.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/gel-nyc-16
 gel-nyc-15,ASICS,GEL-NYC,FOOTWEAR,150.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/gel-nyc-15
@@ -18,14 +17,14 @@ merino-nylon-tube-socks-3,SATISFY,MERINO NYLON TUBE SOCKS,ACCESSORIES,60.00,,,39
 merino-nylon-tube-socks-4,SATISFY,MERINO NYLON TUBE SOCKS,ACCESSORIES,60.00,,,39/42|43/46,2,https://packershoes.com/products/merino-nylon-tube-socks-4
 merino-nylon-tube-socks-2,SATISFY,MERINO NYLON TUBE SOCKS,ACCESSORIES,60.00,,,39/42|43/46,2,https://packershoes.com/products/merino-nylon-tube-socks-2
 gel-1132,ASICS,GEL-1130,FOOTWEAR,110.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,15,https://packershoes.com/products/gel-1132
-gel-kayano-16,ASICS,GEL-KAYANO 14,FOOTWEAR,165.00,,,6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,15,https://packershoes.com/products/gel-kayano-16
+gel-kayano-16,ASICS,GEL-KAYANO 14,FOOTWEAR,165.00,,,6.5|7|8|8.5|9|9.5|10|10.5|11|11.5|12|13,15,https://packershoes.com/products/gel-kayano-16
 gel-cumulus-19,ASICS,GEL-CUMULUS 16,FOOTWEAR,140.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,14,https://packershoes.com/products/gel-cumulus-19
 techsilk-8-shorts-1,SATISFY,"TECHSILK 8"" SHORTS",APPAREL,240.00,,,M|L|XL,3,https://packershoes.com/products/techsilk-8-shorts-1
 softcell-hoodie,SATISFY,SOFTCELL HOODIE,APPAREL,280.00,,,M|L|XL,3,https://packershoes.com/products/softcell-hoodie
 techsilk-8-shorts,SATISFY,"TECHSILK 8"" SHORTS",APPAREL,240.00,,,M|L,3,https://packershoes.com/products/techsilk-8-shorts
 ambientwarp-cordura-pants,SATISFY,AMBIENTWARP CORDURA PANTS,APPAREL,290.00,,,M|L|XL,3,https://packershoes.com/products/ambientwarp-cordura-pants
 mothtech-s-s-t-shirt-eagle-1,SATISFY,"MOTHTECH S/S T-SHIRT ""EAGLE""",APPAREL,140.00,,,M|L,3,https://packershoes.com/products/mothtech-s-s-t-shirt-eagle-1
-mothtech-s-s-t-shirt-satisfy,SATISFY,"MOTHTECH S/S T-SHIRT ""SATISFY""",APPAREL,140.00,,,M|L|XL,3,https://packershoes.com/products/mothtech-s-s-t-shirt-satisfy
+mothtech-s-s-t-shirt-satisfy,SATISFY,"MOTHTECH S/S T-SHIRT ""SATISFY""",APPAREL,140.00,,,M|L,3,https://packershoes.com/products/mothtech-s-s-t-shirt-satisfy
 mothtech-s-s-t-shirt-satisfy-running-2,SATISFY,"MOTHTECH S/S T-SHIRT ""SATISFY RUNNING""",APPAREL,140.00,,,M|L|XL,3,https://packershoes.com/products/mothtech-s-s-t-shirt-satisfy-running-2
 mothtech-l-s-t-shirt-scorpion,SATISFY,"MOTHTECH L/S T-SHIRT ""SCORPION""",APPAREL,220.00,,,M|L|XL,3,https://packershoes.com/products/mothtech-l-s-t-shirt-scorpion
 fuzzfleece-octa-half-zip-long-t-shirt,SATISFY,FUZZFLEECE OCTA HALF-ZIP LONG T-SHIRT,APPAREL,240.00,,,M|L|XL,3,https://packershoes.com/products/fuzzfleece-octa-half-zip-long-t-shirt
@@ -34,7 +33,7 @@ fuzzfleece-ad-hoodie,SATISFY,FUZZFLEECE AD HOODIE,APPAREL,240.00,,,M|L|XL,3,http
 air-jordan-11-retro-ps-space-jam,JORDAN,"AIR JORDAN 11 RETRO (PS) ""SPACE JAM""",FOOTWEAR,105.00,,,,12,https://packershoes.com/products/air-jordan-11-retro-ps-space-jam
 air-jordan-11-retro-gs-space-jam,JORDAN,"AIR JORDAN 11 RETRO (GS) ""SPACE JAM""",FOOTWEAR,190.00,,,,8,https://packershoes.com/products/air-jordan-11-retro-gs-space-jam
 air-jordan-11-retro-space-jam,JORDAN,"AIR JORDAN 11 RETRO ""SPACE JAM""",FOOTWEAR,235.00,,,,15,https://packershoes.com/products/air-jordan-11-retro-space-jam
-adistar-jellyfish-pw-dark-brown-frozen-green,ADIDAS,"ADISTAR JELLYFISH PW ""DARK BROWN/FROZEN GREEN""",FOOTWEAR,300.00,,,4|4.5|6|9|9.5|10|10.5|11,21,https://packershoes.com/products/adistar-jellyfish-pw-dark-brown-frozen-green
+adistar-jellyfish-pw-dark-brown-frozen-green,ADIDAS,"ADISTAR JELLYFISH PW ""DARK BROWN/FROZEN GREEN""",FOOTWEAR,300.00,,,4|4.5|6|9|9.5|10|10.5|11|12,21,https://packershoes.com/products/adistar-jellyfish-pw-dark-brown-frozen-green
 kobe-3-protro-arancia,NIKE,"KOBE 3 PROTRO ""ARANCIA""",FOOTWEAR,200.00,,,7|7.5|8|8.5|11.5|13,12,https://packershoes.com/products/kobe-3-protro-arancia
 air-force-1-01-black,NIKE,"AIR FORCE 1 '01 ""BLACK""",FOOTWEAR,130.00,,,7.5|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/air-force-1-01-black
 elastic-waist-tapered-pant,METALWOOD,ELASTIC WAIST TAPERED PANT,APPAREL,168.00,,,32|34|36|38,4,https://packershoes.com/products/elastic-waist-tapered-pant
@@ -48,7 +47,7 @@ phys-ed-hooded-sweatshirt,METALWOOD,PHYS ED HOODED SWEATSHIRT,APPAREL,170.00,,,M
 wrench-snapback-hat,METALWOOD,WRENCH SNAPBACK HAT,APPAREL,48.00,,,OS,1,https://packershoes.com/products/wrench-snapback-hat
 paradiso-snapback,METALWOOD,PARADISO SNAPBACK,HATS,48.00,,,OS,1,https://packershoes.com/products/paradiso-snapback
 pom-dad-hat,METALWOOD,POM DAD HAT,HATS,48.00,,,OS,1,https://packershoes.com/products/pom-dad-hat
-air-bakin-high-sp-black,NIKE,"AIR BAKIN HIGH SP ""BLACK""",FOOTWEAR,170.00,,,8.5|9|9.5,14,https://packershoes.com/products/air-bakin-high-sp-black
+air-bakin-high-sp-black,NIKE,"AIR BAKIN HIGH SP ""BLACK""",FOOTWEAR,170.00,,,8.5|9|9.5|10,14,https://packershoes.com/products/air-bakin-high-sp-black
 air-max-foamdome-electro-purple,NIKE,"AIR MAX FOAMDOME ""ELECTRO PURPLE""",FOOTWEAR,265.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,13,https://packershoes.com/products/air-max-foamdome-electro-purple
 jordan-4-retro-og-ps-bred,JORDAN,"JORDAN 4 RETRO OG (PS) ""BRED""",FOOTWEAR,105.00,,,11C|12C|13C|1Y|1.5Y|2Y|2.5Y|3Y,12,https://packershoes.com/products/jordan-4-retro-og-ps-bred
 jordan-4-retro-og-bred,JORDAN,"JORDAN 4 RETRO OG ""BRED"" (TD)",FOOTWEAR,90.00,,,4C|5C|6C|7C|8C|9C|10C,9,https://packershoes.com/products/jordan-4-retro-og-bred
@@ -97,7 +96,7 @@ cashmere-moto-skullcap-1,STUSSY,CASHMERE MOTO SKULLCAP,ACCESSORIES,75.00,,,OS,1,
 brushed-out-basic-skullcap,STUSSY,BRUSHED OUT BASIC SKULLCAP,ACCESSORIES,50.00,,,,1,https://packershoes.com/products/brushed-out-basic-skullcap
 lazy-s-s-t-shirt-8,STUSSY,LAZY S/S T-SHIRT,APPAREL,50.00,,,M|L|XL|XXL,4,https://packershoes.com/products/lazy-s-s-t-shirt-8
 lazy-s-s-t-shirt-9,STUSSY,LAZY S/S T-SHIRT,APPAREL,50.00,,,M|L|XL|XXL,4,https://packershoes.com/products/lazy-s-s-t-shirt-9
-adistar-jellyfish-pw-storm,ADIDAS,"ADISTAR JELLYFISH PW ""STORM""",FOOTWEAR,300.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10.5|11,16,https://packershoes.com/products/adistar-jellyfish-pw-storm
+adistar-jellyfish-pw-storm,ADIDAS,"ADISTAR JELLYFISH PW ""STORM""",FOOTWEAR,300.00,,,6|6.5|7|7.5|8|8.5|9|9.5|10.5,16,https://packershoes.com/products/adistar-jellyfish-pw-storm
 full-court-press-x-packer-air-bakin-s-s-t-shirt,FULL COURT PRESS,"""KILLER CROSSOVER"" S/S T-SHIRT X PACKER",APPAREL,50.00,,,S|M|L|XL|XXL,5,https://packershoes.com/products/full-court-press-x-packer-air-bakin-s-s-t-shirt
 full-court-press-x-packer-air-bakin,FULL COURT PRESS,"""KILLER CROSSOVER"" S/S T-SHIRT X PACKER",APPAREL,50.00,,,S|M|L|XL|XXL,5,https://packershoes.com/products/full-court-press-x-packer-air-bakin
 kobe-8-protro-shanghai-fireworks,NIKE,"KOBE 8 PROTRO ""SHANGHAI FIREWORKS""",FOOTWEAR,200.00,,,7|8|8.5,14,https://packershoes.com/products/kobe-8-protro-shanghai-fireworks
@@ -164,7 +163,7 @@ awake-ny-x-47-brand-cleanup-hat,AWAKE NY,AWAKE NY X '47 BRAND CLEANUP HAT,HATS,6
 awake-ny-x-47-brand-cleanup-hat-1,AWAKE NY,AWAKE NY X '47 BRAND CLEANUP HAT,HATS,60.00,,,OS,1,https://packershoes.com/products/awake-ny-x-47-brand-cleanup-hat-1
 work-jacket,AWAKE NY,WORK JACKET,APPAREL,375.00,,,M|L|XL|XXL,4,https://packershoes.com/products/work-jacket
 x-vanson-leather-jacket,AWAKE NY,x VANSON LEATHER JACKET,APPAREL,1950.00,,,XXL,3,https://packershoes.com/products/x-vanson-leather-jacket
-gel-kayano-12-5,ASICS,GEL-KAYANO 12.1,FOOTWEAR,170.00,,,7|7.5|8.5|9|9.5|10|10.5|11.5,12,https://packershoes.com/products/gel-kayano-12-5
+gel-kayano-12-5,ASICS,GEL-KAYANO 12.1,FOOTWEAR,170.00,,,7|8.5|9|9.5|10|10.5|11.5,12,https://packershoes.com/products/gel-kayano-12-5
 gel-cumulus-18,ASICS,GEL-CUMULUS 16,FOOTWEAR,140.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/gel-cumulus-18
 wmns-air-rift-leopard,NIKE,"WMNS AIR RIFT ""LEOPARD""",FOOTWEAR,135.00,,,,7,https://packershoes.com/products/wmns-air-rift-leopard
 air-force-1-01-nightmare,NIKE,"AIR FORCE 1 '01 ""NIGHTMARE""",FOOTWEAR,140.00,,,7|7.5|8|8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://packershoes.com/products/air-force-1-01-nightmare
@@ -1093,7 +1092,6 @@ rmst-steep-tech-nupste-down-jacket,THE NORTH FACE,RMST STEEP TECH NUPTSE DOWN JA
 u-stinson-evo-gtx-haven,HOKA,U STINSON EVO GTX HAVEN,FOOTWEAR,200.00,,,,14,https://packershoes.com/products/u-stinson-evo-gtx-haven
 rose-crest-track-pants,UMBRO,ROSE CREST TRACK PANTS,APPAREL,172.00,245.00,0.30,,3,https://packershoes.com/products/rose-crest-track-pants
 check-track-pants,UMBRO,CHECK TRACK PANTS,APPAREL,154.00,220.00,0.30,,3,https://packershoes.com/products/check-track-pants
-chinook-combo-down-jacket,TEN C,CHINOOK COMBO DOWN JACKET,APPAREL,1125.00,1610.00,0.30,,3,https://packershoes.com/products/chinook-combo-down-jacket
 gel-quantum-kinetic-5,ASICS,GEL-QUANTUM KINETIC,FOOTWEAR,175.00,250.00,0.30,7.5,12,https://packershoes.com/products/gel-quantum-kinetic-5
 x-nicholas-daley-incense-tray,CARHARTT WIP,x NICHOLAS DALEY INCENSE TRAY,ACCESSORIES,25.00,35.00,0.29,,1,https://packershoes.com/products/x-nicholas-daley-incense-tray
 organic-panama-cotton-old-effect-overshirt,STONE ISLAND,ORGANIC PANAMA COTTON 'OLD' EFFECT OVERSHIRT,APPAREL,455.00,650.00,0.30,,4,https://packershoes.com/products/organic-panama-cotton-old-effect-overshirt
@@ -1508,7 +1506,7 @@ wmns-air-jordan-1-mid-atmosphere-grey,JORDAN,"WMNS AIR JORDAN 1 MID ""ATMOSPHERE
 tech-tecton-x-2-ts,HOKA,TECH TECTON X 2 TS,FOOTWEAR,158.00,225.00,0.30,,12,https://packershoes.com/products/tech-tecton-x-2-ts
 wip-s-s-t-shirt,CARHARTT WIP,WIP S/S T-SHIRT,APPAREL,46.00,65.00,0.29,,4,https://packershoes.com/products/wip-s-s-t-shirt
 tire-s-s-t-shirt-1,CARHARTT WIP,TIRE S/S T-SHIRT,APPAREL,41.00,58.00,0.29,,4,https://packershoes.com/products/tire-s-s-t-shirt-1
-tire-s-s-t-shirt,CARHARTT WIP,TIRE S/S T-SHIRT,APPAREL,41.00,58.00,0.29,M|L|XL|XXL,4,https://packershoes.com/products/tire-s-s-t-shirt
+tire-s-s-t-shirt,CARHARTT WIP,TIRE S/S T-SHIRT,APPAREL,41.00,58.00,0.29,L|XL|XXL,4,https://packershoes.com/products/tire-s-s-t-shirt
 rotation-s-s-t-shirt,CARHARTT WIP,ROTATION S/S T-SHIRT,APPAREL,41.00,58.00,0.29,,4,https://packershoes.com/products/rotation-s-s-t-shirt
 progrid-omni-9-metallic-pack,SAUCONY,"PROGRID OMNI 9 ""METALLIC""",FOOTWEAR,112.00,160.00,0.30,,12,https://packershoes.com/products/progrid-omni-9-metallic-pack
 wmns-dunk-low-soft-pearl,NIKE,"WMNS DUNK LOW ""SOFT PEARL""",FOOTWEAR,80.00,115.00,0.30,,13,https://packershoes.com/products/wmns-dunk-low-soft-pearl

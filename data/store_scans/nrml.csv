@@ -1,4 +1,7 @@
 handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,url
+jordan-trunner-pinksicle-sail,JORDAN,JORDAN TRUNNER PINKSICLE SAIL,MENS FOOTWEAR,102.00,170.00,0.40,11|11.5|12,9,https://www.nrml.ca/products/jordan-trunner-pinksicle-sail
+signature-pony-leather,POLO RALPH LAUREN,SIGNATURE PONY LEATHER,ACCESSORIES,68.95,98.50,0.30,34,4,https://www.nrml.ca/products/signature-pony-leather
+coated-denim-jacket-black-in-progress,L/AB C/O OFF-WHITE,COATED DENIM JACKET BLACK,MENS SOFTGOODS,325.00,325.00,,XL,4,https://www.nrml.ca/products/coated-denim-jacket-black-in-progress
 pop-black-lrw-200h-ibvcf,G-SHOCK,POP BLACK LRW-200H-1BVCF,WATCHES,27.99,39.99,0.30,O/S,1,https://www.nrml.ca/products/pop-black-lrw-200h-ibvcf
 kd-6-light-crimson-metallic-gold-release-december-26th-not-delivered,NIKE,"KD 6 ""CHRISTMAS"" LIGHT CRIMSON / METALLIC GOLD",MENS FOOTWEAR,170.00,170.00,,8.5|9.5|10.5,8,https://www.nrml.ca/products/kd-6-light-crimson-metallic-gold-release-december-26th-not-delivered
 pharrell-adistar-jellyfish-auburn-release-september-5th-not-delivered,ADIDAS,PHARRELL ADISTAR JELLYFISH AUBURN / TIMBER,MENS FOOTWEAR,273.00,390.00,0.30,11.5,10,https://www.nrml.ca/products/pharrell-adistar-jellyfish-auburn-release-september-5th-not-delivered
@@ -79,7 +82,6 @@ shai-001-black-green-beam-in-progress-copy,CONVERSE,SHAI 001 WHITE,MENS FOOTWEAR
 heritage-6-inch-waterproof-boot-black,TIMBERLAND,HERITAGE 6-INCH WATERPROOF BOOT BLACK,MENS FOOTWEAR,250.00,250.00,,8.5|9|9.5|10|10.5|11|12|13,8,https://www.nrml.ca/products/heritage-6-inch-waterproof-boot-black
 heritage-6-inch-waterproof-boot-black-copy,TIMBERLAND,HERITAGE 6-INCH WATERPROOF BOOT LIGHT BEIGE,MENS FOOTWEAR,250.00,250.00,,9|9.5|10|10.5|12|13,7,https://www.nrml.ca/products/heritage-6-inch-waterproof-boot-black-copy
 dice-s-s-tee-black-in-progress,L/AB C/O OFF-WHITE,DICE S/S TEE BLACK,MENS SOFTGOODS,85.00,85.00,,M|L,4,https://www.nrml.ca/products/dice-s-s-tee-black-in-progress
-pharrell-adistar-jellyfish-onix-aurora-copy,ADIDAS,"PHARRELL ADISTAR JELLYFISH  ""STORM"" ONIX / AURORA",MENS FOOTWEAR,273.00,390.00,0.30,10,8,https://www.nrml.ca/products/pharrell-adistar-jellyfish-onix-aurora-copy
 off-active-duct-tape-s-s-tee-black-in-progress,L/AB C/O OFF-WHITE,OFF ACTIVE DUCT TAPE S/S TEE BLACK,MENS SOFTGOODS,75.00,75.00,,M|XL,4,https://www.nrml.ca/products/off-active-duct-tape-s-s-tee-black-in-progress
 ignition-puff-trucker-cap-navy-copy,KSUBI,DRAK LOW PROFILE TRUCKER CAP BLACK,HATS,170.00,170.00,,OS,1,https://www.nrml.ca/products/ignition-puff-trucker-cap-navy-copy
 krome-hi-trucker-cap-black-copy,KSUBI,IGNITION PUFF TRUCKER CAP NAVY,HATS,145.00,145.00,,OS,1,https://www.nrml.ca/products/krome-hi-trucker-cap-black-copy
@@ -149,11 +151,9 @@ vintage-abl-100weg-9a,G-SHOCK,VINTAGE ABL-100WEG-9A GOLD,ACCESSORIES,139.99,139.
 casio-vintage-aq-240e-7a,G-SHOCK,VINTAGE ANALOG-DIGITAL AQ-240E-7A SILVER,ACCESSORIES,100.00,100.00,,OS,1,https://www.nrml.ca/products/casio-vintage-aq-240e-7a
 casio-mtpm305lc-1av,G-SHOCK,CASIO MTP-M305LC-1AV COPPER,WATCHES,175.00,175.00,,OS,1,https://www.nrml.ca/products/casio-mtpm305lc-1av
 womens-digital-series-blue-black,G-SHOCK,WOMENS DIGITAL SERIES BLUE/BLACK GMD-B300-2,WATCHES,180.00,180.00,,OS,1,https://www.nrml.ca/products/womens-digital-series-blue-black
-luxe-black-2100-series-ga-2100lxb-1a9-in-progress,G-SHOCK,LUXE BLACK 2100 SERIES GA-2100LXB-1A9,WATCHES,210.00,210.00,,,1,https://www.nrml.ca/products/luxe-black-2100-series-ga-2100lxb-1a9-in-progress
 analog-dress-watch-gold-green,G-SHOCK,ANALOG DRESS WATCH MTP-1302PGC-3AV GOLD / GREEN,MENS ACCESSORIES,150.00,150.00,,O/S,1,https://www.nrml.ca/products/analog-dress-watch-gold-green
 vintage-abl-100we-2a-silver-blue-in-progress,G-SHOCK,VINTAGE ABL-100WE-2A SILVER / BLUE,WATCHES,120.00,120.00,,OS,1,https://www.nrml.ca/products/vintage-abl-100we-2a-silver-blue-in-progress
 vintage-classic-abl-100we-7a-silver-in-progress,G-SHOCK,VINTAGE CLASSIC ABL-100WE-7A SILVER,WATCHES,120.00,120.00,,OS,1,https://www.nrml.ca/products/vintage-classic-abl-100we-7a-silver-in-progress
-bg-169-series-bg-169gd-7-in-progress,G-SHOCK,BG-169 SERIES BG-169GD-7 WHITE / PINK,WATCHES,140.00,140.00,,,1,https://www.nrml.ca/products/bg-169-series-bg-169gd-7-in-progress
 water-resistant-f-b100w-1a-black-in-progress,G-SHOCK,WATER RESISTANT F-B100W-1A BLACK,WATCHES,90.00,90.00,,OS,1,https://www.nrml.ca/products/water-resistant-f-b100w-1a-black-in-progress
 digital-black-watch-w-221h-1av,G-SHOCK,DIGITAL BLACK WATCH W-221H-1AV,WATCHES,55.00,55.00,,OS,1,https://www.nrml.ca/products/digital-black-watch-w-221h-1av
 premium-cleaning-brush,JASON MARKK,PREMIUM CLEANING BRUSH,SHOE CARE,16.00,16.00,,O/S,1,https://www.nrml.ca/products/premium-cleaning-brush
@@ -187,7 +187,7 @@ womens-club-collective-pants-black-in-progress,ON,WOMEN'S CLUB COLLECTIVE PANTS 
 club-collective-hoodie-black-in-progress,ON,CLUB COLLECTIVE HOODIE BLACK,MENS SOFTGOODS,126.00,180.00,0.30,S|M|L|XL,4,https://www.nrml.ca/products/club-collective-hoodie-black-in-progress
 logo-sock-mid-3p-black-1,ON,LOGO SOCK MID 3P BLACK,SOCKS,23.10,33.00,0.30,M,1,https://www.nrml.ca/products/logo-sock-mid-3p-black-1
 womens-cloudtilt-pearl-ice-copy,ON,WOMEN'S CLOUDTILT ETHER / IVORY,WOMENS FOOTWEAR,140.00,200.00,0.30,6.5|8|8.5,7,https://www.nrml.ca/products/womens-cloudtilt-pearl-ice-copy
-womens-cloud-6-waterproof-ash-sable-in-progress,ON,WOMEN'S CLOUD 6 WATERPROOF ASH / SABLE,WOMENS FOOTWEAR,147.00,210.00,0.30,6|6.5|7|7.5|8|8.5|9|9.5,8,https://www.nrml.ca/products/womens-cloud-6-waterproof-ash-sable-in-progress
+womens-cloud-6-waterproof-ash-sable-in-progress,ON,WOMEN'S CLOUD 6 WATERPROOF ASH / SABLE,WOMENS FOOTWEAR,147.00,210.00,0.30,6|6.5|7|7.5|8.5|9|9.5,8,https://www.nrml.ca/products/womens-cloud-6-waterproof-ash-sable-in-progress
 nrg-nbhd-shorts-cargo-khaki-in-progress,NIKE,NRG NBHD 560 SHORTS CARGO KHAKI,MENS SOFTGOODS,70.00,100.00,0.30,S|XL,5,https://www.nrml.ca/products/nrg-nbhd-shorts-cargo-khaki-in-progress
 solo-fleece-shorts-total-black-sail-in-progress,NIKE,SOLO FLEECE SHORTS TOTAL BLACK / SAIL,MENS SOFTGOODS,44.80,64.00,0.30,M|L|XL,4,https://www.nrml.ca/products/solo-fleece-shorts-total-black-sail-in-progress
 nocta-marquis-long-sleeve-knit-top-black-release-december-9th,NIKE,NOCTA MARQUIS HYENA-CUT LONG-SLEEVE KNIT TOP BLACK,MENS SOFTGOODS,147.00,210.00,0.30,M|L,4,https://www.nrml.ca/products/nocta-marquis-long-sleeve-knit-top-black-release-december-9th
@@ -214,7 +214,7 @@ bb-trek-jeans-heart-fit-telescope,BILLIONAIRE BOYS CLUB,BB TREK JEANS (HEART FIT
 nocta-cap-bordeaux-copy,NIKE,NOCTA CAP DUSTY CACTUS / SAFETY ORANGE,HATS,35.00,35.00,,M/L|L/XL,2,https://www.nrml.ca/products/nocta-cap-bordeaux-copy
 air-jordan-5-retro-halloween,JORDAN,"AIR JORDAN 5 RETRO ""HALLOWEEN"" BLACK / RED-GLOW IN THE DARK",MENS FOOTWEAR,270.00,270.00,,8|9|9.5|10|10.5|11|12|13,11,https://www.nrml.ca/products/air-jordan-5-retro-halloween
 cloudtilt-black-glacier,ON,CLOUDTILT BLACK / GLACIER,MENS FOOTWEAR,200.00,200.00,,8.5|9|10|10.5|12|13,9,https://www.nrml.ca/products/cloudtilt-black-glacier
-cloud-6-waterproof-black,ON,CLOUD 6 WATERPROOF BLACK,MENS FOOTWEAR,147.00,210.00,0.30,8.5|11|12|13,10,https://www.nrml.ca/products/cloud-6-waterproof-black
+cloud-6-waterproof-black,ON,CLOUD 6 WATERPROOF BLACK,MENS FOOTWEAR,147.00,210.00,0.30,11|12|13,10,https://www.nrml.ca/products/cloud-6-waterproof-black
 diagonal-hoodie-cobalt-blue-copy,L/AB C/O OFF-WHITE,CORE DIAGONAL HOODIE COBALT WHITE,MENS SOFTGOODS,185.00,185.00,,S|M|L|XL,4,https://www.nrml.ca/products/diagonal-hoodie-cobalt-blue-copy
 l-ab-core-diagonal-relaxed-sweatpants-black,L/AB C/O OFF-WHITE,L/AB CORE DIAGONAL RELAXED SWEATPANTS BLACK,MENS SOFTGOODS,155.00,155.00,,S|M|L|XL,4,https://www.nrml.ca/products/l-ab-core-diagonal-relaxed-sweatpants-black
 chunky-rib-beanie-camel-in-progress-copy,UGG,CHUNKY RIB BEANIE BLACK,BEANIES,70.00,70.00,,OS,1,https://www.nrml.ca/products/chunky-rib-beanie-camel-in-progress-copy
@@ -273,7 +273,6 @@ master-of-g-land-mudman-gdgb100-1-black-in-progress,G-SHOCK,MASTER OF G-LAND MUD
 p001-plaid-paint-repair-jeans-mid-indigo,PURPLE BRAND,P001 PLAID PAINT REPAIR JEANS MID INDIGO,MENS SOFTGOODS,268.10,383.00,0.30,34,5,https://www.nrml.ca/products/p001-plaid-paint-repair-jeans-mid-indigo
 casio-vintage-aq-240e-2a2-silver-blue-in-progress-copy,G-SHOCK,CASIO VINTAGE AQ-240E-1A SILVER / BLACK,WATCHES,99.99,99.99,,OS,1,https://www.nrml.ca/products/casio-vintage-aq-240e-2a2-silver-blue-in-progress-copy
 a158wetb-1a-casio-vintage,G-SHOCK,CASIO VINTAGE A158WETB-1A STEEL GREY,WATCHES,114.99,114.99,,O/S,1,https://www.nrml.ca/products/a158wetb-1a-casio-vintage
-vintage-edgy-silver-watch-aq-230a-7d,G-SHOCK,VINTAGE EDGY AQ-230A-7D SILVER,WATCHES,89.99,89.99,,,1,https://www.nrml.ca/products/vintage-edgy-silver-watch-aq-230a-7d
 casio-vintage-la680wem-7a-silver-in-progress-copy-1,G-SHOCK,CASIO VINTAGE AQ-240E-2A2 SILVER / BLUE,WATCHES,99.99,99.99,,OS,1,https://www.nrml.ca/products/casio-vintage-la680wem-7a-silver-in-progress-copy-1
 casio-w-221hd-1av-silver-black-in-progress-copy,G-SHOCK,CASIO VINTAGE AQ-800E-7A2 SILVER,WATCHES,89.99,89.99,,OS,1,https://www.nrml.ca/products/casio-w-221hd-1av-silver-black-in-progress-copy
 full-analog-gmc-2500-1a-casionaut-in-progress-copy,G-SHOCK,FULL ANALOG GMC-2500-1A8 SILVER / BLACK,WATCHES,395.00,395.00,,OS,1,https://www.nrml.ca/products/full-analog-gmc-2500-1a-casionaut-in-progress-copy
@@ -281,7 +280,7 @@ casio-edifice-automatic-efk-110d-1a-silver-black-in-progress,G-SHOCK,CASIO EDIFI
 water-resistant-adjustable-mq-24da-1a-in-progress,G-SHOCK,WATER RESISTANT ADJUSTABLE MQ-24DA-1A SILVER,WATCHES,79.99,79.99,,OS,1,https://www.nrml.ca/products/water-resistant-adjustable-mq-24da-1a-in-progress
 casio-f-91ws-7cf,G-SHOCK,CASIO POP SILVER F-91WS-7,WATCHES,44.99,44.99,,OS,1,https://www.nrml.ca/products/casio-f-91ws-7cf
 2002r-black-in-progress,NEW BALANCE,2002R BLACK / METALLIC,MENS FOOTWEAR,184.99,184.99,,8|8.5|9|9.5|10|10.5|11|12,8,https://www.nrml.ca/products/2002r-black-in-progress
-992-grey-made-in-the-usa,NEW BALANCE,MADE IN USA 992 CORE GREY / WHITE,MENS FOOTWEAR,192.50,275.00,0.30,9|9.5|10.5,10,https://www.nrml.ca/products/992-grey-made-in-the-usa
+992-grey-made-in-the-usa,NEW BALANCE,MADE IN USA 992 CORE GREY / WHITE,MENS FOOTWEAR,192.50,275.00,0.30,10.5,10,https://www.nrml.ca/products/992-grey-made-in-the-usa
 classics-fleece-hoodie-brown-in-progress,POLO RALPH LAUREN,FLEECE HOODIE CLASSICS BROWN,MENS SOFTGOODS,198.00,198.00,,M|L|XL|XXL,5,https://www.nrml.ca/products/classics-fleece-hoodie-brown-in-progress
 classic-sport-cap-brown,POLO RALPH LAUREN,CLASSIC SPORT CAP BROWN,HATS,69.50,69.50,,OS,1,https://www.nrml.ca/products/classic-sport-cap-brown
 snowflake-wool-quarter-zip-sweater-black-combo,POLO RALPH LAUREN,SNOWFLAKE WOOL QUARTER-ZIP SWEATER BLACK COMBO,MENS SOFTGOODS,318.40,398.00,0.20,XL,2,https://www.nrml.ca/products/snowflake-wool-quarter-zip-sweater-black-combo
@@ -292,7 +291,6 @@ swoosh-classic-wristbands-2-pack-black-purple-gold-copy,NIKE,NIKE SWOOSH WRISTBA
 hyperwarm-hood-reflective-black-silver,NIKE,NIKE HYPERWARM HOOD REFLECTIVE BLACK / SILVER,BALACLAVA,51.00,51.00,,OS,1,https://www.nrml.ca/products/hyperwarm-hood-reflective-black-silver
 project-f-r-o-g-fuzzy-pants-black-purple-dynasty-in-progress,NIKE,PROJECT F.R.O.G. FUZZY PANTS BLACK / PURPLE DYNASTY,MENS SOFTGOODS,122.50,175.00,0.30,M|L,4,https://www.nrml.ca/products/project-f-r-o-g-fuzzy-pants-black-purple-dynasty-in-progress
 solo-fleece-pullover-hoodie-anthracite-in-progress,NIKE,SOLO FLEECE PULLOVER HOODIE ANTHRACITE,MENS SOFTGOODS,100.00,100.00,,XL,4,https://www.nrml.ca/products/solo-fleece-pullover-hoodie-anthracite-in-progress
-air-jordan-14-retro-gorge-green,NIKE,"AIR JORDAN 14 RETRO ""FOREST GREEN"" GORGE GREEN",MENS FOOTWEAR,189.00,270.00,0.30,10,10,https://www.nrml.ca/products/air-jordan-14-retro-gorge-green
 l-ab-horizontal-embroidered-cuff-beanie-black-in-progress-copy,L/AB C/O OFF-WHITE,L/AB HORIZONTAL EMBROIDERED CUFF BEANIE PINECONE,BEANIES,75.00,75.00,,OS,1,https://www.nrml.ca/products/l-ab-horizontal-embroidered-cuff-beanie-black-in-progress-copy
 l-ab-stacked-diags-knit-collar-long-pajama-set-black-in-progress,L/AB C/O OFF-WHITE,L/AB STACKED DIAGS KNIT COLLAR LONG PYJAMA SET BLACK / NEON YELLOW,MENS SOFTGOODS,155.00,155.00,,M|L|XL,3,https://www.nrml.ca/products/l-ab-stacked-diags-knit-collar-long-pajama-set-black-in-progress
 l-ab-horizontal-embroidered-cuff-beanie-pinecone-in-progress-copy,L/AB C/O OFF-WHITE,L/AB HORIZONTAL EMBROIDERED CUFF BEANIE WHITE,BEANIES,75.00,75.00,,OS,1,https://www.nrml.ca/products/l-ab-horizontal-embroidered-cuff-beanie-pinecone-in-progress-copy
@@ -438,7 +436,7 @@ toronto-raptors-9forty-adjustable-a-frame-black-purple-red-assets,NEW ERA,TORONT
 toronto-raptors-hardwood-classics-9twenty-cap-black,NEW ERA,TORONTO RAPTORS HARDWOOD CLASSICS 9TWENTY CAP BLACK,HATS,38.99,38.99,,OS,1,https://www.nrml.ca/products/toronto-raptors-hardwood-classics-9twenty-cap-black
 toronto-raptors-hardwood-classics-9twenty-cap-black-in-progress-copy,NEW ERA,TORONTO RAPTORS HARDWOOD CLASSICS 9FIFTY CAP CHROME WHITE / BLACK,HATS,47.99,47.99,,OS,1,https://www.nrml.ca/products/toronto-raptors-hardwood-classics-9twenty-cap-black-in-progress-copy
 sportswear-t-shirt-black-in-progress,NIKE,SPORTSWEAR GODDESS T-SHIRT BLACK,MENS SOFTGOODS,60.00,60.00,,S|M|L|XL|XXL,5,https://www.nrml.ca/products/sportswear-t-shirt-black-in-progress
-detroit-tigers-9forty-adjustable-cap,NEW ERA,DETROIT TIGERS 9FORTY ADJUSTABLE DARK NAVY,HATS,41.99,41.99,,O/S,1,https://www.nrml.ca/products/detroit-tigers-9forty-adjustable-cap
+detroit-tigers-9forty-adjustable-cap,NEW ERA,DETROIT TIGERS 9FORTY ADJUSTABLE DARK NAVY,HATS,41.99,41.99,,,1,https://www.nrml.ca/products/detroit-tigers-9forty-adjustable-cap
 toronto-blue-jays-9forty-a-frame-brown-in-progress,NEW ERA,TORONTO BLUE JAYS 9FORTY A-FRAME BROWN,HATS,41.99,41.99,,,1,https://www.nrml.ca/products/toronto-blue-jays-9forty-a-frame-brown-in-progress
 speed-pack-18l-lite-magnet-in-progress,ON,SPEED PACK 18L LITE MAGNET,BAGS,112.00,160.00,0.30,18L,1,https://www.nrml.ca/products/speed-pack-18l-lite-magnet-in-progress
 cloudtilt-platinum-midnight-in-progress,ON,CLOUDTILT PLATINUM / MIDNIGHT,MENS FOOTWEAR,200.00,200.00,,8|9|9.5|10|10.5|12,10,https://www.nrml.ca/products/cloudtilt-platinum-midnight-in-progress
@@ -468,7 +466,7 @@ air-force-1-low-07-cream-ii-black-in-progress,NIKE,AIR FORCE 1 LOW '07 CREAM II 
 womens-air-jordan-1-low-se-cacao-wow-in-progress-copy,JORDAN,WOMEN'S AIR JORDAN 1 LOW SWAN / WHITE-PURPLE SMOKE,WOMENS FOOTWEAR,105.00,150.00,0.30,6|6.5|7|7.5|8|8.5|9,8,https://www.nrml.ca/products/womens-air-jordan-1-low-se-cacao-wow-in-progress-copy
 air-force-1-gore-tex-vibram-baroque-brown-speed-yellow-in-progress,NIKE,AIR FORCE 1 GORE-TEX VIBRAM BAROQUE BROWN / SPEED YELLOW,MENS FOOTWEAR,190.00,190.00,,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-force-1-gore-tex-vibram-baroque-brown-speed-yellow-in-progress
 womens-studio-fleece-medium-weight-hoodie-cream-ii-in-progress,NIKE,WOMEN'S STUDIO FLEECE MEDIUM WEIGHT HOODIE CREAM II,WOMENS SOFTGOODS,66.50,95.00,0.30,S|M|L,3,https://www.nrml.ca/products/womens-studio-fleece-medium-weight-hoodie-cream-ii-in-progress
-air-jordan-1-mid-utility-black-newsprint-spruce-fog-in-progress,JORDAN,AIR JORDAN 1 MID UTILITY BLACK / NEWSPRINT-SPRUCE FOG,MENS FOOTWEAR,122.50,175.00,0.30,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-jordan-1-mid-utility-black-newsprint-spruce-fog-in-progress
+air-jordan-1-mid-utility-black-newsprint-spruce-fog-in-progress,JORDAN,AIR JORDAN 1 MID UTILITY BLACK / NEWSPRINT-SPRUCE FOG,MENS FOOTWEAR,122.50,175.00,0.30,8|8.5|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-jordan-1-mid-utility-black-newsprint-spruce-fog-in-progress
 godspeed-crew-socks-charcoal-copy,GODSPEED,GODSPEED CREW SOCKS FOREST GREEN,SOCKS,17.50,25.00,0.30,OS,1,https://www.nrml.ca/products/godspeed-crew-socks-charcoal-copy
 godspeed-sticker-pack-multi,GODSPEED,GODSPEED STICKER PACK MULTI,STICKERS,10.00,10.00,,OS,1,https://www.nrml.ca/products/godspeed-sticker-pack-multi
 godspeed-keychain-gold,GODSPEED,GODSPEED GOLD LOGO KEYCHAIN,KEYCHAIN,25.00,25.00,,OS,1,https://www.nrml.ca/products/godspeed-keychain-gold
@@ -507,7 +505,7 @@ crazy-energy-bape-silver-release-november-7th-not-delivered,ADIDAS,CRAZY ENERGY 
 baby-milo-tee-white-release-november-7th,ADIDAS,BAPE  BABY MILO TEE WHITE,MENS SOFTGOODS,80.00,80.00,,M|L|XL|XXL,5,https://www.nrml.ca/products/baby-milo-tee-white-release-november-7th
 bb-ball-baby-milo-bag-brown-release-november-7th,ADIDAS,BAPE BB BALL BABY MILO BAG BROWN,BAGS,112.00,160.00,0.30,OS,1,https://www.nrml.ca/products/bb-ball-baby-milo-bag-brown-release-november-7th
 air-jordan-6-retro-white-infrared-white-light-crimson,JORDAN,"AIR JORDAN 6 RETRO ""WHITE INFRARED"" WHITE / LIGHT CRIMSON",MENS FOOTWEAR,189.00,270.00,0.30,8|8.5|9|9.5|10|10.5|11|12|13|14,10,https://www.nrml.ca/products/air-jordan-6-retro-white-infrared-white-light-crimson
-full-analog-gac-2500-3a-casionaut-military-green-in-progress-copy,G-SHOCK,FULL ANALOG GAC-2500-7A ALL WHITE,WATCHES,200.00,200.00,,OS,1,https://www.nrml.ca/products/full-analog-gac-2500-3a-casionaut-military-green-in-progress-copy
+full-analog-gac-2500-3a-casionaut-military-green-in-progress-copy,G-SHOCK,FULL ANALOG GAC-2500-7A ALL WHITE,WATCHES,200.00,200.00,,,1,https://www.nrml.ca/products/full-analog-gac-2500-3a-casionaut-military-green-in-progress-copy
 gallery-leather-shoe-black,CROCS,GALLERY LEATHER SHOE BLACK,MENS FOOTWEAR,101.50,145.00,0.30,M8 / W10|M9 / W11|M10 / W12|M11|M12,5,https://www.nrml.ca/products/gallery-leather-shoe-black
 the-gorham-down-jacket-navy,POLO RALPH LAUREN,THE GORHAM DOWN JACKET NAVY,MENS SOFTGOODS,448.00,448.00,,S|M|L|XL,4,https://www.nrml.ca/products/the-gorham-down-jacket-navy
 shai-001-ares-grey-origin-story-iron-grey-in-progress-copy,CONVERSE,SHAI 001 LACE UP BLACK / FEVER DREAM,MENS FOOTWEAR,119.00,170.00,0.30,8.5|9|9.5|10|10.5|11|12,7,https://www.nrml.ca/products/shai-001-ares-grey-origin-story-iron-grey-in-progress-copy
@@ -524,7 +522,6 @@ club-pullover-fleece-hoodie-university-red-in-progress,NIKE,CLUB PULLOVER FLEECE
 baby-g-169-series-pink-bg-169kb-4b1-in-progress,G-SHOCK,BABY-G 169 SERIES PINK BG-169KB-4B1,WATCHES,155.00,155.00,,OS,1,https://www.nrml.ca/products/baby-g-169-series-pink-bg-169kb-4b1-in-progress
 casio-vintage-a168wem-1vt,G-SHOCK,VINTAGE A168WEM-1 DIGITAL WATCH,WATCHES,55.99,79.99,0.30,OS,1,https://www.nrml.ca/products/casio-vintage-a168wem-1vt
 everyday-elevated-kobe-multi-color-in-progress,NIKE,"EVERYDAY ELEVATED ""KOBE"" CREW SOCKS 3 PACK MULTI-COLOR",SOCKS,30.00,30.00,,M|L,2,https://www.nrml.ca/products/everyday-elevated-kobe-multi-color-in-progress
-club-track-pants-fir-phantom-in-progress,NIKE,CLUB TRACK PANTS FIR / PHANTOM,MENS SOFTGOODS,70.00,100.00,0.30,L,3,https://www.nrml.ca/products/club-track-pants-fir-phantom-in-progress
 club-pullover-fleece-hoodie-university-red-in-progress-copy,NIKE,ACG TUFF FLEECE PANTS BLACK,MENS SOFTGOODS,98.00,140.00,0.30,L,4,https://www.nrml.ca/products/club-pullover-fleece-hoodie-university-red-in-progress-copy
 kawhi-leonard-toronto-raptors-icon-edition-jersey-university-red-in-progress,NIKE,KAWHI LEONARD TORONTO RAPTORS ICON EDITION JERSEY UNIVERSITY RED,MENS SOFTGOODS,105.00,150.00,0.30,M|L|XL|XXL,4,https://www.nrml.ca/products/kawhi-leonard-toronto-raptors-icon-edition-jersey-university-red-in-progress
 jordan-hydro-xi-space-jam-black-varsity-royal,JORDAN,"JORDAN HYDRO XI ""SPACE JAM"" BLACK / VARSITY ROYAL",MENS FOOTWEAR,80.00,80.00,,8|9|10|11|12|13,7,https://www.nrml.ca/products/jordan-hydro-xi-space-jam-black-varsity-royal
@@ -547,7 +544,7 @@ acg-tuff-fleece-pullover-hoodie-gridiron-in-progress,NIKE,"ACG ""TUFF FLEECE"" P
 air-force-1-gs-black-smoke-grey-in-progress,NIKE,"AIR FORCE 1 (GS) ""JELLY SWOOSH"" BLACK / SMOKE GREY",KIDS FOOTWEAR,73.50,105.00,0.30,5.5Y|6Y|6.5Y|7Y,5,https://www.nrml.ca/products/air-force-1-gs-black-smoke-grey-in-progress
 air-max-90-white-tough-red-in-progress,NIKE,AIR MAX 90 WHITE / TOUGH RED,MENS FOOTWEAR,119.00,170.00,0.30,8|11,8,https://www.nrml.ca/products/air-max-90-white-tough-red-in-progress
 air-max-95-big-bubble-og-newsprint-diffused-blue-in-progress,NIKE,"AIR MAX 95 BIG BUBBLE ""OG"" NEWSPRINT / DIFFUSED BLUE",MENS FOOTWEAR,164.50,235.00,0.30,8|8.5|9|9.5|10|10.5|11|12,8,https://www.nrml.ca/products/air-max-95-big-bubble-og-newsprint-diffused-blue-in-progress
-air-force-1-01-college-navy-light-smoke-grey-in-progress,NIKE,AIR FORCE 1 '01 COLLEGE NAVY / LIGHT SMOKE GREY,MENS FOOTWEAR,119.00,170.00,0.30,8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-force-1-01-college-navy-light-smoke-grey-in-progress
+air-force-1-01-college-navy-light-smoke-grey-in-progress,NIKE,AIR FORCE 1 '01 COLLEGE NAVY / LIGHT SMOKE GREY,MENS FOOTWEAR,119.00,170.00,0.30,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-force-1-01-college-navy-light-smoke-grey-in-progress
 air-force-1-01-dark-team-red-white-in-progress,NIKE,AIR FORCE 1 '01 DARK TEAM RED / WHITE,MENS FOOTWEAR,119.00,170.00,0.30,9|9.5|10|10.5|11|12,7,https://www.nrml.ca/products/air-force-1-01-dark-team-red-white-in-progress
 air-force-1-07-lv8-cave-stone-in-progress,NIKE,AIR FORCE 1 '07 LV8 CAVE STONE,MENS FOOTWEAR,115.50,165.00,0.30,9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-force-1-07-lv8-cave-stone-in-progress
 baltoro-british-tan-geode-teal-in-progress-copy,NIKE,BALTORO CAVE STONE / MOUNTAIN BLUE,MENS FOOTWEAR,126.00,180.00,0.30,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/baltoro-british-tan-geode-teal-in-progress-copy
@@ -563,7 +560,7 @@ jordan-cropped-puffer-jacket-black-release-november-1st,JORDAN,JORDAN STARS CROP
 samba-og-blanch-brown-khaki-release-november-1st,ADIDAS,SAMBA OG BLANCH BROWN / KHAKI,MENS FOOTWEAR,91.00,130.00,0.30,8.5|9|9.5|10.5|11|12,7,https://www.nrml.ca/products/samba-og-blanch-brown-khaki-release-november-1st
 air-max-95-big-bubble-premium-off-white-blue-chill,NIKE,AIR MAX 95 BIG BUBBLE PREMIUM OFF WHITE / BLUE CHILL,MENS FOOTWEAR,171.50,245.00,0.30,8|8.5|9|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-max-95-big-bubble-premium-off-white-blue-chill
 blazy-tie-dye-dark-sulfur-sail-in-progress-release-november-1st,NIKE,"BLAZY ""TIE DYE"" DARK SULFUR / SAIL",MENS FOOTWEAR,94.50,135.00,0.30,8|8.5|9|9.5|10|10.5|11|12,8,https://www.nrml.ca/products/blazy-tie-dye-dark-sulfur-sail-in-progress-release-november-1st
-vomero-plus-blue-glow-soar-release-november-1st,NIKE,VOMERO PLUS BLUE GLOW / SOAR,MENS FOOTWEAR,164.50,235.00,0.30,8.5|9|9.5|10.5|11,7,https://www.nrml.ca/products/vomero-plus-blue-glow-soar-release-november-1st
+vomero-plus-blue-glow-soar-release-november-1st,NIKE,VOMERO PLUS BLUE GLOW / SOAR,MENS FOOTWEAR,164.50,235.00,0.30,9|9.5|10.5|11,7,https://www.nrml.ca/products/vomero-plus-blue-glow-soar-release-november-1st
 l-ab-diagonal-oversized-t-shirt-black-in-progress,L/AB C/O OFF-WHITE,L/AB DIAGONAL OVERSIZED T-SHIRT BLACK,MENS SOFTGOODS,85.00,85.00,,M|L,5,https://www.nrml.ca/products/l-ab-diagonal-oversized-t-shirt-black-in-progress
 l-ab-crew-neck-sweater-black-in-progress,L/AB C/O OFF-WHITE,L/AB CREW NECK SWEATER BLACK,MENS SOFTGOODS,230.00,230.00,,S|M|L|XL,4,https://www.nrml.ca/products/l-ab-crew-neck-sweater-black-in-progress
 l-ab-logo-tape-t-shirt-black-in-progress,L/AB C/O OFF-WHITE,L/AB LOGO TAPE T-SHIRT BLACK,MENS SOFTGOODS,115.00,115.00,,XL,3,https://www.nrml.ca/products/l-ab-logo-tape-t-shirt-black-in-progress
@@ -573,7 +570,6 @@ toronto-raptors-tracy-mcgrady-1-19twenty-adjustable-cap-purple-in-progress,NEW E
 solar-powered-chronograph-efs-s660d-1a-silver-black-in-progress,G-SHOCK,SOLAR POWERED CHRONOGRAPH EFS-S660D-1A SILVER / BLACK,WATCHES,310.00,310.00,,OS,1,https://www.nrml.ca/products/solar-powered-chronograph-efs-s660d-1a-silver-black-in-progress
 womens-analog-digital-gma-s160-1b-matte-black-in-progress-copy,G-SHOCK,WOMEN'S ANALOG-DIGITAL GMA-S160-2B MATTE NAVY,WATCHES,154.00,220.00,0.30,OS,1,https://www.nrml.ca/products/womens-analog-digital-gma-s160-1b-matte-black-in-progress-copy
 vintage-aq-230ga-3amqy-green-gold-in-progress-copy,G-SHOCK,WOMEN'S ANALOG-DIGITAL GMA-S160-1B MATTE BLACK,WATCHES,154.00,220.00,0.30,OS,1,https://www.nrml.ca/products/vintage-aq-230ga-3amqy-green-gold-in-progress-copy
-vintage-aq-230ga-3amqy-green-gold-in-progress,G-SHOCK,VINTAGE AQ-230GA-3AMQY GREEN / GOLD,WATCHES,84.00,120.00,0.30,,1,https://www.nrml.ca/products/vintage-aq-230ga-3amqy-green-gold-in-progress
 kobe-dunk-low-gs-anthracite-sundial-release-october-30th-not-delivered,NIKE,KOBE DUNK LOW (GS) ANTHRACITE / SUNDIAL,KIDS FOOTWEAR,80.50,115.00,0.30,5Y|6.5Y|7Y,5,https://www.nrml.ca/products/kobe-dunk-low-gs-anthracite-sundial-release-october-30th-not-delivered
 dunk-low-protro-anthracite-sundial,NIKE,DUNK LOW PROTRO ANTHRACITE / SUNDIAL,MENS FOOTWEAR,115.50,165.00,0.30,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/dunk-low-protro-anthracite-sundial
 air-jordan-3-retro-velvet-brown-pearl-white,JORDAN,"WOMEN'S AIR JORDAN 3 RETRO ""FIRESIDE"" VELVET BROWN / PEARL WHITE",WOMENS FOOTWEAR,182.00,260.00,0.30,6|6.5|7|7.5|8|8.5|9|9.5|10,18,https://www.nrml.ca/products/air-jordan-3-retro-velvet-brown-pearl-white
@@ -583,10 +579,8 @@ back-print-laurel-wreath-t-shirt-anchor-grey-copy,FRED PERRY,BACK PRINT LAUREL W
 acg-canwell-glacier-windproof-jacket-black-in-progress,NIKE,ACG CANWELL GLACIER WINDPROOF JACKET BLACK,MENS SOFTGOODS,210.00,210.00,,M|L|XL|XXL,4,https://www.nrml.ca/products/acg-canwell-glacier-windproof-jacket-black-in-progress
 womens-vomero-premium-black-metallic-silver-persian-violet-in-progress,NIKE,WOMEN'S VOMERO PREMIUM BLACK / METALLIC SILVER-PERSIAN VIOLET,WOMENS FOOTWEAR,199.50,285.00,0.30,7.5|8|8.5|9|10,8,https://www.nrml.ca/products/womens-vomero-premium-black-metallic-silver-persian-violet-in-progress
 air-jordan-1-high-og-black-game-royal,JORDAN,AIR JORDAN 1 HIGH OG BLACK / GAME ROYAL,MENS FOOTWEAR,188.00,235.00,0.20,8.5|9|9.5|10|10.5|11|11.5|12|14,11,https://www.nrml.ca/products/air-jordan-1-high-og-black-game-royal
-air-jordan-1-low-black-metallic-gold-in-progress,JORDAN,AIR JORDAN 1 LOW BLACK / METALLIC GOLD,MENS FOOTWEAR,115.50,165.00,0.30,12,9,https://www.nrml.ca/products/air-jordan-1-low-black-metallic-gold-in-progress
 204l-grey-black,NEW BALANCE,204L GREY BLACK,MENS FOOTWEAR,77.50,154.99,0.50,4.5|5|5.5|6|6.5|7,13,https://www.nrml.ca/products/204l-grey-black
-air-jordan-14-retro-low-black-pack-release-date,JORDAN,"AIR JORDAN 14 RETRO LOW ""BLACK PACK""",MENS FOOTWEAR,217.00,310.00,0.30,8,10,https://www.nrml.ca/products/air-jordan-14-retro-low-black-pack-release-date
-standard-black-f-91w-1x,G-SHOCK,CLASSIC DIGITAL QUARTZ F-91W-1CR BLACK,WATCHES,24.49,34.99,0.30,,1,https://www.nrml.ca/products/standard-black-f-91w-1x
+air-jordan-14-retro-low-black-pack-release-date,JORDAN,"AIR JORDAN 14 RETRO LOW ""BLACK PACK""",MENS FOOTWEAR,217.00,310.00,0.30,,10,https://www.nrml.ca/products/air-jordan-14-retro-low-black-pack-release-date
 digital-taupe-watch-w-221h-8av,G-SHOCK,DIGITAL TAUPE WATCH W-221H-8AV,WATCHES,43.40,62.00,0.30,OS,1,https://www.nrml.ca/products/digital-taupe-watch-w-221h-8av
 digital-retro-f-91wm-1b-dark-gray-in-progress,G-SHOCK,DIGITAL RETRO F-91WM-1B DARK GRAY,WATCHES,35.00,35.00,,OS,1,https://www.nrml.ca/products/digital-retro-f-91wm-1b-dark-gray-in-progress
 casio-vintage-a140weg-9a-in-progress,G-SHOCK,CASIO VINTAGE A140WEG-9A,WATCHES,108.50,155.00,0.30,OS,1,https://www.nrml.ca/products/casio-vintage-a140weg-9a-in-progress
@@ -619,7 +613,7 @@ nike-mind-001-hemp-pale-ivory-copy-1,NIKE,WOMEN'S NIKE MIND 001 SUMMIT WHITE / M
 jordan-everyday-elevated-ankle-socks-black-white-copy,JORDAN,JORDAN EVERYDAY ELEVATED ANKLE SOCKS (3 PACK) WHITE,SOCKS,28.00,28.00,,M|L,2,https://www.nrml.ca/products/jordan-everyday-elevated-ankle-socks-black-white-copy
 jordan-everyday-elevated-crew-socks-6-pack-black-copy,JORDAN,JORDAN EVERYDAY ELEVATED CREW SOCKS (6 PACK) WHITE,SOCKS,38.00,38.00,,L,2,https://www.nrml.ca/products/jordan-everyday-elevated-crew-socks-6-pack-black-copy
 cropped-shell-jacket-cave-stone-in-progress,JORDAN,JORDAN STARS CROPPED SHELL JACKET CAVE STONE,MENS SOFTGOODS,231.00,330.00,0.30,S|M|L|XL,4,https://www.nrml.ca/products/cropped-shell-jacket-cave-stone-in-progress
-jordan-x-awake-ny-track-pants-midnight-navy-infrared-23-in-progress,JORDAN,JORDAN X AWAKE NY TRACK PANTS MIDNIGHT NAVY / INFRARED 23,MENS SOFTGOODS,133.00,190.00,0.30,S|M|L,4,https://www.nrml.ca/products/jordan-x-awake-ny-track-pants-midnight-navy-infrared-23-in-progress
+jordan-x-awake-ny-track-pants-midnight-navy-infrared-23-in-progress,JORDAN,JORDAN X AWAKE NY TRACK PANTS MIDNIGHT NAVY / INFRARED 23,MENS SOFTGOODS,133.00,190.00,0.30,S|M,4,https://www.nrml.ca/products/jordan-x-awake-ny-track-pants-midnight-navy-infrared-23-in-progress
 jordan-x-awake-ny-track-jacket-midnight-navy-infrared-23-in-progress,JORDAN,JORDAN X AWAKE NY TRACK JACKET MIDNIGHT NAVY / INFRARED 23,MENS SOFTGOODS,168.00,240.00,0.30,S|M,4,https://www.nrml.ca/products/jordan-x-awake-ny-track-jacket-midnight-navy-infrared-23-in-progress
 womens-gg2104o-002-havana-transparent,GUCCI,WOMEN'S GG2104O-002 HAVANA / TRANSPARENT,SUNGLASSES,224.00,320.00,0.30,53,1,https://www.nrml.ca/products/womens-gg2104o-002-havana-transparent
 philadelphia-76ers-allen-iverson-hardwood-classics-tee-beige-copy,NEW ERA,TORONTO RAPTORS VINCE CARTER HARDWOOD CLASSICS TEE BEIGE,MENS SOFTGOODS,46.89,66.99,0.30,M|L|XL|XXL,4,https://www.nrml.ca/products/philadelphia-76ers-allen-iverson-hardwood-classics-tee-beige-copy
@@ -714,7 +708,7 @@ combat-waist-bag-black,ALPHA INDUSTRIES,COMBAT WAIST BAG BLACK,WAISTBAGS,108.50,
 daft-punk-x-alpha-ma-1-jacket-black-update-pricing,ALPHA INDUSTRIES,DAFT PUNK X ALPHA MA-1 REVERSIBLE JACKET BLACK,MENS SOFTGOODS,262.50,375.00,0.30,XL|XXL,4,https://www.nrml.ca/products/daft-punk-x-alpha-ma-1-jacket-black-update-pricing
 sl-904-004-havana-green-copy,SAINT LAURENT,SL 904-001 BLACK / GREY,SUNGLASSES,245.00,350.00,0.30,L,1,https://www.nrml.ca/products/sl-904-004-havana-green-copy
 sl-904-004-havana-green,SAINT LAURENT,SL 904-004 HAVANA GREEN,SUNGLASSES,245.00,350.00,0.30,L,1,https://www.nrml.ca/products/sl-904-004-havana-green
-new-era-los-angeles-dodgers-black-on-black-snapback,NEW ERA,LOS ANGELES DODGERS 9FIFTY A-FRAME SNAPBACK BLACK,MENS SOFTGOODS,33.60,48.00,0.30,OS,1,https://www.nrml.ca/products/new-era-los-angeles-dodgers-black-on-black-snapback
+new-era-los-angeles-dodgers-black-on-black-snapback,NEW ERA,LOS ANGELES DODGERS 9FIFTY A-FRAME SNAPBACK BLACK,MENS SOFTGOODS,33.60,48.00,0.30,,1,https://www.nrml.ca/products/new-era-los-angeles-dodgers-black-on-black-snapback
 toronto-blue-jays-19twenty-snapback-black-white-copy,NEW ERA,TORONTO RAPTORS 19TWENTY SNAPBACK OLIVE / WHITE,HATS,35.00,50.00,0.30,OS,1,https://www.nrml.ca/products/toronto-blue-jays-19twenty-snapback-black-white-copy
 detroit-red-wings-9forty-adjustable-cap-black-copy,NEW ERA,TORONTO BLUE JAYS 19TWENTY SNAPBACK BLACK / WHITE,HATS,33.60,48.00,0.30,OS,1,https://www.nrml.ca/products/detroit-red-wings-9forty-adjustable-cap-black-copy
 detroit-red-wings-9forty-cap-black,NEW ERA,DETROIT RED WINGS 9FORTY ADJUSTABLE CAP BLACK,HATS,31.50,45.00,0.30,OS,1,https://www.nrml.ca/products/detroit-red-wings-9forty-cap-black
@@ -760,13 +754,11 @@ cryoshot-mercurial-vapor-1-og-chrome-hot-lime,NIKE,CRYOSHOT MERCURIAL VAPOR 1 OG
 sportswear-tech-fleece-open-hem-pants-fog-grey,NIKE,SPORTSWEAR TECH FLEECE OPEN-HEM PANTS FOG GREY,MENS SOFTGOODS,95.00,190.00,0.50,XL,4,https://www.nrml.ca/products/sportswear-tech-fleece-open-hem-pants-fog-grey
 tnf-red-box-nylon-hat-hunter-green,THE NORTH FACE,TNF RED BOX NYLON HAT HUNTER GREEN,HATS,59.50,85.00,0.30,OS,1,https://www.nrml.ca/products/tnf-red-box-nylon-hat-hunter-green
 sterling-puffer-coat-rowan-green,CANADA GOOSE,STERLING PUFFER COAT ROWAN GREEN,MENS SOFTGOODS,1116.00,1395.00,0.20,L|XL,3,https://www.nrml.ca/products/sterling-puffer-coat-rowan-green
-sterling-puffer-coat-rowan-green-copy,CANADA GOOSE,STERLING PUFFER JACKET BLACK,MENS SOFTGOODS,1116.00,1395.00,0.20,M|L|XL,3,https://www.nrml.ca/products/sterling-puffer-coat-rowan-green-copy
+sterling-puffer-coat-rowan-green-copy,CANADA GOOSE,STERLING PUFFER JACKET BLACK,MENS SOFTGOODS,1116.00,1395.00,0.20,XL,3,https://www.nrml.ca/products/sterling-puffer-coat-rowan-green-copy
 pop-black-digital-lw-204-1b,G-SHOCK,POP BLACK DIGITAL LW-204-1B,WATCHES,49.99,49.99,,OS,1,https://www.nrml.ca/products/pop-black-digital-lw-204-1b
 pop-lrw-200h-4b2v,G-SHOCK,POP PINK LRW-200H-4B2V,WATCHES,49.99,49.99,,OS,1,https://www.nrml.ca/products/pop-lrw-200h-4b2v
 bgd-10-series-bgd-10kh-1,G-SHOCK,BABY-G＋PLUS BGD-10 SERIES BGD-10KH-1,WATCHES,129.00,129.00,,O/S,1,https://www.nrml.ca/products/bgd-10-series-bgd-10kh-1
-vintage-analog-digital-watch-brown-gold-aq-230egl-9a,G-SHOCK,VINTAGE ANALOG-DIGITAL WATCH BROWN & GOLD AQ-230EGL-9A,WATCHES,91.00,130.00,0.30,,1,https://www.nrml.ca/products/vintage-analog-digital-watch-brown-gold-aq-230egl-9a
 vince-carter-toronto-raptors-player-sublimated-t-shirt-white,MITCHELL & NESS,VINCE CARTER TORONTO RAPTORS PLAYER SUBLIMATED T-SHIRT WHITE,MENS SOFTGOODS,70.00,100.00,0.30,L,3,https://www.nrml.ca/products/vince-carter-toronto-raptors-player-sublimated-t-shirt-white
-dennis-rodman-chicago-bulls-look-out-tee-black,MITCHELL & NESS,DENNIS RODMAN CHICAGO BULLS LOOK OUT TEE BLACK,MENS SOFTGOODS,49.00,70.00,0.30,XL,3,https://www.nrml.ca/products/dennis-rodman-chicago-bulls-look-out-tee-black
 womens-studio-fleece-medium-weight-sweatshirt-total-black-in-progress,NIKE,WOMEN'S STUDIO FLEECE MEDIUM WEIGHT SWEATSHIRT TOTAL BLACK,WOMENS SOFTGOODS,59.50,85.00,0.30,S|M|L,3,https://www.nrml.ca/products/womens-studio-fleece-medium-weight-sweatshirt-total-black-in-progress
 jordan-x-neighborhood-black-cat-ls-t-shirt-black-sail-release-october-1st-not-delivered,JORDAN,JORDAN X NEIGHBORHOOD BLACK CAT LS T-SHIRT BLACK / SAIL,MENS SOFTGOODS,56.00,80.00,0.30,M|L|XL,3,https://www.nrml.ca/products/jordan-x-neighborhood-black-cat-ls-t-shirt-black-sail-release-october-1st-not-delivered
 jordan-x-neighborhood-black-cat-t-shirt-sail-release-october-1st-not-delivered,JORDAN,JORDAN X NEIGHBORHOOD BLACK CAT T-SHIRT SAIL,MENS SOFTGOODS,52.50,75.00,0.30,M|L|XL,3,https://www.nrml.ca/products/jordan-x-neighborhood-black-cat-t-shirt-sail-release-october-1st-not-delivered
@@ -863,7 +855,6 @@ varsity-hoodie-heather-grey-copy,DIME,SIGIL ZIP HOODIE HEATHER GREY,MENS SOFTGOO
 retro-hoodie-black-update-price-in-progress-copy-2,DIME,RETRO HOODIE ASH,MENS SOFTGOODS,100.80,144.00,0.30,L|XL|XXL,5,https://www.nrml.ca/products/retro-hoodie-black-update-price-in-progress-copy-2
 classic-logo-sweatpants-americano-copy,DIME,CLASSIC LOGO SWEATPANTS HEATHER GREY,MENS SOFTGOODS,150.00,150.00,,S|M|L,3,https://www.nrml.ca/products/classic-logo-sweatpants-americano-copy
 fall-2026-sticker-pack-copy,DIME,FA26 DIME STICKER PACK,STICKERS,18.00,18.00,,OS,1,https://www.nrml.ca/products/fall-2026-sticker-pack-copy
-classic-keychain-gold-copy,DIME,CLASSIC KEYCHAIN SILVER,ACCESSORIES,18.00,18.00,,,1,https://www.nrml.ca/products/classic-keychain-gold-copy
 crochet-skully-black-copy,DIME,SKULL LEATHER BELT BLACK,BELTS,78.00,78.00,,S/M|L/XL,2,https://www.nrml.ca/products/crochet-skully-black-copy
 classic-logo-sweatpants-americano-copy-1,DIME,CLASSIC LOGO SWEATPANTS PIRATE BLACK,MENS SOFTGOODS,150.00,150.00,,S|XL,4,https://www.nrml.ca/products/classic-logo-sweatpants-americano-copy-1
 cursive-logo-hoodie-mountain-green-copy,DIME,VARSITY HOODIE BLACK,MENS SOFTGOODS,154.00,154.00,,M|L|XL,5,https://www.nrml.ca/products/cursive-logo-hoodie-mountain-green-copy
@@ -874,7 +865,6 @@ mohair-striped-hoodie-blue-update-price-in-progress-copy,DIME,REVERSED FRENCH TE
 retro-hoodie-ash-copy,DIME,CURSIVE LOGO HOODIE AMERICANO,MENS SOFTGOODS,144.00,144.00,,S|M|L|XL,5,https://www.nrml.ca/products/retro-hoodie-ash-copy
 relaxed-denim-pants-stone-washed-copy,DIME,FISHING CARGO PANTS GREEN,MENS SOFTGOODS,121.80,174.00,0.30,30|32|34,3,https://www.nrml.ca/products/relaxed-denim-pants-stone-washed-copy
 fishing-cargo-pants-green-copy,DIME,CLASSIC LOGO SWEATPANTS AMERICANO,MENS SOFTGOODS,150.00,150.00,,M|L,3,https://www.nrml.ca/products/fishing-cargo-pants-green-copy
-retro-t-shirt-white-copy,DIME,SPINAL T-SHIRT BLACK,MENS SOFTGOODS,38.50,55.00,0.30,,4,https://www.nrml.ca/products/retro-t-shirt-white-copy
 faux-suede-varsity-jacket-charcoal-update-price-in-progress-copy-1,DIME,POLAR FLEECE SHERPA ZIP WHITE,MENS SOFTGOODS,138.60,198.00,0.30,XL,4,https://www.nrml.ca/products/faux-suede-varsity-jacket-charcoal-update-price-in-progress-copy-1
 cursive-logo-hoodie,DIME,CURSIVE LOGO HOODIE BLACK,MENS SOFTGOODS,144.00,144.00,,M|L,4,https://www.nrml.ca/products/cursive-logo-hoodie
 baggy-wink-denim-pants-indigo-copy,DIME,RELAXED DENIM PANTS STONE WASHED,MENS SOFTGOODS,170.00,170.00,,30|32,4,https://www.nrml.ca/products/baggy-wink-denim-pants-indigo-copy
@@ -912,7 +902,7 @@ presidential-ring-gold-copy,GOLDEN GILT,GREEK RING GOLD,ACCESSORIES,59.00,59.00,
 midweight-terry-hooded-robe,REIGNING CHAMP,MIDWEIGHT TERRY HOODED ROBE BLACK,MENS SOFTGOODS,188.00,188.00,,L/XL,2,https://www.nrml.ca/products/midweight-terry-hooded-robe
 studded-cuban-link-ring-18k-gold-plated-copy,GOLDEN GILT,PRESIDENTIAL RING GOLD,ACCESSORIES,59.00,59.00,,10|11|12,3,https://www.nrml.ca/products/studded-cuban-link-ring-18k-gold-plated-copy
 cabin-fleece-robe-heather-cloud,REIGNING CHAMP,CABIN FLEECE ROBE HEATHER CLOUD,MENS SOFTGOODS,275.00,275.00,,L/XL,1,https://www.nrml.ca/products/cabin-fleece-robe-heather-cloud
-nocta-x-nike-fleece-crew-releases-may-30th,NIKE,NOCTA FLEECE CS CREWNECK BLACK,MENS SOFTGOODS,66.50,95.00,0.30,M|L|XXL,5,https://www.nrml.ca/products/nocta-x-nike-fleece-crew-releases-may-30th
+nocta-x-nike-fleece-crew-releases-may-30th,NIKE,NOCTA FLEECE CS CREWNECK BLACK,MENS SOFTGOODS,66.50,95.00,0.30,M|XXL,5,https://www.nrml.ca/products/nocta-x-nike-fleece-crew-releases-may-30th
 studded-cuban-link-ring-18k-gold-plated,GOLDEN GILT,STUDDED CUBAN LINK RING -18K GOLD PLATED,ACCESSORIES,66.00,66.00,,10|11|12,3,https://www.nrml.ca/products/studded-cuban-link-ring-18k-gold-plated
 cabin-fleece-robe-heather-black,REIGNING CHAMP,CABIN FLEECE ROBE HEATHER BLACK,MENS SOFTGOODS,275.00,275.00,,L/XL,1,https://www.nrml.ca/products/cabin-fleece-robe-heather-black
 8-mm-miami-cuban-link-necklace-gold,GOLDEN GILT,8 MM MIAMI CUBAN LINK NECKLACE GOLD,ACCESSORIES,118.00,118.00,,22,1,https://www.nrml.ca/products/8-mm-miami-cuban-link-necklace-gold
@@ -940,7 +930,7 @@ womens-boston-puffer-vest-pink,NEW BALANCE,WOMEN'S BOSTON PUFFER VEST PINK,WOMEN
 estate-rib-quarter-zip-cruise-navy,POLO RALPH LAUREN,ESTATE-RIB QUARTER ZIP CRUISE NAVY,MENS SOFTGOODS,175.00,175.00,,M|L|XL,3,https://www.nrml.ca/products/estate-rib-quarter-zip-cruise-navy
 relaxed-fit-polo-sweater-grey,POLO RALPH LAUREN,RELAXED FIT POLO SWEATER GREY,MENS SOFTGOODS,528.00,528.00,,XXL,3,https://www.nrml.ca/products/relaxed-fit-polo-sweater-grey
 boston-puffer-jacket-black-in-progress,NEW BALANCE,BOSTON PUFFER JACKET BLACK,MENS SOFTGOODS,151.99,189.99,0.20,S|XL,4,https://www.nrml.ca/products/boston-puffer-jacket-black-in-progress
-solo-fleece-pullover-hoodie-tough-red-in-progress,NIKE,SOLO FLEECE PULLOVER HOODIE TOUGH RED,MENS SOFTGOODS,59.50,85.00,0.30,S|M|XL|XXL,5,https://www.nrml.ca/products/solo-fleece-pullover-hoodie-tough-red-in-progress
+solo-fleece-pullover-hoodie-tough-red-in-progress,NIKE,SOLO FLEECE PULLOVER HOODIE TOUGH RED,MENS SOFTGOODS,59.50,85.00,0.30,S|M|L|XL|XXL,5,https://www.nrml.ca/products/solo-fleece-pullover-hoodie-tough-red-in-progress
 air-max-goadome-low-sp-black,NIKE,AIR MAX GOADOME LOW SP BLACK,MENS FOOTWEAR,184.00,230.00,0.20,7|8|8.5|9|9.5|10|10.5|11|12|13,13,https://www.nrml.ca/products/air-max-goadome-low-sp-black
 estate-quarter-zip,POLO RALPH LAUREN,ESTATE-RIB QUARTER ZIP PULLOVER PARCHMENT CREAM,MENS SOFTGOODS,175.00,175.00,,S|XL|XXL,3,https://www.nrml.ca/products/estate-quarter-zip
 samba-og-shoes-blue-release-october-1st-not-delivered,ADIDAS,SAMBA OG SHOES BLUE,MENS FOOTWEAR,91.00,130.00,0.30,8.5|9|9.5|10|10.5|11|12,7,https://www.nrml.ca/products/samba-og-shoes-blue-release-october-1st-not-delivered
@@ -974,7 +964,7 @@ lp-crew-strapback-cap-black-in-progress-copy,STUSSY,LP CREW STRAPBACK CAP SAND,H
 s-crown-trucker-navy-in-progress-copy,STUSSY,LP CREW STRAPBACK CAP BLACK,HATS,65.00,65.00,,OS,1,https://www.nrml.ca/products/s-crown-trucker-navy-in-progress-copy
 washed-basic-stussy-cap-brown-copy,STUSSY,SMOOTH STOCK NYLON SPORT CAP BLACK,HATS,65.00,65.00,,OS,1,https://www.nrml.ca/products/washed-basic-stussy-cap-brown-copy
 basic-stussy-cuff-beanie-black-copy,STUSSY,BASIC STÜSSY CUFF BEANIE VIOLET,BEANIES,55.00,55.00,,OS,1,https://www.nrml.ca/products/basic-stussy-cuff-beanie-black-copy
-sportswear-premium-essentials-cool-grey-in-progress,NIKE,SPORTSWEAR PREMIUM ESSENTIALS T-SHIRT COOL GREY,MENS SOFTGOODS,38.50,55.00,0.30,M|L|XXL,4,https://www.nrml.ca/products/sportswear-premium-essentials-cool-grey-in-progress
+sportswear-premium-essentials-cool-grey-in-progress,NIKE,SPORTSWEAR PREMIUM ESSENTIALS T-SHIRT COOL GREY,MENS SOFTGOODS,38.50,55.00,0.30,M,4,https://www.nrml.ca/products/sportswear-premium-essentials-cool-grey-in-progress
 dunk-low-ps-white-pink-rise-in-progress,NIKE,DUNK LOW (PS) WHITE / PINK RISE,KIDS FOOTWEAR,56.00,80.00,0.30,11C|12C|13C|1Y|2Y|3Y,6,https://www.nrml.ca/products/dunk-low-ps-white-pink-rise-in-progress
 two-tone-raglan-sweater-black-in-progress,STUSSY,TWO TONE RAGLAN SWEATER BLACK,MENS SOFTGOODS,200.00,200.00,,M|XL,6,https://www.nrml.ca/products/two-tone-raglan-sweater-black-in-progress
 block-sport-hoodie-garment-dyed-faded-black-copy-1,STUSSY,BEACH HOODED SWEATER OATMEAL,MENS SOFTGOODS,230.00,230.00,,M,3,https://www.nrml.ca/products/block-sport-hoodie-garment-dyed-faded-black-copy-1
@@ -1037,8 +1027,8 @@ badbo-1-0-night-navy-release-september-26th,ADIDAS,BADBO 1.0 NIGHT NAVY,MENS FOO
 badbo-1-1-chalk-white-release-september-26th-not-delivered,ADIDAS,BADBO 1.1 CHALK WHITE,MENS FOOTWEAR,112.00,160.00,0.30,8|8.5|9|10|10.5|11|12,7,https://www.nrml.ca/products/badbo-1-1-chalk-white-release-september-26th-not-delivered
 air-force-1-le-gs-white,NIKE,AIR FORCE 1 LE (GS) WHITE,KIDS FOOTWEAR,73.50,105.00,0.30,4Y|5Y|5.5|6Y|6.5Y|7Y,6,https://www.nrml.ca/products/air-force-1-le-gs-white
 air-jordan-9-retro-wheat-baroque-brown-in-progress,JORDAN,AIR JORDAN 9 RETRO WHEAT / BAROQUE BROWN,MENS FOOTWEAR,290.00,290.00,,8|8.5|9|9.5|10|10.5|11|12,9,https://www.nrml.ca/products/air-jordan-9-retro-wheat-baroque-brown-in-progress
-air-force-1-07-patent-leather-white-in-progress,NIKE,AIR FORCE 1 '07 PATENT LEATHER WHITE,MENS FOOTWEAR,115.50,165.00,0.30,8|10|11|13,9,https://www.nrml.ca/products/air-force-1-07-patent-leather-white-in-progress
-acg-zegama-trail-gore-tex-linen-in-progress,NIKE,ACG ZEGAMA TRAIL GORE-TEX LINEN,MENS FOOTWEAR,171.50,245.00,0.30,8.5|9|9.5|10|10.5|11|12|13,8,https://www.nrml.ca/products/acg-zegama-trail-gore-tex-linen-in-progress
+air-force-1-07-patent-leather-white-in-progress,NIKE,AIR FORCE 1 '07 PATENT LEATHER WHITE,MENS FOOTWEAR,115.50,165.00,0.30,8|11,9,https://www.nrml.ca/products/air-force-1-07-patent-leather-white-in-progress
+acg-zegama-trail-gore-tex-linen-in-progress,NIKE,ACG ZEGAMA TRAIL GORE-TEX LINEN,MENS FOOTWEAR,171.50,245.00,0.30,8.5|9|9.5|10|10.5|11|13,8,https://www.nrml.ca/products/acg-zegama-trail-gore-tex-linen-in-progress
 air-max-goadome-black-in-progress,NIKE,AIR MAX GOADOME BLACK,MENS FOOTWEAR,235.00,235.00,,8|8.5|9|9.5|10|10.5|11|11.5|12|13|14,11,https://www.nrml.ca/products/air-max-goadome-black-in-progress
 530-running-white-grey-1,NEW BALANCE,530 WHITE / SILVER METALLIC,MENS FOOTWEAR,140.00,140.00,,4.5|5|5.5|6|6.5|7|7.5,8,https://www.nrml.ca/products/530-running-white-grey-1
 color-block-tech-fleece-windrunner-black-anthracite-in-progress,NIKE,COLOR BLOCK TECH FLEECE WINDRUNNER BLACK / ANTHRACITE,MENS SOFTGOODS,122.50,175.00,0.30,L,4,https://www.nrml.ca/products/color-block-tech-fleece-windrunner-black-anthracite-in-progress
@@ -1175,7 +1165,6 @@ iconic-rugby-shirt-trophy-cream-brown,POLO RALPH LAUREN,ICONIC RUGBY SHIRT TROPH
 womens-kobe-half-zip-jacket-black,NIKE,WOMEN'S KOBE HALF-ZIP JACKET BLACK,WOMENS SOFTGOODS,168.00,240.00,0.30,S|M|L,3,https://www.nrml.ca/products/womens-kobe-half-zip-jacket-black
 womens-kobe-pants-blackrelease-july-17th,NIKE,WOMEN'S KOBE BASKETBALL PANTS BLACK,WOMENS SOFTGOODS,133.00,190.00,0.30,S|M|L,3,https://www.nrml.ca/products/womens-kobe-pants-blackrelease-july-17th
 sporty-bluetooth-ws-b1000-4a-in-progress,G-SHOCK,SPORTY BLUETOOTH WS-B1000-4A,WATCHES,59.50,85.00,0.30,OS,1,https://www.nrml.ca/products/sporty-bluetooth-ws-b1000-4a-in-progress
-analog-digital-2100-series-ga-2100rrb-4a,G-SHOCK,ANALOG-DIGITAL 2100 SERIES GA-2100RRB-4A,WATCHES,126.00,180.00,0.30,,1,https://www.nrml.ca/products/analog-digital-2100-series-ga-2100rrb-4a
 analog-digital-2100-series-ga-2100k-5a,G-SHOCK,ANALOG-DIGITAL 2100 SERIES GA-2100K-5A,WATCHES,190.00,190.00,,OS,1,https://www.nrml.ca/products/analog-digital-2100-series-ga-2100k-5a
 analog-mdv-106b-2av,G-SHOCK,ANALOG MDV-106B-2AV,WATCHES,109.99,109.99,,OS,1,https://www.nrml.ca/products/analog-mdv-106b-2av
 casio-vintage-a700wmg-9av-watch,G-SHOCK,CASIO VINTAGE A700WMG-9A DIGITAL WATCH,WATCHES,76.99,109.99,0.30,OS,1,https://www.nrml.ca/products/casio-vintage-a700wmg-9av-watch
@@ -1235,7 +1224,6 @@ nike-sb-dunk-low-supreme-keychain-green-white,KEYCHAINS,NIKE SB DUNK LOW SUPREME
 kd-19-green-apple,NIKE,"KD 19 ""CANDY PAINT GREEN"" GORGE GREEN",MENS FOOTWEAR,133.00,190.00,0.30,8.5|9|9.5|10|10.5|11|12|13,8,https://www.nrml.ca/products/kd-19-green-apple
 air-jordan-4-retro-rare-air-release-september-5th-not-delivered,JORDAN,"AIR JORDAN 4 RETRO ""TOUR YELLOW""",MENS FOOTWEAR,196.00,280.00,0.30,8.5|9|9.5|10|10.5|11|12|13,14,https://www.nrml.ca/products/air-jordan-4-retro-rare-air-release-september-5th-not-delivered
 air-jordan-4-retro-white-tour-yellow-release-september-5th-not-delivered,JORDAN,"AIR JORDAN 4 RETRO (GS) ""TOUR YELLOW""",KIDS FOOTWEAR,129.50,185.00,0.30,6Y|6.5Y|7Y,5,https://www.nrml.ca/products/air-jordan-4-retro-white-tour-yellow-release-september-5th-not-delivered
-sporty-everyday-w-738h-1a-in-progress,G-SHOCK,SPORTY EVERYDAY W-738H-1A,WATCHES,56.00,80.00,0.30,,1,https://www.nrml.ca/products/sporty-everyday-w-738h-1a-in-progress
 analog-digital-ga-100-series-ga-100ggb-1a9,G-SHOCK,ANALOG-DIGITAL GA-100 SERIES GA-100GGB-1A9,WATCHES,199.00,199.00,,OS,1,https://www.nrml.ca/products/analog-digital-ga-100-series-ga-100ggb-1a9
 digital-6900-series-dw-6900rrb-4,G-SHOCK,DIGITAL 6900 SERIES DW-6900RRB-4,WATCHES,126.00,180.00,0.30,OS,1,https://www.nrml.ca/products/digital-6900-series-dw-6900rrb-4
 vintage-premium-a140we-2a-in-progress,G-SHOCK,VINTAGE PREMIUM A140WE-2A,WATCHES,91.00,130.00,0.30,OS,1,https://www.nrml.ca/products/vintage-premium-a140we-2a-in-progress
@@ -1262,12 +1250,11 @@ air-force-1-07-wb-flax-wheat-gum,NIKE,AIR FORCE 1 '07 WB FLAX / WHEAT-GUM,MENS F
 acg-phantazma-storm-fit-jacket-light-crimson-in-progress,NIKE,ACG PHANTAZMA STORM-FIT JACKET LIGHT CRIMSON,MENS SOFTGOODS,147.00,210.00,0.30,M,3,https://www.nrml.ca/products/acg-phantazma-storm-fit-jacket-light-crimson-in-progress
 kids-liberty-london-handball-spezial-shoes-equipment-red,ADIDAS,KIDS' LIBERTY LONDON HANDBALL SPEZIAL SHOES EQUIPMENT RED,KIDS FOOTWEAR,77.00,110.00,0.30,5|5.5|6.5|7,5,https://www.nrml.ca/products/kids-liberty-london-handball-spezial-shoes-equipment-red
 nike-structure-plus-sp-grey-fog-varsity-maize-release-september-1st,NIKE,NIKE STRUCTURE PLUS SP GREY FOG / VARSITY MAIZE,MENS FOOTWEAR,147.00,210.00,0.30,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/nike-structure-plus-sp-grey-fog-varsity-maize-release-september-1st
-kobe-air-force-1-low-white-armory-blue-release-september-1st-not-delivered,NIKE,KOBE AIR FORCE 1 LOW WHITE / ARMORY BLUE,MENS FOOTWEAR,115.50,165.00,0.30,8.5|9|9.5|10.5|11|12|13|14,10,https://www.nrml.ca/products/kobe-air-force-1-low-white-armory-blue-release-september-1st-not-delivered
+kobe-air-force-1-low-white-armory-blue-release-september-1st-not-delivered,NIKE,KOBE AIR FORCE 1 LOW WHITE / ARMORY BLUE,MENS FOOTWEAR,115.50,165.00,0.30,8.5|9|9.5|11|12|13|14,10,https://www.nrml.ca/products/kobe-air-force-1-low-white-armory-blue-release-september-1st-not-delivered
 adizero-evo-sl-core-black-carbon-release-september-1st-not-delivered,ADIDAS,ADIZERO EVO SL CORE BLACK / CARBON,MENS FOOTWEAR,126.00,180.00,0.30,8|8.5|9|9.5|10.5|11|12,9,https://www.nrml.ca/products/adizero-evo-sl-core-black-carbon-release-september-1st-not-delivered
 womens-adizero-evo-sl-solar-turbo-release-september-1st-not-delivered,ADIDAS,WOMEN'S ADIZERO EVO SL SOLAR TURBO,WOMENS FOOTWEAR,126.00,180.00,0.30,7|7.5|8|8.5|10,7,https://www.nrml.ca/products/womens-adizero-evo-sl-solar-turbo-release-september-1st-not-delivered
 estate-rib-quarter-zip-pullover-moss-agate,POLO RALPH LAUREN,ESTATE-RIB QUARTER ZIP PULLOVER MOSS AGATE,MENS SOFTGOODS,175.00,175.00,,M|L,3,https://www.nrml.ca/products/estate-rib-quarter-zip-pullover-moss-agate
 983-shadow-blue-in-progress,NEW BALANCE,"983 ""SHADOW BLUE""",MENS FOOTWEAR,140.00,200.00,0.30,8.5|9|9.5|10|10.5|11,7,https://www.nrml.ca/products/983-shadow-blue-in-progress
-estate-rib-quarter-zip-pullover-black,POLO RALPH LAUREN,ESTATE-RIB QUARTER ZIP PULLOVER BLACK,MENS SOFTGOODS,122.50,175.00,0.30,,2,https://www.nrml.ca/products/estate-rib-quarter-zip-pullover-black
 bedford-stretch-straight-fit-trousers-dark-brown,POLO RALPH LAUREN,BEDFORD STRETCH STRAIGHT FIT TROUSERS DARK BROWN,MENS SOFTGOODS,115.50,165.00,0.30,30X32|32X32,4,https://www.nrml.ca/products/bedford-stretch-straight-fit-trousers-dark-brown
 kids-handball-spezial-shoes-pink-fusion-cloud-white,ADIDAS,KIDS' HANDBALL SPEZIAL SHOES PINK FUSION / CLOUD WHITE,KIDS FOOTWEAR,77.00,110.00,0.30,5|5.5|6|6.5|7,5,https://www.nrml.ca/products/kids-handball-spezial-shoes-pink-fusion-cloud-white
 dunk-low-retro-soft-blue-midnight-navy-in-progress,NIKE,"DUNK LOW RETRO ""SEAL OF AUTHENTICITY""",MENS FOOTWEAR,105.00,150.00,0.30,8.5|9|9.5,9,https://www.nrml.ca/products/dunk-low-retro-soft-blue-midnight-navy-in-progress
@@ -1305,7 +1292,7 @@ classic-small-logo-t-shirt-navy,DIME,CLASSIC SMALL LOGO T-SHIRT NAVY,MENS SOFTGO
 cursive-hoodie-dark-brown-copy,DIME,CURSIVE HOODIE GLOOM,MENS SOFTGOODS,144.00,144.00,,S|M|XL,4,https://www.nrml.ca/products/cursive-hoodie-dark-brown-copy
 cursive-hoodie-dark-brown,DIME,CURSIVE HOODIE DARK BROWN,MENS SOFTGOODS,144.00,144.00,,S|M|L|XL,5,https://www.nrml.ca/products/cursive-hoodie-dark-brown
 spain-scarf-dkblue-vivred-creyel,ADIDAS,SPAIN RFEF FOOTBALL SCARF VIVID RED,ACCESSORIES,28.00,40.00,0.30,O/S,1,https://www.nrml.ca/products/spain-scarf-dkblue-vivred-creyel
-classic-dime-mtl-hoodie-black-copy,DIME,CLASSIC DIME MTL HOODIE NAVY,MENS SOFTGOODS,107.80,154.00,0.30,S|M|L|XL,5,https://www.nrml.ca/products/classic-dime-mtl-hoodie-black-copy
+classic-dime-mtl-hoodie-black-copy,DIME,CLASSIC DIME MTL HOODIE NAVY,MENS SOFTGOODS,107.80,154.00,0.30,S|M|L,5,https://www.nrml.ca/products/classic-dime-mtl-hoodie-black-copy
 rib-fold-beanie-dark-gray-copy,DIME,RIB FOLD BEANIE OAK,BEANIES,58.00,58.00,,OS,1,https://www.nrml.ca/products/rib-fold-beanie-dark-gray-copy
 rib-fold-beanie-dark-gray,DIME,RIB FOLD BEANIE DARK GRAY,BEANIES,58.00,58.00,,OS,1,https://www.nrml.ca/products/rib-fold-beanie-dark-gray
 space-fold-beanie-black-copy,DIME,SPACE FOLD BEANIE DARK BROWN,BEANIES,54.00,54.00,,OS,1,https://www.nrml.ca/products/space-fold-beanie-black-copy
@@ -1369,7 +1356,6 @@ nocta-hoodie-work-blue-polar,NIKE,NOCTA HOODIE WORK BLUE / POLAR,MENS SOFTGOODS,
 nocta-fleece-sweatpants-work-blue-polar-release-july-1st,NIKE,NOCTA FLEECE SWEATPANTS WORK BLUE / POLAR,MENS SOFTGOODS,87.50,125.00,0.30,M,4,https://www.nrml.ca/products/nocta-fleece-sweatpants-work-blue-polar-release-july-1st
 nocta-t-shirt-work-blue-polar-in-progress,NIKE,NOCTA T-SHIRT WORK BLUE / POLAR,MENS SOFTGOODS,35.00,50.00,0.30,M|L,4,https://www.nrml.ca/products/nocta-t-shirt-work-blue-polar-in-progress
 women-g-lide-glx-s5610-4,G-SHOCK,WOMEN G-LIDE GLX-S5610-4,WATCHES,139.00,139.00,,O/S,1,https://www.nrml.ca/products/women-g-lide-glx-s5610-4
-digital-gxw-gx-56-series-gx-56ubb-1,G-SHOCK,DIGITAL GXW GX-56 SERIES GX-56UBB-1,WATCHES,235.00,235.00,,,1,https://www.nrml.ca/products/digital-gxw-gx-56-series-gx-56ubb-1
 ready-to-use-quick-cleaning-kit,JASON MARKK,READY-TO-USE QUICK CLEANING KIT,SHOE CARE,21.00,30.00,0.30,OS,1,https://www.nrml.ca/products/ready-to-use-quick-cleaning-kit
 rivington-relaxed-garment-dyed-jeans-nutmeg-brown,POLO RALPH LAUREN,RIVINGTON RELAXED GARMENT-DYED JEANS NUTMEG BROWN,MENS SOFTGOODS,115.50,165.00,0.30,34X32|36X32,4,https://www.nrml.ca/products/rivington-relaxed-garment-dyed-jeans-nutmeg-brown
 classic-cotton-t-shirt-olive-green,POLO RALPH LAUREN,CLASSIC COTTON T-SHIRT OLIVE GREEN,MENS SOFTGOODS,52.50,75.00,0.30,M|XL,4,https://www.nrml.ca/products/classic-cotton-t-shirt-olive-green
@@ -1463,8 +1449,8 @@ blue-jays-joe-carter-29-jersey-royal-blue,MITCHELL & NESS,BLUE JAYS JOE CARTER #
 501-loose-jeans-keep-it-forever-rinse-dark-wash-in-progress,LEVI,501 LOOSE JEANS KEEP IT FOREVER RINSE - DARK WASH,MENS SOFTGOODS,82.60,118.00,0.30,W30/L32|W32/L32|W34/L32|W36/L32,5,https://www.nrml.ca/products/501-loose-jeans-keep-it-forever-rinse-dark-wash-in-progress
 501-original-selvedge-jeans-dark-wash-in-progress,LEVI,501 ORIGINAL SELVEDGE JEANS DARK WASH,MENS SOFTGOODS,138.60,198.00,0.30,W30/L32|W31/L32|W36/L32,5,https://www.nrml.ca/products/501-original-selvedge-jeans-dark-wash-in-progress
 578-baggy-jeans-medium-indigo-stonewash-in-progress,LEVI,578 BAGGY JEANS MEDIUM INDIGO STONEWASH,MENS SOFTGOODS,69.97,99.95,0.30,W31/L32|W33/L32|W34/L32|W36/L32,5,https://www.nrml.ca/products/578-baggy-jeans-medium-indigo-stonewash-in-progress
-578-baggy-jeans-bags-to-riches-light-wash-in-progress,LEVI,578 BAGGY JEANS BAGS TO RICHES - LIGHT WASH,MENS SOFTGOODS,82.60,118.00,0.30,W32/L32|W34/L32|W36/L32,4,https://www.nrml.ca/products/578-baggy-jeans-bags-to-riches-light-wash-in-progress
-type-3-sherpa-trucker-jacket-ark-stonewash-sherpa-in-progress,LEVI,TYPE 3 SHERPA TRUCKER JACKET ARK STONEWASH SHERPA,MENS SOFTGOODS,104.96,149.95,0.30,XL,3,https://www.nrml.ca/products/type-3-sherpa-trucker-jacket-ark-stonewash-sherpa-in-progress
+578-baggy-jeans-bags-to-riches-light-wash-in-progress,LEVI,578 BAGGY JEANS BAGS TO RICHES - LIGHT WASH,MENS SOFTGOODS,82.60,118.00,0.30,W31/L32|W32/L32|W34/L32|W36/L32,4,https://www.nrml.ca/products/578-baggy-jeans-bags-to-riches-light-wash-in-progress
+type-3-sherpa-trucker-jacket-ark-stonewash-sherpa-in-progress,LEVI,TYPE 3 SHERPA TRUCKER JACKET ARK STONEWASH SHERPA,MENS SOFTGOODS,104.96,149.95,0.30,L|XL,3,https://www.nrml.ca/products/type-3-sherpa-trucker-jacket-ark-stonewash-sherpa-in-progress
 acg-aireez-graphic-top-dark-smoke-grey-in-progress,NIKE,"ACG ""AIREEZ"" GRAPHIC TOP DARK SMOKE GREY",MENS SOFTGOODS,105.00,150.00,0.30,XL,4,https://www.nrml.ca/products/acg-aireez-graphic-top-dark-smoke-grey-in-progress
 abzorb-2010-black-harbor-grey-in-progress,NEW BALANCE,ABZORB 2010 BLACK / HARBOR GREY,MENS FOOTWEAR,129.50,185.00,0.30,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/abzorb-2010-black-harbor-grey-in-progress
 abzorb-2010-timberwolf-turtledove-in-progress,NEW BALANCE,ABZORB 2010 TIMBERWOLF / TURTLEDOVE,MENS FOOTWEAR,129.50,185.00,0.30,8.5|9|9.5|10|10.5|11,7,https://www.nrml.ca/products/abzorb-2010-timberwolf-turtledove-in-progress
@@ -1473,19 +1459,16 @@ womens-327,NEW BALANCE,WOMEN'S 327 LINEN / ANGORA & SEA SALT,WOMENS FOOTWEAR,91.
 9060-slate-grey-in-progress,NEW BALANCE,9060 SLATE GREY,MENS FOOTWEAR,136.50,195.00,0.30,8|8.5|9|9.5|10.5|11|12,9,https://www.nrml.ca/products/9060-slate-grey-in-progress
 1906r-white-podium-red-in-progress,NEW BALANCE,1906R WHITE / PODIUM RED,MENS FOOTWEAR,140.00,200.00,0.30,9|9.5|10.5|12,7,https://www.nrml.ca/products/1906r-white-podium-red-in-progress
 lightweight-cotton-beanie-navy-copy,POLO RALPH LAUREN,LIGHTWEIGHT COTTON BEANIE MOSS,BEANIES,60.00,60.00,,OS,1,https://www.nrml.ca/products/lightweight-cotton-beanie-navy-copy
-cotton-polo-pony-beanie-in-progress,POLO RALPH LAUREN,COTTON POLO PONY BEANIE BLACK,BEANIES,70.00,70.00,,,1,https://www.nrml.ca/products/cotton-polo-pony-beanie-in-progress
 golden-retreiver-beanie-light-grey-copy,POLO RALPH LAUREN,GOLDEN RETRIEVER BEANIE NAVY,BEANIES,70.00,70.00,,OS,1,https://www.nrml.ca/products/golden-retreiver-beanie-light-grey-copy
 golden-retreiver-beanie-in-progress,POLO RALPH LAUREN,GOLDEN RETREIVER BEANIE LIGHT GREY,BEANIES,70.00,70.00,,OS,1,https://www.nrml.ca/products/golden-retreiver-beanie-in-progress
 litchfield-bear-beanie-charcoal-copy,POLO RALPH LAUREN,LITCHFIELD BEAR BEANIE SLATE BLUE,BEANIES,65.00,65.00,,OS,1,https://www.nrml.ca/products/litchfield-bear-beanie-charcoal-copy
 racing-bear-beanie-red-copy,POLO RALPH LAUREN,RACING BEAR BEANIE BLACK,BEANIES,80.00,80.00,,OS,1,https://www.nrml.ca/products/racing-bear-beanie-red-copy
-racing-bear-beanie-in-progress,POLO RALPH LAUREN,RACING BEAR BEANIE RED,BEANIES,80.00,80.00,,OS,1,https://www.nrml.ca/products/racing-bear-beanie-in-progress
 holiday-dog-beanie-charcoal-copy,POLO RALPH LAUREN,HOLIDAY DOG BEANIE BLACK,BEANIES,65.00,65.00,,OS,1,https://www.nrml.ca/products/holiday-dog-beanie-charcoal-copy
 holiday-dog-beanie-black,POLO RALPH LAUREN,HOLIDAY DOG BEANIE CHARCOAL,BEANIES,65.00,65.00,,OS,1,https://www.nrml.ca/products/holiday-dog-beanie-black
 holiday-crest-beanie-in-progress,POLO RALPH LAUREN,HOLIDAY CREST BEANIE BLACK,BEANIES,78.00,78.00,,OS,1,https://www.nrml.ca/products/holiday-crest-beanie-in-progress
 triple-pony-rib-knit-beanie-navy,POLO RALPH LAUREN,POLO MATCH BEANIE NAVY,BEANIES,78.00,78.00,,OS,1,https://www.nrml.ca/products/triple-pony-rib-knit-beanie-navy
 signature-cuff-hat-charcoal-copy,POLO RALPH LAUREN,SIGNATURE CUFF HAT CREAM,ACCESSORIES,60.00,60.00,,OS,1,https://www.nrml.ca/products/signature-cuff-hat-charcoal-copy
 solid-denim-bear-beanie-black-copy,POLO RALPH LAUREN,SOLID DENIM BEAR BEANIE NAVY,BEANIES,65.00,65.00,,OS,1,https://www.nrml.ca/products/solid-denim-bear-beanie-black-copy
-litchfield-bear-cable-scarf-in-progress,POLO RALPH LAUREN,LITCHFIELD BEAR CABLE SCARF GREY,OUTERWEAR,160.00,160.00,,,1,https://www.nrml.ca/products/litchfield-bear-cable-scarf-in-progress
 cadet-opal-jean-shorts,BILLIONAIRE BOYS CLUB,CADET OPAL JEAN SHORTS,MENS SOFTGOODS,110.00,220.00,0.50,32,4,https://www.nrml.ca/products/cadet-opal-jean-shorts
 chicago-bulls-basketball-keychain-pink,KEYCHAINS,CHICAGO BULLS BASKETBALL KEYCHAIN PINK,KEYCHAIN,7.00,10.00,0.30,OS,1,https://www.nrml.ca/products/chicago-bulls-basketball-keychain-pink
 adistar-control-5-orbit-grey-in-progress,ADIDAS,ADISTAR CONTROL 5 ORBIT GREY,MENS FOOTWEAR,98.00,140.00,0.30,8.5|9|9.5|10|10.5|11|12,7,https://www.nrml.ca/products/adistar-control-5-orbit-grey-in-progress
@@ -1546,7 +1529,7 @@ jordan-spizike-low-white-black-grey-fog-release-august-1st,JORDAN,JORDAN SPIZIKE
 progrid-v2-mule-trek-black-release-august-1st,SAUCONY,PROGRID V2 MULE TREK / BLACK,MENS FOOTWEAR,136.50,195.00,0.30,9|9.5|10|10.5|11,7,https://www.nrml.ca/products/progrid-v2-mule-trek-black-release-august-1st
 air-jordan-1-retro-high-og-love-letter-release-august-1st,JORDAN,"AIR JORDAN 1 RETRO HIGH OG ""LOVE LETTER""",MENS FOOTWEAR,164.50,235.00,0.30,8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-jordan-1-retro-high-og-love-letter-release-august-1st
 air-force-1-low-retro-obsidian-white-in-progress,NIKE,AIR FORCE 1 LOW RETRO OBSIDIAN / WHITE,MENS SOFTGOODS,115.50,165.00,0.30,10.5|11.5,9,https://www.nrml.ca/products/air-force-1-low-retro-obsidian-white-in-progress
-polo-bear-fleece-sweatshirt-bastille-blue,POLO RALPH LAUREN,POLO BEAR FLEECE SWEATSHIRT BASTILLE BLUE,MENS SOFTGOODS,159.60,228.00,0.30,S|M|XXL,5,https://www.nrml.ca/products/polo-bear-fleece-sweatshirt-bastille-blue
+polo-bear-fleece-sweatshirt-bastille-blue,POLO RALPH LAUREN,POLO BEAR FLEECE SWEATSHIRT BASTILLE BLUE,MENS SOFTGOODS,159.60,228.00,0.30,M|XXL,5,https://www.nrml.ca/products/polo-bear-fleece-sweatshirt-bastille-blue
 classic-fit-polo-bear-jersey-t-shirt-white-1,POLO RALPH LAUREN,CLASSIC FIT POLO BEAR JERSEY T-SHIRT WHITE,MENS SOFTGOODS,66.50,95.00,0.30,M|L|XL|XXL,5,https://www.nrml.ca/products/classic-fit-polo-bear-jersey-t-shirt-white-1
 jordan-spizike-low-black-palomino-in-progress,JORDAN,JORDAN SPIZIKE LOW BLACK PALOMINO,MENS FOOTWEAR,147.00,210.00,0.30,8.5|9|9.5|10|10.5|11|12|13,8,https://www.nrml.ca/products/jordan-spizike-low-black-palomino-in-progress
 argentina-home-2006-messi-jersey-white,ADIDAS,ARGENTINA HOME 2006 MESSI JERSEY WHITE,MENS SOFTGOODS,170.00,170.00,,XXL,1,https://www.nrml.ca/products/argentina-home-2006-messi-jersey-white
@@ -1566,12 +1549,11 @@ nike-air-force-1-07-obsidian,NIKE,NIKE AIR FORCE 1 '07 OBSIDIAN,MENS FOOTWEAR,10
 book-2-tigers-release-july-8th-not-delivered-yet-check-cost,NIKE,"BOOK 2 ""TIGERS""",MENS FOOTWEAR,133.00,190.00,0.30,9|9.5|10|10.5|11|12|13,11,https://www.nrml.ca/products/book-2-tigers-release-july-8th-not-delivered-yet-check-cost
 jordan-sport-diamond-shorts-off-noir-in-progress,JORDAN,JORDAN SPORT DIAMOND SHORTS OFF NOIR,MENS SOFTGOODS,52.50,75.00,0.30,M,3,https://www.nrml.ca/products/jordan-sport-diamond-shorts-off-noir-in-progress
 nike-windrunner-black-in-progress,NIKE,NIKE SKELETON WINDRUNNER BLACK,MENS SOFTGOODS,122.50,175.00,0.30,M|L|XL|XXL,4,https://www.nrml.ca/products/nike-windrunner-black-in-progress
-air-jordan-1-mid-black-university-red-in-progress,JORDAN,AIR JORDAN 1 MID BLACK / UNIVERSITY RED,MENS FOOTWEAR,115.50,165.00,0.30,8.5|11|12|13,8,https://www.nrml.ca/products/air-jordan-1-mid-black-university-red-in-progress
+air-jordan-1-mid-black-university-red-in-progress,JORDAN,AIR JORDAN 1 MID BLACK / UNIVERSITY RED,MENS FOOTWEAR,115.50,165.00,0.30,8.5|11|13,8,https://www.nrml.ca/products/air-jordan-1-mid-black-university-red-in-progress
 cloudtilt-fen-grain-in-progress,ON,CLOUDTILT FEN / GRAIN,MENS FOOTWEAR,140.00,200.00,0.30,10.5|11,7,https://www.nrml.ca/products/cloudtilt-fen-grain-in-progress
 kids-disney-princess-samba-jane-shoes-pink-glow-in-progress,ADIDAS,KIDS' DISNEY PRINCESS SAMBA JANE SHOES PINK GLOW,KIDS FOOTWEAR,63.00,90.00,0.30,1|2|3,6,https://www.nrml.ca/products/kids-disney-princess-samba-jane-shoes-pink-glow-in-progress
 world-cup-n-n-tee-black-in-progress,ADIDAS,WORLD CUP N&N TEE BLACK,MENS SOFTGOODS,31.50,45.00,0.30,S|M|L|XL|XXL,5,https://www.nrml.ca/products/world-cup-n-n-tee-black-in-progress
 abzorb-2010-pink-chalk-sea-salt-in-progress,NEW BALANCE,ABZORB 2010 PINK CHALK / SEA SALT,MENS FOOTWEAR,129.50,185.00,0.30,4.5|5|5.5|6|6.5|7.5,7,https://www.nrml.ca/products/abzorb-2010-pink-chalk-sea-salt-in-progress
-air-force-1-low-retro-premium-black-metallic-silver,NIKE,AIR FORCE 1 LOW RETRO PREMIUM BLACK / METALLIC SILVER,MENS FOOTWEAR,126.00,180.00,0.30,,8,https://www.nrml.ca/products/air-force-1-low-retro-premium-black-metallic-silver
 womens-air-jordan-4-retro-birds-of-paradise-release-july-23rd,JORDAN,"WOMEN'S AIR JORDAN 4 RETRO ""BIRDS OF PARADISE""",WOMENS FOOTWEAR,196.00,280.00,0.30,6.5|7|7.5|8|8.5|9|10|10.5|11|11.5|12|12.5|13|13.5,15,https://www.nrml.ca/products/womens-air-jordan-4-retro-birds-of-paradise-release-july-23rd
 kobe-iii-low-protro-sail-hot-punch-release-july-17th-not-delivered-check-cost,NIKE,KOBE III LOW PROTRO SAIL / HOT PUNCH,MENS FOOTWEAR,164.50,235.00,0.30,9|10,8,https://www.nrml.ca/products/kobe-iii-low-protro-sail-hot-punch-release-july-17th-not-delivered-check-cost
 kobe-mvpuppets-4-rings-t-shirt-dark-grey-heather-in-progress,NIKE,KOBE MVPUPPETS 4 RINGS T-SHIRT DARK GREY HEATHER,MENS SOFTGOODS,44.80,64.00,0.30,M|L|XL,4,https://www.nrml.ca/products/kobe-mvpuppets-4-rings-t-shirt-dark-grey-heather-in-progress
@@ -1584,7 +1566,6 @@ jordan-brooklyn-shorts-black-university-red-in-progress-copy,JORDAN,JORDAN BROOK
 selvedge-denim-heritage-classics-blue,POLO RALPH LAUREN,HERITAGE STRAIGHT SELVEDGE JEAN CLASSICS BLUE,MENS SOFTGOODS,180.60,258.00,0.30,30/32|32/32|34/32|38/32,5,https://www.nrml.ca/products/selvedge-denim-heritage-classics-blue
 polo-bear-twill-ball-cap-classics-green,POLO RALPH LAUREN,POLO BEAR TWILL BALL CAP CLASSICS GREEN,MENS SOFTGOODS,85.00,85.00,,O/S,1,https://www.nrml.ca/products/polo-bear-twill-ball-cap-classics-green
 embroidered-logo-twill-ball-cap-navy,POLO RALPH LAUREN,EMBROIDERED LOGO TWILL BALL CAP NAVY,HATS,79.50,79.50,,OS,1,https://www.nrml.ca/products/embroidered-logo-twill-ball-cap-navy
-double-knit-quarter-zip-sweatshirt-white,POLO RALPH LAUREN,DOUBLE-KNIT QUARTER-ZIP SWEATSHIRT WHITE,MENS SOFTGOODS,138.60,198.00,0.30,,3,https://www.nrml.ca/products/double-knit-quarter-zip-sweatshirt-white
 cotton-chino-ball-cap-orange,POLO RALPH LAUREN,COTTON CHINO BALL CAP ORANGE,HATS,48.65,69.50,0.30,OS,1,https://www.nrml.ca/products/cotton-chino-ball-cap-orange
 classic-fit-polo-bear-mesh-polo-shirt-light-navy,POLO RALPH LAUREN,CLASSIC FIT POLO BEAR MESH POLO SHIRT LIGHT NAVY,MENS SOFTGOODS,138.60,198.00,0.30,M|L|XL,3,https://www.nrml.ca/products/classic-fit-polo-bear-mesh-polo-shirt-light-navy
 jersey-knit-t-shirt-black-copy,POLO RALPH LAUREN,CLASSIC FIT LOGO JERSEY T-SHIRT WHITE,MENS SOFTGOODS,66.50,95.00,0.30,M|L|XL,4,https://www.nrml.ca/products/jersey-knit-t-shirt-black-copy
@@ -1609,7 +1590,6 @@ air-jordan-3-retro-true-blue-release-july-18th,JORDAN,"AIR JORDAN 3 RETRO ""TRUE
 1954r-triple-black-copy,NEW BALANCE,1954R TRIPLE BLACK,MENS FOOTWEAR,182.00,260.00,0.30,8.5|9|9.5|10|10.5|11,8,https://www.nrml.ca/products/1954r-triple-black-copy
 kobe-bryant-refuel-bottle-24-oz-dusty-sage,NIKE,KOBE BRYANT SQUEEZABLE REFUEL BOTTLE 24 OZ DUSTY SAGE,ACCESSORIES,18.00,18.00,,24 OZ,1,https://www.nrml.ca/products/kobe-bryant-refuel-bottle-24-oz-dusty-sage
 jordan-jumpman-headband-blue-beyond,NIKE,JORDAN JUMPMAN HEADBAND BLUE BEYOND,ACCESSORIES,11.20,16.00,0.30,OS,1,https://www.nrml.ca/products/jordan-jumpman-headband-blue-beyond
-vintage-retro-la680wea-1-in-progress,G-SHOCK,VINTAGE RETRO LA680WEA-1,WATCHES,52.50,75.00,0.30,OS,1,https://www.nrml.ca/products/vintage-retro-la680wea-1-in-progress
 bold-camo-series-black-camo-and-gold-dw-6900cf-1-in-progress,G-SHOCK,"BOLD CAMO SERIES, BLACK, CAMO AND GOLD DW-6900CF-1",WATCHES,175.00,175.00,,OS,1,https://www.nrml.ca/products/bold-camo-series-black-camo-and-gold-dw-6900cf-1-in-progress
 baby-g-y2k-pink-bg-169kb-4-in-progress,G-SHOCK,BABY-G Y2K PINK BG-169KB-4,WATCHES,180.00,180.00,,OS,1,https://www.nrml.ca/products/baby-g-y2k-pink-bg-169kb-4-in-progress
 kobe-pants-black-release-july-17th,NIKE,KOBE BASKETBALL PANTS BLACK,MENS SOFTGOODS,122.50,175.00,0.30,L|XL,3,https://www.nrml.ca/products/kobe-pants-black-release-july-17th
@@ -1634,7 +1614,7 @@ toronto-blue-jays-1993-world-series-9forty-hat-black-off-white,NEW ERA,TORONTO B
 cryoshot-tiempo-legend-r10-og-white,NIKE,CRYOSHOT TIEMPO LEGEND R10 OG WHITE,MENS FOOTWEAR,171.50,245.00,0.30,8|8.5|9|10.5|11|11.5|12|13,11,https://www.nrml.ca/products/cryoshot-tiempo-legend-r10-og-white
 air-griffey-max-1-midnight-navy-team-gold-release-july-10th,NIKE,AIR GRIFFEY MAX 1 MIDNIGHT NAVY/TEAM GOLD,MENS FOOTWEAR,112.50,225.00,0.50,9.5,8,https://www.nrml.ca/products/air-griffey-max-1-midnight-navy-team-gold-release-july-10th
 nike-everyday-cushioned-socks-white-black,NIKE,NIKE EVERYDAY CUSHIONED ANKLE SOCKS WHITE / BLACK,SOCKS,19.60,28.00,0.30,M,2,https://www.nrml.ca/products/nike-everyday-cushioned-socks-white-black
-kobe-hoodie-black-heather-lt-armory-blue,NIKE,KOBE MAMBA MENTALITY HOODIE BLACK HEATHER / LT ARMORY BLUE,MENS SOFTGOODS,87.50,125.00,0.30,M|L|XL|XXL,4,https://www.nrml.ca/products/kobe-hoodie-black-heather-lt-armory-blue
+kobe-hoodie-black-heather-lt-armory-blue,NIKE,KOBE MAMBA MENTALITY HOODIE BLACK HEATHER / LT ARMORY BLUE,MENS SOFTGOODS,87.50,125.00,0.30,M|L|XL,4,https://www.nrml.ca/products/kobe-hoodie-black-heather-lt-armory-blue
 kobe-standard-issue-hoodie-black-heather,NIKE,KOBE STANDARD ISSUE HOODIE BLACK HEATHER,MENS SOFTGOODS,87.50,125.00,0.30,M|L|XL|XXL,4,https://www.nrml.ca/products/kobe-standard-issue-hoodie-black-heather
 kobe-nike-standard-issue-hoodie-black-in-progress,NIKE,KOBE MVPUPPETS 4 RINGS HOODIE BLACK,MENS SOFTGOODS,87.50,125.00,0.30,M|L|XL|XXL,4,https://www.nrml.ca/products/kobe-nike-standard-issue-hoodie-black-in-progress
 your-message-here-t-shirt-in-progress,NIKE,"""YOUR MESSAGE HERE"" T-SHIRT",MENS SOFTGOODS,47.60,68.00,0.30,L|XL,4,https://www.nrml.ca/products/your-message-here-t-shirt-in-progress
@@ -1661,9 +1641,9 @@ cloudswift-youth-mistletoe-ivory-copy,ON,CLOUDSWIFT KIDS' MISTLETOE / IVORY,KIDS
 adicolor-jacquard-jersey-t-shirt-black-in-progress,ADIDAS,ADICOLOR JACQUARD JERSEY T-SHIRT BLACK,MENS SOFTGOODS,38.50,55.00,0.30,L|XL|XXL,4,https://www.nrml.ca/products/adicolor-jacquard-jersey-t-shirt-black-in-progress
 cloudswift-youth-mistletoe-ivory-in-progress,ON,CLOUDSWIFT YOUTH MISTLETOE / IVORY,KIDS FOOTWEAR,105.00,150.00,0.30,5,2,https://www.nrml.ca/products/cloudswift-youth-mistletoe-ivory-in-progress
 the-rodger-pro-ace-ivory-fog,ON,THE ROGER PRO ACE IVORY / FOG,MENS FOOTWEAR,196.00,280.00,0.30,9.5|11|12,8,https://www.nrml.ca/products/the-rodger-pro-ace-ivory-fog
-womens-cloud-6-oyster-biscuit-in-progress,ON,WOMEN'S CLOUD 6 OYSTER / BISCUIT,WOMENS FOOTWEAR,133.00,190.00,0.30,6|6.5|7|9,8,https://www.nrml.ca/products/womens-cloud-6-oyster-biscuit-in-progress
+womens-cloud-6-oyster-biscuit-in-progress,ON,WOMEN'S CLOUD 6 OYSTER / BISCUIT,WOMENS FOOTWEAR,133.00,190.00,0.30,6|6.5|9,8,https://www.nrml.ca/products/womens-cloud-6-oyster-biscuit-in-progress
 brooklyn-white,JORDAN,BROOKLYN AIR JORDAN T-SHIRT WHITE,MENS SOFTGOODS,33.60,48.00,0.30,M|L,4,https://www.nrml.ca/products/brooklyn-white
-skyhand-og-slate-blue-lake-grey-in-progress,ASICS,SKYHAND OG SLATE BLUE / LAKE GREY,MENS FOOTWEAR,104.99,149.99,0.30,8.5|9|10.5|11,7,https://www.nrml.ca/products/skyhand-og-slate-blue-lake-grey-in-progress
+skyhand-og-slate-blue-lake-grey-in-progress,ASICS,SKYHAND OG SLATE BLUE / LAKE GREY,MENS FOOTWEAR,104.99,149.99,0.30,9|10.5|11,7,https://www.nrml.ca/products/skyhand-og-slate-blue-lake-grey-in-progress
 gel-1130-white-piedmont-grey-in-progress,ASICS,GEL-1130 WHITE / PIEDMONT GREY,MENS FOOTWEAR,98.69,140.99,0.30,10|10.5,8,https://www.nrml.ca/products/gel-1130-white-piedmont-grey-in-progress
 gel-1130-mule-black-graphite-grey-in-progress,ASICS,GEL-1130 MULE BLACK / GRAPHITE GREY,MENS FOOTWEAR,98.69,140.99,0.30,9|10|11,7,https://www.nrml.ca/products/gel-1130-mule-black-graphite-grey-in-progress
 air-max-goadome-low-sp-taupe-copy,NIKE,"AIR MAX GOADOME LOW SP ""TAUPE""",MENS FOOTWEAR,230.00,230.00,,8|8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/air-max-goadome-low-sp-taupe-copy
@@ -1678,7 +1658,7 @@ kobe-t-shirt-black-release-july-1st-1,NIKE,KOBE STANDARD ISSUE T-SHIRT BLACK,MEN
 womens-vomero-premium-pink-foam-release-july-1st,NIKE,WOMEN'S VOMERO PREMIUM PINK FOAM,WOMENS FOOTWEAR,199.50,285.00,0.30,6|8|8.5,8,https://www.nrml.ca/products/womens-vomero-premium-pink-foam-release-july-1st
 ottawa-blackjacks-x-nrml-9forty-cap-black,NEW ERA,OTTAWA BLACKJACKS X NRML 9FORTY CAP BLACK,HATS,45.00,45.00,,OS,1,https://www.nrml.ca/products/ottawa-blackjacks-x-nrml-9forty-cap-black
 samba-og-grey-snakeskin-in-progress,ADIDAS,SAMBA OG GREY SNAKESKIN,MENS FOOTWEAR,112.00,160.00,0.30,8.5|9|9.5|10.5|11|12,7,https://www.nrml.ca/products/samba-og-grey-snakeskin-in-progress
-jordan-spizike-low-black-cat,JORDAN,JORDAN SPIZIKE LOW BLACK CAT,MENS FOOTWEAR,147.00,210.00,0.30,8.5|9|9.5|10|10.5|11|11.5|12|13,12,https://www.nrml.ca/products/jordan-spizike-low-black-cat
+jordan-spizike-low-black-cat,JORDAN,JORDAN SPIZIKE LOW BLACK CAT,MENS FOOTWEAR,147.00,210.00,0.30,8.5|9|9.5|10|10.5|11|11.5|12,12,https://www.nrml.ca/products/jordan-spizike-low-black-cat
 air-force-1-07-lv8-mink-brown-in-progress,NIKE,AIR FORCE 1 '07 LV8 MINK BROWN,MENS FOOTWEAR,115.50,165.00,0.30,11|12,8,https://www.nrml.ca/products/air-force-1-07-lv8-mink-brown-in-progress
 jordan-son-of-mars-low-black-release-july-1st,JORDAN,JORDAN SON OF MARS LOW BLACK,MENS FOOTWEAR,147.00,210.00,0.30,8.5|9|9.5|10|10.5|11|12|13,9,https://www.nrml.ca/products/jordan-son-of-mars-low-black-release-july-1st
 hoodie-black-birch-heather-in-progress,NIKE,NRG NBHD 560 HOODIE BIRCH HEATHER,MENS SOFTGOODS,105.00,150.00,0.30,S|M|L|XL,5,https://www.nrml.ca/products/hoodie-black-birch-heather-in-progress
@@ -1698,7 +1678,6 @@ nrg-nbhd-short-sleeve-tee-birch-heather-in-progress,NIKE,NRG NBHD SHORT SLEEVE T
 nrg-nbhd-short-sleeve-tee-white-in-progress-copy,NIKE,NRG NBHD SHORT SLEEVE TEE BLACK,MENS SOFTGOODS,44.80,64.00,0.30,S,5,https://www.nrml.ca/products/nrg-nbhd-short-sleeve-tee-white-in-progress-copy
 nrg-nbhd-560-sweatpants-black-in-progress,NIKE,NRG NBHD 560 SWEATPANTS BLACK,MENS SOFTGOODS,91.00,130.00,0.30,M|L|XL|XXL,5,https://www.nrml.ca/products/nrg-nbhd-560-sweatpants-black-in-progress
 nrg-nbhd-560-sweatpants-cargo-khaki-in-progress-copy,NIKE,NRG NBHD 560 SWEATPANTS BIRCH HEATHER,MENS SOFTGOODS,91.00,130.00,0.30,S|M|L|XL,5,https://www.nrml.ca/products/nrg-nbhd-560-sweatpants-cargo-khaki-in-progress-copy
-bold-camo-series-camo-and-gold-ga-700cmg-3a-in-progress,G-SHOCK,"BOLD CAMO SERIES, CAMO AND GOLD GA-700CMG-3A",WATCHES,161.00,230.00,0.30,,1,https://www.nrml.ca/products/bold-camo-series-camo-and-gold-ga-700cmg-3a-in-progress
 vintage-premium-a140we-8a-in-progress,G-SHOCK,VINTAGE PREMIUM A140WE-8A,WATCHES,91.00,130.00,0.30,OS,1,https://www.nrml.ca/products/vintage-premium-a140we-8a-in-progress
 womens-air-jordan-1-se-brogue-chalk-metallic-gold-in-progress,JORDAN,"WOMEN'S AIR JORDAN 1 SE ""BROGUE"" CHALK/METALLIC GOLD",WOMENS FOOTWEAR,115.50,165.00,0.30,6|7|7.5|8|8.5|9|10,8,https://www.nrml.ca/products/womens-air-jordan-1-se-brogue-chalk-metallic-gold-in-progress
 kids-canada-short-sleeve-t-shirt-university-red-in-progress,NIKE,KIDS' CANADA SHORT SLEEVE T-SHIRT UNIVERSITY RED,KIDS SOFTGOODS,26.60,38.00,0.30,M,3,https://www.nrml.ca/products/kids-canada-short-sleeve-t-shirt-university-red-in-progress
@@ -1786,7 +1765,7 @@ geometric-metal-sunglasses-havana-green,GUCCI,GEOMETRIC METAL SUNGLASSES HAVANA 
 sport-luxury-injection-sunglasses-black,GUCCI,SPORT LUXURY INJECTION SUNGLASSES BLACK,SUNGLASSES,483.00,690.00,0.30,S,1,https://www.nrml.ca/products/sport-luxury-injection-sunglasses-black
 womens-glamorous-injection-sunglasses-black-gold,GUCCI,WOMEN'S GLAMOROUS INJECTION SUNGLASSES BLACK / GOLD,SUNGLASSES,458.50,655.00,0.30,S,1,https://www.nrml.ca/products/womens-glamorous-injection-sunglasses-black-gold
 nocta-casual-shorts-releases-august-14,NIKE,NOCTA CARDINAL FLEECE SHORTS BLACK,MENS SOFTGOODS,56.00,80.00,0.30,M|L|XL|XXL,5,https://www.nrml.ca/products/nocta-casual-shorts-releases-august-14
-204l-mushroom-arid-stone,NEW BALANCE,204L MUSHROOM ARID STONE,MENS FOOTWEAR,108.49,154.99,0.30,M 4.5 / W 6|M 5 / W 6.5|M 5.5 / W 7|M 6 / W 7.5|M 6.5 / W 8|M 7 / W 8.5|M 7.5 / W 9,7,https://www.nrml.ca/products/204l-mushroom-arid-stone
+204l-mushroom-arid-stone,NEW BALANCE,204L MUSHROOM ARID STONE,MENS FOOTWEAR,108.49,154.99,0.30,M 4.5 / W 6|M 5 / W 6.5|M 5.5 / W 7|M 6 / W 7.5|M 6.5 / W 8|M 7 / W 8.5,7,https://www.nrml.ca/products/204l-mushroom-arid-stone
 silver-angel-chain,LOOKING SHARP,ANGEL CROSS & SPIKE CHAIN SILVER,ACCESSORIES,65.00,65.00,,O/S,1,https://www.nrml.ca/products/silver-angel-chain
 cross-detail-chain-silver,LOOKING SHARP,CROSS DETAIL CHAIN SILVER,ACCESSORIES,75.00,75.00,,OS,1,https://www.nrml.ca/products/cross-detail-chain-silver
 silver-crystal-ball-chain,LOOKING SHARP,SILVER CRYSTAL BALL CHAIN,ACCESSORIES,75.00,75.00,,O/S,1,https://www.nrml.ca/products/silver-crystal-ball-chain
@@ -1887,7 +1866,7 @@ air-force-1-07-lv8-black-white-in-progress,NIKE,AIR FORCE 1 '07 LV8 BLACK/WHITE,
 jordan-sixty-plus-low-black-smoke-grey-in-progress,JORDAN,JORDAN SIXTY PLUS LOW BLACK/SMOKE GREY,MENS FOOTWEAR,100.00,200.00,0.50,10,6,https://www.nrml.ca/products/jordan-sixty-plus-low-black-smoke-grey-in-progress
 gel-nyc-2-0-gravel-cream-in-progress,ASICS,GEL-NYC 2.0 GRAVEL / CREAM,MENS FOOTWEAR,133.00,190.00,0.30,7|8.5|9|9.5|10|13,10,https://www.nrml.ca/products/gel-nyc-2-0-gravel-cream-in-progress
 adistar-xlg-2-0-shoes-white-orange-release-june-1st,ADIDAS,ADISTAR XLG 2.0 SHOES WHITE/ORANGE,UNISEX,90.00,180.00,0.50,8|8.5|9.5|10|10.5|11,8,https://www.nrml.ca/products/adistar-xlg-2-0-shoes-white-orange-release-june-1st
-air-force-1-07-cw2288-111,NIKE,AIR FORCE 1 '07 TRIPLE WHITE,MENS FOOTWEAR,105.00,150.00,0.30,8|9|10|12,17,https://www.nrml.ca/products/air-force-1-07-cw2288-111
+air-force-1-07-cw2288-111,NIKE,AIR FORCE 1 '07 TRIPLE WHITE,MENS FOOTWEAR,105.00,150.00,0.30,8|9|12,17,https://www.nrml.ca/products/air-force-1-07-cw2288-111
 jordan-flight-black-white,JORDAN,JORDAN FLIGHT SHIRT BLACK/WHITE,MENS SOFTGOODS,38.50,55.00,0.30,M,4,https://www.nrml.ca/products/jordan-flight-black-white
 air-force-1-low-protro-obsidian-safety-orange-denim-release-may-22nd,NIKE,"AIR FORCE 1 LOW PROTRO OBSIDIAN/SAFETY ORANGE ""DENIM""",MENS FOOTWEAR,133.00,190.00,0.30,7|7.5|8|8.5|9|10|13|14,13,https://www.nrml.ca/products/air-force-1-low-protro-obsidian-safety-orange-denim-release-may-22nd
 jordan-hydro-4-retro-fire-red-white-in-progress,JORDAN,JORDAN HYDRO 4 RETRO FIRE RED/WHITE,MENS FOOTWEAR,80.00,80.00,,11|12,6,https://www.nrml.ca/products/jordan-hydro-4-retro-fire-red-white-in-progress
@@ -1913,7 +1892,6 @@ race-horse-cycling-jacket-black,BRIGADE,RACE HORSE CYCLING JACKET BLACK,MENS SOF
 womens-digital-series-white-gray,G-SHOCK,WOMENS DIGITAL SERIES WHITE/GRAY GMD-B300-7,WATCHES,126.00,180.00,0.30,OS,1,https://www.nrml.ca/products/womens-digital-series-white-gray
 core-logo-warm-up-track-pants-black,BRIGADE,CORE LOGO WARM UP TRACK PANTS BLACK,MENS SOFTGOODS,161.00,230.00,0.30,M/32|L/34|XL/36,3,https://www.nrml.ca/products/core-logo-warm-up-track-pants-black
 respect-t-shirt-black,BRIGADE,RESPECT T-SHIRT BLACK,MENS SOFTGOODS,40.00,80.00,0.50,M|XXL,4,https://www.nrml.ca/products/respect-t-shirt-black
-digital-gd-010-series-black-green,G-SHOCK,DIGITAL SERIES BLACK/GREEN GD-010BEG1,WATCHES,108.50,155.00,0.30,,1,https://www.nrml.ca/products/digital-gd-010-series-black-green
 midweight-terry-relaxed-sweatpant-2,REIGNING CHAMP,MIDWEIGHT TERRY RELAXED SWEATPANT HEATHER GREY,MENS SOFTGOODS,96.60,138.00,0.30,M|L|XL,5,https://www.nrml.ca/products/midweight-terry-relaxed-sweatpant-2
 puma-x-fsf-x-salehe-bembury-vermillion-orange,PUMA,PUMA X SENEGAL X SALEHE BEMBURY REPLICA MATCH JERSEY VERMILLION ORANGE,MENS SOFTGOODS,65.00,130.00,0.50,M|L|XL,4,https://www.nrml.ca/products/puma-x-fsf-x-salehe-bembury-vermillion-orange
 puma-x-gfa-x-salehe-bembury-replica-match-jersey-lime-green-release-assets,PUMA,PUMA X GHANA X SALEHE BEMBURY REPLICA MATCH JERSEY LIME GREEN,MENS SOFTGOODS,65.00,130.00,0.50,M|XL,4,https://www.nrml.ca/products/puma-x-gfa-x-salehe-bembury-replica-match-jersey-lime-green-release-assets
@@ -1990,7 +1968,7 @@ ghana-2026-warm-up-jersey-dark-red,PUMA,GHANA 2026 WARM UP JERSEY DARK RED,MENS 
 portugal-ftblculture-cap-green,PUMA,PORTUGAL FTBLCULTURE CAP GREEN,HATS,17.50,35.00,0.50,O/S,1,https://www.nrml.ca/products/portugal-ftblculture-cap-green
 relaxed-fit-cotton-letter-cardigan-cream-combo,POLO RALPH LAUREN,RELAXED FIT COTTON LETTER CARDIGAN CREAM COMBO,MENS SOFTGOODS,278.60,398.00,0.30,M,2,https://www.nrml.ca/products/relaxed-fit-cotton-letter-cardigan-cream-combo
 france-cotton-mesh-polo-shirt-cruise-royal,POLO RALPH LAUREN,FRANCE COTTON MESH POLO SHIRT CRUISE ROYAL,MENS SOFTGOODS,114.00,228.00,0.50,XL|XXL,4,https://www.nrml.ca/products/france-cotton-mesh-polo-shirt-cruise-royal
-1461-smooth-leather-oxford-shoes-black,DR MARTENS,1461 SMOOTH LEATHER OXFORD SHOES,UNISEX,147.00,210.00,0.30,8|9|11|12,5,https://www.nrml.ca/products/1461-smooth-leather-oxford-shoes-black
+1461-smooth-leather-oxford-shoes-black,DR MARTENS,1461 SMOOTH LEATHER OXFORD SHOES,UNISEX,147.00,210.00,0.30,8|11|12,5,https://www.nrml.ca/products/1461-smooth-leather-oxford-shoes-black
 trionda-colombia-home-ball,ADIDAS,TRIONDA COLOMBIA HOME BALL YELLOW,ACCESSORIES,17.50,35.00,0.50,5,1,https://www.nrml.ca/products/trionda-colombia-home-ball
 womens-samba-jane-shoes-crystal-sky-cream-white,ADIDAS,WOMEN'S SAMBA JANE SHOES CRYSTAL SKY / CREAM WHITE,WOMENS FOOTWEAR,65.00,130.00,0.50,7,4,https://www.nrml.ca/products/womens-samba-jane-shoes-crystal-sky-cream-white
 dragon-embroidered-track-top-black,CRIMINAL DAMAGE,DRAGON EMBROIDERED TRACK TOP BLACK,MENS SOFTGOODS,119.00,170.00,0.30,XL,3,https://www.nrml.ca/products/dragon-embroidered-track-top-black
@@ -2009,11 +1987,10 @@ jordan-everyday-crew-sock-3-pairs-dx9632-100,JORDAN,JORDAN EVERYDAY CREW SOCK (3
 crest-embroidered-twill-cap-khaki,POLO RALPH LAUREN,CREST-EMBROIDERED TWILL CAP KHAKI,HATS,120.00,120.00,,OS,1,https://www.nrml.ca/products/crest-embroidered-twill-cap-khaki
 digital-light-gray-neon-yellow-watch,G-SHOCK,DIGITAL LIGHT GRAY/NEON YELLOW WATCH DW-5600MNC-7A8,WATCHES,164.50,235.00,0.30,OS,1,https://www.nrml.ca/products/digital-light-gray-neon-yellow-watch
 monochromatic-digital-black-watch,G-SHOCK,MONOCHROMATIC DIGITAL BLACK WATCH DW-5600MNC-1,WATCHES,164.50,235.00,0.30,OS,1,https://www.nrml.ca/products/monochromatic-digital-black-watch
-woodbird-x-nrml-event-t-shirt-white,WOODBIRD,"LIMITED EDITION WOODBIRD X NRML ""FOOD TRUCK"" T-SHIRT WHITE",MENS SOFTGOODS,35.00,50.00,0.30,L|XL|XXL,5,https://www.nrml.ca/products/woodbird-x-nrml-event-t-shirt-white
+woodbird-x-nrml-event-t-shirt-white,WOODBIRD,"LIMITED EDITION WOODBIRD X NRML ""FOOD TRUCK"" T-SHIRT WHITE",MENS SOFTGOODS,35.00,50.00,0.30,L|XL,5,https://www.nrml.ca/products/woodbird-x-nrml-event-t-shirt-white
 gm-h5600-9,G-SHOCK,SPORTS WATCH METALLIC GOLD AND BLACK GM-H5600-9,ACCESSORIES,825.00,825.00,,O/S,1,https://www.nrml.ca/products/gm-h5600-9
 kobe-viii-protro-horseshoe-release-april-24th,NIKE,KOBE VIII PROTRO 'SIEMPRE HERMANOS',MENS FOOTWEAR,171.50,245.00,0.30,9|9.5|10|10.5|11|12,9,https://www.nrml.ca/products/kobe-viii-protro-horseshoe-release-april-24th
 kids-stadium-home-canada-jersey-university-red,NIKE,KID'S STADIUM HOME CANADA JERSEY UNIVERSITY RED,KIDS SOFTGOODS,80.50,115.00,0.30,M|L,4,https://www.nrml.ca/products/kids-stadium-home-canada-jersey-university-red
-casio-vintage-a700w-1a,G-SHOCK,VINTAGE A700W-1A DIGITAL DISPLAY QUARTZ SILVER WATCH,WATCHES,48.99,69.99,0.30,,1,https://www.nrml.ca/products/casio-vintage-a700w-1a
 concentrated-shoe-cleaner-and-condition,JASON MARKK,CONCENTRATED SHOE CLEANER AND CONDITION,SHOE CARE,14.70,21.00,0.30,6 fl oz/177 mL,1,https://www.nrml.ca/products/concentrated-shoe-cleaner-and-condition
 shoe-cleaning-wipes-12-pack,JASON MARKK,SHOE CLEANING WIPES 12-PACK,SHOE CARE,10.50,15.00,0.30,O/S,1,https://www.nrml.ca/products/shoe-cleaning-wipes-12-pack
 nba-lakers-08-pgasol-16-white-jersey,MITCHELL & NESS,NBA LAKERS 08 PGASOL #16 WHITE JERSEY,MENS SOFTGOODS,170.00,170.00,,M|L|XL,4,https://www.nrml.ca/products/nba-lakers-08-pgasol-16-white-jersey
@@ -2137,7 +2114,6 @@ fine-metallic-analog-digital-watch-silver-gm-110yra-8a,G-SHOCK,FINE METALLIC ANA
 master-of-g-mudmaster-gg-b100xmb-1a,G-SHOCK,MASTER OF G MUDMASTER GG-B100XMB-1A,WATCHES,507.50,725.00,0.30,OS,1,https://www.nrml.ca/products/master-of-g-mudmaster-gg-b100xmb-1a
 master-of-g-mudmaster-gg-b100xm-1a,G-SHOCK,MASTER OF G- MUDMASTER GG-B100XM-1A,WATCHES,490.00,700.00,0.30,OS,1,https://www.nrml.ca/products/master-of-g-mudmaster-gg-b100xm-1a
 fine-metallic-watch-silver-gm-6900yra-8,G-SHOCK,FINE METALLIC WATCH SILVER GM-6900YRA-8,WATCHES,301.00,430.00,0.30,OS,1,https://www.nrml.ca/products/fine-metallic-watch-silver-gm-6900yra-8
-vintage-analog-digital-watch-black-ltp1234pdc-7b,G-SHOCK,VINTAGE ANALOG-DIGITAL WATCH BLACK AQ230EL-1A,WATCHES,70.00,100.00,0.30,,1,https://www.nrml.ca/products/vintage-analog-digital-watch-black-ltp1234pdc-7b
 stainless-steel-watch-ltp1234pdc-7b,G-SHOCK,STAINLESS STEEL WATCH LTP1234PDC-7B,WATCHES,77.00,110.00,0.30,OS,1,https://www.nrml.ca/products/stainless-steel-watch-ltp1234pdc-7b
 buffalo-bills-two-tone-a-frame-snapback-turquoise-beige,NEW ERA,BUFFALO BILLS 9FIFTY TWO-TONE A FRAME SNAPBACK TURQUOISE & BEIGE,HATS,34.99,49.99,0.30,OS,1,https://www.nrml.ca/products/buffalo-bills-two-tone-a-frame-snapback-turquoise-beige
 all-day-cap,ON,ALL DAY CAP BLACK,HATS,38.50,55.00,0.30,O/S,1,https://www.nrml.ca/products/all-day-cap
@@ -2157,10 +2133,10 @@ mexico-26-away-jersey-white,ADIDAS,MEXICO 26 AWAY JERSEY WHITE,MENS SOFTGOODS,60
 italy-dna-fleece-hoodie,ADIDAS,ITALY DNA FLEECE HOODIE,MENS SOFTGOODS,42.50,85.00,0.50,M|XXL,5,https://www.nrml.ca/products/italy-dna-fleece-hoodie
 cherub-halen-ss-t-shirt-white,KSUBI,CHERUB HALEN SS T-SHIRT WHITE,MENS SOFTGOODS,122.50,175.00,0.30,M|L|XL|XXL,4,https://www.nrml.ca/products/cherub-halen-ss-t-shirt-white
 offside-duke-ss-jersey-ice-stripe,KSUBI,OFFSIDE DUKE SS JERSEY ICE STRIPE,MENS SOFTGOODS,115.00,230.00,0.50,L,3,https://www.nrml.ca/products/offside-duke-ss-jersey-ice-stripe
-halftime-ss-duke-jersey-charcoal,KSUBI,HALFTIME SS DUKE JERSEY CHARCOAL,MENS SOFTGOODS,115.00,230.00,0.50,L|XL,2,https://www.nrml.ca/products/halftime-ss-duke-jersey-charcoal
+halftime-ss-duke-jersey-charcoal,KSUBI,HALFTIME SS DUKE JERSEY CHARCOAL,MENS SOFTGOODS,115.00,230.00,0.50,L,2,https://www.nrml.ca/products/halftime-ss-duke-jersey-charcoal
 league-ekcess-cut-off-t-shirt-desert,KSUBI,LEAGUE EKCESS CUT OFF T-SHIRT DESERT,MENS SOFTGOODS,97.50,195.00,0.50,L,4,https://www.nrml.ca/products/league-ekcess-cut-off-t-shirt-desert
 kings-synthesis-track-pants-black,KSUBI,KINGS SYNTHESIS TRACK PANTS BLACK,MENS SOFTGOODS,157.50,315.00,0.50,L|XL,3,https://www.nrml.ca/products/kings-synthesis-track-pants-black
-1999-life-shorts-black,KSUBI,1999 LIFE SHORTS BLACK,MENS SOFTGOODS,97.50,195.00,0.50,L|XXL,4,https://www.nrml.ca/products/1999-life-shorts-black
+1999-life-shorts-black,KSUBI,1999 LIFE SHORTS BLACK,MENS SOFTGOODS,97.50,195.00,0.50,L,4,https://www.nrml.ca/products/1999-life-shorts-black
 knotted-ekcess-ss-t-shirt-charcoal,KSUBI,KNOTTED EKCESS SS T-SHIRT CHARCOAL,MENS SOFTGOODS,97.50,195.00,0.50,M|L,4,https://www.nrml.ca/products/knotted-ekcess-ss-t-shirt-charcoal
 kball-baseball-jersey-desert,KSUBI,KBALL BASEBALL JERSEY DESERT,MENS SOFTGOODS,167.50,335.00,0.50,L|XL,3,https://www.nrml.ca/products/kball-baseball-jersey-desert
 league-ekcess-ss-t-shirt-black,KSUBI,LEAGUE EKCESS SS T-SHIRT BLACK,MENS SOFTGOODS,115.00,230.00,0.50,M|L|XL|XXL,4,https://www.nrml.ca/products/league-ekcess-ss-t-shirt-black
@@ -2406,8 +2382,8 @@ womens-cloud-6-white,ON,WOMEN'S CLOUD 6 WHITE,WOMENS FOOTWEAR,133.00,190.00,0.30
 recharge-straw-stainless-steel-peony,NIKE,RECHARGE STRAW STAINLESS STEEL PEONY,ACCESSORIES,31.50,45.00,0.30,32 OZ,1,https://www.nrml.ca/products/recharge-straw-stainless-steel-peony
 tr-renew-recharge-straw-bottle-24-oz-pink,NIKE,TR RENEW RECHARGE STRAW BOTTLE  24 OZ PINK,ACCESSORIES,22.40,32.00,0.30,24 OZ,1,https://www.nrml.ca/products/tr-renew-recharge-straw-bottle-24-oz-pink
 swoosh-classic-reversible-doublewide-wristbands-2-pack,NIKE,SWOOSH CLASSIC REVERSIBLE DOUBLEWIDE WRISTBANDS 2-PACK,ACCESSORIES,14.00,14.00,,O/S,1,https://www.nrml.ca/products/swoosh-classic-reversible-doublewide-wristbands-2-pack
-womens-cloudtilt-eclipse-black,ON,WOMEN'S CLOUDTILT ECLIPSE/BLACK,WOMENS FOOTWEAR,140.00,200.00,0.30,6|6.5|7|7.5|9|10,9,https://www.nrml.ca/products/womens-cloudtilt-eclipse-black
-womens-cloudtilt-pearl-ice,ON,WOMEN'S CLOUDTILT PEARL/ICE,WOMENS FOOTWEAR,140.00,200.00,0.30,6|6.5|7|8|8.5|10,8,https://www.nrml.ca/products/womens-cloudtilt-pearl-ice
+womens-cloudtilt-eclipse-black,ON,WOMEN'S CLOUDTILT ECLIPSE/BLACK,WOMENS FOOTWEAR,140.00,200.00,0.30,9|10,9,https://www.nrml.ca/products/womens-cloudtilt-eclipse-black
+womens-cloudtilt-pearl-ice,ON,WOMEN'S CLOUDTILT PEARL/ICE,WOMENS FOOTWEAR,140.00,200.00,0.30,8|8.5|10,8,https://www.nrml.ca/products/womens-cloudtilt-pearl-ice
 swoosh-classic-reversible-headband,NIKE,SWOOSH CLASSIC REVERSIBLE HEADBAND,ACCESSORIES,14.00,14.00,,O/S,1,https://www.nrml.ca/products/swoosh-classic-reversible-headband
 performance-golf-towels,NIKE,JACQUARD TOWEL PINK FOAM/WHITE,ACCESSORIES,30.00,30.00,,O/S,1,https://www.nrml.ca/products/performance-golf-towels
 youth-dri-fit-elevate-headband-playful-pink,NIKE,YOUTH DRI-FIT ELEVATE HEADBAND PLAYFUL PINK,ACCESSORIES,19.00,19.00,,O/S,1,https://www.nrml.ca/products/youth-dri-fit-elevate-headband-playful-pink
@@ -2415,14 +2391,14 @@ dri-fit-fury-elevate-headband-playful-pink,NIKE,DRI-FIT FURY ELEVATE HEADBAND PL
 swoosh-headband-pink-gaze,NIKE,SWOOSH HEADBAND PINK GAZE,ACCESSORIES,8.40,12.00,0.30,O/S,1,https://www.nrml.ca/products/swoosh-headband-pink-gaze
 nike-club-standard-lanyard-pink,NIKE,NIKE CLUB STANDARD LANYARD PINK,ACCESSORIES,16.00,16.00,,O/S,1,https://www.nrml.ca/products/nike-club-standard-lanyard-pink
 cotton-canvas-grounds-standard-pant-black,REIGNING CHAMP,COTTON CANVAS GROUNDS STANDARD PANT BLACK,MENS SOFTGOODS,110.60,158.00,0.30,34,3,https://www.nrml.ca/products/cotton-canvas-grounds-standard-pant-black
-cloudtilt-eclipse-black,ON,CLOUDTILT ECLIPSE/BLACK,MENS FOOTWEAR,140.00,200.00,0.30,8,9,https://www.nrml.ca/products/cloudtilt-eclipse-black
-cloud-6-black,ON,CLOUD 6 BLACK,MENS FOOTWEAR,133.00,190.00,0.30,8|9|10,13,https://www.nrml.ca/products/cloud-6-black
+cloudtilt-eclipse-black,ON,CLOUDTILT ECLIPSE/BLACK,MENS FOOTWEAR,140.00,200.00,0.30,,9,https://www.nrml.ca/products/cloudtilt-eclipse-black
+cloud-6-black,ON,CLOUD 6 BLACK,MENS FOOTWEAR,133.00,190.00,0.30,,13,https://www.nrml.ca/products/cloud-6-black
 golden-state-warriors-hardwood-classics-team-ground-2-0-snapback,MITCHELL & NESS,GOLDEN STATE WARRIORS HARDWOOD CLASSICS TEAM GROUND 2.0 SNAPBACK,MENS ACCESSORIES,32.90,47.00,0.30,O/S,1,https://www.nrml.ca/products/golden-state-warriors-hardwood-classics-team-ground-2-0-snapback
 air-jordan-2-3-white-varsity-red,JORDAN,"AIR JORDAN 2/3 ""WHITE VARSITY RED""",MENS FOOTWEAR,105.00,210.00,0.50,8,1,https://www.nrml.ca/products/air-jordan-2-3-white-varsity-red
 detroit-pistons-grant-hill-33,MITCHELL & NESS,DETROIT PISTONS GRANT HILL #33 RED SWINGMAN JERSEY,MENS SOFTGOODS,170.00,170.00,,M|XL|XXL,4,https://www.nrml.ca/products/detroit-pistons-grant-hill-33
 midweight-terry-relaxed-hoodie-bermuda,REIGNING CHAMP,MIDWEIGHT TERRY RELAXED HOODIE BERMUDA,MENS SOFTGOODS,79.00,158.00,0.50,XXL,4,https://www.nrml.ca/products/midweight-terry-relaxed-hoodie-bermuda
 midweight-jersey-og-t-shirt-heather-grey-1,REIGNING CHAMP,MIDWEIGHT JERSEY OG T-SHIRT WHITE,,47.60,68.00,0.30,M|XL|XXL,5,https://www.nrml.ca/products/midweight-jersey-og-t-shirt-heather-grey-1
-womens-cloud-6-black-1,ON,WOMEN'S CLOUD 6 BLACK,WOMENS FOOTWEAR,133.00,190.00,0.30,6|6.5|7.5|9.5,9,https://www.nrml.ca/products/womens-cloud-6-black-1
+womens-cloud-6-black-1,ON,WOMEN'S CLOUD 6 BLACK,WOMENS FOOTWEAR,133.00,190.00,0.30,9.5,9,https://www.nrml.ca/products/womens-cloud-6-black-1
 premium-6in-lace-waterproof-boot,TIMBERLAND,KIDS' PREMIUM 6 INCH LACE WATERPROOF BOOT WHEAT,MENS FOOTWEAR,120.00,150.00,0.20,5|5.5|6|6.5|7,5,https://www.nrml.ca/products/premium-6in-lace-waterproof-boot
 fifa-world-cup-26-trionda-training-foil-ball,ADIDAS,FIFA WORLD CUP 26 TRIONDA TRAINING FOIL BALL,ACCESSORIES,25.00,50.00,0.50,O/S,1,https://www.nrml.ca/products/fifa-world-cup-26-trionda-training-foil-ball
 skyhand-og-electric-red,ASICS,SKYHAND OG ELECTRIC RED,MENS FOOTWEAR,65.00,130.00,0.50,8.5,7,https://www.nrml.ca/products/skyhand-og-electric-red
@@ -2514,7 +2490,6 @@ ottawa-senators-9forty-snapback-assets,NEW ERA,OTTAWA SENATORS 9FORTY SNAPBACK B
 ugg-shoe-renew,UGG,UGG SHOE RENEW,SHOE CARE,20.00,20.00,,O/S,1,https://www.nrml.ca/products/ugg-shoe-renew
 premium-microfiber-towel-3-pack,JASON MARKK,PREMIUM MICROFIBER TOWEL 3-PACK,SHOE CARE,21.00,30.00,0.30,O/S,1,https://www.nrml.ca/products/premium-microfiber-towel-3-pack
 analog-digital-ga-v01-series-ga-v01a-9a,G-SHOCK,ANALOG-DIGITAL GA-V01 SERIES GA-V01A-9A,WATCHES,154.00,220.00,0.30,O/S,1,https://www.nrml.ca/products/analog-digital-ga-v01-series-ga-v01a-9a
-g-steel-2100-series-gm-2110d-8a,G-SHOCK,G-STEEL 2100 SERIES GM-2110D-8A,WATCHES,332.50,475.00,0.30,,1,https://www.nrml.ca/products/g-steel-2100-series-gm-2110d-8a
 premium-microfiber-towel,JASON MARKK,PREMIUM MICROFIBER TOWEL,SHOE CARE,10.50,15.00,0.30,O/S,1,https://www.nrml.ca/products/premium-microfiber-towel
 iconic-cotton-chino-ball-cap-2,POLO RALPH LAUREN,ICONIC COTTON CHINO BALL CAP,HATS,60.99,60.99,,O/S,1,https://www.nrml.ca/products/iconic-cotton-chino-ball-cap-2
 analog-digital-ga-v01-series-ga-v01-4a,G-SHOCK,ANALOG-DIGITAL GA-V01 SERIES GA-V01-4A,WATCHES,154.00,220.00,0.30,O/S,1,https://www.nrml.ca/products/analog-digital-ga-v01-series-ga-v01-4a
@@ -2637,7 +2612,7 @@ midweight-terry-relaxed-hoodie-heather-grey,REIGNING CHAMP,MIDWEIGHT TERRY RELAX
 jester-lumbar-hip-pack,THE NORTH FACE,JESTER LUMBAR HIP PACK,WAISTBAGS,24.49,34.99,0.30,O/S,1,https://www.nrml.ca/products/jester-lumbar-hip-pack
 toronto-blue-jays-roy-halladay-32-batting-practice-jersey,MITCHELL & NESS,TORONTO BLUE JAYS ROY HALLADAY# 32 BATTING PRACTICE JERSEY,MENS SOFTGOODS,170.00,170.00,,M,3,https://www.nrml.ca/products/toronto-blue-jays-roy-halladay-32-batting-practice-jersey
 nocta-nylon-track-pants,NIKE,NOCTA NORTHSTAR NYLON TRACK PANTS BLACK,MENS SOFTGOODS,80.50,115.00,0.30,L|XXL,5,https://www.nrml.ca/products/nocta-nylon-track-pants
-knit-midweight-terry-relaxed-hoodie-atlantic,REIGNING CHAMP,KNIT MIDWEIGHT TERRY RELAXED HOODIE ATLANTIC,MENS SOFTGOODS,79.00,158.00,0.50,M|XL,4,https://www.nrml.ca/products/knit-midweight-terry-relaxed-hoodie-atlantic
+knit-midweight-terry-relaxed-hoodie-atlantic,REIGNING CHAMP,KNIT MIDWEIGHT TERRY RELAXED HOODIE ATLANTIC,MENS SOFTGOODS,79.00,158.00,0.50,XL,4,https://www.nrml.ca/products/knit-midweight-terry-relaxed-hoodie-atlantic
 saratoa-tech-jacket-green,STAPLE,SARATOGA TECH JACKET GREEN,MENS SOFTGOODS,166.00,415.00,0.60,M,3,https://www.nrml.ca/products/saratoa-tech-jacket-green
 dekalb-fleece-pant-green,STAPLE,DEKALB FLEECE PANT GREEN,MENS SOFTGOODS,76.00,190.00,0.60,L|XXL,4,https://www.nrml.ca/products/dekalb-fleece-pant-green
 nfl-las-vegas-raiders-9forty-adjustable,NEW ERA,NFL LAS VEGAS RAIDERS 9FORTY ADJUSTABLE BLACK,HATS,46.99,46.99,,O/S,1,https://www.nrml.ca/products/nfl-las-vegas-raiders-9forty-adjustable
@@ -2687,7 +2662,6 @@ gg1220s-004-mens-sunglasses,GUCCI,GG1220S-004 MEN'S SUNGLASSES,SUNGLASSES,507.50
 gg1888s-001-sunglasses,GUCCI,GG1888S-001 SUNGLASSES,SUNGLASSES,518.00,740.00,0.30,O/S,1,https://www.nrml.ca/products/gg1888s-001-sunglasses
 gg1854s-005-sunglasses,GUCCI,GG1854S-005 SUNGLASSES,SUNGLASSES,518.00,740.00,0.30,O/S,1,https://www.nrml.ca/products/gg1854s-005-sunglasses
 jason-markk-hat-care-kit-jmhtcare001-hck,JASON MARKK,HAT CARE KIT,ACCESSORIES,24.50,35.00,0.30,O/S,1,https://www.nrml.ca/products/jason-markk-hat-care-kit-jmhtcare001-hck
-casio-vintage-a168wg-9vt-watch,G-SHOCK,CASIO VINTAGE A168WG-9 WATCH,WATCHES,69.99,99.99,0.30,,1,https://www.nrml.ca/products/casio-vintage-a168wg-9vt-watch
 landscape-brainscape-crewneck,FUCKING AWESOME,LANDSCAPE BRAINSCAPE CREWNECK PURPLE,MENS SOFTGOODS,90.00,180.00,0.50,M,3,https://www.nrml.ca/products/landscape-brainscape-crewneck
 gazelle-indoor-woven-cream-preloved-teal,ADIDAS,GAZELLE INDOOR WOVEN CREAM PRELOVED TEAL,MENS FOOTWEAR,85.00,170.00,0.50,8.5,6,https://www.nrml.ca/products/gazelle-indoor-woven-cream-preloved-teal
 crocs-x-dingyun-zhang-diffuser-clog-army-green-sep-16,CROCS,CROCS x DINGYUN ZHANG DIFFUSER CLOG - ARMY GREEN,MENS FOOTWEAR,55.00,110.00,0.50,10|11,6,https://www.nrml.ca/products/crocs-x-dingyun-zhang-diffuser-clog-army-green-sep-16
@@ -2867,7 +2841,7 @@ black-6-pack-cap-carrier,NEW ERA,BLACK 6-PACK CAP CARRIER,HATS,43.99,43.99,,O/S,
 golden-state-warriors-9forty-adjustable-a-frame-blue,NEW ERA,GOLDEN STATE WARRIORS 9FORTY ADJUSTABLE A-FRAME BLUE,HATS,27.29,38.99,0.30,O/S,1,https://www.nrml.ca/products/golden-state-warriors-9forty-adjustable-a-frame-blue
 brasil-sneakers-no-cost,PUMA,BRASIL SNEAKERS DARK MYRTLE,MENS FOOTWEAR,72.50,145.00,0.50,10|10.5|11|13,8,https://www.nrml.ca/products/brasil-sneakers-no-cost
 jordan-polartec-fleece-gloves,JORDAN,JORDAN POLARTEC FLEECE GLOVES,ACCESSORIES,47.00,47.00,,L,2,https://www.nrml.ca/products/jordan-polartec-fleece-gloves
-samba-messi-cleats,ADIDAS,SAMBA MESSI CLEATS,MENS FOOTWEAR,65.00,130.00,0.50,7.5|9|9.5|10|10.5|11|12|13,15,https://www.nrml.ca/products/samba-messi-cleats
+samba-messi-cleats,ADIDAS,SAMBA MESSI CLEATS,MENS FOOTWEAR,65.00,130.00,0.50,9|9.5|10|10.5|11|12|13,15,https://www.nrml.ca/products/samba-messi-cleats
 full-grain-leather-belt,POLO RALPH LAUREN,FULL GRAIN LEATHER BELT BLACK,MENS ACCESSORIES,68.95,98.50,0.30,36,4,https://www.nrml.ca/products/full-grain-leather-belt
 full-grain-leather-belt-tan,POLO RALPH LAUREN,FULL GRAIN LEATHER BELT TAN,MENS ACCESSORIES,68.95,98.50,0.30,34,3,https://www.nrml.ca/products/full-grain-leather-belt-tan
 nrml-flat-shoelaces-army-green,NRML,NRML™ FLAT SHOELACES ARMY GREEN,ACCESSORIES,9.00,9.00,,150CM,1,https://www.nrml.ca/products/nrml-flat-shoelaces-army-green
