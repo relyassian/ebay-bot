@@ -15,11 +15,6 @@ from bot.profit import floor_price, landed_cost
 ROOT = Path(__file__).resolve().parent.parent
 ECB = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
 SAR_PER_USD = 3.75     # Saudi riyal is pegged to the dollar; the ECB file does not list it
-# NJ does not tax clothing or footwear. Anything not clearly one of those is costed with tax (errs on the safe side).
-UNTAXED = re.compile(r"shoe|sneaker|boot|loafer|sandal|footwear|shirt|jacket|coat|trouser|pant|jean|knit|sweat|dress|skirt|short|hoodie|sweater|cloth|apparel", re.I)
-TAXED = re.compile(r"bag|wallet|jewel|watch|accessor|sunglass|bracelet|necklace|ring\b", re.I)
-
-
 def fx_rates(text: str | None = None) -> dict:
     """US dollars per 1 unit of each currency. Empty (no conversion) if the ECB file cannot be read."""
     try:
@@ -65,8 +60,10 @@ def screen(min_headroom: float = 0.25, min_price: float = 80.0, cfg: dict | None
                 continue
             ship, why = shipping(info, price)
             text = f"{r.get('type', '')} {r['title']}"
-            taxable = bool(TAXED.search(text)) or not UNTAXED.search(text)
-            landed = landed_cost(price, cfg, shipping=ship, taxable=taxable)
+            extra = cfg.get("screen", {})
+            tax = float(extra.get("sales_tax_rate", 0))      # charged on the item and its shipping
+            label = float(extra.get("outbound_label", 0))
+            landed = landed_cost(price, cfg, shipping=ship) * (1 + tax) + label
             need = floor_price(landed, cfg)
             head = (retail - need) / retail
             if head < min_headroom:
@@ -76,7 +73,7 @@ def screen(min_headroom: float = 0.25, min_price: float = 80.0, cfg: dict | None
             if ship is None:
                 unverified.append({**row, "status": "unverified", "reason": why.strip()})
             else:
-                ok.append({**row, "status": "verified", "ship": ship, "tax_counted": int(taxable)})
+                ok.append({**row, "status": "verified", "ship": ship, "landed": round(landed, 2)})
     key = lambda x: -x["headroom"]
     return sorted(ok, key=key), sorted(unverified, key=key)
 
@@ -89,6 +86,6 @@ def _write(p: Path, rows: list[dict], fields: list[str]) -> None:
 if __name__ == "__main__":
     ok, unverified = screen()
     base = ["store", "title", "vendor", "price", "retail", "need_ebay_price", "headroom", "sizes", "url", "status"]
-    _write(ROOT / "data" / "feed_candidates.csv", ok, base + ["ship", "tax_counted"])
+    _write(ROOT / "data" / "feed_candidates.csv", ok, base + ["ship", "landed"])
     _write(ROOT / "data" / "feed_unverified.csv", unverified, base + ["reason"])
     print(len(ok), "verified candidates,", len(unverified), "unverified")

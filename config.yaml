@@ -133,3 +133,7 @@ fulfillment:                    # Rafael, Dec 3: stores ship to him in NJ (no fo
   ship_by_days: 7
   direct_ship_ag: true         # Dec 6 (Rafael): authenticated items too, but only from stores marked eVTN_ok: true in sources.yaml (none yet; GOAT truncates the eVTN)
   direct_ship_non_ag: true    # Rafael, Dec 4: non-Authenticity-Guarantee orders ship straight from the store to the buyer; AG orders still go to NJ first (they must reach eBay's authenticator)               # eBay Authenticity Guarantee ship-by window; the exact date is on the eBay sale email
+
+screen:                      # candidate screen only (bot/screen.py); live listing floors are not affected
+  sales_tax_rate: 0.08875    # worst NY combined rate (NYC), NY Pub 718; Nassau is 0.08625. Counted on every item
+  outbound_label: 14.95      # postage to the buyer if the item passes through Rafael; 14.95 = delivery charge seen on eBay sold listings, not a measured label

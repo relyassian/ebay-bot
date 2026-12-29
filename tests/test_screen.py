@@ -35,3 +35,12 @@ def test_excluded_brands_never_show(tmp_path):
                                 "a,Versace,Leather sneaker,Shoes,200.00,900.00,0.78,42,1,u\n")
     (tmp_path / "data" / "store_costs.yaml").write_text(yaml.safe_dump({"stores": {"good": {"currency": "USD", "duty": "domestic", "ship_usd": 10}}}))
     assert screen(cfg=load_config(), root=tmp_path, rates=fx_rates(XML)) == ([], [])
+
+def test_sales_tax_and_outbound_postage_are_counted(tmp_path):
+    d = tmp_path / "data" / "store_scans"; d.mkdir(parents=True)
+    (d / "good.csv").write_text("handle,vendor,title,type,price,compare_at,discount,sizes_in_stock,sizes_total,url\n"
+                                "a,V,Leather sneaker,Shoes,200.00,900.00,0.78,42,1,u\n")
+    (tmp_path / "data" / "store_costs.yaml").write_text(yaml.safe_dump({"stores": {"good": {"currency": "USD", "duty": "domestic", "ship_usd": 10}}}))
+    cfg = {**load_config(), "screen": {"sales_tax_rate": 0.1, "outbound_label": 5}}
+    ok, _ = screen(cfg=cfg, root=tmp_path, rates=fx_rates(XML))
+    assert ok[0]["landed"] == 236.0          # (200 + 10) * 1.1 + 5
