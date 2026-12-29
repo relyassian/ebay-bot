@@ -2,6 +2,12 @@
 _Last updated: Fri Oct 9, 2026, 1:40am ET. Rebuilt in the new chat after the old chat lost its Mac connection, then audited against the old chat (v2)._
 _Copies: Mac `~/Claude Code/STATUS.md` (the only folder this chat can reach now; an older v1 copy sits in `~/Desktop/eBay Arbitrage/` and is stale: delete it) and repo `docs/STATUS.md` (same content). Update both at the end of every work session._
 _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitrage", 550 turns, last message Oct 8 ~2:50pm ET). Its container (scratch files) is gone; everything committed is in the repo._
+## Order 13-15618-94194 bought (Tue Dec 29 ~2pm ET)
+- Gucci loafer US 12 (GOAT UK 11.5), item 820223864929, sold $669.99. Rafael bought on GOAT: order #689834266, $491.95 (item $477 + $14.95), shipped to the NJ address.
+- eBay ship-by Jan 4. GOAT estimate 7-12 business days (about Jan 8-15), so likely late. Rafael told. No buyer message.
+- Label not bought. When the pair arrives: get box weight/size from Rafael, pick cheapest service (ship-from = NJ if dropped off there). About $53-56 profit.
+- Watch relyassian for GOAT tracking.
+
 ## Research run 2026-12-29 ~6:41am-7:35am ET (scheduled, cloud + Mac built-in browser) - PART E + C only; A, B, D (partial) skipped
 - Guard passed (newest row Dec 28 21:01Z). Mac browser reachable; Desktop STATUS copy not read (no connected folder).
 - Jomashop (Part E): all 231 keys read per size via productDetail (~35 min, 0 read errors). BF45 coupon STILL ON: 220 of 310 men's items has_coupon=1 (category page 6 errors, list partial). 17 keys with width-labelled sizes (D/E/EE/EEE/M) left untouched, as before. Versus Dec 28 rows: 612 rows unchanged in price, 3 newly sold out (rows blanked: 820415043820 s6, 820440204520 s5.5, 820466431889 s8), 0 cheaper, 0 pricier, 0 back in stock.
