@@ -48,6 +48,16 @@ def run(live: bool) -> int:
     print(f"{len(ended)} ended unsold listings: {ended}")
     out = []
     for item_id in ended:
+        try:  # read-only audit (Rafael, Dec 28): why did eBay end this listing?
+            from bot.ebay.trading import _call, NS
+            r = _call("GetItem", f"<ItemID>{item_id}</ItemID><DetailLevel>ReturnAll</DetailLevel>", token)
+            g = lambda t: r.findtext(f"e:Item/{t}", "", NS)
+            print(f"  AUDIT {item_id}: duration={g('e:ListingDuration')} status={g('e:SellingStatus/e:ListingStatus')} "
+                  f"start={g('e:ListingDetails/e:StartTime')} end={g('e:ListingDetails/e:EndTime')} "
+                  f"endreason={g('e:ListingDetails/e:EndingReason')} sold={g('e:SellingStatus/e:QuantitySold')} "
+                  f"qty={g('e:Quantity')} relisted_to={g('e:ListingDetails/e:RelistedItemID')}")
+        except Exception as ex:
+            print(f"  AUDIT {item_id}: failed {ex}")
         listing = get_item(item_id, token)
         new, msgs = relist_item(listing, token, live)
         print(f"{item_id} {listing.title[:60]!r}: {'RELISTED as ' + new if live and new else new} {msgs}")
