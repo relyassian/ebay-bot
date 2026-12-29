@@ -1,4 +1,14 @@
-23 ended unsold listings: ['355420832785', '355066574768', '355066429434', '820281910571', '820281910460', '820281910306', '820281910201', '820277097224', '820395124651', '820395124454', '820395041791', '358573823614', '820256466735', '820253018386', '820253018257', '820253018067', '820228649253', '820228649208', '820205698211', '820205221528', '820204075830', '820204075737', '820204075517']
+28 ended unsold listings: ['820414643790', '820414642620', '820414642197', '355422689102', '355422678861', '355420832785', '355066574768', '355066429434', '820281910571', '820281910460', '820281910306', '820281910201', '820277097224', '820395124651', '820395124454', '820395041791', '358573823614', '820256466735', '820253018386', '820253018257', '820253018067', '820228649253', '820228649208', '820205698211', '820205221528', '820204075830', '820204075737', '820204075517']
+  AUDIT 820414643790: duration=GTC status=Completed start=2026-11-29T22:15:21.000Z end=2026-12-29T22:15:21.000Z endreason=CustomCode sold=0 qty=1 relisted_to=
+820414643790 "Ferragamo Patent Leather Monk Strap Loafers Black Men's Auth": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414642620: duration=GTC status=Completed start=2026-11-29T22:15:08.000Z end=2026-12-29T22:15:08.000Z endreason=CustomCode sold=0 qty=1 relisted_to=
+820414642620 "Ferragamo Cassina Slip On Sneakers Light Yellow Men's Authen": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414642197: duration=GTC status=Completed start=2026-11-29T22:15:05.000Z end=2026-12-29T22:15:05.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820414642197 'Ferragamo Blue Leather Gancini Ornament Moccasins Loafers Me': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 355422689102: duration=GTC status=Completed start=2024-01-29T21:42:52.000Z end=2026-12-29T21:42:52.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+355422689102 'Dolce & Gabbana Saint Tropez Sneakers Black Calfskin Leather': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 355422678861: duration=GTC status=Completed start=2024-01-29T21:33:03.000Z end=2026-12-29T21:33:03.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+355422678861 'Dolce & Gabbana Portofino Vintage Sneakers Black Coated Jacq': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
   AUDIT 355420832785: duration=GTC status=Completed start=2024-01-29T05:28:42.000Z end=2026-12-29T05:28:42.000Z endreason=CustomCode sold=0 qty=2 relisted_to=
 355420832785 'Salvatore Ferragamo Moccasin with Reversible Gancini Bit Bla': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
   AUDIT 355066574768: duration=GTC status=Completed start=2023-09-28T21:00:43.000Z end=2026-12-28T22:00:43.000Z endreason=CustomCode sold=0 qty=0 relisted_to=820537254937
