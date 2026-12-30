@@ -645,9 +645,9 @@
   },
   "burberry-check-terrace-sneakers-beige-8095276-b9368": {
     "errors": [
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42.5]",
       "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]"
     ],
     "status": "invalid"
@@ -824,11 +824,11 @@
   },
   "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326": {
     "errors": [
-      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
       "Error 21920468: \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 7]",
+      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
+      "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]",
       "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]",
-      "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
-      "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]"
+      "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]"
     ],
     "status": "invalid"
   },
@@ -854,20 +854,20 @@
   },
   "fendi-match-sneakers-white-7e1971b17v-f1xjv": {
     "errors": [
+      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
+      "Error 21920468: \"UK 6.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6.5]",
       "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
-      "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]",
       "Error 21920468: \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 7.5]",
-      "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]",
-      "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]"
+      "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]"
     ],
     "status": "invalid"
   },
   "fendi-match-trainers-green-7e1971b1rg-f1y21": {
     "errors": [
+      "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
+      "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]",
       "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
       "Error 21920468: \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9.5]",
-      "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]",
-      "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
       "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]"
     ],
     "status": "invalid"
@@ -1902,49 +1902,36 @@
     "status": "live"
   },
   "off-white-pixel-diagonal-skate-long-sleeve-t-shirt-brown-ric-rack8650896": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "off-white-spray-arrow-skate-graphic-sweatshirt-white-moss-wh-rack8650871": {
     "status": "waiting_limit"
   },
   "off-white-vibe-arrow-skate-long-sleeve-t-shirt-black-aqua-gl-rack8650888": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-classic-logo-oversized-t-shirt-black-white-rack9304385": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-classic-track-jacket-navy-rack9356636": {
     "status": "waiting_limit"
   },
   "palm-angels-cotton-graphic-t-shirt-white-rack9304389": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-embroidered-graphic-t-shirt-white-rack9356637": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-full-zip-track-jacket-offwhite-rack9356635": {
     "status": "waiting_limit"
   },
   "palm-angels-graphic-t-shirt-ivory-black-rack9078455": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-logo-cotton-sweatshirt-black-off-white-rack9292199": {
     "status": "waiting_limit"
@@ -1966,11 +1953,7 @@
     "status": "live"
   },
   "rhude-rhude-moonlight-zip-up-hoodie-black-rhps26ho03012-3167": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "rhude-split-petrol-logo-long-sleeve-vintage-white": {
     "item_id": "820312366345",
@@ -2010,10 +1993,8 @@
     "status": "live"
   },
   "roberto-cavalli-bluette-animal-print-graphic-cotton-t-shirt-bluette-qrt61u-jd060-03030": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-broome-leather-chelsea-boots-black-rack9042493": {
     "item_id": "820448321669",
@@ -2094,10 +2075,8 @@
     "status": "live"
   },
   "roberto-cavalli-logo-emblem-t-shirt-black-inr632-jd060-01628": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-logo-print-high-top-sneakers-white-aqua-gold-oqs222-pza25-t1188": {
     "item_id": "820429934873",
@@ -2136,10 +2115,8 @@
     "status": "waiting_limit"
   },
   "roberto-cavalli-snake-rc-logo-cotton-t-shirt-white-knt609-jd060-00053": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-studded-rc-crest-driving-loafers-blue-inlza9izbhqz0204": {
     "item_id": "820416364508",
@@ -2187,10 +2164,8 @@
     "status": "waiting_limit"
   },
   "song-for-the-mute-school-portrait-relaxed-pullover-beige-261mjp029p4-beige": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "song-for-the-mute-scout-bomber-jacket-brown-262mjk121-mustard": {
     "status": "waiting_limit"
@@ -2269,17 +2244,10 @@
     "status": "waiting_limit"
   },
   "studio-nicholson-crinkle-denim-jacket-white-nylesnm1225-white": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "sunflower-wide-twist-cowhide-pants-black-6048-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "to-boot-new-york-maestro-penny-loafer-vitello-tmoro-rack8882372": {
     "status": "waiting_limit"
@@ -2288,10 +2256,8 @@
     "status": "waiting_limit"
   },
   "tod-s-ideal-suede-chukka-boots-dark-brown-rack7914818": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tom-ford-cotton-silk-knit-polo-shirt-brown-kpl049yms142-gaq": {
     "status": "waiting_limit"
@@ -2335,25 +2301,45 @@
   },
   "valentino-garavani-demivee-trainers-black-9y2s0n88qap-0qs": {
     "errors": [
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
       "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
       "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]"
     ],
     "status": "invalid"
   },
   "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni": {
     "errors": [
       "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
       "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]"
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
     ],
     "status": "invalid"
   },
   "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51": {
+    "errors": [
+      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
+    ],
+    "status": "invalid"
+  },
+  "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa": {
+    "errors": [
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
+    ],
+    "status": "invalid"
+  },
+  "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6": {
     "errors": [
       "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
       "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
@@ -2363,33 +2349,13 @@
     ],
     "status": "invalid"
   },
-  "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa": {
-    "errors": [
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]"
-    ],
-    "status": "invalid"
-  },
-  "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6": {
-    "errors": [
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
-    ],
-    "status": "invalid"
-  },
   "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no": {
     "errors": [
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]"
     ],
     "status": "invalid"
   },
@@ -2397,11 +2363,7 @@
     "status": "waiting_limit"
   },
   "valentino-love-dances-on-the-abyss-t-shirt-blue-8v3mg17ubba-blm": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "valentino-panther-print-sweatshirt-blue-8v3mf29nbau-9se": {
     "status": "waiting_limit"

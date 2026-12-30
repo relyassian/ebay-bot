@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T22:38:53Z",
+ "checked": "2026-12-30T12:51:07Z",
  "items": {
   "jom-giulito-761395": {
    "n": 1,
@@ -49,12 +49,12 @@
   },
   "jom-bally-perthy-i9s1": {
    "n": 4,
-   "median": 322.24,
+   "median": 344.49,
    "cheapest": 257.53,
-   "p25": 299.99,
+   "p25": 344.49,
    "top": [
     "Bally Grained Leather Perthy Loafers",
-    "Bally Grained Leather Perthy Loafers Black Men's Authentic New"
+    "Bally Grained Leather Perthy Loafers"
    ]
   },
   "jom-sl-lax-high-9041": {
@@ -68,12 +68,13 @@
    ]
   },
   "jom-ferr-gasco-760485": {
-   "n": 1,
-   "median": 231.03,
-   "cheapest": 231.03,
-   "p25": 231.03,
+   "n": 2,
+   "median": 285.21,
+   "cheapest": 220.43,
+   "p25": 220.43,
    "top": [
-    "Ferragamo Gasco Leather Mules"
+    "Ferragamo Gasco Leather Mules",
+    "$995 Mens Ferragamo \"Gasco\" Leather Slip On Mules Black 6 EEE"
    ]
   }
  }

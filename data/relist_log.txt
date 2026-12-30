@@ -1,4 +1,42 @@
-28 ended unsold listings: ['820414643790', '820414642620', '820414642197', '355422689102', '355422678861', '355420832785', '355066574768', '355066429434', '820281910571', '820281910460', '820281910306', '820281910201', '820277097224', '820395124651', '820395124454', '820395041791', '358573823614', '820256466735', '820253018386', '820253018257', '820253018067', '820228649253', '820228649208', '820205698211', '820205221528', '820204075830', '820204075737', '820204075517']
+47 ended unsold listings: ['820416495580', '820416407649', '820416407540', '820416364508', '820416364478', '820416364446', '820416364405', '820416364275', '820416364247', '820416364224', '820416364159', '820414807988', '820414807694', '820414807492', '820414807223', '820414806568', '820414806270', '820414805985', '820414805537', '820414643790', '820414642620', '820414642197', '355422689102', '355422678861', '355420832785', '355066574768', '355066429434', '820281910571', '820281910460', '820281910306', '820281910201', '820277097224', '820395124651', '820395124454', '820395041791', '358573823614', '820256466735', '820253018386', '820253018257', '820253018067', '820228649253', '820228649208', '820205698211', '820205221528', '820204075830', '820204075737', '820204075517']
+  AUDIT 820416495580: duration=GTC status=Completed start=2026-11-30T09:12:17.000Z end=2026-12-30T09:12:17.000Z endreason=CustomCode sold=1 qty=11 relisted_to=
+820416495580 'Dolce & Gabbana DG Logo Lace-Up Low Top Sneakers Black/Silve': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416407649: duration=GTC status=Completed start=2026-11-30T08:47:06.000Z end=2026-12-30T08:47:06.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416407649 "Rick Owens x Moncler Drawstring Jogger Dark Dust Men's New": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416407540: duration=GTC status=Completed start=2026-11-30T08:47:04.000Z end=2026-12-30T08:47:04.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416407540 "Rick Owens DRKSHDW Double Cargo Jeans Washed Indigo Men's Ne": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364508: duration=GTC status=Completed start=2026-11-30T08:32:10.000Z end=2026-12-30T08:32:10.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364508 "Roberto Cavalli Studded RC Crest Driving Loafers Blue Men's ": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364478: duration=GTC status=Completed start=2026-11-30T08:32:08.000Z end=2026-12-30T08:32:08.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364478 "Roberto Cavalli Leopard Print Loafers Black/Gold Men's Authe": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364446: duration=GTC status=Completed start=2026-11-30T08:32:07.000Z end=2026-12-30T08:32:07.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364446 'Jimmy Choo Eric Haze Foxley Artwork Printed Loafers White/Bl': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364405: duration=GTC status=Completed start=2026-11-30T08:32:05.000Z end=2026-12-30T08:32:05.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364405 "Gucci Ragazzo Loafers In Embossed GG Leather Black Men's Aut": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364275: duration=GTC status=Completed start=2026-11-30T08:32:03.000Z end=2026-12-30T08:32:03.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364275 "Gucci Ragazzo Loafers Black Leather Men's Authentic New": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364247: duration=GTC status=Completed start=2026-11-30T08:32:01.000Z end=2026-12-30T08:32:01.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364247 'Gucci Havel Leather Driver Loafers Black/Black Driving Shoes': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364224: duration=GTC status=Completed start=2026-11-30T08:31:59.000Z end=2026-12-30T08:31:59.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364224 "Gucci Driver With Horsebit Black Leather Driving Shoes Men's": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820416364159: duration=GTC status=Completed start=2026-11-30T08:31:57.000Z end=2026-12-30T08:31:57.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820416364159 "Ferragamo Gancini Driver Moccasin Rust Driving Shoes Men's A": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414807988: duration=GTC status=Completed start=2026-11-29T23:16:09.000Z end=2026-12-29T23:16:09.000Z endreason=CustomCode sold=0 qty=6 relisted_to=
+820414807988 "Ferragamo Fiorino Leather Oxford Shoes Black Men's New": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414807694: duration=GTC status=Completed start=2026-11-29T23:16:07.000Z end=2026-12-29T23:16:07.000Z endreason=CustomCode sold=0 qty=2 relisted_to=
+820414807694 "Ferragamo Festo Wing Tip Leather Oxfords Black Men's New": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414807492: duration=GTC status=Completed start=2026-11-29T23:16:05.000Z end=2026-12-29T23:16:05.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820414807492 "Ferragamo Devis Chunky Leather Derby Shoes White Men's New": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414807223: duration=GTC status=Completed start=2026-11-29T23:16:03.000Z end=2026-12-29T23:16:03.000Z endreason=CustomCode sold=1 qty=2 relisted_to=
+820414807223 "Ferragamo Derby With Squared Toe Black Men's New": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414806568: duration=GTC status=Completed start=2026-11-29T23:15:58.000Z end=2026-12-29T23:15:58.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820414806568 'Ferragamo Black Gorin Lace Up Gancini Derby Shoe Leather Men': None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414806270: duration=GTC status=Completed start=2026-11-29T23:15:56.000Z end=2026-12-29T23:15:56.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820414806270 "Ferragamo Black Fergal Logo Debossed Loafers Leather Men's A": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414805985: duration=GTC status=Completed start=2026-11-29T23:15:53.000Z end=2026-12-29T23:15:53.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820414805985 "Ferragamo Benford Gancini Bit Loafers Brown Leather Men's Au": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
+  AUDIT 820414805537: duration=GTC status=Completed start=2026-11-29T23:15:49.000Z end=2026-12-29T23:15:49.000Z endreason=CustomCode sold=0 qty=0 relisted_to=
+820414805537 "Bally Plume Pebbled Leather Derby Shoes Black Men's New": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
   AUDIT 820414643790: duration=GTC status=Completed start=2026-11-29T22:15:21.000Z end=2026-12-29T22:15:21.000Z endreason=CustomCode sold=0 qty=1 relisted_to=
 820414643790 "Ferragamo Patent Leather Monk Strap Loafers Black Men's Auth": None ['Error 2: The API call "VerifyRelistFixedPriceItem" is invalid or not supported in this release.']
   AUDIT 820414642620: duration=GTC status=Completed start=2026-11-29T22:15:08.000Z end=2026-12-29T22:15:08.000Z endreason=CustomCode sold=0 qty=1 relisted_to=
