@@ -8,7 +8,7 @@ market 355428047951: ours 519.99 vs cheapest - (0 others) · Gucci Ace Embroider
 market 355428079713: ours 739.99 vs cheapest 673.9 (1 others) · Gucci Ace Embroidered Bee Low Top Sneakers Black L
 market 355429309757: ours 959.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Blue 
 market 355429340181: ours 879.99 vs cheapest - (0 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Green
-market 355429355271: ours 679.99 vs cheapest 445.0 (2 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Black
+market 355429355271: ours 679.99 vs cheapest 620.0 (1 others) · Gucci Ace GG Crystal Canvas Low Top Sneakers Black
 market 355429385763: ours 979.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Web Beige/Ebony GG
 market 820428186619: ours None vs cheapest - (0 others) · Balenciaga Circuit Ultra Lightweight Sneakers Silv
 market 820428186674: ours 529.99 vs cheapest 529.99 (1 others) · Ferragamo Clayton Low-Cut Sneakers White Suede Men
@@ -55,7 +55,7 @@ market 820429842636: ours 329.99 vs cheapest - (0 others) · Lanvin DDB0 Leather
 market 820429842761: ours None vs cheapest - (0 others) · Roberto Cavalli Chunky Lace-Up Sneakers White/Silv
 market 820429842987: ours 299.99 vs cheapest - (0 others) · Roberto Cavalli Embellished Platform Sneakers Whit
 market 820429843200: ours None vs cheapest 110.0 (1 others) · Roberto Cavalli Low Top Leather Sneakers Black/Whi
-market: 820429843362 HTTPSConnectionPool(host='api.ebay.com', port=443): Read timed out. (read timeout=30)
+market 820429843362: ours None vs cheapest - (0 others) · Roberto Cavalli Tiger Stripe High-Top Sneakers Bla
 market 820429843519: ours None vs cheapest - (0 others) · Roberto Cavalli Tiger Tooth Low-Top Sneakers Multi
 market 820429843630: ours 179.99 vs cheapest 179.99 (1 others) · Roberto Cavalli Zebra Detail High Top Sneakers Bla
 market 820429894073: ours 209.99 vs cheapest 54.0 (14 others) · Bally Asaka Leather Low-Top Sneakers Vino Women's 
@@ -158,7 +158,7 @@ market 820434918974: ours 319.99 vs cheapest - (0 others) · Bally Fridia Leathe
 market 820434919120: ours None vs cheapest - (0 others) · Bally Glendy Leather Low-Top Sneakers Ink/Blue Nav
 market 820434919258: ours None vs cheapest 127.15 (1 others) · Bally Wiera White Leather Low-top Sneakers Women's
 market 820204075354: ours 769.99 vs cheapest - (0 others) · Gucci Ace Low Top Sneakers with Web Black/Navy/Red
-market 820204075398: ours 1019.99 vs cheapest 475.0 (2 others) · Gucci Ace Low Top Sneakers with Web White/Green/Re
+market 820204075398: ours 1019.99 vs cheapest 455.0 (2 others) · Gucci Ace Low Top Sneakers with Web White/Green/Re
 market 820204075433: ours 739.99 vs cheapest - (0 others) · Gucci x adidas Gazelle GG Monogram Low Top Sneaker
 market 820204075474: ours 839.99 vs cheapest - (0 others) · Gucci x adidas Gazelle Suede Low Top Sneakers Ligh
 market 820204075592: ours 599.99 vs cheapest 499.99 (4 others) · Gucci Horsebit Driver Loafer Black Leather Driving
@@ -391,8 +391,8 @@ market 820540442597: ours 289.99 vs cheapest 289.99 (1 others) · Off-White Nort
 market 820540442652: ours 339.99 vs cheapest 120.0 (2 others) · Off-White North/South Flight Crossbody Bag Black M
 market 820540442697: ours 399.99 vs cheapest 399.99 (1 others) · Off-White North/South Slim Sling Bag Black Men's N
 market 820540442756: ours 299.99 vs cheapest 136.0 (2 others) · Off-White Pixel Diagonal Skate Long Sleeve T-Shirt
-market 820414642405: ours None vs cheapest 417.64 (1 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
-market 820414642767: ours 449.99 vs cheapest 449.99 (1 others) · Ferragamo Demi Leather Summer Loafers Black Men's 
+market 820414642405: ours None vs cheapest 527.88 (1 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
+market 820414642767: ours 419.99 vs cheapest 419.99 (1 others) · Ferragamo Demi Leather Summer Loafers Black Men's 
 market 820414642913: ours None vs cheapest 399.0 (1 others) · Ferragamo Detroit Low Top Sneakers Black Men's Aut
 market 820414643023: ours 499.99 vs cheapest 499.99 (1 others) · Ferragamo Dimitri Metal Tip Leather Loafers Black 
 market 820414643164: ours 289.99 vs cheapest 289.99 (2 others) · Ferragamo Fidele Wide Toe Leather Loafers Black Me
@@ -418,9 +418,9 @@ market 820541462434: ours 329.99 vs cheapest 329.99 (1 others) · Junya Watanabe
 market 820541462480: ours 349.99 vs cheapest 349.99 (1 others) · Massimo Osti Studio Cotton Silk Sweater Blue Men's
 market 820541462527: ours 539.99 vs cheapest 300.0 (3 others) · Off-White Dome Double Pocket Backpack Army Men's N
 market 820541462553: ours 539.99 vs cheapest 499.0 (2 others) · Off-White Dome Double Pocket Backpack Black Men's 
-market 820541462598: ours 539.99 vs cheapest 539.99 (1 others) · Off-White Roll-Top Backpack Black Men's New
+market 820541462598: ours 509.99 vs cheapest 509.99 (1 others) · Off-White Roll-Top Backpack Black Men's New
 market 820414805787: ours None vs cheapest 702.5 (1 others) · Ferragamo Benford Gancini Bit Loafers Black Leathe
-market 820414806772: ours 359.99 vs cheapest 228.0 (74 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
+market 820414806772: ours 359.99 vs cheapest 224.95 (74 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
 market 820414807021: ours None vs cheapest - (0 others) · Ferragamo Debros Gancini Ornament Loafers Black Le
 market 820414808262: ours 429.99 vs cheapest 374.99 (3 others) · Ferragamo Forest Side Buckle Leather Loafers Black
 market 820414808497: ours 359.99 vs cheapest 359.99 (1 others) · Ferragamo Gancini Plaque Round Toe Loafers Green S
@@ -438,20 +438,20 @@ market 820415043820: ours 269.99 vs cheapest 269.99 (1 others) · Bally Santa An
 market 820415043890: ours 159.99 vs cheapest 199.99 (1 others) · Bally Santa Ana Suede Low Top Sneakers Vanana Men'
 market 355423513413: ours 679.99 vs cheapest 599.0 (4 others) · Gucci Tennis 1977 Low Top Sneakers Beige/Ebony GG 
 market 820416529511: ours 499.99 vs cheapest - (0 others) · Golden Goose Soul Star Low Top Sneakers Anthracite
-market 820543726507: ours 349.99 vs cheapest 349.99 (1 others) · Off-White Vibe Arrow Skate Long Sleeve T-Shirt Bla
-market 820543726612: ours 269.99 vs cheapest 269.99 (1 others) · Palm Angels Classic Logo Oversized T-Shirt Black/W
+market 820543726507: ours 319.99 vs cheapest 319.99 (1 others) · Off-White Vibe Arrow Skate Long Sleeve T-Shirt Bla
+market 820543726612: ours 259.99 vs cheapest 259.99 (1 others) · Palm Angels Classic Logo Oversized T-Shirt Black/W
 market 820543726718: ours 309.99 vs cheapest 59.99 (9 others) · Palm Angels Cotton Graphic T-Shirt White Men's New
-Price check: 438 listings compared, 62 priced more than 5% above another seller.
+Price check: 439 listings compared, 62 priced more than 5% above another seller.
 Out-of-stock option ON (confirmed).
 SYNC ERRORS:
 820532853966: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Tennis 1977 White Green Red Leather Low Top Sneakers Men's Authentic New (820531375926). We don)
 820532854003: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Horsebit Loafers Black Leather Men's Authentic New (820531376077). We don't allow listings for )
 820527809849: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Burberry Terrace Leather Low Top Sneakers Black Men's Authentic New (820524143358). We don't allow li)
 820484506657: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Ace GG Embossed Low Top Sneakers Black Leather Men's Authentic New (820476914027). We don't all)
-Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 166.50 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'O)
+Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 216.50 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'F)
 📋 Daily eBay check · Wed Dec 30
 
-What I did: put 21 listings back on sale; raised the price a little on 17 listings because the store got pricier; lowered the price 3% on 4 listings that hadn't sold in a week; kept 64 off sale until a 2nd store has them.
+What I did: took 1 listing (or some sizes) off sale because stores ran out; put 21 listings back on sale; raised the price a little on 17 listings because the store got pricier; lowered the price 3% on 2 listings that hadn't sold in a week; kept 63 off sale until a 2nd store has them.
 Nothing for you to do.
 
 ⚠️ Couldn't update 5 listing(s); I'm looking into it:
@@ -500,9 +500,8 @@ Also changed:
 • Price Raised: Bally Lyder Zebra Print Hair Calf Sneakers… (US 8.5) https://www.ebay.com/itm/820434608448
 • Price Raised: Burberry Bubble Lace-Up Sneakers Clay Women's… (US 8) https://www.ebay.com/itm/820434609256
 • Price Lowered 3%: Off-White Vibe Arrow Skate Long Sleeve T-Shirt… (US XS) https://www.ebay.com/itm/820543726507
-• Price Lowered 3%: Palm Angels Classic Logo Oversized T-Shirt… (all 2 sizes) https://www.ebay.com/itm/820543726612
-• Price Lowered 3%: Off-White Roll-Top Backpack Black New () https://www.ebay.com/itm/820541462598
 • Price Lowered 3%: Ferragamo Demi Leather Summer Loafers Black New (US 6.5) https://www.ebay.com/itm/820414642767
+• Taken Off Sale: Off-White Arrow Vulc Canvas High Top Sneakers… (US 9, 11) https://www.ebay.com/itm/820448321599
 • Kept Off Sale: Gucci Tennis 1977 White Green Red Leather Low… (US 11, 11.5, 12, 13) https://www.ebay.com/itm/820531375926
 • Kept Off Sale: Gucci Horsebit Loafers Black Leather New (US 10.5, 12) https://www.ebay.com/itm/820531376077
 • Kept Off Sale: Gucci Driver Horsebit Green Suede Driving Shoes… (US 7.5, 8, 8.5, 9.5, 11) https://www.ebay.com/itm/820531376223
@@ -547,7 +546,6 @@ Also changed:
 • Kept Off Sale: Canali Easy On Suede and Leather Low Top… (all 2 sizes) https://www.ebay.com/itm/820448321223
 • Kept Off Sale: Ferragamo Cassio High Top Leather Sneakers… (US 6.5, 7) https://www.ebay.com/itm/820448321287
 • Kept Off Sale: Ferragamo Cassio High Top Leather Sneakers… (US 12) https://www.ebay.com/itm/820448321320
-• Kept Off Sale: Off-White Arrow Vulc Canvas High Top Sneakers… (US 7, 8, 12) https://www.ebay.com/itm/820448321599
 • Kept Off Sale: Roberto Cavalli Crip Bit Leather Loafers Black… (all 6 sizes) https://www.ebay.com/itm/820448321910
 • Kept Off Sale: Roberto Cavalli Crip Leather Chelsea Boots… (all 6 sizes) https://www.ebay.com/itm/820448321971
 • Kept Off Sale: Roberto Cavalli Knit and Leather Low Top… (all 6 sizes) https://www.ebay.com/itm/820448322025
