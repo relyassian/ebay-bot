@@ -118,6 +118,7 @@ class Draft:
     sizes: list[SizeLine] = field(default_factory=list)
     skipped: list[str] = field(default_factory=list)
     blocked_reason: str | None = None
+    condition_id: int = 1000   # New with box / with tags
 
     @property
     def best_net(self) -> float:
@@ -243,18 +244,32 @@ def strip_ag_claim(description: str) -> str:
     return re.sub(r"<span[^>]*>eBay Authenticity Guarantee</span>", "", description, flags=re.I)
 
 
+# Stores that do not guarantee the original box (Nordstrom Rack told Rafael by email, Dec 30, after an Off-White
+# pair arrived without one). Never promise a box for shoes bought there.
+NO_BOX_GUARANTEE = ("nordstromrack.com",)
+NEW_WITHOUT_BOX = 1500   # eBay condition id
+
+
+def box_not_guaranteed(c: dict, sizes=()) -> bool:
+    if c.get("category") not in SHOES:
+        return False
+    urls = [getattr(s, "url", "") for s in sizes] + [s.get("url", "") for s in c.get("sizes") or []]
+    return any(h in str(u) for u in urls for h in NO_BOX_GUARANTEE)
+
+
 def build_description(c: dict, sizes: list[SizeLine]) -> str:
     """Professional, mobile-friendly description. Only facts from the candidate file (verified) are shown."""
     e, cat = html.escape, c["category"]
     shoe = cat in SHOES
     box = "original box" if shoe else "original packaging"
-    ag = shoe and ag_eligible([s.price for s in sizes] or [c.get("price")])
-    badges = ["Brand new", f"With {box}"] + (["eBay Authenticity Guarantee"] if ag else []) + ["Free shipping"]
+    no_box = box_not_guaranteed(c, sizes)
+    ag = shoe and not no_box and ag_eligible([s.price for s in sizes] or [c.get("price")])
+    badges = ["Brand new"] + ([] if no_box else [f"With {box}"]) + (["eBay Authenticity Guarantee"] if ag else []) + ["Free shipping"]
     details = [("Brand", c["brand"]), ("Model", c["model"]), ("Colour", c.get("colorway") or c.get("color")),
 ("Material", c.get("upper_material")),
                ("Made in", c.get("made_in")),
                ("Brand's retail price", f"${float(c['retail_price']):,.0f}" if c.get("retail_price") else ""),
-               ("Condition", f"New with {box}, never worn")]
+               ("Condition", "New without box, never worn" if no_box else f"New with {box}, never worn")]
     out = [f"<div style='{_CSS['wrap']}'>",
            f"<p style='{_CSS['brand']}'>{e(c['brand'])}</p>",
            f"<h1 style='{_CSS['h1']}'>{e(c['model'])}</h1>",
@@ -265,7 +280,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
     _mat = (c.get("upper_material") or "").lower()
     intro = (f"Brand new {c['brand']} {c['model']}" + (f" in {c.get('colorway') or c.get('color')}" if (c.get('colorway') or c.get('color')) else "")
              + (f", {dept(c).lower()}'s {_kind}" if shoe and _kind else "") + (f" with a {_mat} upper" if shoe and _mat else "")
-             + f". Never worn, with the {box}." + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if ag else ""))
+             + (". Never worn. The original box is not included." if no_box else f". Never worn, with the {box}.") + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if ag else ""))
     out.insert(len(out), f"<p style='{_CSS['p']}margin-top:14px;'>{e(intro)}</p>")
     if c.get("highlights"):       # verified product features only (from the brand/store page)
         out += [f"<h2 style='{_CSS['h2']}'>Highlights</h2><ul style='font-size:14px;padding-left:18px;margin:0;'>"]
@@ -292,7 +307,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
         out += [f"<h2 style='{_CSS['h2']}'>Size guide</h2>",
                 f"<p style='{_CSS['p']}'>Belt sizes are as the brand marks them (usually cm, measured to the middle hole). "
                 f"Available: {e(', '.join(s.us for s in sizes))}.</p>"]
-    included = c.get("included") or [f"The item, in its {box}"]
+    included = ["The shoes (original box not included)"] if no_box else c.get("included") or [f"The item, in its {box}"]
     out += [f"<h2 style='{_CSS['h2']}'>What's included</h2>",
             "<ul style='font-size:14px;padding-left:18px;margin:0;'>"
             + "".join(f"<li>{e(i)}</li>" for i in included) + "</ul>"]
@@ -360,10 +375,14 @@ def make_draft(c: dict, cfg: dict | None = None) -> Draft:
         specifics=build_specifics(c), description=build_description(c, lines),
         photos=list(c.get("photos") or []), sizes=lines, skipped=skipped,
     )
+    if box_not_guaranteed(c, lines):
+        d.condition_id = NEW_WITHOUT_BOX
     if (bad := excluded_reason(c, cfg)):
         d.blocked_reason = bad
     elif c["category"] in WOMENS and c.get("photos_product_only") is not True:
         d.blocked_reason = "women's item: photos not confirmed product-only (no women/models)"   # Rafael, Nov 30
+    elif d.condition_id == NEW_WITHOUT_BOX and ag_eligible([s.price for s in d.sizes]):
+        d.blocked_reason = "store doesn't guarantee a box and Authenticity Guarantee needs one"
     elif c["category"] not in CATEGORY_IDS:
         d.blocked_reason = f"category '{c['category']}' not supported yet"
     elif not d.photos:
@@ -414,7 +433,7 @@ def build_add_xml(d: Draft, seller_profiles_xml: str, postal_code: str, size_nam
         f"<Title>{escape(d.title)}</Title>"
         f"<Description><![CDATA[{d.description}]]></Description>"
         f"<PrimaryCategory><CategoryID>{d.category_id}</CategoryID></PrimaryCategory>"
-        "<ConditionID>1000</ConditionID>"
+        f"<ConditionID>{d.condition_id}</ConditionID>"
         "<Country>US</Country><Currency>USD</Currency>"
         f"<PostalCode>{escape(postal_code)}</PostalCode>"
         "<ListingDuration>GTC</ListingDuration><ListingType>FixedPriceItem</ListingType>"

@@ -149,3 +149,15 @@ def test_unmappable_size_is_listed_in_own_size_and_retail_shown():
     assert d.sizes and d.sizes[0].us == "EU 43"
     assert "US EU" not in d.description and "EU 43" in d.description and "$1,200" in d.description
     assert "S" != d.sizes[0].source or True
+
+
+def test_rack_shoes_never_promise_a_box():
+    from bot.listing import build_description, box_not_guaranteed
+    base = {"brand": "Bally", "model": "Merry", "category": "sneaker", "included": ["Shoes", "Original box"],
+            "sizes": [{"us": "8", "url": "https://www.nordstromrack.com/s/x/1"}]}
+    assert box_not_guaranteed(base)
+    d = build_description(base, [])
+    assert "New without box" in d and "Original box</li>" not in d and "With original box" not in d
+    other = dict(base, sizes=[{"us": "8", "url": "https://www.jomashop.com/x"}])
+    assert not box_not_guaranteed(other) and "With original box" in build_description(other, [])
+    assert not box_not_guaranteed(dict(base, category="belt"))
