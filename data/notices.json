@@ -493,5 +493,20 @@
   "kind": "problem",
   "text": "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no: eBay rejected the draft: Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [En",
   "at": "2026-12-30T13:18:33+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "palm-angels-embroidered-graphic-t-shirt-white-rack9356637: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 266.49 more i",
+  "at": "2026-12-30T13:27:25+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "palm-angels-graphic-t-shirt-ivory-black-rack9078455: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can list up to USD 266.49 more in tota",
+  "at": "2026-12-30T13:27:25+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "roberto-cavalli-bluette-animal-print-graphic-cotton-t-shirt-bluette-qrt61u-jd060-03030: eBay refused to list it: Error 21919188: This listing would cause you to exceed the amount you can list. You can",
+  "at": "2026-12-30T13:27:25+00:00"
  }
 ]
