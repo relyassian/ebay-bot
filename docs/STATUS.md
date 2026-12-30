@@ -1953,3 +1953,10 @@ Added size 11 (qty 1, $289.99, net ~$57); 7 and 12 set to 0; 9 qty 1; all live s
 - data/rafael_requests.txt: no new requests.
 
 - Dec 28 10 AM ET: weekly limit request NOT submitted: Chrome extension not connected and the built-in browser has no open pane (it was signed out to Seller Hub before). data/selling_limits.json still shows AmountLimitRemaining 0.0 (monthly reset may free room Jan 1). Needs Rafael to open Chrome signed in to Seller Hub; retry Mon Jan 4 10 AM ET.
+
+## Research run 2026-12-30 ~7:10am ET (scheduled, cloud only): NOT completed
+- No Mac built-in browser in this run. WebFetch could not reach jomashop.com, antonioli.eu, nordstromrack.com, farfetch.com or goat.com (not in the session's allowed network domains). No per-size stock or price read; data/source_prices.csv unchanged (newest row 2026-12-29 21:02Z).
+- Against data/snapshot.json (Dec 28): 1022 live sizes, 463 of them (105 listings) on reads 7+ days old; all live sizes have a source row.
+- data/store_scans feeds share no product URL with any source row. Part B skipped (AmountLimitRemaining 0). Part D not run.
+- Promos: Gmail (elyassianventures, 21 days, store senders) empty; data/promos.yaml unchanged.
+- data/rafael_requests.txt: no new requests.
