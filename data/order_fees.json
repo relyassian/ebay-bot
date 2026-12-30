@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T12:51:12.774265+00:00",
+ "checked": "2026-12-30T18:13:05.589254+00:00",
  "orders": [
   {
    "order": "23-15364-04589",
@@ -420,8 +420,8 @@
           "value": "298.66",
           "currency": "USD"
          },
-         "holdState": "HELD",
-         "expectedReleaseDate": "2026-12-31T12:41:00.000Z",
+         "holdState": "RELEASED",
+         "expectedReleaseDate": "2026-12-31T17:14:09.000Z",
          "releaseDate": "2026-12-21T16:36:33.096Z"
         }
        ]
