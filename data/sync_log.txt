@@ -55,7 +55,7 @@ market 820429842636: ours 329.99 vs cheapest - (0 others) · Lanvin DDB0 Leather
 market 820429842761: ours None vs cheapest - (0 others) · Roberto Cavalli Chunky Lace-Up Sneakers White/Silv
 market 820429842987: ours 299.99 vs cheapest - (0 others) · Roberto Cavalli Embellished Platform Sneakers Whit
 market 820429843200: ours None vs cheapest 110.0 (1 others) · Roberto Cavalli Low Top Leather Sneakers Black/Whi
-market 820429843362: ours None vs cheapest - (0 others) · Roberto Cavalli Tiger Stripe High-Top Sneakers Bla
+market: 820429843362 HTTPSConnectionPool(host='api.ebay.com', port=443): Read timed out. (read timeout=30)
 market 820429843519: ours None vs cheapest - (0 others) · Roberto Cavalli Tiger Tooth Low-Top Sneakers Multi
 market 820429843630: ours 179.99 vs cheapest 179.99 (1 others) · Roberto Cavalli Zebra Detail High Top Sneakers Bla
 market 820429894073: ours 209.99 vs cheapest 54.0 (14 others) · Bally Asaka Leather Low-Top Sneakers Vino Women's 
@@ -148,7 +148,7 @@ market 820434858603: ours None vs cheapest - (0 others) · Bally Asaka Leather L
 market 820434858685: ours 219.99 vs cheapest - (0 others) · Bally Athyna Calf Suede Low-Top Sneakers Ghiaccio 
 market 820434858782: ours None vs cheapest - (0 others) · Bally Biara Woven Leather Low-Top Sneakers Corda W
 market 820434917331: ours 129.99 vs cheapest 129.99 (1 others) · Autry Medalist Leather Low Top Sneakers White/Syra
-market 820434917526: ours None vs cheapest - (0 others) · Autry Medalist Low Bicolor Sneakers White/Black Wo
+market 820434917526: ours 259.99 vs cheapest - (0 others) · Autry Medalist Low Bicolor Sneakers White/Black Wo
 market 820434917817: ours 169.99 vs cheapest - (0 others) · Axel Arigato Court Sneakers White/Pink Women's New
 market 820434918085: ours None vs cheapest - (0 others) · Axel Arigato Dice-A Low-Top Sneakers White/Beige W
 market 820434918302: ours None vs cheapest - (0 others) · Axel Arigato Dice-A Low Top Sneakers White/Off Whi
@@ -176,7 +176,7 @@ market 820205389034: ours 2459.99 vs cheapest 1109.0 (3 others) · Louis Vuitton
 market 820440204158: ours 179.99 vs cheapest - (0 others) · Bally Bitti Nubuck Leather Sneakers Caillou Women'
 market 820440204243: ours 199.99 vs cheapest 35.91 (1 others) · Bally Davyn Low-Top Sneakers Dye Blue/Flor Women's
 market 820440204372: ours 239.99 vs cheapest - (0 others) · Bally Davyn Mesh Low-Top Sneakers Black/Garconne W
-market 820440204520: ours 429.99 vs cheapest - (0 others) · Bally Ginny Chunky Chelsea Boots Silver/Black Wome
+market 820440204520: ours None vs cheapest - (0 others) · Bally Ginny Chunky Chelsea Boots Silver/Black Wome
 market 820440204663: ours 679.99 vs cheapest - (0 others) · Bally Katy Patent Leather Long Boots Orchid/Bone W
 market 820440204786: ours 219.99 vs cheapest 219.99 (1 others) · Bally Kuba-M Leather Low Top Sneakers White Men's 
 market 820440204886: ours 299.99 vs cheapest - (0 others) · Bally Mardy Monogram Quilted Leather Sneakers Whit
@@ -391,8 +391,8 @@ market 820540442597: ours 289.99 vs cheapest 289.99 (1 others) · Off-White Nort
 market 820540442652: ours 339.99 vs cheapest 120.0 (2 others) · Off-White North/South Flight Crossbody Bag Black M
 market 820540442697: ours 399.99 vs cheapest 399.99 (1 others) · Off-White North/South Slim Sling Bag Black Men's N
 market 820540442756: ours 299.99 vs cheapest 136.0 (2 others) · Off-White Pixel Diagonal Skate Long Sleeve T-Shirt
-market 820414642405: ours None vs cheapest 527.88 (1 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
-market 820414642767: ours 479.99 vs cheapest 479.99 (1 others) · Ferragamo Demi Leather Summer Loafers Black Men's 
+market 820414642405: ours None vs cheapest 417.64 (1 others) · Ferragamo Blue Lunar Hybrid Sneakers Men's Authent
+market 820414642767: ours 449.99 vs cheapest 449.99 (1 others) · Ferragamo Demi Leather Summer Loafers Black Men's 
 market 820414642913: ours None vs cheapest 399.0 (1 others) · Ferragamo Detroit Low Top Sneakers Black Men's Aut
 market 820414643023: ours 499.99 vs cheapest 499.99 (1 others) · Ferragamo Dimitri Metal Tip Leather Loafers Black 
 market 820414643164: ours 289.99 vs cheapest 289.99 (2 others) · Ferragamo Fidele Wide Toe Leather Loafers Black Me
@@ -414,11 +414,11 @@ market 820414705623: ours 319.99 vs cheapest 319.99 (1 others) · Jimmy Choo Mar
 market 820414705696: ours 319.99 vs cheapest 235.27 (2 others) · Jimmy Choo Ultraviolet Mix Cosmos Low Top Trainers
 market 355422763143: ours 959.99 vs cheapest 959.99 (1 others) · Dolce & Gabbana Saint Tropez Sneakers White Calfsk
 market 820414781179: ours 179.99 vs cheapest 179.99 (1 others) · Ferragamo Logo-Patch Panelled Sneakers Red Men's A
-market 820541462434: ours 359.99 vs cheapest 359.99 (1 others) · Junya Watanabe BerBerJin David Bowie T-Shirt White
+market 820541462434: ours 329.99 vs cheapest 329.99 (1 others) · Junya Watanabe BerBerJin David Bowie T-Shirt White
 market 820541462480: ours 349.99 vs cheapest 349.99 (1 others) · Massimo Osti Studio Cotton Silk Sweater Blue Men's
 market 820541462527: ours 539.99 vs cheapest 300.0 (3 others) · Off-White Dome Double Pocket Backpack Army Men's N
 market 820541462553: ours 539.99 vs cheapest 499.0 (2 others) · Off-White Dome Double Pocket Backpack Black Men's 
-market 820541462598: ours 569.99 vs cheapest 569.99 (1 others) · Off-White Roll-Top Backpack Black Men's New
+market 820541462598: ours 539.99 vs cheapest 539.99 (1 others) · Off-White Roll-Top Backpack Black Men's New
 market 820414805787: ours None vs cheapest 702.5 (1 others) · Ferragamo Benford Gancini Bit Loafers Black Leathe
 market 820414806772: ours 359.99 vs cheapest 228.0 (74 others) · Ferragamo Black Loafers Leather Men's Authentic Ne
 market 820414807021: ours None vs cheapest - (0 others) · Ferragamo Debros Gancini Ornament Loafers Black Le
@@ -434,69 +434,49 @@ market 820415025031: ours None vs cheapest - (0 others) · Bally Grained Leather
 market 820415025056: ours 229.99 vs cheapest 259.99 (1 others) · Bally Gylon San Fernando Suede Loafers Deserto Men
 market 820415025082: ours 179.99 vs cheapest 179.99 (1 others) · Bally Gylon San Fernando Suede Loafers Marine Men'
 market 820415025115: ours None vs cheapest - (0 others) · Jimmy Choo Finnion Monkstrap In Sage Men's New
-market 820415043820: ours 179.99 vs cheapest 269.99 (1 others) · Bally Santa Ana Suede Low Top Sneakers Deserto Men
+market 820415043820: ours 269.99 vs cheapest 269.99 (1 others) · Bally Santa Ana Suede Low Top Sneakers Deserto Men
 market 820415043890: ours 159.99 vs cheapest 199.99 (1 others) · Bally Santa Ana Suede Low Top Sneakers Vanana Men'
 market 355423513413: ours 679.99 vs cheapest 599.0 (4 others) · Gucci Tennis 1977 Low Top Sneakers Beige/Ebony GG 
 market 820416529511: ours 499.99 vs cheapest - (0 others) · Golden Goose Soul Star Low Top Sneakers Anthracite
-market 820543726507: ours 379.99 vs cheapest 379.99 (1 others) · Off-White Vibe Arrow Skate Long Sleeve T-Shirt Bla
-market 820543726612: ours 299.99 vs cheapest 299.99 (1 others) · Palm Angels Classic Logo Oversized T-Shirt Black/W
-market 820543726718: ours 369.99 vs cheapest 59.99 (9 others) · Palm Angels Cotton Graphic T-Shirt White Men's New
-Price check: 439 listings compared, 62 priced more than 5% above another seller.
+market 820543726507: ours 349.99 vs cheapest 349.99 (1 others) · Off-White Vibe Arrow Skate Long Sleeve T-Shirt Bla
+market 820543726612: ours 269.99 vs cheapest 269.99 (1 others) · Palm Angels Classic Logo Oversized T-Shirt Black/W
+market 820543726718: ours 309.99 vs cheapest 59.99 (9 others) · Palm Angels Cotton Graphic T-Shirt White Men's New
+Price check: 438 listings compared, 62 priced more than 5% above another seller.
 Out-of-stock option ON (confirmed).
-shipto 820543726507: opened to Worldwide
-shipto 820543726612: opened to Worldwide
-shipto 820543726718: opened to Worldwide
 SYNC ERRORS:
 820532853966: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Tennis 1977 White Green Red Leather Low Top Sneakers Men's Authentic New (820531375926). We don)
 820532854003: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Horsebit Loafers Black Leather Men's Authentic New (820531376077). We don't allow listings for )
 820527809849: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Burberry Terrace Leather Low Top Sneakers Black Men's Authentic New (820524143358). We don't allow li)
 820484506657: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Ace GG Embossed Low Top Sneakers Black Leather Men's Authentic New (820476914027). We don't all)
-Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Bally Bahati Calf Suede Sneakers Black Women's… (820429839404): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Revising bin price will end the promo sale on this item.', 'Yo)
-Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Bally Bienne Bise Leather Trainers Black… (820429894341): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Bally Fridia Leather Low-Top Sneakers Blanc… (820429894768): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Bally Mikki Leather Low-Top Sneakers… (820429894981): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Common Projects Track Premium Sneakers Coffee… (820429895485): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Roberto Cavalli Animal-Print Low-Top Sneakers… (820429934527): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Roberto Cavalli Logo-Print High-Top Sneakers… (820429934873): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Roberto Cavalli Knit and Leather Low Top… (820448322003): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'You and your buyers can have confidence that this item will un)
-Roberto Cavalli Lug Sole Leather Loafers Black… (820448322061): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Fendi Flow FF Jacquard Slip-On Sneakers… (820444329562): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 ", 'Funds from your sales may be unavailable and show as on hold f)
-Axel Arigato Dice-A Low-Top Sneakers… (820434918085): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 56.50 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'Yo)
+Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount you can list. You can list up to USD 166.50 more in total sales this month. Please consider reducing the Buy It Now price or request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 .', 'O)
 📋 Daily eBay check · Wed Dec 30
 
-What I did: took 3 listings (or some sizes) off sale because stores ran out; put 10 listings back on sale; raised the price a little on 14 listings because the store got pricier; lowered the price 3% on 6 listings that hadn't sold in a week; kept 63 off sale until a 2nd store has them.
+What I did: put 21 listings back on sale; raised the price a little on 17 listings because the store got pricier; lowered the price 3% on 4 listings that hadn't sold in a week; kept 64 off sale until a 2nd store has them.
 Nothing for you to do.
 
-⚠️ Couldn't update 19 listing(s); I'm looking into it:
+⚠️ Couldn't update 5 listing(s); I'm looking into it:
 • 820532853966: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Tenn
 • 820532854003: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Hors
 • 820527809849: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Burberry T
 • 820484506657: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Ace 
-• Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount
-• Bally Bahati Calf Suede Sneakers Black Women's… (820429839404): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
-• Bally Bahati Calf Suede Sneakers Black/Blush… (820429894248): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
-• Bally Bienne Bise Leather Trainers Black… (820429894341): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you ca
-• Bally Fridia Leather Low-Top Sneakers Blanc… (820429894768): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you
-• Bally Mikki Leather Low-Top Sneakers… (820429894981): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can li
-• Bottega Orbit Technical Runner Sneakers… (820429895188): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can
-• Common Projects Track Premium Sneakers Coffee… (820429895485): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
-• Kenzo Dome Mixed Wool Low Top Sneakers Rose New (820429896179): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
-• Roberto Cavalli Animal-Print Low-Top Sneakers… (820429934527): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount y
-• Roberto Cavalli Logo-Print High-Top Sneakers… (820429934873): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount yo
-• Roberto Cavalli Knit and Leather Low Top… (820448322003): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you ca
-• Roberto Cavalli Lug Sole Leather Loafers Black… (820448322061): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount 
-• Fendi Flow FF Jacquard Slip-On Sneakers… (820444329562): eBay refused the change (ReviseFixedPriceItem failed: ["It looks like you've reached the amount you can
-• Axel Arigato Dice-A Low-Top Sneakers… (820434918085): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed the amount 
-{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/~YcAAeSwckNrEpVZ/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nAutry Medalist Low Bicolor Sneakers White/Black…\nSizes: US 5 · you'd make $85\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434917526"}
-{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/DnwAAeSwfIBrEpVk/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Bitti Nubuck Leather Sneakers Blue Sky…\nSizes: US 4.5, 5.5, 6.5, 9.5 · you'd make $68–$78\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434918772"}
-{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/YmMAAeSw4YRrEpVl/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Fridia Leather Low-Top Sneakers Black…\nSizes: US 6 · you'd make $87\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434918974"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/WBYAAeSwt9NrEpVn/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Glendy Leather Low-Top Sneakers Ink/Blue…\nSizes: US 5.5 · you'd make $113\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434919120"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/MusAAeSwlEJrEpVr/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Wiera White Leather Low-top Sneakers…\nSizes: US 5 · you'd make $93\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820434919258"}
+• Gucci Ace Low Top Sneakers with Web Beige/Ebony… (355429385763): eBay refused the change (ReviseFixedPriceItem failed: ['This listing would cause you to exceed 
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rywAAeSwcEJrETxa/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Bahati Calf Suede Sneakers Black/Blush…\nSizes: US 7.5 · you'd make $91\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429894248"}
+{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/lEQAAeSw~PdrETxj/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Fridia Leather Low-Top Sneakers Blanc…\nSizes: US 5.5 · you'd make $54\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429894768"}
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tEcAAeSw4rtrETxk/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Mikki Leather Low-Top Sneakers…\nSizes: US 5 · you'd make $134\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429894981"}
+{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/hkEAAeSwPVFrETxr/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBottega Orbit Technical Runner Sneakers…\nSizes: US 9, 10 · you'd make $237–$274\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429895188"}
+{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/ri0AAeSw1LNrETxx/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nCommon Projects Track Premium Sneakers Coffee…\nSizes: US 7 · you'd make $150\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429895485"}
 Also changed:
+• Back On Sale: Kenzo Dome Mixed Wool Low Top Sneakers Rose New (US 8, 8.5, 10) https://www.ebay.com/itm/820429896179
+• Back On Sale: Roberto Cavalli Animal-Print Low-Top Sneakers… (US 7) https://www.ebay.com/itm/820429934527
+• Back On Sale: Roberto Cavalli Logo-Print High-Top Sneakers… (US 7) https://www.ebay.com/itm/820429934873
+• Back On Sale: Roberto Cavalli Knit and Leather Low Top… (all 5 sizes) https://www.ebay.com/itm/820448322003
+• Back On Sale: Roberto Cavalli Lug Sole Leather Loafers Black… (all 5 sizes) https://www.ebay.com/itm/820448322061
+• Back On Sale: Fendi Flow FF Jacquard Slip-On Sneakers… (US 9) https://www.ebay.com/itm/820444329562
+• Back On Sale: Axel Arigato Dice-A Low-Top Sneakers… (US 5) https://www.ebay.com/itm/820434918085
+• Back On Sale: Bally Bitti Nubuck Leather Sneakers Blue Sky… (US 4.5, 5.5, 6.5, 9.5) https://www.ebay.com/itm/820434918772
+• Back On Sale: Bally Fridia Leather Low-Top Sneakers Black… (US 6) https://www.ebay.com/itm/820434918974
+• Back On Sale: Bally Glendy Leather Low-Top Sneakers Ink/Blue… (US 5.5) https://www.ebay.com/itm/820434919120
+• Back On Sale: Bally Wiera White Leather Low-top Sneakers… (US 5) https://www.ebay.com/itm/820434919258
 • Back On Sale: Bally Asaka Leather Low-Top Sneakers Black… (US 6) https://www.ebay.com/itm/820434858603
 • Back On Sale: Bally Athyna Calf Suede Low-Top Sneakers… (US 5, 5.5) https://www.ebay.com/itm/820434858685
 • Back On Sale: Bally Biara Woven Leather Low-Top Sneakers… (US 4.5) https://www.ebay.com/itm/820434858782
@@ -508,23 +488,21 @@ Also changed:
 • Price Raised: Bruno Magli Flex Bit Loafers Brown Leather New (all 3 sizes) https://www.ebay.com/itm/820492859985
 • Price Raised: Bruno Magli Magnifico Gore Leather Slip On… (all 9 sizes) https://www.ebay.com/itm/820492860147
 • Price Raised: Ferragamo Patent Leather Monk Strap Loafers… (US 6) https://www.ebay.com/itm/820414644077
+• Price Raised: Bally Bahati Calf Suede Sneakers Black Women's… (US 4.5) https://www.ebay.com/itm/820429839404
 • Price Raised: Ferragamo Dania Gancini Low-Top Sneakers White… (US 6) https://www.ebay.com/itm/820429841620
 • Price Raised: Ferragamo Low-Top Logo-Print Sneakers Blue… (US 5) https://www.ebay.com/itm/820429842125
+• Price Raised: Bally Bienne Bise Leather Trainers Black… (US 5.5) https://www.ebay.com/itm/820429894341
 • Price Raised: Bally Rebby Leather Low Top Sneakers… (US 7, 8, 9) https://www.ebay.com/itm/820444329133
 • Price Raised: Bally Vrey Leather Low-Top Sneakers White… (all 2 sizes) https://www.ebay.com/itm/820444329462
+• Price Raised: Axel Arigato Dice-A Low-Top Sneakers… (US 6, 6.5) https://www.ebay.com/itm/820434918085
 • Price Raised: Bally Asha Leather High-Top Sneakers Black… (US 4.5, 5, 5.5, 6, 7) https://www.ebay.com/itm/820434918546
 • Price Raised: Bally Asaka Leather Low-Top Sneakers Black… (US 5) https://www.ebay.com/itm/820434858603
 • Price Raised: Bally Lyder Zebra Print Hair Calf Sneakers… (US 8.5) https://www.ebay.com/itm/820434608448
 • Price Raised: Burberry Bubble Lace-Up Sneakers Clay Women's… (US 8) https://www.ebay.com/itm/820434609256
 • Price Lowered 3%: Off-White Vibe Arrow Skate Long Sleeve T-Shirt… (US XS) https://www.ebay.com/itm/820543726507
 • Price Lowered 3%: Palm Angels Classic Logo Oversized T-Shirt… (all 2 sizes) https://www.ebay.com/itm/820543726612
-• Price Lowered 3%: Palm Angels Cotton Graphic T-Shirt White New (US XS) https://www.ebay.com/itm/820543726718
-• Price Lowered 3%: Junya Watanabe BerBerJin David Bowie T-Shirt… (all 2 sizes) https://www.ebay.com/itm/820541462434
 • Price Lowered 3%: Off-White Roll-Top Backpack Black New () https://www.ebay.com/itm/820541462598
 • Price Lowered 3%: Ferragamo Demi Leather Summer Loafers Black New (US 6.5) https://www.ebay.com/itm/820414642767
-• Taken Off Sale: Autry Medalist Low Top Sneakers White/Red New (US 8) https://www.ebay.com/itm/820466431889
-• Taken Off Sale: Bally Santa Ana Suede Low Top Sneakers Deserto… (US 6) https://www.ebay.com/itm/820415043820
-• Taken Off Sale: Bally Ginny Chunky Chelsea Boots Silver/Black… (US 5.5) https://www.ebay.com/itm/820440204520
 • Kept Off Sale: Gucci Tennis 1977 White Green Red Leather Low… (US 11, 11.5, 12, 13) https://www.ebay.com/itm/820531375926
 • Kept Off Sale: Gucci Horsebit Loafers Black Leather New (US 10.5, 12) https://www.ebay.com/itm/820531376077
 • Kept Off Sale: Gucci Driver Horsebit Green Suede Driving Shoes… (US 7.5, 8, 8.5, 9.5, 11) https://www.ebay.com/itm/820531376223
@@ -554,6 +532,7 @@ Also changed:
 • Kept Off Sale: Ferragamo Fiorello Gancini Ornament Moccasins… (US 10) https://www.ebay.com/itm/820428186729
 • Kept Off Sale: Bally Marlys Leather Low-Top Sneakers Poudre… (US 5) https://www.ebay.com/itm/820429839969
 • Kept Off Sale: Ferragamo Leather Ankle Boots with Contrast… (US 11) https://www.ebay.com/itm/820429841982
+• Kept Off Sale: Bally Bienne Bise Leather Trainers Black… (US 4.5) https://www.ebay.com/itm/820429894341
 • Kept Off Sale: Bally Comiss Calf Embossed High-Top Sneakers… (US 6) https://www.ebay.com/itm/820429894509
 • Kept Off Sale: Jimmy Choo Eh/P Florent Low-Top Trainers… (US 4.5) https://www.ebay.com/itm/820429934053
 • Kept Off Sale: Roberto Cavalli Jaguar Print Mirror Snake… (US 7) https://www.ebay.com/itm/820429934797
