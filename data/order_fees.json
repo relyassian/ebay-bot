@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T19:10:12.628256+00:00",
+ "checked": "2026-12-30T20:22:04.191095+00:00",
  "orders": [
   {
    "order": "23-15364-04589",
@@ -273,10 +273,11 @@
   },
   {
    "order": "03-15574-27858",
-   "total": "334.31",
+   "total": "318.4",
    "status": "Completed",
    "fees": {
     "FeeOrCreditAmount": [
+     "0.0",
      "0.0"
     ]
    },
@@ -314,10 +315,20 @@
     },
     "paymentSummary": {
      "totalDueSeller": {
-      "value": "272.03",
+      "value": "258.43",
       "currency": "USD"
      },
-     "refunds": [],
+     "refunds": [
+      {
+       "refundDate": "2026-12-30T19:13:43.281Z",
+       "amount": {
+        "value": "13.6",
+        "currency": "USD"
+       },
+       "refundStatus": "REFUNDED",
+       "refundReferenceId": "5393477592"
+      }
+     ],
      "payments": [
       {
        "paymentMethod": "EBAY",
