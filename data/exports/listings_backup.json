@@ -1,5 +1,5 @@
 {
- "exported": "2026-12-30T22:41:27Z",
+ "exported": "2026-12-30T23:10:31Z",
  "count": 457,
  "items": [
   {
@@ -1115,8 +1115,8 @@
     },
     {
      "US Shoe Size": "10",
-     "price": 1059.99,
-     "available": 0
+     "price": 1169.99,
+     "available": 1
     },
     {
      "US Shoe Size": "10.5",
@@ -1280,7 +1280,7 @@
     {
      "US Shoe Size": "7.5",
      "price": 529.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "8",
@@ -1480,7 +1480,7 @@
     {
      "US Shoe Size": "10",
      "price": 799.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10.5",
@@ -2436,22 +2436,22 @@
    "sizes": [
     {
      "US Shoe Size": "4.5",
-     "price": 135.99,
+     "price": 139.99,
      "available": 1
     },
     {
      "US Shoe Size": "5.5",
-     "price": 135.99,
+     "price": 169.99,
      "available": 0
     },
     {
      "US Shoe Size": "6.5",
-     "price": 135.99,
+     "price": 169.99,
      "available": 0
     },
     {
      "US Shoe Size": "7.5",
-     "price": 135.99,
+     "price": 169.99,
      "available": 0
     }
    ],
@@ -2655,7 +2655,7 @@
     {
      "US Shoe Size": "5",
      "price": 169.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -3765,7 +3765,7 @@
     {
      "US Shoe Size": "11",
      "price": 669.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "5.5",
@@ -4888,7 +4888,7 @@
     {
      "US Shoe Size": "7.5",
      "price": 269.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "8.5",
@@ -4925,7 +4925,7 @@
    "category_name": "Clothing, Shoes & Accessories:Women:Women's Shoes:Athletic Shoes",
    "condition": "New with box",
    "sku": null,
-   "price": "199.99",
+   "price": "209.99",
    "specifics": {
     "Brand": [
      "Bally"
@@ -4950,12 +4950,12 @@
     {
      "US Shoe Size": "4.5",
      "price": 249.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "5.5",
-     "price": 199.99,
-     "available": 0
+     "price": 209.99,
+     "available": 1
     }
    ],
    "photos": [
@@ -5012,7 +5012,7 @@
     {
      "US Shoe Size": "6",
      "price": 249.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "9.5",
@@ -5144,7 +5144,7 @@
     {
      "US Shoe Size": "5.5",
      "price": 169.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "6",
@@ -5280,7 +5280,7 @@
     {
      "US Shoe Size": "5",
      "price": 359.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -5411,7 +5411,7 @@
     {
      "US Shoe Size": "10",
      "price": 1099.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "11",
@@ -5431,7 +5431,7 @@
     {
      "US Shoe Size": "9",
      "price": 1099.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -5572,7 +5572,7 @@
     {
      "US Shoe Size": "7",
      "price": 399.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "8",
@@ -5927,7 +5927,7 @@
     {
      "US Shoe Size": "10",
      "price": 209.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "6",
@@ -5937,12 +5937,12 @@
     {
      "US Shoe Size": "8",
      "price": 209.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "8.5",
      "price": 209.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "9.5",
@@ -6318,7 +6318,7 @@
     {
      "US Shoe Size": "4.5",
      "price": 349.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "5",
@@ -6531,7 +6531,7 @@
     {
      "US Shoe Size": "7",
      "price": 279.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -6664,7 +6664,7 @@
     {
      "US Shoe Size": "7",
      "price": 209.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -6722,7 +6722,7 @@
     {
      "US Shoe Size": "7",
      "price": 239.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -6787,7 +6787,7 @@
     {
      "US Shoe Size": "7",
      "price": 249.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "8",
@@ -7077,7 +7077,7 @@
     {
      "US Shoe Size": "9.5",
      "price": 349.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -7204,7 +7204,7 @@
     {
      "US Shoe Size": "6.5",
      "price": 329.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "8.5",
@@ -7268,7 +7268,7 @@
     {
      "US Shoe Size": "7",
      "price": 449.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "7.5",
@@ -7979,8 +7979,8 @@
     },
     {
      "US Shoe Size": "8.5",
-     "price": 379.99,
-     "available": 0
+     "price": 399.99,
+     "available": 1
     },
     {
      "US Shoe Size": "9",
@@ -10296,7 +10296,7 @@
     {
      "US Shoe Size": "4",
      "price": 439.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "5",
@@ -10487,7 +10487,7 @@
     {
      "US Shoe Size": "11",
      "price": 319.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "12",
@@ -10913,7 +10913,7 @@
     {
      "US Shoe Size": "5.5",
      "price": 469.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "9.5",
@@ -11202,8 +11202,8 @@
    "sizes": [
     {
      "US Shoe Size": "5",
-     "price": 189.99,
-     "available": 0
+     "price": 209.99,
+     "available": 1
     },
     {
      "US Shoe Size": "5.5",
@@ -11213,7 +11213,7 @@
     {
      "US Shoe Size": "6",
      "price": 189.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "7",
@@ -11280,12 +11280,12 @@
     {
      "US Shoe Size": "5",
      "price": 199.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "5.5",
      "price": 199.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "6",
@@ -11347,7 +11347,7 @@
     {
      "US Shoe Size": "4.5",
      "price": 329.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "5.5",
@@ -11642,17 +11642,17 @@
     {
      "US Shoe Size": "5",
      "price": 159.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "6",
-     "price": 149.99,
-     "available": 0
+     "price": 169.99,
+     "available": 1
     },
     {
      "US Shoe Size": "6.5",
-     "price": 149.99,
-     "available": 0
+     "price": 169.99,
+     "available": 1
     },
     {
      "US Shoe Size": "7.5",
@@ -11787,23 +11787,23 @@
    "sizes": [
     {
      "US Shoe Size": "4.5",
-     "price": 129.99,
-     "available": 0
+     "price": 139.99,
+     "available": 1
     },
     {
      "US Shoe Size": "5",
-     "price": 189.99,
-     "available": 0
+     "price": 209.99,
+     "available": 1
     },
     {
      "US Shoe Size": "5.5",
-     "price": 129.99,
-     "available": 0
+     "price": 139.99,
+     "available": 1
     },
     {
      "US Shoe Size": "6",
-     "price": 169.99,
-     "available": 0
+     "price": 189.99,
+     "available": 1
     },
     {
      "US Shoe Size": "6.5",
@@ -11812,8 +11812,8 @@
     },
     {
      "US Shoe Size": "7",
-     "price": 169.99,
-     "available": 0
+     "price": 179.99,
+     "available": 1
     }
    ],
    "photos": [
@@ -11870,17 +11870,17 @@
     {
      "US Shoe Size": "4.5",
      "price": 179.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "5.5",
      "price": 179.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "6.5",
      "price": 179.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "8.5",
@@ -11890,7 +11890,7 @@
     {
      "US Shoe Size": "9.5",
      "price": 179.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -11960,7 +11960,7 @@
     {
      "US Shoe Size": "6",
      "price": 279.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -12017,7 +12017,7 @@
     {
      "US Shoe Size": "5.5",
      "price": 349.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "6.5",
@@ -12089,7 +12089,7 @@
     {
      "US Shoe Size": "5",
      "price": 259.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "5.5",
@@ -13554,7 +13554,7 @@
     {
      "US Shoe Size": "5.5",
      "price": 679.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -15922,27 +15922,27 @@
     {
      "US Shoe Size": "6",
      "price": 749.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "7",
      "price": 749.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "8",
      "price": 749.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "9",
      "price": 789.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10",
      "price": 749.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -16515,7 +16515,7 @@
     {
      "US Shoe Size": "9",
      "price": 1049.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -17025,7 +17025,7 @@
     {
      "US Shoe Size": "9",
      "price": 699.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -17439,32 +17439,32 @@
     {
      "US Shoe Size": "7",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "11.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "12",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "13",
      "price": 199.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -17755,7 +17755,7 @@
     {
      "US Shoe Size": "7",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "7.5",
@@ -17800,12 +17800,12 @@
     {
      "US Shoe Size": "11.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "12",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "13",
@@ -18111,7 +18111,7 @@
     {
      "US Shoe Size": "8.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "9",
@@ -18131,22 +18131,22 @@
     {
      "US Shoe Size": "10.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "11",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "11.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "12",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "13",
@@ -18345,7 +18345,7 @@
     {
      "US Shoe Size": "8.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "9",
@@ -18360,12 +18360,12 @@
     {
      "US Shoe Size": "10.5",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "11",
      "price": 199.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "12",
@@ -18437,7 +18437,7 @@
     {
      "US Shoe Size": "8",
      "price": 219.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "8.5",
@@ -18457,7 +18457,7 @@
     {
      "US Shoe Size": "10",
      "price": 219.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10.5",
@@ -18549,12 +18549,12 @@
     {
      "US Shoe Size": "9",
      "price": 219.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "11",
      "price": 219.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -18613,12 +18613,12 @@
     {
      "US Shoe Size": "7",
      "price": 279.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "11",
      "price": 279.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -18685,12 +18685,12 @@
     {
      "US Shoe Size": "6.5",
      "price": 549.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "7",
      "price": 549.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -18752,7 +18752,7 @@
     {
      "US Shoe Size": "12",
      "price": 549.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -18881,12 +18881,12 @@
     {
      "US Shoe Size": "6",
      "price": 299.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "7",
      "price": 299.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -18973,7 +18973,7 @@
     {
      "US Shoe Size": "12",
      "price": 299.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -19032,7 +19032,7 @@
     {
      "US Shoe Size": "6",
      "price": 409.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "6.5",
@@ -19047,17 +19047,17 @@
     {
      "US Shoe Size": "8",
      "price": 409.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "8.5",
      "price": 409.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10.5",
      "price": 409.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -19193,7 +19193,7 @@
     {
      "US Shoe Size": "7",
      "price": 269.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "8",
@@ -19203,12 +19203,12 @@
     {
      "US Shoe Size": "9",
      "price": 269.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10",
      "price": 269.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -19611,12 +19611,12 @@
     {
      "US Shoe Size": "8",
      "price": 259.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "9",
      "price": 259.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "10",
@@ -19626,12 +19626,12 @@
     {
      "US Shoe Size": "11",
      "price": 259.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "12",
      "price": 259.99,
-     "available": 1
+     "available": 0
     },
     {
      "US Shoe Size": "13",
@@ -20135,17 +20135,17 @@
     {
      "US Shoe Size": "9",
      "price": 249.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "10",
      "price": 249.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "11",
      "price": 249.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "12",
@@ -20155,7 +20155,7 @@
     {
      "US Shoe Size": "13",
      "price": 249.99,
-     "available": 0
+     "available": 1
     }
    ],
    "photos": [
@@ -20301,22 +20301,22 @@
     {
      "US Shoe Size": "8",
      "price": 269.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "9",
      "price": 269.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "10",
      "price": 269.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "11",
      "price": 269.99,
-     "available": 0
+     "available": 1
     },
     {
      "US Shoe Size": "12",
@@ -31751,7 +31751,7 @@
     {
      "US Shoe Size": "7",
      "price": 229.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
@@ -32240,7 +32240,7 @@
     {
      "US Shoe Size": "6",
      "price": 319.99,
-     "available": 1
+     "available": 0
     }
    ],
    "photos": [
