@@ -157,7 +157,7 @@ def test_rack_shoes_never_promise_a_box():
             "sizes": [{"us": "8", "url": "https://www.nordstromrack.com/s/x/1"}]}
     assert box_not_guaranteed(base)
     d = build_description(base, [])
-    assert "New without box" in d and "Original box</li>" not in d and "With original box" not in d
+    assert "box" not in d.lower() and "Brand new, never worn" in d   # condition field says New without box (Rafael Dec 30)
     other = dict(base, sizes=[{"us": "8", "url": "https://www.jomashop.com/x"}])
     assert not box_not_guaranteed(other) and "With original box" in build_description(other, [])
     assert not box_not_guaranteed(dict(base, category="belt"))
