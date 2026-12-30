@@ -221,12 +221,35 @@ def _rows(pairs: list[tuple[str, str]]) -> str:
                    f"<td style='{_CSS['td']}'>{html.escape(str(v))}</td></tr>" for k, v in pairs if v)
 
 
+AG_MIN_PRICE = 500   # eBay: non-sneaker shoes need $500+ (sneakers vary by brand, so don't promise below it)
+AG_SENTENCES = (
+    " Every pair is inspected by eBay's Authenticity Guarantee before it reaches you.",
+    " Because this is a luxury item, it first goes to eBay's independent authenticators, who inspect it "
+    "and then send it on to you.",
+)
+
+
+def ag_eligible(prices) -> bool:
+    """True only when every price is known and at least AG_MIN_PRICE."""
+    known = [float(p or 0) for p in prices]
+    return bool(known) and min(known) >= AG_MIN_PRICE
+
+
+def strip_ag_claim(description: str) -> str:
+    """Remove the Authenticity Guarantee badge and sentences from an existing description."""
+    for text in AG_SENTENCES:
+        for variant in (text, text.replace("'", "&#x27;"), text.replace("'", "&#39;")):
+            description = description.replace(variant, "")
+    return re.sub(r"<span[^>]*>eBay Authenticity Guarantee</span>", "", description, flags=re.I)
+
+
 def build_description(c: dict, sizes: list[SizeLine]) -> str:
     """Professional, mobile-friendly description. Only facts from the candidate file (verified) are shown."""
     e, cat = html.escape, c["category"]
     shoe = cat in SHOES
     box = "original box" if shoe else "original packaging"
-    badges = ["Brand new", f"With {box}"] + (["eBay Authenticity Guarantee"] if shoe else []) + ["Free shipping"]
+    ag = shoe and ag_eligible([s.price for s in sizes] or [c.get("price")])
+    badges = ["Brand new", f"With {box}"] + (["eBay Authenticity Guarantee"] if ag else []) + ["Free shipping"]
     details = [("Brand", c["brand"]), ("Model", c["model"]), ("Colour", c.get("colorway") or c.get("color")),
 ("Material", c.get("upper_material")),
                ("Made in", c.get("made_in")),
@@ -242,7 +265,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
     _mat = (c.get("upper_material") or "").lower()
     intro = (f"Brand new {c['brand']} {c['model']}" + (f" in {c.get('colorway') or c.get('color')}" if (c.get('colorway') or c.get('color')) else "")
              + (f", {dept(c).lower()}'s {_kind}" if shoe and _kind else "") + (f" with a {_mat} upper" if shoe and _mat else "")
-             + f". Never worn, with the {box}." + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if shoe else ""))
+             + f". Never worn, with the {box}." + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if ag else ""))
     out.insert(len(out), f"<p style='{_CSS['p']}margin-top:14px;'>{e(intro)}</p>")
     if c.get("highlights"):       # verified product features only (from the brand/store page)
         out += [f"<h2 style='{_CSS['h2']}'>Highlights</h2><ul style='font-size:14px;padding-left:18px;margin:0;'>"]
@@ -276,7 +299,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
     days = c.get("handling_days", 3)
     ship = (f"Free shipping. Ships within {days} business days. Because this is a luxury item, it first goes to "
             "eBay's independent authenticators, who inspect it and then send it on to you."
-            if shoe else f"Free shipping. Ships within {days} business days.")
+            if ag else f"Free shipping. Ships within {days} business days.")
     out += [f"<h2 style='{_CSS['h2']}'>Shipping</h2><p style='{_CSS['p']}'>{ship}</p>",
             f"<h2 style='{_CSS['h2']}'>Questions</h2><p style='{_CSS['p']}'>Message us any time before you buy: "
             "sizing, details, extra photos. We reply quickly.</p>",

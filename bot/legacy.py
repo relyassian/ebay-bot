@@ -27,7 +27,8 @@ def native(us: str, system: str) -> str:
 def item_xml(snap: dict, c: dict) -> str:
     sizes = [next(iter(s.values())) for s in snap["sizes"] if s]
     sizes.sort(key=float)
-    lines = [SizeLine(u, native(u, c["size_system"]), 0, 0, "", "", 0, "") for u in sizes]
+    price = min([float(s.get("price") or 0) for s in snap["sizes"]] or [float(snap.get("price") or 0)])
+    lines = [SizeLine(u, native(u, c["size_system"]), price, 0, "", "", 0, "") for u in sizes]
     c = dict(c, handling_days=int(snap.get("dispatch_days") or c.get("handling_days", 3)))
     specifics = {k: list(v) for k, v in snap["specifics"].items()}
     specifics.pop("Style Code", None)          # never shown on eBay
