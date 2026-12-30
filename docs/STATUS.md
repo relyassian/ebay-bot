@@ -8,6 +8,13 @@ _Old chat = claude.ai chat `9ad43b66-8fb8-4bc1-99c9-04cade988b93` ("eBay Arbitra
 - Label not bought. When the pair arrives: get box weight/size from Rafael, pick cheapest service (ship-from = NJ if dropped off there). About $53-56 profit.
 - Watch relyassian for GOAT tracking.
 
+## Research run 2026-12-30 ~12:58pm-1:40pm ET (scheduled, cloud + Mac built-in browser) - PART E + C only; A, B, D (partial) skipped
+- Guard passed (newest row Dec 29 21:02Z). Mac browser reachable; Desktop STATUS copy not read (no connected folder).
+- Jomashop (Part E): all 231 keys read per size via productDetail (~13 min, 1.7s apart, 0 read errors). BF45 coupon STILL ON: 210 of 301 men's items has_coupon=1 (category page 6 errored, list partial). Cost = variant plp now_price. Versus Dec 29 rows: 398 priced sizes unchanged, 0 cheaper, 0 pricier, 0 back in stock, 4 newly sold out (rows blanked: 820428186674 s7.5, 820429841982 s11, 820429894341 s4.5, 820531434383 s10). Width-labelled sizes (EE/EEE) still ignored; "N D" read as plain N.
+- Part C: Gmail (elyassianventures) no promo emails from tracked stores in 7 days (only a Google Ads promo); promos.yaml unchanged.
+- Part D: category scan only (no eBay comps, no candidates written: AmountLimitRemaining still $0.00, so nothing could be listed anyway). ~100 untracked men's items at <=40% of MSRP, mostly Ferragamo/Bally/Roberto Cavalli/Kenzo/Autry/Reebok; same families as Dec 29 leads.
+- NOT checked today: GOAT/StockX, Cettire, Nordstrom Rack, Farfetch, END, SSENSE, Mytheresa, Neiman Last Call, Luisaviaroma, Century 21, Yoox, Italist, Nugnes, Antonioli. Part B skipped (limit $0).
+
 ## Research run 2026-12-29 ~6:41am-7:35am ET (scheduled, cloud + Mac built-in browser) - PART E + C only; A, B, D (partial) skipped
 - Guard passed (newest row Dec 28 21:01Z). Mac browser reachable; Desktop STATUS copy not read (no connected folder).
 - Jomashop (Part E): all 231 keys read per size via productDetail (~35 min, 0 read errors). BF45 coupon STILL ON: 220 of 310 men's items has_coupon=1 (category page 6 errors, list partial). 17 keys with width-labelled sizes (D/E/EE/EEE/M) left untouched, as before. Versus Dec 28 rows: 612 rows unchanged in price, 3 newly sold out (rows blanked: 820415043820 s6, 820440204520 s5.5, 820466431889 s8), 0 cheaper, 0 pricier, 0 back in stock.
