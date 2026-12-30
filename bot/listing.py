@@ -269,7 +269,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
 ("Material", c.get("upper_material")),
                ("Made in", c.get("made_in")),
                ("Brand's retail price", f"${float(c['retail_price']):,.0f}" if c.get("retail_price") else ""),
-               ("Condition", "New without box, never worn" if no_box else f"New with {box}, never worn")]
+               ("Condition", "Brand new, never worn" if no_box else f"New with {box}, never worn")]
     out = [f"<div style='{_CSS['wrap']}'>",
            f"<p style='{_CSS['brand']}'>{e(c['brand'])}</p>",
            f"<h1 style='{_CSS['h1']}'>{e(c['model'])}</h1>",
@@ -280,7 +280,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
     _mat = (c.get("upper_material") or "").lower()
     intro = (f"Brand new {c['brand']} {c['model']}" + (f" in {c.get('colorway') or c.get('color')}" if (c.get('colorway') or c.get('color')) else "")
              + (f", {dept(c).lower()}'s {_kind}" if shoe and _kind else "") + (f" with a {_mat} upper" if shoe and _mat else "")
-             + (". Never worn. The original box is not included." if no_box else f". Never worn, with the {box}.") + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if ag else ""))
+             + (". Never worn." if no_box else f". Never worn, with the {box}.") + (" Every pair is inspected by eBay's Authenticity Guarantee before it reaches you." if ag else ""))
     out.insert(len(out), f"<p style='{_CSS['p']}margin-top:14px;'>{e(intro)}</p>")
     if c.get("highlights"):       # verified product features only (from the brand/store page)
         out += [f"<h2 style='{_CSS['h2']}'>Highlights</h2><ul style='font-size:14px;padding-left:18px;margin:0;'>"]
@@ -307,7 +307,7 @@ def build_description(c: dict, sizes: list[SizeLine]) -> str:
         out += [f"<h2 style='{_CSS['h2']}'>Size guide</h2>",
                 f"<p style='{_CSS['p']}'>Belt sizes are as the brand marks them (usually cm, measured to the middle hole). "
                 f"Available: {e(', '.join(s.us for s in sizes))}.</p>"]
-    included = ["The shoes (original box not included)"] if no_box else c.get("included") or [f"The item, in its {box}"]
+    included = ["The shoes"] if no_box else c.get("included") or [f"The item, in its {box}"]
     out += [f"<h2 style='{_CSS['h2']}'>What's included</h2>",
             "<ul style='font-size:14px;padding-left:18px;margin:0;'>"
             + "".join(f"<li>{e(i)}</li>" for i in included) + "</ul>"]
