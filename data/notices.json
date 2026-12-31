@@ -1013,5 +1013,10 @@
   "kind": "problem",
   "text": "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6: eBay rejected the draft: Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a v",
   "at": "2026-12-30T23:44:53+00:00"
+ },
+ {
+  "kind": "problem",
+  "text": "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326: eBay rejected the draft: Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a",
+  "at": "2026-12-31T04:26:09+00:00"
  }
 ]

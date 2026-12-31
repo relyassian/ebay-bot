@@ -451,8 +451,18 @@ market: 820544814557 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACC
 market: 820544814610 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
 market: 820544814644 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
 market: 820544814676 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
+market: 820545393205 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
+market: 820545393274 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
+market: 820545393364 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
+market: 820545393425 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
+market: 820545393473 browse 429: { "errors": [ { "errorId": 2001, "domain": "ACCESS", "category": "REQUEST", "message": "Too many requests.", "longMessage": "The request limit has been reached for the resource." } ] }
 Price check skipped: eBay returned no data (quota?). Kept the previous numbers.
 Out-of-stock option ON (confirmed).
+shipto 820545393205: opened to Worldwide
+shipto 820545393274: opened to Worldwide
+shipto 820545393364: opened to Worldwide
+shipto 820545393425: opened to Worldwide
+shipto 820545393473: opened to Worldwide
 SYNC ERRORS:
 820544814509: couldn't open it to other countries (ReviseFixedPriceItem failed: ["The resolution for provided picture(s) does not meet eBay's Picture Policy requirements. Please only use pictures that are at least 500 pixels on the longest side."])
 820532853966: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Tennis 1977 White Green Red Leather Low Top Sneakers Men's Authentic New (820531375926). We don)
@@ -461,42 +471,59 @@ SYNC ERRORS:
 820484506657: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Ace GG Embossed Low Top Sneakers Black Leather Men's Authentic New (820476914027). We don't all)
 📋 Daily eBay check · Wed Dec 30
 
-What I did: put 21 listings back on sale; raised the price a little on 18 listings because the store got pricier; kept 36 off sale until a 2nd store has them; made 32 changes you approved.
+What I did: raised the price a little on 14 listings because the store got pricier; lowered the price 3% on 2 listings that hadn't sold in a week; kept 36 off sale until a 2nd store has them; made 49 changes you approved.
 Nothing for you to do.
 
 Changes you approved:
-• Ferragamo Clayton Low-Cut Sneakers White Suede…: 1 size(s) updated
-• Ferragamo Fiorello Gancini Ornament Moccasins…: 1 size(s) updated
-• Bally Marlys Leather Low-Top Sneakers Poudre…: 1 size(s) updated
-• Ferragamo Leather Ankle Boots with Contrast…: 1 size(s) updated
-• Bally Bienne Bise Leather Trainers Black…: 1 size(s) updated
-• Bally Comiss Calf Embossed High-Top Sneakers…: 1 size(s) updated
-• Jimmy Choo Eh/P Florent Low-Top Trainers…: 1 size(s) updated
-• Roberto Cavalli Jaguar Print Mirror Snake…: 1 size(s) updated
-• Roberto Cavalli Low Top Sneakers with Contrast…: 1 size(s) updated
-• Bally Daily Emblem Suede Leather Loafers…: 1 size(s) updated
-• Jimmy Choo Osaka Crystal Buckle Low-Top…: 1 size(s) updated
-• Roberto Cavalli Animal Print Sneakers Leopard…: 1 size(s) updated
-• Bally Gioele Leather and Recycled Polyester…: 1 size(s) updated
-• Bally Katy Patent Leather Long Boots…: 1 size(s) updated
-• Bally Black Leather Plume Moccasin New: 5 size(s) updated
-• Ferragamo Cosma Gancini Slip-On Sneakers Black…: 1 size(s) updated
-• Bruno Magli Domenico Leather Low Top Sneakers…: 6 size(s) updated
-• Bruno Magli Magnifico Leather Low Top Sneakers…: 3 size(s) updated
-• Bruno Magli Magnifico Leather Low Top Sneakers…: 5 size(s) updated
-• Bruno Magli Magnifico Leather Low Top Sneakers…: 3 size(s) updated
-• Bruno Magli Magnifico Slip-On Leather Loafers…: 2 size(s) updated
-• Bruno Magli Ricci Leather Oxfords Cognac New: 2 size(s) updated
-• Canali Easy On Suede and Leather Low Top…: 2 size(s) updated
-• Ferragamo Cassio High Top Leather Sneakers…: 2 size(s) updated
-• Ferragamo Cassio High Top Leather Sneakers…: 1 size(s) updated
-• Ferragamo Lunar Paneled Slip-On Sneakers Blue…: 2 size(s) updated
-• Ferragamo Lunar Paneled Slip-On Sneakers Red New: 1 size(s) updated
-• Ferragamo Nima Knit Gancini Sneakers Red New: 4 size(s) updated
-• Off-White Arrow Vulc Canvas High Top Sneakers…: 3 size(s) updated
-• Roberto Cavalli Broome Leather Combat Boots…: 4 size(s) updated
-• Bally Karl Low Top Leather Sneakers White New: 1 size(s) updated
-• Jimmy Choo Marti Reverse Velvet Suede Loafers…: 1 size(s) updated
+• Bruno Magli Domenico Leather Low Top Sneakers…: updated
+• Bruno Magli Domenico Leather Low Top Sneakers…: updated
+• Bruno Magli Domenico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Slip-On Leather Loafers…: updated
+• Bruno Magli Ricci Leather Oxfords Cognac New: updated
+• Canali Easy On Suede and Leather Low Top…: updated
+• Ferragamo Cassio High Top Leather Sneakers…: updated
+• Ferragamo Lunar Paneled Slip-On Sneakers Blue…: updated
+• Ferragamo Lunar Paneled Slip-On Sneakers Red New: updated
+• Ferragamo Nima Knit Gancini Sneakers Red New: updated
+• Givenchy TK-360 Knit Sneakers Off White New: updated
+• Off-White Arrow Vulc Canvas High Top Sneakers…: updated
+• Off-White Arrow Vulc Canvas High Top Sneakers…: updated
+• Roberto Cavalli Bit Leather Loafers Black New: updated
+• Roberto Cavalli Broome Leather Chelsea Boots…: updated
+• Roberto Cavalli Broome Leather Chelsea Boots…: updated
+• Roberto Cavalli Broome Leather Combat Boots…: updated
+• Roberto Cavalli Broome Leather Combat Boots…: updated
+• Roberto Cavalli Class Logo Low Top Sneakers…: updated
+• Roberto Cavalli Class Logo Low Top Sneakers…: updated
+• Roberto Cavalli Crip Bit Leather Loafers Black…: updated
+• Roberto Cavalli Crip Leather Chelsea Boots…: updated
+• Roberto Cavalli Knit and Leather Low Top…: updated
+• Roberto Cavalli Knit and Leather Low Top…: updated
+• Roberto Cavalli Lug Sole Leather Loafers Black…: updated
+• Stuart Weitzman Arden Chelsea Boots Black New: updated
+• Stuart Weitzman Arden Chelsea Boots Tan/Black…: updated
+• Bally Merry Leather High Top Sneakers Red/Black…: updated
+• Ferragamo Lulio Low Top Sneakers Blue New: updated
+• Bruno Magli Flex Bit Loafers Brown Leather New: updated
+• Bruno Magli Magnifico Gore Leather Slip On…: updated
+• Bruno Magli Domenico Leather Low Top Sneakers…: updated
+• Bruno Magli Magnifico Gore Leather Slip On…: updated
+• Bruno Magli Magnifico Gore Leather Slip On…: updated
+• Bruno Magli Magnifico Gore Leather Slip On…: updated
+• Bruno Magli Reggio Oxford Loafers Dark Brown…: updated
+• Bruno Magli Flex Bit Loafers Black Leather New: updated
+• Bruno Magli Flex Derby Black New: updated
+• Bruno Magli Reggio Derby Black New: updated
+• Bruno Magli Reno Derby Black New: updated
+• Bruno Magli Reno Derby Dark Brown New: updated
+• Ferragamo Forbes Leather Driving Loafers Red…: updated
+• Tod's Ideal Suede Chukka Boots Dark Brown New: updated
 
 ⚠️ Couldn't update 5 listing(s); I'm looking into it:
 • 820544814509: couldn't open it to other countries (ReviseFixedPriceItem failed: ["The resolution for provided picture(s) does not meet eBay's Picture Policy req
@@ -504,46 +531,23 @@ Changes you approved:
 • 820532854003: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Hors
 • 820527809849: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Burberry T
 • 820484506657: couldn't open it to other countries (ReviseFixedPriceItem failed: ["It looks like this listing is for an item you already have on eBay: Gucci Ace 
-{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/rywAAeSwcEJrETxa/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Bahati Calf Suede Sneakers Black/Blush…\nSizes: US 7.5 · you'd make $91\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429894248"}
-{'photo': 'https://i.ebayimg.com/00/s/MTIwMFgxMjAw/z/lEQAAeSw~PdrETxj/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Fridia Leather Low-Top Sneakers Blanc…\nSizes: US 5.5 · you'd make $54\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429894768"}
-{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxNjAw/z/tEcAAeSw4rtrETxk/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBally Mikki Leather Low-Top Sneakers…\nSizes: US 5 · you'd make $134\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429894981"}
-{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/hkEAAeSwPVFrETxr/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nBottega Orbit Technical Runner Sneakers…\nSizes: US 9, 10 · you'd make $237–$274\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429895188"}
-{'photo': 'https://i.ebayimg.com/00/s/OTAwWDkwMA==/z/ri0AAeSw1LNrETxx/$_1.JPG?set_id=8800005007', 'text': "✅ BACK ON SALE\nCommon Projects Track Premium Sneakers Coffee…\nSizes: US 7 · you'd make $150\n\nWhy: A store has it in stock at a price that still makes you $100+.\nhttps://www.ebay.com/itm/820429895485"}
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxMDQz/z/uGAAAeSwoTVrKSSO/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nBruno Magli Reggio Oxford Loafers Dark Brown…\nSizes: all 9 sizes · now from $259.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820508881065"}
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxMDQz/z/nvEAAeSw1gFrJn-n/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nBruno Magli Domenico Leather Low Top Sneakers…\nSizes: all 12 sizes · now from $179.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820501003936"}
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxMDQz/z/i60AAeSwCrNrJn-p/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nBruno Magli Magnifico Gore Leather Slip On…\nSizes: all 12 sizes · now from $199.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820501003981"}
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxMDQz/z/6TYAAeSwlQ5rI9xn/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nBruno Magli Flex Bit Loafers Brown Leather New\nSizes: all 3 sizes · now from $309.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820492859985"}
+{'photo': 'https://i.ebayimg.com/00/s/MTYwMFgxMDQz/z/mwoAAeSwCg5rI9xq/$_1.JPG?set_id=8800005007', 'text': "📈 PRICE RAISED\nBruno Magli Magnifico Gore Leather Slip On…\nSizes: all 9 sizes · now from $199.99\n\nWhy: The store's price went up, so I raised it a little to keep you at $100+ profit (you said small changes don't need your OK).\nhttps://www.ebay.com/itm/820492860147"}
 Also changed:
-• Back On Sale: Kenzo Dome Mixed Wool Low Top Sneakers Rose New (US 8, 8.5, 10) https://www.ebay.com/itm/820429896179
-• Back On Sale: Roberto Cavalli Animal-Print Low-Top Sneakers… (US 7) https://www.ebay.com/itm/820429934527
-• Back On Sale: Roberto Cavalli Logo-Print High-Top Sneakers… (US 7) https://www.ebay.com/itm/820429934873
-• Back On Sale: Roberto Cavalli Knit and Leather Low Top… (US 9, 10, 11, 13) https://www.ebay.com/itm/820448322003
-• Back On Sale: Roberto Cavalli Lug Sole Leather Loafers Black… (US 8, 9, 10, 11) https://www.ebay.com/itm/820448322061
-• Back On Sale: Fendi Flow FF Jacquard Slip-On Sneakers… (US 9) https://www.ebay.com/itm/820444329562
-• Back On Sale: Axel Arigato Dice-A Low-Top Sneakers… (US 5) https://www.ebay.com/itm/820434918085
-• Back On Sale: Bally Bitti Nubuck Leather Sneakers Blue Sky… (US 4.5, 5.5, 6.5, 9.5) https://www.ebay.com/itm/820434918772
-• Back On Sale: Bally Fridia Leather Low-Top Sneakers Black… (US 6) https://www.ebay.com/itm/820434918974
-• Back On Sale: Bally Glendy Leather Low-Top Sneakers Ink/Blue… (US 5.5) https://www.ebay.com/itm/820434919120
-• Back On Sale: Bally Wiera White Leather Low-top Sneakers… (US 5) https://www.ebay.com/itm/820434919258
-• Back On Sale: Bally Asaka Leather Low-Top Sneakers Black… (US 6) https://www.ebay.com/itm/820434858603
-• Back On Sale: Bally Athyna Calf Suede Low-Top Sneakers… (US 5, 5.5) https://www.ebay.com/itm/820434858685
-• Back On Sale: Bally Biara Woven Leather Low-Top Sneakers… (US 4.5) https://www.ebay.com/itm/820434858782
-• Back On Sale: Bally Dean Fabric and Leather Sneakers Dusty… (US 6.5) https://www.ebay.com/itm/820434607776
-• Back On Sale: Bally Delisa Black Leather Loafers Women's New (US 7) https://www.ebay.com/itm/820434607845
-• Price Raised: Bruno Magli Reggio Oxford Loafers Dark Brown… (all 9 sizes) https://www.ebay.com/itm/820508881065
-• Price Raised: Bruno Magli Domenico Leather Low Top Sneakers… (all 12 sizes) https://www.ebay.com/itm/820501003936
-• Price Raised: Bruno Magli Magnifico Gore Leather Slip On… (all 12 sizes) https://www.ebay.com/itm/820501003981
-• Price Raised: Bruno Magli Flex Bit Loafers Brown Leather New (all 3 sizes) https://www.ebay.com/itm/820492859985
-• Price Raised: Bruno Magli Magnifico Gore Leather Slip On… (all 9 sizes) https://www.ebay.com/itm/820492860147
 • Price Raised: Ferragamo Patent Leather Monk Strap Loafers… (US 6) https://www.ebay.com/itm/820414644077
-• Price Raised: Gucci Ace Low Top Sneakers with Web Beige/Ebony… (US 10) https://www.ebay.com/itm/355429385763
 • Price Raised: Bally Bahati Calf Suede Sneakers Black Women's… (US 4.5) https://www.ebay.com/itm/820429839404
 • Price Raised: Ferragamo Dania Gancini Low-Top Sneakers White… (US 6) https://www.ebay.com/itm/820429841620
 • Price Raised: Ferragamo Low-Top Logo-Print Sneakers Blue… (US 5) https://www.ebay.com/itm/820429842125
 • Price Raised: Bally Bienne Bise Leather Trainers Black… (US 5.5) https://www.ebay.com/itm/820429894341
 • Price Raised: Bally Rebby Leather Low Top Sneakers… (US 7, 8, 9) https://www.ebay.com/itm/820444329133
 • Price Raised: Bally Vrey Leather Low-Top Sneakers White… (all 2 sizes) https://www.ebay.com/itm/820444329462
-• Price Raised: Axel Arigato Dice-A Low-Top Sneakers… (US 6, 6.5) https://www.ebay.com/itm/820434918085
-• Price Raised: Bally Asha Leather High-Top Sneakers Black… (US 4.5, 5, 5.5, 6, 7) https://www.ebay.com/itm/820434918546
-• Price Raised: Bally Asaka Leather Low-Top Sneakers Black… (US 5) https://www.ebay.com/itm/820434858603
 • Price Raised: Bally Lyder Zebra Print Hair Calf Sneakers… (US 8.5) https://www.ebay.com/itm/820434608448
 • Price Raised: Burberry Bubble Lace-Up Sneakers Clay Women's… (US 8) https://www.ebay.com/itm/820434609256
+• Price Lowered 3%: Bottega Orbit Technical Runner Sneakers… (US 9, 10) https://www.ebay.com/itm/820429895188
+• Price Lowered 3%: Bally Wiera White Leather Low-top Sneakers… (US 5) https://www.ebay.com/itm/820434919258
 • Kept Off Sale: Gucci Tennis 1977 White Green Red Leather Low… (US 11, 11.5, 12, 13) https://www.ebay.com/itm/820531375926
 • Kept Off Sale: Gucci Horsebit Loafers Black Leather New (US 10.5, 12) https://www.ebay.com/itm/820531376077
 • Kept Off Sale: Gucci Driver Horsebit Green Suede Driving Shoes… (US 7.5, 8, 8.5, 9.5, 11) https://www.ebay.com/itm/820531376223
