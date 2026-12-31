@@ -645,10 +645,10 @@
   },
   "burberry-check-terrace-sneakers-beige-8095276-b9368": {
     "errors": [
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42.5]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
       "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]"
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42.5]"
     ],
     "status": "invalid"
   },
@@ -824,11 +824,11 @@
   },
   "emporio-armani-oiled-suede-boots-brown-em007093af29007-u6326": {
     "errors": [
+      "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]",
+      "Error 21920468: \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 7]",
       "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
       "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
-      "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]",
-      "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]",
-      "Error 21920468: \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 7\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 7]"
+      "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]"
     ],
     "status": "invalid"
   },
@@ -854,21 +854,21 @@
   },
   "fendi-match-sneakers-white-7e1971b17v-f1xjv": {
     "errors": [
-      "Error 21920468: \"UK 6.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6.5]",
+      "Error 21920468: \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 7.5]",
       "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]",
-      "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]",
       "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
-      "Error 21920468: \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 7.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 7.5]"
+      "Error 21920468: \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 10\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 10]",
+      "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]"
     ],
     "status": "invalid"
   },
   "fendi-match-trainers-green-7e1971b1rg-f1y21": {
     "errors": [
       "Error 21920468: \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 6\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 6]",
+      "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]",
       "Error 21920468: \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8]",
       "Error 21920468: \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9]",
-      "Error 21920468: \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9.5]",
-      "Error 21920468: \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 8.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 8.5]"
+      "Error 21920468: \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"UK 9.5\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, UK 9.5]"
     ],
     "status": "invalid"
   },
@@ -1678,50 +1678,32 @@
     "status": "live"
   },
   "junya-watanabe-cotton-wool-flared-trousers-beige-wqp0320511-beige": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "junya-watanabe-junya-watanabe-man-x-levi-s-linen-denim-trousers-blue-wqp2030511-indigo": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "junya-watanabe-trickers-collaboration-country-shoes-beige-wqk1060014-beige": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: Once your item sells, industry experts will inspect it to verify authenticity and condition. [Once your item sells, industry experts will inspect it to verify authenticity and condition., Once your item sells, industry experts will inspect it to verify authenticity and condition.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "junya-watanabe-wool-nylon-cardigan-black-wrt006051-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "kapital-14oz-denim-5p-baggy-pants-bethal-pal-remake-blue-k2604lp086-pro": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "kenzo-dome-mixed-wool-low-top-sneakers-rose-ff65sn0619pe-30": {
     "item_id": "820429896179",
     "status": "live"
   },
   "kenzo-logo-embossed-splash-mules-khaki-ff55mu210e50-50": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "kenzo-pace-2-0-low-top-sneakers-black-ff55sn072f65-99": {
     "item_id": "820429896283",
@@ -1732,47 +1714,31 @@
     "status": "live"
   },
   "kenzo-reflective-details-low-top-sneakers-white-ff55sn072f65-1": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "laminar-coated-nylon-overshirt-black-cm00019ul11128-9300": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "laminar-cotton-bomber-jacket-black-gi00206ul13285-9300": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "laminar-nylon-pants-brown-pt00075ul13285-9300": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "laminar-padded-overshirt-black-cm00011ul12853-9300": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "laminar-printed-nylon-ripstop-windbreaker-beige-gi00215ul12855j-2154": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "laminar-quilted-lightweight-nylon-vest-black-gi00208ul12852s-9300t04": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lanvin-curb-cutout-pink": {
     "item_id": "820253018968",
@@ -1787,84 +1753,55 @@
     "status": "live"
   },
   "lardini-cotton-linen-knit-polo-black-palpmc104-999": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lardini-cotton-linen-knit-polo-blue-palpmc104-850": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lardini-ecovero-trousers-black-cnpaluk-999": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lardini-leather-loafers-black-pagustave-999": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lardini-linen-cotton-silk-trousers-black-pavice-999": {
     "item_id": "820538039647",
     "status": "live"
   },
   "lardini-linen-cotton-silk-trousers-blue-pavice-850": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lardini-linen-overshirt-black-pastone-999": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lardini-linen-overshirt-blue-pastone-850": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lardini-silk-knit-t-shirt-blue-palmmc76-850": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "lemaire-relaxed-twisted-cardigan-brown-po0052lk1063-br310": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "loewe-anagram-baggy-jeans-black-h526y11war-1100": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "loewe-cosima-von-bonin-relaxed-t-shirt-blue-h526y22jah-5102": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "loewe-trousers-in-cotton-beige-h526y04x77-2140": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "longchamp-small-3d-rock-leather-backpack-black-rack8903620": {
     "item_id": "820539698265",
@@ -1875,29 +1812,17 @@
     "status": "live"
   },
   "magnanni-ashley-stripe-sneaker-white-cognac-rack8917088": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "maison-margiela-sprinter-sneakers-green-s57ws0512p7549-h9046": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "maison-mihara-yasuhiro-check-puffer-overshirt-black-j17sh185-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "maison-mihara-yasuhiro-folded-12oz-jeans-black-a17pt024-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "maison-mihara-yasuhiro-vest-combined-bomber-jacket-black-a16bl051-black": {
     "errors": [
@@ -1914,112 +1839,76 @@
     "status": "live"
   },
   "marking-distance-saddle-denim-blue-md6smt02ap-425": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "martine-rose-t-lining-track-jacket-multicolor-127wp01060-blk": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-blazer-in-gabardine-blue-20mmbz100a110500g-888": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-brushed-linen-overshirt-brown-21mmos014a110786g-383": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-cotton-blend-sweater-black-20mmkn303a110707g-999": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-cotton-silk-sweater-blue-20mmkn108a110683a-888": {
     "item_id": "820541462480",
     "status": "live"
   },
   "massimo-osti-studio-felted-cardigan-black-21mmkn016a110784a-999": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-nylon-silk-bomber-blue-20mmow030a110502g-888": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-nylon-silk-chinos-blue-20mmpa033a110502g-888": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-pocket-overshirt-beige-20mmsh302a110638o-310": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "massimo-osti-studio-pocket-overshirt-black-20mmsh302a110638o-999": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "mastercraft-union-straight-leg-jeans-blue-7031017-mid-vintage": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "mastermind-world-zip-up-track-jacket-black-mj26ee1bl031600-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "mcqueen-francis-jeans-blue-845485qyabu-4211": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "mcqueen-penny-loafer-black-white-sole": {
     "item_id": "820229265137",
     "status": "live"
   },
   "mcqueen-trackpants-blue-852206qxach-4002": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "mcqueen-zip-up-sweatshirt-blue-852204qxach-4002": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "off-white-arrow-skate-graphic-hoodie-white-black-rack8650909": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "off-white-arrow-vulc-canvas-high-top-sneakers-black-white-rack9334706": {
     "item_id": "820448321559",
@@ -2030,10 +1919,8 @@
     "status": "live"
   },
   "off-white-arrows-smooth-leather-belt-black-rack9290372": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "off-white-classic-leather-card-holder-black-rack8956222": {
     "item_id": "820539698360",
@@ -2048,20 +1935,16 @@
     "status": "live"
   },
   "off-white-dotted-arrow-crewneck-sweatshirt-white-black-rack8650869": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "off-white-drawstring-backpack-black-rack8840766": {
     "item_id": "820541462598",
     "status": "live"
   },
   "off-white-logo-plaque-smooth-leather-belt-black-rack9290369": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "off-white-north-south-bifold-wallet-black-rack8840774": {
     "item_id": "820540442597",
@@ -2076,10 +1959,8 @@
     "status": "live"
   },
   "off-white-pixel-diagonal-skate-hoodie-black-white-rack8650904": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "off-white-pixel-diagonal-skate-long-sleeve-t-shirt-black-whi-rack8650896": {
     "item_id": "820540442756",
@@ -2090,10 +1971,8 @@
     "status": "live"
   },
   "off-white-spray-arrow-skate-graphic-sweatshirt-white-moss-wh-rack8650871": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "off-white-vibe-arrow-skate-long-sleeve-t-shirt-black-aqua-gl-rack8650888": {
     "item_id": "820543726507",
@@ -2104,10 +1983,8 @@
     "status": "live"
   },
   "palm-angels-classic-track-jacket-navy-rack9356636": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-cotton-graphic-t-shirt-white-rack9304389": {
     "item_id": "820543726718",
@@ -2118,48 +1995,30 @@
     "status": "live"
   },
   "palm-angels-full-zip-track-jacket-offwhite-rack9356635": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "palm-angels-graphic-t-shirt-ivory-black-rack9078455": {
     "item_id": "820544814440",
     "status": "live"
   },
   "palm-angels-logo-cotton-sweatshirt-black-off-white-rack9292199": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "palm-angels-logo-track-jacket-black-white-rack9292193": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-money-logo-graphic-t-shirt-ivory-black-rack9292192": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-newspaper-graphic-t-shirt-white-black-rack9292194": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "palm-angels-racing-graphic-hoodie-black-white-rack9304386": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "prada-monolith-loafer-black": {
     "item_id": "820228649857",
@@ -2174,29 +2033,19 @@
     "status": "live"
   },
   "rick-owens-belas-wide-leg-trousers-brown-ru01f2354cv-34": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "rick-owens-drkshdw-double-cargo-jeans-washed-indigo": {
     "item_id": "820416407540",
     "status": "live"
   },
   "rick-owens-temple-jumbo-sl-outshirt-black-ru01f2739te-09": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "rick-owens-temple-tailored-firebanks-brown-ru01f2359n-78": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "rick-owens-x-moncler-drawstring-jogger-dark-dust": {
     "item_id": "820416407649",
@@ -2275,16 +2124,12 @@
     "status": "live"
   },
   "roberto-cavalli-flag-animalier-patchwork-t-shirt-white-ort61h-jd060-00051": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-ford-snake-embossed-leather-loafer-black-dark-grey-rack9042557": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-hair-on-calf-chelsea-ankle-boots-natural-hks417-pm048-00500": {
     "item_id": "820434779127",
@@ -2335,30 +2180,20 @@
     "status": "live"
   },
   "roberto-cavalli-lug-sole-leather-loafers-ebano-rack9042500": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-lugged-leather-hiking-boots-black-rack9115107": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-olympia-leather-low-top-sneakers-white-black-rack9042544": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-olympia-logo-low-top-sneakers-off-white-black-rack9042501": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "roberto-cavalli-snake-rc-logo-cotton-t-shirt-white-knt609-jd060-00053": {
     "item_id": "820544814557",
@@ -2389,101 +2224,70 @@
     "status": "live"
   },
   "saint-laurent-lax-high-top-sneakers-white-757317-00ni0": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "santoni-dilate-leather-derby-sneakers-light-brown-rack7465447": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing\u2019s details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "santoni-easy-leather-wingtip-brogue-derby-shoes-brown-rack8970046": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "santoni-elisir-leather-loafers-black-rack8747005": {
     "reason": "store doesn't guarantee a box and Authenticity Guarantee needs one",
     "status": "blocked"
   },
   "second-layer-aces-satin-club-jacket-red-ss2624001-red": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "song-for-the-mute-padded-workman-jacket-brown-262mjk073-charcoal": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "song-for-the-mute-pin-stitch-pants-brown-261mpt107-camel": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "song-for-the-mute-school-portrait-relaxed-pullover-beige-261mjp029p4-beige": {
     "item_id": "820544814610",
     "status": "live"
   },
   "song-for-the-mute-scout-bomber-jacket-brown-262mjk121-mustard": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "song-for-the-mute-slim-coach-jacket-black-262mjk122-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ssstein-kid-mohair-knit-zip-hoody-black-st1644-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "ssstein-loose-denim-pants-blue-st1566-indigo": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stella-mccartney-s-wave-1-panelled-sneakers-brown-810357e00170-white-natural": {
     "item_id": "820434610474",
     "status": "live"
   },
   "stuart-weitzman-adam-leather-lace-up-boots-black-rack7834200": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-adam-leather-lace-up-boots-tan-black-rack7834200": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-aiden-leather-chelsea-boots-black-rack7834197": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-aiden-leather-chelsea-boots-taupe-black-rack7834197": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-arden-chelsea-boots-black-rack9414729": {
     "item_id": "820448384641",
@@ -2498,220 +2302,124 @@
     "status": "live"
   },
   "stuart-weitzman-carter-leather-chukka-boots-camel-tan-rack8571440": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-carter-leather-chukka-boots-ebony-rack8571440": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-chris-leather-chelsea-boots-black-rack9411579": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-chris-leather-chelsea-boots-espresso-rack9411579": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-club-leather-penny-loafers-blue-rack7801838": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-club-leather-penny-loafers-camel-rack7801838": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-cooper-leather-boots-black-rack8571455": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-cooper-leather-boots-dark-brown-rack8571455": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-crew-leather-buckle-boots-black-rack8571445": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "stuart-weitzman-crew-leather-buckle-boots-ebony-rack8571445": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-cyrus-leather-boots-black-rack9411580": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "stuart-weitzman-cyrus-leather-boots-cognac-black-rack9411580": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "studio-nicholson-crinkle-denim-jacket-white-nylesnm1225-white": {
     "item_id": "820544814644",
     "status": "live"
   },
   "sunflower-wide-twist-cowhide-pants-black-6048-black": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "to-boot-new-york-maestro-penny-loafer-vitello-tmoro-rack8882372": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "to-boot-new-york-middleton-suede-low-top-sneaker-grey-rack8143966": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tod-s-ideal-suede-chukka-boots-dark-brown-rack7914818": {
     "item_id": "820544814676",
     "status": "live"
   },
   "tom-ford-cotton-silk-knit-polo-shirt-brown-kpl049yms142-gaq": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tom-ford-cotton-silk-mesh-polo-black-kps040ymc046-naa": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tom-ford-cut-and-sewn-shirt-sleeve-polo-shirt-black-jps011jmt013-naa": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tom-ford-double-pleat-trousers-green-plmd01whs23-gav": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "tom-ford-wool-v-neck-sweater-black-kvl047ymw103-naa": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "uma-wang-calf-hair-and-suede-sneakers-black-us9588-uw900": {
     "errors": [
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]"
     ],
     "status": "invalid"
   },
   "uma-wang-cashmere-jumper-grey-uk7552-uw840": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "uma-wang-long-sleeve-sweater-grey-uk7555-uw890": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "uma-wang-over-cardigan-grey-uk7557-uw890": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "valentino-cargo-pants-in-cotton-gabardine-green-8v3reb90awk-365": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-chat-de-la-maison-t-shirt-white-8v3mg16pbd0-a03": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-garavani-demivee-trainers-black-9y2s0n88qap-0qs": {
     "errors": [
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
       "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]"
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
     ],
     "status": "invalid"
   },
   "valentino-garavani-open-royco-trainer-black-9y2s0n84bya-0ni": {
-    "errors": [
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
-    ],
-    "status": "invalid"
-  },
-  "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51": {
-    "errors": [
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
-    ],
-    "status": "invalid"
-  },
-  "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa": {
-    "errors": [
-      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
-      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
-      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
-      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
-      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
-    ],
-    "status": "invalid"
-  },
-  "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6": {
     "errors": [
       "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
       "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
@@ -2721,63 +2429,71 @@
     ],
     "status": "invalid"
   },
-  "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no": {
+  "valentino-garavani-stud-up-sneakers-black-9y0s0o23zdl-g51": {
     "errors": [
       "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
+    ],
+    "status": "invalid"
+  },
+  "valentino-garavani-stud-up-sneakers-orange-9y0s0o23enb-5fa": {
+    "errors": [
       "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
       "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]",
+      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]"
+    ],
+    "status": "invalid"
+  },
+  "valentino-garavani-stud-up-sneakers-white-9y0s0o23zdl-cp6": {
+    "errors": [
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
       "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 44\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 44]"
+    ],
+    "status": "invalid"
+  },
+  "valentino-garavani-vlogo-signature-loafers-black-9y2s0o03akl-0no": {
+    "errors": [
+      "Error 21920468: \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 43\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 43]",
+      "Error 21920468: \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 40\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 40]",
+      "Error 21920468: \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 41\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 41]",
+      "Error 21920468: \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 42\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 42]",
       "Error 21920468: \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options. [Enter a valid value for US Shoe Size., \"EU 45\" is not a valid value for US Shoe Size. Select a value from the available options., 500, US Shoe Size, EU 45]"
     ],
     "status": "invalid"
   },
   "valentino-le-chat-de-la-maison-icon-muse-anti-hero-t-shirt-off-white-8v3mg18bbbu-0an": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-love-dances-on-the-abyss-t-shirt-blue-8v3mg17ubba-blm": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-panther-print-sweatshirt-blue-8v3mf29nbau-9se": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "status": "waiting_limit"
   },
   "valentino-panther-t-shirt-black-8v3mg18abar-0nr": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-wool-pants-black-8v3rbn85ak8-0no": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-wool-tailored-trousers-grey-9v3rbn8625s-4h2": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   },
   "valentino-wool-trousers-black-8v0rbo94bdw-0no": {
-    "errors": [
-      "Error 21919188: It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107  [You've reached the amount (USD 470,000.00) you can list this month. , It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. Request to list more: https://www.ebay.com/help/selling/listings/selling-limits?id=4107 , https://www.ebay.com/help/selling/listings/selling-limits?id=4107, https://www.ebay.com/help/selling/listings/selling-limits?id=4107, <div>It looks like you've reached the amount you can list. You can list up to USD 470,000.00 in total sales this month. <a target=\"_blank\" href=\"https://www.ebay.com/help/selling/listings/selling-limits?id=4107\">Request to list more</a></div>]",
-      "Warning 21920406: You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details. [You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details., You and your buyers can have confidence that this item will undergo a professional inspection to verify that it is authentic and matches the listing's details.]"
-    ],
-    "status": "invalid"
+    "approved_by": "auto (Rafael's standing rule, Oct 5)",
+    "status": "approved"
   }
 }
