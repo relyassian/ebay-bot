@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-31T18:57:44Z",
+ "checked": "2027-01-01T12:46:13Z",
  "items": {
   "jom-giulito-761395": {
    "n": 1,
-   "median": 374.12,
-   "cheapest": 374.12,
-   "p25": 374.12,
+   "median": 421.88,
+   "cheapest": 421.88,
+   "p25": 421.88,
    "top": [
     "Ferragamo Giulito Saddle Driving Shoes, Size 6 EEE"
    ]
@@ -21,16 +21,16 @@
   },
   "jom-bally-planker-f020": {
    "n": 1,
-   "median": 233.12,
-   "cheapest": 233.12,
-   "p25": 233.12,
+   "median": 262.88,
+   "cheapest": 262.88,
+   "p25": 262.88,
    "top": [
     "Bally Planker Plume Leather Loafers, Brand Size 5 ( US Size 6 )"
    ]
   },
   "jom-bally-yverdon-6231520": {
    "n": 2,
-   "median": 77.25,
+   "median": 77.28,
    "cheapest": 18.88,
    "p25": 18.88,
    "top": [
@@ -40,26 +40,26 @@
   },
   "jom-cav-zebra-loafer-mt003": {
    "n": 1,
-   "median": 162.13,
-   "cheapest": 162.13,
-   "p25": 162.13,
+   "median": 199.28,
+   "cheapest": 199.28,
+   "p25": 199.28,
    "top": [
     "Roberto Cavalli Zebra-Print Leather Loafers"
    ]
   },
   "jom-bally-perthy-i9s1": {
    "n": 4,
-   "median": 322.24,
-   "cheapest": 257.53,
-   "p25": 299.99,
+   "median": 344.49,
+   "cheapest": 299.99,
+   "p25": 344.49,
    "top": [
-    "Bally Grained Leather Perthy Loafers",
-    "Bally Grained Leather Perthy Loafers Black Men's Authentic New"
+    "Bally Grained Leather Perthy Loafers Black Men's Authentic New",
+    "Bally Grained Leather Perthy Loafers"
    ]
   },
   "jom-sl-lax-high-9041": {
    "n": 5,
-   "median": 417.59,
+   "median": 633.88,
    "cheapest": 349.99,
    "p25": 349.99,
    "top": [
@@ -69,9 +69,9 @@
   },
   "jom-ferr-gasco-760485": {
    "n": 2,
-   "median": 285.21,
-   "cheapest": 220.43,
-   "p25": 220.43,
+   "median": 290.51,
+   "cheapest": 231.03,
+   "p25": 231.03,
    "top": [
     "Ferragamo Gasco Leather Mules",
     "$995 Mens Ferragamo \"Gasco\" Leather Slip On Mules Black 6 EEE"
